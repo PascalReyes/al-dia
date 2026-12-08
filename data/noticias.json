@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "actualizado": "2026-12-07T22:31:08-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
@@ -20,7 +20,8 @@
       "categoria": "economia_mundo",
       "publicado": "2026-12-07T09:32:00-03:00",
       "puntaje": 96,
-      "destacada": true
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "abd99211b9",
@@ -36,7 +37,8 @@
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T05:50:00-03:00",
       "puntaje": 80,
-      "destacada": true
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "ba6756d983",
@@ -51,7 +53,8 @@
       "categoria": "politica_chile",
       "publicado": "2026-12-07T09:06:05-03:00",
       "puntaje": 80,
-      "destacada": true
+      "destacada": true,
+      "resumen": "SQM invirtió US$ 7 millones por el 30% de un proyecto en Namibia, donde sondajes de Andrada Mining confirmaron litio en roca a lo largo de 9 km."
     },
     {
       "id": "900d8dc2ab",
@@ -66,7 +69,8 @@
       "categoria": "politica_chile",
       "publicado": "2026-12-07T14:15:51-03:00",
       "puntaje": 75,
-      "destacada": true
+      "destacada": true,
+      "resumen": "El Gobierno mantiene a Rabat en Justicia por considerarlo parte de la solución a la polémica por rebajas de penas. El nuevo ministro de Vivienda se conocerá el miércoles."
     },
     {
       "id": "b5c2f75723",
@@ -81,7 +85,8 @@
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T13:45:00-03:00",
       "puntaje": 73,
-      "destacada": true
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "803772e051",
@@ -97,7 +102,8 @@
       "categoria": "economia_mundo",
       "publicado": "2026-12-07T01:45:01-03:00",
       "puntaje": 71,
-      "destacada": true
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "f768549a6d",
@@ -111,7 +117,8 @@
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T06:44:00-03:00",
       "puntaje": 69,
-      "destacada": true
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "4a0284f055",
@@ -125,7 +132,8 @@
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T20:43:04-03:00",
       "puntaje": 69,
-      "destacada": true
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "fd73096505",
@@ -139,7 +147,8 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-07T13:09:50-03:00",
       "puntaje": 67,
-      "destacada": true
+      "destacada": true,
+      "resumen": "El CFA advierte que las indicaciones del Ejecutivo al proyecto MK4 en el Senado agravan el deterioro fiscal previsto y elevan las necesidades de financiamiento."
     },
     {
       "id": "3bf4131a07",
@@ -153,7 +162,8 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-07T13:36:10-03:00",
       "puntaje": 67,
-      "destacada": true
+      "destacada": true,
+      "resumen": "Las exportaciones chilenas subieron 12,4% en noviembre, impulsadas por el cobre, y en lo que va del año ya superan lo vendido en todo 2025. Las importaciones de bienes de capital bajan."
     },
     {
       "id": "b62361bcc1",
@@ -165,7 +175,8 @@
       "categoria": "politica_chile",
       "publicado": "2026-12-06T23:29:07-03:00",
       "puntaje": 64,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Sectores oficialistas critican la salida de Poduje de Vivienda: Kaiser pide transparentar los motivos y el Partido Cristiano expresa preocupación."
     },
     {
       "id": "f50ea03a49",
@@ -179,7 +190,8 @@
       "categoria": "cripto",
       "publicado": "2026-12-07T20:38:49-03:00",
       "puntaje": 64,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Se espera que la Fed anuncie el 9 de diciembre un alza de 0,25 puntos, ya descontada por el mercado, con inflación alta y empleo débil. El bitcoin ronda los US$ 47.000-48.000."
     },
     {
       "id": "dd21270993",
@@ -191,7 +203,8 @@
       "categoria": "politica_chile",
       "publicado": "2026-12-07T10:11:29-03:00",
       "puntaje": 62,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Ossandón (RN) vio previsible la salida de Poduje y dijo que el diseño del gabinete, con ministros independientes, no ha funcionado bien y necesita más peso político."
     },
     {
       "id": "22c16efc05",
@@ -203,7 +216,8 @@
       "categoria": "ia",
       "publicado": "2026-12-07T22:00:00-03:00",
       "puntaje": 61,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Amazon retiró en EE. UU. la mayoría de los juguetes infantiles con chatbot de IA, pero algunos siguen a la venta y otras tiendas, como eBay, no han hecho lo mismo."
     },
     {
       "id": "9f1f60d085",
@@ -217,7 +231,8 @@
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T15:56:31-03:00",
       "puntaje": 60,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c8cf339418",
@@ -229,7 +244,8 @@
       "categoria": "acciones",
       "publicado": "2026-12-07T19:57:39-03:00",
       "puntaje": 60,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Las acciones de Life Time cayeron 3,1% fuera de horario tras anunciar la venta de 8,5 millones de acciones, con Morgan Stanley como suscriptor."
     },
     {
       "id": "cc639eedae",
@@ -241,7 +257,8 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-07T18:34:44-03:00",
       "puntaje": 59,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Aguas Andinas no volverá a captar agua del Mapocho hasta comprobar que su calidad se normalice, tras anomalías vinculadas a la faena minera Los Bronces."
     },
     {
       "id": "8f5b50ee17",
@@ -253,7 +270,8 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-07T20:30:47-03:00",
       "puntaje": 59,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "70328c2f98",
@@ -265,7 +283,8 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-07T20:40:00-03:00",
       "puntaje": 59,
-      "destacada": false
+      "destacada": false,
+      "resumen": "El IPC de noviembre subió 0,6%, sobre lo previsto, y presiona al Banco Central. Aun así, 9 de 13 economistas creen que mantendrá la tasa en 4,5% en diciembre."
     },
     {
       "id": "b9b01ef02f",
@@ -277,7 +296,8 @@
       "categoria": "politica_chile",
       "publicado": "2026-12-07T19:43:59-03:00",
       "puntaje": 58,
-      "destacada": false
+      "destacada": false,
+      "resumen": "El canciller Pérez Mackenna, de gira por Norteamérica, se reunió en Toronto con autoridades de Ontario, bancos y mineras, y los invitó a invertir en Chile."
     },
     {
       "id": "f3864dda40",
@@ -289,7 +309,8 @@
       "categoria": "cripto",
       "publicado": "2026-12-07T21:33:30-03:00",
       "puntaje": 58,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "2cf8f88398",
@@ -301,7 +322,8 @@
       "categoria": "cripto",
       "publicado": "2026-12-07T21:46:50-03:00",
       "puntaje": 58,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "377e3ee060",
@@ -313,7 +335,8 @@
       "categoria": "cripto",
       "publicado": "2026-12-07T21:47:42-03:00",
       "puntaje": 58,
-      "destacada": false
+      "destacada": false,
+      "resumen": "Diez desarrolladores de Bitcoin proponen una arquitectura híbrida con firmas poscuánticas SHRINCS y P-521, con opción de retirar P-521 si deja de ser segura y sin activación automática."
     },
     {
       "id": "0d5b937be5",
@@ -325,7 +348,8 @@
       "categoria": "economia_mundo",
       "publicado": "2026-12-07T20:05:08-03:00",
       "puntaje": 56,
-      "destacada": false
+      "destacada": false,
+      "resumen": "La inflación anual de Colombia subió a 6,62% en noviembre, según el Dane. La variación mensual de 0,37% superó lo que esperaba el mercado."
     },
     {
       "id": "1bce341369",
@@ -337,7 +361,8 @@
       "categoria": "economia_mundo",
       "publicado": "2026-12-07T20:19:54-03:00",
       "puntaje": 56,
-      "destacada": false
+      "destacada": false,
+      "resumen": "JPMorgan sumó a su directorio, con efecto inmediato, al exjefe de la Cámara baja de EE. UU. Paul Ryan, para reforzar su análisis de riesgos regulatorios y geopolíticos."
     },
     {
       "id": "26a1531e2d",
@@ -349,7 +374,8 @@
       "categoria": "gaming",
       "publicado": "2026-12-07T07:44:40-03:00",
       "puntaje": 55,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3a6c023b0c",
@@ -361,7 +387,8 @@
       "categoria": "ia",
       "publicado": "2026-12-07T20:00:00-03:00",
       "puntaje": 55,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9ac4565d82",
@@ -373,7 +400,8 @@
       "categoria": "cripto",
       "publicado": "2026-12-07T20:40:49-03:00",
       "puntaje": 55,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "063b7ea718",
@@ -385,7 +413,8 @@
       "categoria": "acciones",
       "publicado": "2026-12-07T18:43:08-03:00",
       "puntaje": 54,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "77518b5030",
@@ -397,7 +426,8 @@
       "categoria": "gaming",
       "publicado": "2026-12-07T20:12:40-03:00",
       "puntaje": 52,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "2b7717da3c",
@@ -411,7 +441,8 @@
       "categoria": "gaming",
       "publicado": "2026-12-07T07:30:31-03:00",
       "puntaje": 51,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "385e14abbc",
@@ -426,7 +457,8 @@
       "categoria": "cine",
       "publicado": "2026-12-07T10:08:00-03:00",
       "puntaje": 51,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9f22319837",
@@ -440,7 +472,8 @@
       "categoria": "economia_mundo",
       "publicado": "2026-12-07T10:52:07-03:00",
       "puntaje": 51,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3e958de062",
@@ -452,7 +485,8 @@
       "categoria": "gaming",
       "publicado": "2026-12-07T19:47:50-03:00",
       "puntaje": 51,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c33a282875",
@@ -464,7 +498,8 @@
       "categoria": "acciones",
       "publicado": "2026-12-07T16:38:18-03:00",
       "puntaje": 46,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "04bf2991cb",
@@ -476,7 +511,8 @@
       "categoria": "gaming",
       "publicado": "2026-12-07T17:46:20-03:00",
       "puntaje": 46,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9bc6f93b40",
@@ -488,7 +524,8 @@
       "categoria": "acciones",
       "publicado": "2026-12-07T15:57:19-03:00",
       "puntaje": 45,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3c034b9fe0",
@@ -500,7 +537,8 @@
       "categoria": "ia",
       "publicado": "2026-12-07T16:00:00-03:00",
       "puntaje": 45,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "019426146b",
@@ -512,7 +550,8 @@
       "categoria": "cine",
       "publicado": "2026-12-07T17:30:21-03:00",
       "puntaje": 44,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "67e7274eb4",
@@ -524,7 +563,8 @@
       "categoria": "acciones",
       "publicado": "2026-12-07T13:49:08-03:00",
       "puntaje": 43,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7a5ba94194",
@@ -536,7 +576,8 @@
       "categoria": "tecnologia",
       "publicado": "2026-12-07T16:00:24-03:00",
       "puntaje": 43,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1a96cc19c7",
@@ -548,7 +589,8 @@
       "categoria": "tecnologia",
       "publicado": "2026-12-07T16:00:24-03:00",
       "puntaje": 43,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c12b147474",
@@ -560,7 +602,8 @@
       "categoria": "tecnologia",
       "publicado": "2026-12-07T15:04:20-03:00",
       "puntaje": 42,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "39a68c0d64",
@@ -572,7 +615,8 @@
       "categoria": "tecnologia",
       "publicado": "2026-12-07T14:00:30-03:00",
       "puntaje": 40,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "ab65ca096b",
@@ -584,7 +628,8 @@
       "categoria": "cine",
       "publicado": "2026-12-07T15:30:00-03:00",
       "puntaje": 40,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "ced5b3e58e",
@@ -596,7 +641,8 @@
       "categoria": "cine",
       "publicado": "2026-12-07T15:30:21-03:00",
       "puntaje": 40,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "a45c0d0ec5",
@@ -608,7 +654,8 @@
       "categoria": "tecnologia",
       "publicado": "2026-12-07T13:00:22-03:00",
       "puntaje": 39,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "033bf03100",
@@ -620,7 +667,8 @@
       "categoria": "cine",
       "publicado": "2026-12-07T14:30:27-03:00",
       "puntaje": 39,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "37d1ab2fa0",
@@ -632,7 +680,8 @@
       "categoria": "ia",
       "publicado": "2026-12-07T09:30:00-03:00",
       "puntaje": 36,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b2e1965aa8",
@@ -644,7 +693,8 @@
       "categoria": "ia",
       "publicado": "2026-12-07T08:00:00-03:00",
       "puntaje": 35,
-      "destacada": false
+      "destacada": false,
+      "resumen": ""
     }
   ]
 }
