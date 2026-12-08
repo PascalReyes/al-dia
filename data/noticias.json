@@ -1,71 +1,25 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-07T21:23:57-03:00",
+  "actualizado": "2026-12-07T22:31:08-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "e7c2f27692",
-      "titulo": "Seremi de Salud instruyó dos sumarios contra Anglo American por derrames en afluente del Mapocho",
-      "bajada": "La Seremi de Salud de la Región Metropolitana afirmó que se instruyeron dos sumarios contra la empresa Anglo American por los dos incidentes que implicaron el derrame de químicos en el estero San…",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "ADN Radio",
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "chile",
-      "publicado": "2026-12-07T13:40:23-03:00",
-      "puntaje": 89,
-      "destacada": true
-    },
-    {
-      "id": "f6e35bae55",
-      "titulo": "Gobierno confirma fecha para anunciar al sucesor de Poduje en el Minvu: “Es el mejor perfil que pueda existir”",
-      "bajada": "El vocero Gonzalo Arenas confirmó que el nombramiento será comunicado por el Presidente José Antonio Kast.",
-      "url": "https://www.adnradio.cl/2026/12/07/gobierno-confirma-fecha-para-anunciar-al-sucesor-de-poduje-en-el-minvu-es-el-mejor-perfil-que-pueda-existir/",
-      "fuente": "ADN Radio",
-      "otras_fuentes": [
-        "Cooperativa",
-        "BioBioChile",
-        "Diario Financiero"
-      ],
-      "categoria": "chile",
-      "publicado": "2026-12-07T13:26:17-03:00",
-      "puntaje": 87,
-      "destacada": true
-    },
-    {
-      "id": "283c51bdd9",
-      "titulo": "Estos son los nominados a los Globos de Oro 2027: ¿está tu película favorita en la lista?",
-      "bajada": "Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.",
-      "url": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "DW Español",
-        "France 24",
-        "El País América"
-      ],
-      "categoria": "mundo",
-      "publicado": "2026-12-07T11:21:21-03:00",
-      "puntaje": 86,
-      "destacada": true
-    },
-    {
-      "id": "b5c2f75723",
-      "titulo": "¿Quién es Ulrich Siegmund, el hombre que podría llevar a AfD al poder?",
-      "bajada": "De vendedor a figura destacada de la extrema derecha alemana: Ulrich Siegmund ha protagonizado una meteórica carrera política. Ahora, aspira a cambiar el rumbo del estado federado alemán de…",
-      "url": "https://www.dw.com/es/¿quién-es-ulrich-siegmund-el-hombre-que-podría-llevar-a-afd-al-poder/a-80160711?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "d3779010cf",
+      "titulo": "Fracasan las conversaciones para una fusión entre SpaceX y Tesla",
+      "bajada": "Tesla afirma que pone fin a las conversaciones de fusión con SpaceX, después de que ambas empresas, dirigidas por Elon Musk, no lograran llegar a un acuerdo.",
+      "url": "https://www.dw.com/es/fracasan-las-conversaciones-para-una-fusión-entre-spacex-y-tesla/a-80159266?maca=spa-rss-sp-eco-1009-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [
-        "El País América",
-        "BioBioChile",
-        "France 24"
+        "Diario Financiero",
+        "La Tercera",
+        "El País",
+        "France 24",
+        "Bloomberg Línea"
       ],
-      "categoria": "mundo",
-      "publicado": "2026-12-07T13:45:00-03:00",
-      "puntaje": 85,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-07T09:32:00-03:00",
+      "puntaje": 96,
       "destacada": true
     },
     {
@@ -79,66 +33,98 @@
         "El País América",
         "BBC Mundo"
       ],
-      "categoria": "mundo",
+      "categoria": "politica_mundo",
       "publicado": "2026-12-07T05:50:00-03:00",
-      "puntaje": 83,
+      "puntaje": 80,
       "destacada": true
     },
     {
-      "id": "045e02a4bf",
-      "titulo": "Aguas Andinas mantiene suspensión de captación de agua del río Mapocho: aseguran que retomarán la actividad solo cuando se garantice su calidad",
-      "bajada": "Si bien indicaron que las mediciones muestran una mejora de los parámetros, detallaron que mantendrán suspendida la captación de agua “hasta que los monitoreos permitan verificar el pleno…",
-      "url": "https://www.latercera.com/nacional/noticia/aguas-andinas-mantiene-suspension-de-captacion-de-agua-del-rio-mapocho-retomaran-la-actividad-solo-cuando-se-garantice-su-calidad/",
-      "fuente": "La Tercera",
+      "id": "ba6756d983",
+      "titulo": "SQM pone un pie en el desierto de Namibia: sondajes confirman gran presencia de litio",
+      "bajada": "Andrada Mining cerró la primera etapa de exploración en Lithium Ridge, financiada por la chilena con US$ 7 millones para quedarse con el 30%.",
+      "url": "http://www.df.cl/empresas/mineria/sqm-pone-un-pie-en-el-desierto-de-namibia-sondajes-confirman-gran",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [
-        "Diario Financiero",
-        "ADN Radio"
+        "Ex-Ante",
+        "La Tercera"
       ],
-      "categoria": "chile",
-      "publicado": "2026-12-07T17:18:09-03:00",
-      "puntaje": 81,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-07T09:06:05-03:00",
+      "puntaje": 80,
       "destacada": true
     },
     {
-      "id": "7873d7c831",
-      "titulo": "Carabineros detiene a sujeto con un lápiz-pistola en San Bernardo",
-      "bajada": "El sujeto de 23 años portaba, además, 51 cartuchos de calibres .22 y 9 milímetros.",
-      "url": "https://www.latercera.com/nacional/noticia/carabineros-detiene-a-sujeto-con-un-lapiz-pistola-en-san-bernardo/",
-      "fuente": "La Tercera",
+      "id": "900d8dc2ab",
+      "titulo": "Gobierno respondió por qué salió Poduje y no Rabat del gabinete",
+      "bajada": "El subsecretario general de Gobierno y vocero, Gonzalo Arenas , abordó las inquietudes que dejó la salida de Iván Poduje del Ministerio de Vivienda y Urbanismo , especialmente por la continuidad de…",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/gobierno-respondio-por-que-salio-poduje-y-no-rabat-del-gabinete/2026-12-07/141551.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [
-        "BioBioChile"
+        "La Tercera",
+        "Diario Financiero"
       ],
-      "categoria": "chile",
-      "publicado": "2026-12-07T10:25:19-03:00",
-      "puntaje": 76,
-      "destacada": true
-    },
-    {
-      "id": "bfc01a5868",
-      "titulo": "Conductor de bus RED es baleado tras intentar atropellar a Carabineros: habría estado bajo los efectos de psicotrópicos",
-      "bajada": "Según informó personal policial, se trata de un bus del recorrido 401 que estaba realizando maniobras temerarias.",
-      "url": "https://www.latercera.com/nacional/noticia/conductor-de-bus-red-es-baleado-tras-intentar-atropellar-a-carabineros-habria-estado-bajo-los-efectos-de-psicotropicos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "ADN Radio"
-      ],
-      "categoria": "chile",
-      "publicado": "2026-12-07T06:00:41-03:00",
+      "categoria": "politica_chile",
+      "publicado": "2026-12-07T14:15:51-03:00",
       "puntaje": 75,
       "destacada": true
     },
     {
-      "id": "8da320c5fb",
-      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
-      "bajada": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en tren de regreso a casa después del trabajo cuando tres adolescentes lo atacaron en el metro.",
-      "url": "https://www.bbc.com/mundo/articles/cq4gnv9zrrzyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "b5c2f75723",
+      "titulo": "¿Quién es Ulrich Siegmund, el hombre que podría llevar a AfD al poder?",
+      "bajada": "De vendedor a figura destacada de la extrema derecha alemana: Ulrich Siegmund ha protagonizado una meteórica carrera política. Ahora, aspira a cambiar el rumbo del estado federado alemán de…",
+      "url": "https://www.dw.com/es/¿quién-es-ulrich-siegmund-el-hombre-que-podría-llevar-a-afd-al-poder/a-80160711?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "El País América"
+        "El País América",
+        "France 24"
       ],
-      "categoria": "mundo",
-      "publicado": "2026-12-06T22:19:43-03:00",
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-07T13:45:00-03:00",
+      "puntaje": 73,
+      "destacada": true
+    },
+    {
+      "id": "803772e051",
+      "titulo": "Hernández de Cos afronta su primer examen para convertirse en presidente del BCE",
+      "bajada": "La respuesta ante una posible crisis con la deuda francesa o la lucha contra la inflación centrarán la comparecencia del exgobernador ante la Eurocámara",
+      "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Bit2Me News",
+        "Expansión",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-07T01:45:01-03:00",
       "puntaje": 71,
+      "destacada": true
+    },
+    {
+      "id": "f768549a6d",
+      "titulo": "Katz acusa a Eisenkot de anunciar gobierno para evitar ataque a Irán",
+      "bajada": "El actual ministro de Defensa israelí, Israel Katz, acusó al exgeneral Gadi Eisenkot de haber anunciado la formación de un nuevo Gobierno para evitar un ataque de Israel y Estados Unidos contra Irán.",
+      "url": "https://www.dw.com/es/katz-acusa-a-eisenkot-de-anunciar-gobierno-para-evitar-ataque-a-irán/a-80156122?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-07T06:44:00-03:00",
+      "puntaje": 69,
+      "destacada": true
+    },
+    {
+      "id": "4a0284f055",
+      "titulo": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
+      "bajada": "El nuevo observatorio espacial cartografiará más de mil millones de galaxias para entender cómo la materia oscura da forma al cosmos y por qué la energía oscura acelera su expansión",
+      "url": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-07T20:43:04-03:00",
+      "puntaje": 69,
       "destacada": true
     },
     {
@@ -150,9 +136,9 @@
       "otras_fuentes": [
         "La Tercera"
       ],
-      "categoria": "economia",
+      "categoria": "economia_chile",
       "publicado": "2026-12-07T13:09:50-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true
     },
     {
@@ -164,26 +150,109 @@
       "otras_fuentes": [
         "La Tercera"
       ],
-      "categoria": "economia",
+      "categoria": "economia_chile",
       "publicado": "2026-12-07T13:36:10-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
+      "destacada": true
+    },
+    {
+      "id": "b62361bcc1",
+      "titulo": "Salida de Poduje abre flanco en sectores afines al gobierno: Kaiser acusa falta de transparencia y el Partido Cristiano expresa preocupación",
+      "bajada": "El líder del PNL –que este lunes se reunirá con el Presidente Kast en La Moneda- acusó falta de transparencia sobre los motivos de la decisión presidencial y advirtió que el manejo comunicacional…",
+      "url": "https://www.latercera.com/politica/noticia/salida-de-poduje-abre-flanco-en-sectores-afines-al-gobierno-kaiser-acusa-falta-de-transparencia-y-el-partido-cristiano-expresa-preocupacion/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-06T23:29:07-03:00",
+      "puntaje": 64,
       "destacada": false
     },
     {
-      "id": "14f312f2bc",
-      "titulo": "Fracasan las conversaciones para una fusión entre SpaceX y Tesla",
-      "bajada": "Tesla afirma que pone fin a las conversaciones de fusión con SpaceX, después de que ambas empresas, dirigidas por Elon Musk, no lograran llegar a un acuerdo.",
-      "url": "https://www.dw.com/es/fracasan-las-conversaciones-para-una-fusión-entre-spacex-y-tesla/a-80159266?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "f50ea03a49",
+      "titulo": "La decisión de la Fed podría cambiar el rumbo de bitcoin: esto espera el mercado",
+      "bajada": "La inflación no cede y el empleo se enfría: la Fed tendrá que enviar una señal que podría sacudir los activos de riesgo. La nota La decisión de la Fed podría cambiar el rumbo de bitcoin: esto espera…",
+      "url": "https://www.criptonoticias.com/mercados/decision-fed-podria-cambiar-rumbo-bitcoin-mercado/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [
-        "Diario Financiero",
-        "La Tercera",
-        "El País América",
-        "France 24"
+        "Expansión"
       ],
-      "categoria": "mundo",
-      "publicado": "2026-12-07T09:32:00-03:00",
-      "puntaje": 69,
+      "categoria": "cripto",
+      "publicado": "2026-12-07T20:38:49-03:00",
+      "puntaje": 64,
+      "destacada": false
+    },
+    {
+      "id": "dd21270993",
+      "titulo": "Ximena Ossandón critica diseño político del gobierno tras salida de Poduje: “Yo creo que a esta altura no ha resultado mucho”",
+      "bajada": "La diputada planteó que \"los ministros no pueden estar llevándole problemas al Presidente de la República, independiente de su evaluación\".",
+      "url": "https://www.latercera.com/politica/noticia/ximena-ossandon-critica-diseno-politico-del-gobierno-tras-salida-de-poduje-yo-creo-que-a-esta-altura-no-ha-resultado-mucho/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-07T10:11:29-03:00",
+      "puntaje": 62,
+      "destacada": false
+    },
+    {
+      "id": "22c16efc05",
+      "titulo": "Amazon retira la mayoría de los juguetes con IA para niños, pero algunos siguen a la venta y otras tiendas no se han movido",
+      "bajada": "Amazon retira la mayoría de los juguetes con chatbot de IA para niños en EE. UU., pero algunos siguen a la venta y eBay y Google Shopping aún los ofrecen. La noticia Amazon retira la mayoría de los…",
+      "url": "https://wwwhatsnew.com/2026/12/08/amazon-retira-juguetes-ia-ninos-siguen-venta/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-07T22:00:00-03:00",
+      "puntaje": 61,
+      "destacada": false
+    },
+    {
+      "id": "9f1f60d085",
+      "titulo": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+      "bajada": "La Administración federal quiere aprobar un aumento del presupuesto para el Pentágono",
+      "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-07T15:56:31-03:00",
+      "puntaje": 60,
+      "destacada": false
+    },
+    {
+      "id": "c8cf339418",
+      "titulo": "Las acciones de Life Time caen un 3% tras anunciar una oferta de acciones",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-life-time-caen-un-3-tras-anunciar-una-oferta-de-acciones-3956385",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-07T19:57:39-03:00",
+      "puntaje": 60,
+      "destacada": false
+    },
+    {
+      "id": "cc639eedae",
+      "titulo": "Aguas Andinas advierte que retomará la captación de agua desde el Mapocho solo cuando se garantice su calidad",
+      "bajada": "La sanitaria continúa evaluando las condiciones del río Mapocho, luego de las anomalías registradas a raíz de la actividad minera Los Bronces, que ha impedido la normal potabilización de agua.",
+      "url": "http://www.df.cl/empresas/industria/aguas-andinas-advierte-que-retomara-la-captacion-de-agua-desde-el-mapocho",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-07T18:34:44-03:00",
+      "puntaje": 59,
+      "destacada": false
+    },
+    {
+      "id": "8f5b50ee17",
+      "titulo": "Mayor proyecto de inversión de la era Kast suspende su tramitación hasta marzo tras recibir 1.894 exigencias",
+      "bajada": "El proyecto minero El Abra, ligado a Freeport-McMoRan y Codelco, consiguió una nueva suspensión de su evaluación ambiental y postergó su tramitación hasta marzo de… Lee la nota completa en Ex-Ante |…",
+      "url": "https://www.ex-ante.cl/negocios/el-abra-proyecto-minero-kast-gobierno/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-07T20:30:47-03:00",
+      "puntaje": 59,
       "destacada": false
     },
     {
@@ -193,33 +262,268 @@
       "url": "https://www.latercera.com/pulso/noticia/ipc-sobre-lo-esperado-suma-presion-al-banco-central-pero-mayoria-de-economistas-aun-ve-tasa-de-interes-sin-cambios-en-proxima-reunion/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia",
+      "categoria": "economia_chile",
       "publicado": "2026-12-07T20:40:00-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false
     },
     {
-      "id": "2b26d94326",
-      "titulo": "Emisión de licencias médicas vuelve a caer a tasas de dos dígitos en octubre y en el año acumula una baja de 13%",
-      "bajada": "Según la Suseso, en el décimo mes del año se registraron 546.546 licencias de origen común, una reducción de 14% interanual. En paralelo, la disminución en lo que va del año “también se refleja en…",
-      "url": "https://www.latercera.com/pulso/noticia/emision-de-licencias-medicas-vuelve-a-caer-a-tasas-de-dos-digitos-en-octubre-y-en-el-ano-acumula-una-baja-de-13/",
+      "id": "b9b01ef02f",
+      "titulo": "En su gira norteamericana: Canciller Pérez Mackenna se reúne con líderes y empresarios de Ontario y llama a invertir en Chile",
+      "bajada": "Francisco Pérez Mackenna, arribó este lunes a Cánada, jornada en la que sostuvo reuniones con autoridades de gobierno de Ontario, además de representantes de la banca y de empresas relacionadas con…",
+      "url": "https://www.latercera.com/politica/noticia/en-su-gira-norteamericana-canciller-perez-mackenna-se-reune-con-lideres-y-empresarios-de-ontario-y-llama-a-invertir-en-chile/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia",
-      "publicado": "2026-12-07T20:40:28-03:00",
-      "puntaje": 62,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-07T19:43:59-03:00",
+      "puntaje": 58,
       "destacada": false
     },
     {
-      "id": "a9b6e9415f",
-      "titulo": "Ministerio de Minería ficha al Banco Mundial para revisar la institucionalidad minera del Estado",
-      "bajada": "Las actas de julio de Cochilco mostraron que la cartera de Minería mantenía “conversaciones avanzadas” con el Banco Mundial para la ejecución de una evaluación externa de la institucionalidad…",
-      "url": "https://www.latercera.com/pulso/noticia/ministerio-de-mineria-ficha-al-banco-mundial-para-revisar-la-institucionalidad-minera-del-estado/",
-      "fuente": "La Tercera",
+      "id": "f3864dda40",
+      "titulo": "¿Ya hay demasiadas blockchains? El dilema de la infraestructura cripto",
+      "bajada": "El 2 de diciembre, la BankChain Alliance anunció que 134 bancos estadounidenses se habían unido a su iniciativa para construir una red blockchain propiedad de bancos. Un día después, Polygon, uno de…",
+      "url": "https://es.beincrypto.com/demasiadas-blockchains-infraestructura-cripto-2027/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "economia",
-      "publicado": "2026-12-07T20:45:00-03:00",
-      "puntaje": 62,
+      "categoria": "cripto",
+      "publicado": "2026-12-07T21:33:30-03:00",
+      "puntaje": 58,
+      "destacada": false
+    },
+    {
+      "id": "2cf8f88398",
+      "titulo": "¿El auge de la IA está impulsando el dólar fuerte que ahora está presionando a los mercados?",
+      "bajada": "El gasto en IA podría estar impulsando los rendimientos y el dólar fuerte ahora perjudica a los mercados. Mira qué podría romper el ciclo. El post ¿El auge de la IA está impulsando el dólar fuerte…",
+      "url": "https://es.beincrypto.com/auge-ia-impulsa-fuertes-rendimientos-del-dolar/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-07T21:46:50-03:00",
+      "puntaje": 58,
+      "destacada": false
+    },
+    {
+      "id": "377e3ee060",
+      "titulo": "Bitcoin prepara una actualización híbrida para protegerse de los ataques cuánticos",
+      "bajada": "La nueva arquitectura incluye una vía para desactivar una tecnología si deja de ser confiable. Pero la decisión no será automática. La nota Bitcoin prepara una actualización híbrida para protegerse…",
+      "url": "https://www.criptonoticias.com/tecnologia/bitcoin-prepara-actualizacion-hibrida-protegerse-ataques-cuanticos/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-07T21:47:42-03:00",
+      "puntaje": 58,
+      "destacada": false
+    },
+    {
+      "id": "0d5b937be5",
+      "titulo": "Inflación en Colombia volvió a subir en noviembre y se ubicó en 6,62%",
+      "bajada": "De acuerdo con el Dane, los precios durante el undécimo mes del año se incrementaron en 0,37%, por encima de la expectativa que tenía el mercado financiero colombiano.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-en-colombia-volvio-a-subir-en-noviembre-y-se-ubico-en-662/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-07T20:05:08-03:00",
+      "puntaje": 56,
+      "destacada": false
+    },
+    {
+      "id": "1bce341369",
+      "titulo": "De Washington a Wall Street: JPMorgan incorpora a su directorio al expresidente de la Cámara de Representantes de EEUU",
+      "bajada": "El republicano y socio de Solamere Capital asume con efecto inmediato en el máximo órgano del banco, donde aportará su mirada sobre riesgos regulatorios y geopolíticos.",
+      "url": "http://www.df.cl/internacional/multinacionales/de-washington-a-wall-street-jpmorgan-incorpora-a-su-directorio-al",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-07T20:19:54-03:00",
+      "puntaje": 56,
+      "destacada": false
+    },
+    {
+      "id": "26a1531e2d",
+      "titulo": "El segundo DLC de Fire Emblem: Fortune’s Weave llegará el día 16 de diciembre",
+      "bajada": "Nintendo ha anunciado que el segundo DLC de Fire Emblem: Fortune's Weave, incluido dentro de su pase de expansión, estará disponible el próximo día 16 de diciembre. Leer más",
+      "url": "https://www.eurogamer.es/el-segundo-dlc-de-fire-emblem-fortunes-weave-llegara-el-dia-16-de-diciembre",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-07T07:44:40-03:00",
+      "puntaje": 55,
+      "destacada": false
+    },
+    {
+      "id": "3a6c023b0c",
+      "titulo": "DeepSeek, el gran defensor de la IA abierta, se reserva no publicar sus modelos más potentes",
+      "bajada": "DeepSeek publica una política que le permite no liberar los pesos de sus modelos más potentes si alcanzan la frontera en cuatro áreas de riesgo. La noticia DeepSeek, el gran defensor de la IA…",
+      "url": "https://wwwhatsnew.com/2026/12/08/deepseek-politica-seguridad-no-publicar-modelos-potentes/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-07T20:00:00-03:00",
+      "puntaje": 55,
+      "destacada": false
+    },
+    {
+      "id": "9ac4565d82",
+      "titulo": "JPMorgan se está quedando atrás en la tokenización, a pesar de 7 mil millones de dólares en volumen",
+      "bajada": "Kinexys de JPMorgan ocupa el puesto 21 de 21 plataformas de tokenización en el BeInCrypto Live Index, mientras que las startups estadounidenses Securitize y Superstate lideran. Aquí está el motivo…",
+      "url": "https://es.beincrypto.com/jpmorgan-ocupa-ultimo-lugar-indice-tokenizacion/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-07T20:40:49-03:00",
+      "puntaje": 55,
+      "destacada": false
+    },
+    {
+      "id": "063b7ea718",
+      "titulo": "¿Por qué cae hoy la acción de Cogent Biosciences?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-cogent-biosciences-93CH-3956316",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-07T18:43:08-03:00",
+      "puntaje": 54,
+      "destacada": false
+    },
+    {
+      "id": "77518b5030",
+      "titulo": "Microsoft ahora permite usar cuentas de Apple o Google para crear una cuenta Xbox",
+      "bajada": "Microsoft ha anunciado que a partir de esta semana se podrán utilizar cuentas de Apple y Google para crear una cuenta de Xbox, eliminando el requisito de usar una cuenta Microsoft. Leer más",
+      "url": "https://www.eurogamer.es/microsoft-ahora-permite-usar-cuentas-de-apple-o-google-para-crear-una-cuenta-xbox",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-07T20:12:40-03:00",
+      "puntaje": 52,
+      "destacada": false
+    },
+    {
+      "id": "2b7717da3c",
+      "titulo": "Después de 23 años, el anime de One Piece aterrizará en formato físico en España por primera vez en su historia",
+      "bajada": "Fue en 2003 cuando, a través de Telecinco, los españoles pudieron disfrutar por primera vez de One Piece en televisión. Desde entonces, la legión de fans de la península no ha hecho más que crecer a…",
+      "url": "https://www.vidaextra.com/series/despues-23-anos-anime-one-piece-aterrizara-formato-fisico-espana-primera-vez-su-historia",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [
+        "Espinof"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-07T07:30:31-03:00",
+      "puntaje": 51,
+      "destacada": false
+    },
+    {
+      "id": "385e14abbc",
+      "titulo": "Todos los nominados a los Globos de Oro 2027: 'La bola negra' entra con fuerza en la carrera de premios plantando cara a 'La odisea'",
+      "bajada": "En lo que termina 2026 va calentando motores la temporada de premios de cine y televisión estadounidense y en poco más de un mes tenemos unos de los grandes. La que tradicionalmente se conoce como…",
+      "url": "https://www.espinof.com/globos-de-oro/todos-nominados-a-globos-oro-2027",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-07T10:08:00-03:00",
+      "puntaje": 51,
+      "destacada": false
+    },
+    {
+      "id": "9f22319837",
+      "titulo": "Salario mínimo en México aumentará a MXN$348,12 diarios para 2027",
+      "bajada": "El Consejo de Representantes de la Conasami aprobó por unanimidad un alza salarial de 10,5% al salario mínimo general.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-aumentara-a-mxn34812-diarios-para-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-07T10:52:07-03:00",
+      "puntaje": 51,
+      "destacada": false
+    },
+    {
+      "id": "3e958de062",
+      "titulo": "El acceso anticipado de Starfinder: Afterlight comenzará en enero",
+      "bajada": "Epictellers Entertainment ha anunciado la fecha de lanzamiento del acceso anticipado de Starfinder: Afterlight. Leer más",
+      "url": "https://www.eurogamer.es/el-acceso-anticipado-de-starfinder-afterlight-comenzara-en-enero",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-07T19:47:50-03:00",
+      "puntaje": 51,
+      "destacada": false
+    },
+    {
+      "id": "c33a282875",
+      "titulo": "La bolsa de Corea del Sur, entre las que más ganaron en cinco años: el papel de los chips",
+      "bajada": "Pese a sus elevados retornos bursátiles, Corea del Sur registra uno de los múltiplos de valoración más bajos del mundo, en medio de las dudas sobre la sostenibilidad de los márgenes de los…",
+      "url": "https://www.bloomberglinea.com/mercados/la-bolsa-de-corea-del-sur-entre-las-que-mas-ganaron-en-cinco-anos-el-papel-de-los-chips/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-07T16:38:18-03:00",
+      "puntaje": 46,
+      "destacada": false
+    },
+    {
+      "id": "04bf2991cb",
+      "titulo": "Los padres de Dungeons & Dragons han hecho una compra histórica para el mundo de las 'minis', pero la noticia no ha gustado a casi nadie",
+      "bajada": "Wizards of the Coast, la compañía responsable de Dungeons & Dragons , ha sacado la cartera para comprar una de las empresas más conocidas para los fans de los juegos de rol: Hero Forge . Dicho así…",
+      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/padres-dungeons-dragons-han-hecho-compra-historica-para-mundo-minis-noticia-no-ha-gustado-a-casi-nadie",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-07T17:46:20-03:00",
+      "puntaje": 46,
+      "destacada": false
+    },
+    {
+      "id": "9bc6f93b40",
+      "titulo": "Warren Buffett y su legado, según una de las personas que más lo estudió en el mundo",
+      "bajada": "El inversor construyó su trayectoria a partir de una combinación de disciplina, paciencia y capacidad para evolucionar. Pablo Martínez Bernal, socio y Head of Sales de Amiral Gestion, repasó sus…",
+      "url": "https://www.bloomberglinea.com/mercados/warren-buffett-y-su-legado-segun-una-de-las-personas-que-mas-lo-estudio-en-el-mundo/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-07T15:57:19-03:00",
+      "puntaje": 45,
+      "destacada": false
+    },
+    {
+      "id": "3c034b9fe0",
+      "titulo": "Pedirle a la IA un plan de ejercicio: lo que hacen bien ChatGPT y el coach de Google Health, y dónde empieza el riesgo de lesión",
+      "bajada": "ChatGPT y el coach de Google Health organizan tu rutina, pero no ven tu técnica ni tus lesiones. Para qué sirven, qué datos piden y dónde parar. La noticia Pedirle a la IA un plan de ejercicio: lo…",
+      "url": "https://wwwhatsnew.com/2026/12/07/plan-ejercicio-ia-chatgpt-google-health-coach-riesgos/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-07T16:00:00-03:00",
+      "puntaje": 45,
+      "destacada": false
+    },
+    {
+      "id": "019426146b",
+      "titulo": "Elijah Wood da pistas sobre la historia de la nueva película de 'El señor de los anillos': \"Es una inmersión más profunda en la psique de Gollum\"",
+      "bajada": "Tras habernos regalado una de las mejores trilogías de la historia del cine fantástico, al universo de 'El señor de los anillos' aún le quedan muchas historias que contar, hayan sido o no escritas…",
+      "url": "https://www.espinof.com/actores-y-actrices/elijah-wood-da-pistas-historia-nueva-pelicula-senor-anillos-inmersion-profunda-psique-gollum",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-07T17:30:21-03:00",
+      "puntaje": 44,
+      "destacada": false
+    },
+    {
+      "id": "67e7274eb4",
+      "titulo": "Dólar en América Latina: las monedas que Morgan Stanley ve con mayor potencial de alza en 2027",
+      "bajada": "La recuperación económica de Chile y los avances en materia fiscal en Brasil podrían favorecer a sus monedas, mientras los recortes de tasas limitarían el atractivo del peso colombiano.",
+      "url": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-las-monedas-que-morgan-stanley-ve-con-mayor-potencial-de-alza-en-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-07T13:49:08-03:00",
+      "puntaje": 43,
       "destacada": false
     },
     {
@@ -231,7 +535,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T16:00:24-03:00",
-      "puntaje": 47,
+      "puntaje": 43,
       "destacada": false
     },
     {
@@ -243,7 +547,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T16:00:24-03:00",
-      "puntaje": 47,
+      "puntaje": 43,
       "destacada": false
     },
     {
@@ -255,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T15:04:20-03:00",
-      "puntaje": 45,
+      "puntaje": 42,
       "destacada": false
     },
     {
@@ -267,7 +571,31 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T14:00:30-03:00",
-      "puntaje": 43,
+      "puntaje": 40,
+      "destacada": false
+    },
+    {
+      "id": "ab65ca096b",
+      "titulo": "La frase de 'El señor de los anillos' que no tiene sentido: plantea serias preguntas sobre la alimentación de los orcos",
+      "bajada": "Aunque Peter Jackson midió al dedillo cada una de las interacciones de su trilogía, lo cierto es que hubo un momento donde se le fue la cabeza hacia la modernidad. Y claro, nos seguimos preguntando…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000235929/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-07T15:30:00-03:00",
+      "puntaje": 40,
+      "destacada": false
+    },
+    {
+      "id": "ced5b3e58e",
+      "titulo": "Javier Gutiérrez: \"Los tiempos han cambiado y nos hemos vuelto muy egoístas con los padres. Ahora hay una facilidad pasmosa para deshacerse de la gente mayor\"",
+      "bajada": "Javier Gutiérrez es uno de los mejores actores españoles de nuestro tiempo, siendo también un trabajador incansable al que cada año podemos ver en varias producciones. Eso sí, él mismo ha reconocido…",
+      "url": "https://www.espinof.com/actores-y-actrices/javier-gutierrez-tiempos-han-cambiado-nos-hemos-vuelto-muy-egoistas-padres-ahora-hay-facilidad-pasmosa-para-deshacerse-gente-mayor",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-07T15:30:21-03:00",
+      "puntaje": 40,
       "destacada": false
     },
     {
@@ -279,7 +607,43 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T13:00:22-03:00",
-      "puntaje": 42,
+      "puntaje": 39,
+      "destacada": false
+    },
+    {
+      "id": "033bf03100",
+      "titulo": "David Corenswet aclara su futuro como Superman en el DC Universe tras la salida de James Gunn: \"Aceptaré la misión con humildad y responsabilidad\"",
+      "bajada": "Cuando se anunció que James Gunn y Peter Safran no seguirían capitaneando la nueva DC Studios tras ser destituidos por la directiva de Skydance, la primera gran pregunta que se nos vino a la cabeza…",
+      "url": "https://www.espinof.com/actores-y-actrices/david-corenswet-aclara-su-futuro-como-superman-dc-universe-salida-james-gunn-aceptare-mision-humildad-responsabilidad",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-07T14:30:27-03:00",
+      "puntaje": 39,
+      "destacada": false
+    },
+    {
+      "id": "37d1ab2fa0",
+      "titulo": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+      "bajada": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es…",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-07T09:30:00-03:00",
+      "puntaje": 36,
+      "destacada": false
+    },
+    {
+      "id": "b2e1965aa8",
+      "titulo": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+      "bajada": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA…",
+      "url": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-07T08:00:00-03:00",
+      "puntaje": 35,
       "destacada": false
     }
   ]
