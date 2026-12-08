@@ -3,7 +3,7 @@
    (noticias y versión de la app); si no hay red o tarda más de 4 s,
    usa la última copia guardada. Subir VERSION cuando cambien estos archivos. */
 
-const VERSION = "aldia-v7";
+const VERSION = "aldia-v8";
 const ESPERA_MAXIMA_MS = 4000;
 const ARCHIVOS_APP = [
   "./",
@@ -17,7 +17,10 @@ const ARCHIVOS_APP = [
 ];
 
 self.addEventListener("install", (evento) => {
-  evento.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(ARCHIVOS_APP)));
+  // cache: "reload" salta la caché del navegador (GitHub Pages guarda 10 min):
+  // así la versión nueva nunca se instala con archivos viejos.
+  const pedidos = ARCHIVOS_APP.map((url) => new Request(url, { cache: "reload" }));
+  evento.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(pedidos)));
   self.skipWaiting(); // la versión nueva toma el control sin esperar
 });
 
@@ -35,7 +38,8 @@ async function redPrimero(pedido) {
   const cache = await caches.open(VERSION);
   try {
     const respuesta = await Promise.race([
-      fetch(pedido),
+      // Pide por URL (una navegación no acepta opciones) y pregunta al servidor si hay algo nuevo.
+      fetch(pedido.url, { cache: "no-cache" }),
       new Promise((_, rechazar) => setTimeout(() => rechazar(new Error("sin respuesta")), ESPERA_MAXIMA_MS)),
     ]);
     if (respuesta.ok) cache.put(pedido, respuesta.clone());
