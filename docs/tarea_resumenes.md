@@ -13,13 +13,18 @@ La app funciona sin esta tarea: si falla, muestra la bajada del medio.
 4. Elegir las noticias **pendientes**: su `id` no está en `resumenes` y tiene menos de
    2 intentos en `sin_resumen`. Ordenarlas primero las `destacada: true`, luego por `puntaje`.
    Tomar como máximo **25** por ejecución.
-5. Para cada pendiente:
-   - Abrir su `url` (una sola vez, con el lector web normal).
-   - Si la página no carga, pide suscripción, bloquea lectores automáticos o no trae el
+5. Para cada pendiente (intentar **todas** las elegidas, aunque las primeras fallen):
+   - Abrir su `url` (una sola vez, con WebFetch).
+   - Si el medio rechaza al lector ("unable to fetch"), pide suscripción o no trae el
      artículo: **no insistir ni buscar otra vía**. Anotar en `sin_resumen[id]`
      `{"intentos": n+1, "fecha": "<ahora ISO>"}` y seguir con la siguiente.
+   - Si el dominio no resuelve ("ENOTFOUND", fuera de la red permitida): no anotar
+     nada (no es culpa del medio), saltar las demás noticias de ese mismo dominio y
+     seguir con las de otros dominios. Al final, listar esos dominios en el mensaje.
    - Si carga: escribir el resumen y guardarlo en `resumenes[id]` como
      `{"resumen": "...", "url": "<url>", "fecha": "<ahora ISO>"}`.
+   - Medios que ya se sabe que rechazan al lector (DW, El País): anotarlos directo en
+     `sin_resumen` con 2 intentos, sin abrirlos.
 6. Limpiar: borrar de `resumenes` y de `sin_resumen` los `id` que ya no están en `noticias.json`.
 7. Poner `actualizado` con la hora actual de Chile (ISO 8601, con -03:00 o -04:00).
 8. Verificar que el JSON es válido y que cada resumen tiene 200 caracteres o menos:
