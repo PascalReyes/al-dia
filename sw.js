@@ -3,7 +3,7 @@
    (noticias y versión de la app); si no hay red o tarda más de 4 s,
    usa la última copia guardada. Subir VERSION cuando cambien estos archivos. */
 
-const VERSION = "aldia-v5";
+const VERSION = "aldia-v6";
 const ESPERA_MAXIMA_MS = 4000;
 const ARCHIVOS_APP = [
   "./",

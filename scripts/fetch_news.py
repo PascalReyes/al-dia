@@ -1,8 +1,13 @@
 """Punto de entrada de Al Día: descarga los feeds y genera data/noticias.json.
 
 Uso (desde la raíz del repositorio):
-    python scripts/fetch_news.py               # usa el umbral de fuentes.yml
-    python scripts/fetch_news.py --umbral 0.3  # prueba otro umbral de duplicados
+    python scripts/fetch_news.py                  # usa el umbral de fuentes.yml
+    python scripts/fetch_news.py --umbral 0.3     # prueba otro umbral de duplicados
+    python scripts/fetch_news.py --solo-resumenes # no descarga: solo agrega resúmenes nuevos
+
+Resúmenes (capa 2, opcional): una tarea programada de Claude escribe
+data/resumenes.json; aquí se copian al campo "resumen" de cada noticia. Si el archivo
+no existe o está dañado, "resumen" queda vacío y la app muestra la bajada del medio.
 
 Reglas:
 - Si una fuente falla, se registra y se sigue con las demás.
@@ -34,8 +39,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 RUTA_CONFIG = RAIZ / "scripts" / "fuentes.yml"
 RUTA_NOTICIAS = RAIZ / "data" / "noticias.json"
 RUTA_ESTADO = RAIZ / "data" / "estado_fuentes.json"
+RUTA_RESUMENES = RAIZ / "data" / "resumenes.json"
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2  # 2: agrega "resumen" (Fase 2.5)
 ZONA_CHILE = ZoneInfo("America/Santiago")
 AGENTE = "AlDia/0.1 (lector RSS; +https://github.com/PascalReyes/al-dia)"
 LARGO_BAJADA = 200
@@ -211,6 +217,34 @@ def minutos_lectura(noticias):
     return max(1, math.ceil(palabras / PALABRAS_POR_MINUTO + len(destacadas) * 0.2))
 
 
+# ---------- Resúmenes de Claude (capa 2) ----------
+
+def incorporar_resumenes(noticias, archivo_resumenes):
+    """Copia a cada noticia su resumen, si existe. Tolera un archivo vacío o dañado."""
+    resumenes = archivo_resumenes.get("resumenes") if isinstance(archivo_resumenes, dict) else None
+    if not isinstance(resumenes, dict):
+        resumenes = {}
+    for noticia in noticias:
+        dato = resumenes.get(noticia["id"])
+        texto = dato.get("resumen") if isinstance(dato, dict) else None
+        noticia["resumen"] = recortar(limpiar_html(texto)) if isinstance(texto, str) else ""
+    return noticias
+
+
+def solo_resumenes():
+    """Agrega los resúmenes al noticias.json actual, sin descargar feeds."""
+    datos = leer_json(RUTA_NOTICIAS, None)
+    if not datos or not datos.get("noticias"):
+        print("No hay noticias.json: no se hace nada.")
+        return 0
+    incorporar_resumenes(datos["noticias"], leer_json(RUTA_RESUMENES, {}))
+    datos["schema_version"] = SCHEMA_VERSION
+    guardar_json(RUTA_NOTICIAS, datos)
+    con_resumen = sum(bool(n["resumen"]) for n in datos["noticias"])
+    print(f"{con_resumen} de {len(datos['noticias'])} noticias con resumen.")
+    return 0
+
+
 def armar_salida(noticias, fallidas, ahora):
     return {
         "schema_version": SCHEMA_VERSION,
@@ -241,6 +275,7 @@ def main(umbral=None):
 
     noticias = ranking.rankear(articulos, ahora, reglas, config.get("excluir", []),
                                config.get("excluir_secciones", []))
+    incorporar_resumenes(noticias, leer_json(RUTA_RESUMENES, {}))
     salida = armar_salida(noticias, fuentes_para_revisar(estado, reglas["fallos_para_alertar"]), ahora)
     guardar_json(RUTA_NOTICIAS, salida)
 
@@ -253,4 +288,7 @@ def main(umbral=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Genera data/noticias.json")
     parser.add_argument("--umbral", type=float, help="umbral de duplicados (por defecto, el de fuentes.yml)")
-    sys.exit(main(parser.parse_args().umbral))
+    parser.add_argument("--solo-resumenes", action="store_true",
+                        help="no descarga feeds: solo agrega data/resumenes.json a noticias.json")
+    argumentos = parser.parse_args()
+    sys.exit(solo_resumenes() if argumentos.solo_resumenes else main(argumentos.umbral))

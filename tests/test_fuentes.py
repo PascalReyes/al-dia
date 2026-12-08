@@ -40,5 +40,31 @@ class TestFiltrosPorFeed(unittest.TestCase):
         self.assertEqual(fetch_news.quitar_repetidos([general, especifico]), [especifico])
 
 
+class TestResumenes(unittest.TestCase):
+    def test_copia_el_resumen_de_cada_noticia(self):
+        noticias = [{"id": "a"}, {"id": "b"}]
+        archivo = {"resumenes": {"a": {"resumen": "El Senado aprobó la ley."}}}
+        fetch_news.incorporar_resumenes(noticias, archivo)
+        self.assertEqual(noticias[0]["resumen"], "El Senado aprobó la ley.")
+        self.assertEqual(noticias[1]["resumen"], "")
+
+    def test_resumen_largo_se_recorta_a_200(self):
+        noticias = [{"id": "a"}]
+        fetch_news.incorporar_resumenes(noticias, {"resumenes": {"a": {"resumen": "palabra " * 60}}})
+        self.assertLessEqual(len(noticias[0]["resumen"]), 200)
+
+    def test_archivo_danado_no_rompe_nada(self):
+        for archivo in ({}, [], "texto", {"resumenes": []}, {"resumenes": {"a": "sin dict"}},
+                        {"resumenes": {"a": {"resumen": 123}}}):
+            noticias = [{"id": "a"}]
+            fetch_news.incorporar_resumenes(noticias, archivo)
+            self.assertEqual(noticias[0]["resumen"], "")
+
+    def test_quita_html_del_resumen(self):
+        noticias = [{"id": "a"}]
+        fetch_news.incorporar_resumenes(noticias, {"resumenes": {"a": {"resumen": "<b>Hola</b> mundo"}}})
+        self.assertEqual(noticias[0]["resumen"], "Hola mundo")
+
+
 if __name__ == "__main__":
     unittest.main()

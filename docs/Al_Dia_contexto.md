@@ -93,7 +93,7 @@ al-dia/
 
 ```json
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "actualizado": "2026-12-07T21:07:00-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": ["Medio X"],
@@ -102,6 +102,7 @@ al-dia/
       "id": "a1b2c3",
       "titulo": "Titular de máximo 2 líneas",
       "bajada": "Resumen del medio, máximo 200 caracteres.",
+      "resumen": "Resumen de Claude, máximo 200 caracteres; vacío si no hay.",
       "url": "https://medio.cl/articulo",
       "fuente": "BioBioChile",
       "otras_fuentes": ["Emol", "La Tercera"],
@@ -197,6 +198,8 @@ Son cinco fases cortas; cada una termina con algo que funciona y se puede probar
 - [ ] `fetch_news.py` incorpora los resúmenes al campo `resumen` de `noticias.json` (`schema_version` 2).
 
 **Terminado cuando:** las destacadas tienen resumen y, si la tarea falla, la app muestra la bajada.
+
+Instrucciones de la tarea: `docs/tarea_resumenes.md`. Resume todas las noticias del JSON (máximo 25 por hora, primero las destacadas). Al subir `resumenes.json`, el workflow corre `fetch_news.py --solo-resumenes` y el resumen aparece en minutos. La app muestra el resumen en todas las tarjetas que lo tengan.
 
 ### Fase 3 — App MVP
 

@@ -151,7 +151,9 @@ function htmlNoticia(noticia, posicion) {
   const esPrincipal = posicion === 1;
   const nombreTema = CATEGORIAS[noticia.categoria]?.nombre || noticia.categoria;
   const medios = 1 + (noticia.otras_fuentes?.length || 0);
-  const texto = noticia.resumen || noticia.bajada; // resumen de Claude si existe; si no, bajada del medio
+  // Resumen de Claude: se muestra en todas las que lo tengan. Sin resumen, solo la #1
+  // muestra la bajada del medio (las demás quedan en titular, para no cargar la lista).
+  const texto = noticia.resumen || (esPrincipal ? noticia.bajada : "");
   const leida = Boolean(leidas[noticia.id]);
   const clases = [
     "noticia", `tema-${escapar(noticia.categoria)}`,
@@ -165,7 +167,7 @@ function htmlNoticia(noticia, posicion) {
         <span class="cuerpo">
           <span class="tema-nombre"><span class="punto" aria-hidden="true"></span>${escapar(nombreTema)}</span>
           <h2>${escapar(noticia.titulo)}</h2>
-          ${esPrincipal && texto ? `<span class="bajada">${escapar(texto)}</span>` : ""}
+          ${texto ? `<span class="bajada">${escapar(texto)}</span>` : ""}
           <span class="pie">
             <span><span class="fuente">${escapar(noticia.fuente)}</span>, ${escapar(haceCuanto(noticia.publicado))}</span>
             ${medios > 1 ? `<span class="cobertura">${medios} medios</span>` : ""}
