@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T20:21:29-03:00",
+  "actualizado": "2026-12-08T20:28:28-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T07:09:00-03:00",
-      "puntaje": 91,
+      "puntaje": 90,
       "destacada": true,
       "resumen": ""
     },
@@ -68,21 +68,6 @@
       "resumen": ""
     },
     {
-      "id": "e73a4e52d3",
-      "titulo": "Las acciones de Manchester United suben un 16% ante el interés saudí por adquirir el club",
-      "bajada": "Las conversaciones sobre una posible venta se producen en un momento delicado para el club por el mal rendimiento deportivo del equipo. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/08/acciones-manchester-united-suben-16-interes-saudi-adquirir-club.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [
-        "Cinco Días"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T18:00:22-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
       "id": "07e701e458",
       "titulo": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
       "bajada": "El S&P 500 equilibrado, donde todos los valores pesan lo mismo, adelanta al índice tradicional por primera vez desde 2021, impulsado por la rotación hacia otros sectores",
@@ -98,16 +83,16 @@
       "resumen": ""
     },
     {
-      "id": "b421a5d5e8",
-      "titulo": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
-      "bajada": "El Ibex-35 cerró este martes en los 19.399,8 puntos, con lo que experimentó una caída diaria del 0,51% que le deja por debajo de los 19.400 puntos. Leer",
-      "url": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/08/ibex-deja-0-51-pierde-19-400-puntos.html",
+      "id": "e73a4e52d3",
+      "titulo": "Las acciones de Manchester United suben un 16% ante el interés saudí por adquirir el club",
+      "bajada": "Las conversaciones sobre una posible venta se producen en un momento delicado para el club por el mal rendimiento deportivo del equipo. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/08/acciones-manchester-united-suben-16-interes-saudi-adquirir-club.html",
       "fuente": "Expansión",
       "otras_fuentes": [
         "Cinco Días"
       ],
       "categoria": "acciones",
-      "publicado": "2026-12-08T14:10:56-03:00",
+      "publicado": "2026-12-08T18:00:22-03:00",
       "puntaje": 64,
       "destacada": true,
       "resumen": ""
@@ -126,6 +111,21 @@
       "resumen": ""
     },
     {
+      "id": "b421a5d5e8",
+      "titulo": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
+      "bajada": "El Ibex-35 cerró este martes en los 19.399,8 puntos, con lo que experimentó una caída diaria del 0,51% que le deja por debajo de los 19.400 puntos. Leer",
+      "url": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/08/ibex-deja-0-51-pierde-19-400-puntos.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [
+        "Cinco Días"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T14:10:56-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "1db4aede3d",
       "titulo": "Qué hay detrás del interés de Enap por el negocio de los data centers en Magallanes (y su potencial a nivel país)",
       "bajada": "La estatal Enap firmó un acuerdo con la española Ignis para estudiar una solución energética que combine generación eólica y gas natural. La apuesta busca… Lee la nota completa en Ex-Ante | Las…",
@@ -134,19 +134,6 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T19:27:56-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c91638cff1",
-      "titulo": "Tenedores de bonos convertibles de Hertz contratan a Piper Sandler y Akin Gump",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/tenedores-de-bonos-convertibles-de-hertz-contratan-a-piper-sandler-y-akin-gump-93CH-3958214",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T19:51:55-03:00",
       "puntaje": 62,
       "destacada": true,
       "resumen": ""
@@ -161,6 +148,19 @@
       "categoria": "acciones",
       "publicado": "2026-12-08T19:57:26-03:00",
       "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c91638cff1",
+      "titulo": "Tenedores de bonos convertibles de Hertz contratan a Piper Sandler y Akin Gump",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/tenedores-de-bonos-convertibles-de-hertz-contratan-a-piper-sandler-y-akin-gump-93CH-3958214",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T19:51:55-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -180,21 +180,6 @@
       "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
     },
     {
-      "id": "ddf9e8d16b",
-      "titulo": "Tokenización en Reino Unido, el BoE y la FCA fijan 2028 como meta",
-      "bajada": "🆕 La tokenización en Reino Unido ya tiene hoja de ruta del Banco de Inglaterra y la FCA, con 2028 como horizonte. Qué está en marcha en los mercados mayoristas.",
-      "url": "https://news.bit2me.com/tokenizacion-reino-unido-hoja-de-ruta-2028/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [
-        "BeInCrypto"
-      ],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T07:40:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "El Banco de Inglaterra y la FCA preparan una hoja de ruta para tokenizar mercados mayoristas: régimen permanente hacia mediados de 2028 y un bono digital, DIGIT, en 2027."
-    },
-    {
       "id": "008f386446",
       "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
       "bajada": "La presencia de la titular de Ciencia en la ceremonia estaba en duda debido a un despliegue en la Región de Coquimbo, por actividades relacionadas con la inauguración de la cámara del Observatorio…",
@@ -208,6 +193,21 @@
       "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
     },
     {
+      "id": "ddf9e8d16b",
+      "titulo": "Tokenización en Reino Unido, el BoE y la FCA fijan 2028 como meta",
+      "bajada": "🆕 La tokenización en Reino Unido ya tiene hoja de ruta del Banco de Inglaterra y la FCA, con 2028 como horizonte. Qué está en marcha en los mercados mayoristas.",
+      "url": "https://news.bit2me.com/tokenizacion-reino-unido-hoja-de-ruta-2028/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [
+        "BeInCrypto"
+      ],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T07:40:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "El Banco de Inglaterra y la FCA preparan una hoja de ruta para tokenizar mercados mayoristas: régimen permanente hacia mediados de 2028 y un bono digital, DIGIT, en 2027."
+    },
+    {
       "id": "c4c0d5975c",
       "titulo": "Ethereum pone a prueba nuevas firmas digitales resistentes a la computación cuántica",
       "bajada": "La carrera por la seguridad poscuántica ya comenzó, pero Ethereum todavía debe demostrar que las nuevas firmas pueden funcionar a escala. La nota Ethereum pone a prueba nuevas firmas digitales…",
@@ -216,45 +216,6 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T19:45:31-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b7957899cd",
-      "titulo": "Anunciado Cairn para Xbox Series X/S",
-      "bajada": "The Game Bakers ha anunciado oficialmente la versión para Xbox Series X/S de Cairn. Leer más",
-      "url": "https://www.eurogamer.es/anunciado-cairn-para-xbox-series-xs",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T14:03:30-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4c85a2d46a",
-      "titulo": "Ferretería Yolito reordena su operación para 2027 y evalúa expandirse hacia el sur con bodegas",
-      "bajada": "La empresa familiar de origen asturiano, que desde 1966 está en el rubro, ve en la reactivación de la construcción privada una oportunidad para crecer durante el próximo año.",
-      "url": "http://www.df.cl/empresas/industria/ferreteria-yolito-reordena-su-operacion-para-2027-y-evalua-expandirse-hacia",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T18:05:37-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0ee85d2e5a",
-      "titulo": "La comunidad bitcoiner parodia las alertas criptográficas de Cloudflare",
-      "bajada": "Entre rumores y respuestas virales, el episodio expone el peso que tienen las advertencias públicas en el sector tecnológico. La nota La comunidad bitcoiner parodia las alertas criptográficas de…",
-      "url": "https://www.criptonoticias.com/comunidad/comunidad-bitcoiner-parodia-alertas-criptograficas-cloudflare/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T19:24:27-03:00",
       "puntaje": 58,
       "destacada": false,
       "resumen": ""
@@ -273,6 +234,19 @@
       "resumen": ""
     },
     {
+      "id": "b7957899cd",
+      "titulo": "Anunciado Cairn para Xbox Series X/S",
+      "bajada": "The Game Bakers ha anunciado oficialmente la versión para Xbox Series X/S de Cairn. Leer más",
+      "url": "https://www.eurogamer.es/anunciado-cairn-para-xbox-series-xs",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T14:03:30-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "f6cf6c5b3c",
       "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
       "bajada": "La empresa, ligada a los hermanos Michel Antoine y Jean Paul Filippi y a Eduardo Correa Mendoza, proyecta una inversión de unosUS$ 200 millones para el desarrollo del complejo denominado Paseo San…",
@@ -286,17 +260,30 @@
       "resumen": "Copahue acordó comprar el Paseo San Damián, en Las Condes, por unos US$43 millones. Planea torres de viviendas y un mall con una inversión cercana a US$200 millones."
     },
     {
-      "id": "0f5c581417",
-      "titulo": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
-      "bajada": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa , probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o…",
-      "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
-      "fuente": "Xataka",
+      "id": "4c85a2d46a",
+      "titulo": "Ferretería Yolito reordena su operación para 2027 y evalúa expandirse hacia el sur con bodegas",
+      "bajada": "La empresa familiar de origen asturiano, que desde 1966 está en el rubro, ve en la reactivación de la construcción privada una oportunidad para crecer durante el próximo año.",
+      "url": "http://www.df.cl/empresas/industria/ferreteria-yolito-reordena-su-operacion-para-2027-y-evalua-expandirse-hacia",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T18:40:01-03:00",
-      "puntaje": 56,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T18:05:37-03:00",
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "Meta lanzó en España y la UE Muse, agente de IA gratuito que ejecuta compras, correos y reservas en un computador virtual en la nube y sigue trabajando con la app cerrada. Hay dudas de privacidad."
+      "resumen": ""
+    },
+    {
+      "id": "0ee85d2e5a",
+      "titulo": "La comunidad bitcoiner parodia las alertas criptográficas de Cloudflare",
+      "bajada": "Entre rumores y respuestas virales, el episodio expone el peso que tienen las advertencias públicas en el sector tecnológico. La nota La comunidad bitcoiner parodia las alertas criptográficas de…",
+      "url": "https://www.criptonoticias.com/comunidad/comunidad-bitcoiner-parodia-alertas-criptograficas-cloudflare/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T19:24:27-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "81981c5327",
@@ -312,6 +299,19 @@
       "puntaje": 55,
       "destacada": false,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
+    },
+    {
+      "id": "0f5c581417",
+      "titulo": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
+      "bajada": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa , probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o…",
+      "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T18:40:01-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Meta lanzó en España y la UE Muse, agente de IA gratuito que ejecuta compras, correos y reservas en un computador virtual en la nube y sigue trabajando con la app cerrada. Hay dudas de privacidad."
     },
     {
       "id": "22814f5db0",
@@ -389,7 +389,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T15:43:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -467,22 +467,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-07T20:37:30-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "La SMA ordenó a Anglo American nuevas medidas urgentes para vigilar Los Bronces durante el deshielo. La descarga al río bajó casi por completo y el agua mejora; sigue la investigación."
-    },
-    {
-      "id": "88ad5aae47",
-      "titulo": "Denzel Washington: \"Dedica media hora cada mañana a estar primero en silencio. Cuando te quedas en silencio, empiezas a escuchar cosas. Tómate un tiempo a solas contigo mismo\"",
-      "bajada": "Denzel Washington es uno de los actores más respetados y queridos de Hollywood, pues suma tener un gran talento con ser también una persona cercana y dispuesta a ayudar dentro de lo que le resulta…",
-      "url": "https://www.espinof.com/actores-y-actrices/denzel-washington-dedica-media-hora-cada-manana-a-estar-primero-silencio-cuando-te-quedas-silencio-empiezas-a-escuchar-cosas-tomate-tiempo-a-solas-contigo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T15:00:22-03:00",
       "puntaje": 44,
       "destacada": false,
-      "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
+      "resumen": "La SMA ordenó a Anglo American nuevas medidas urgentes para vigilar Los Bronces durante el deshielo. La descarga al río bajó casi por completo y el agua mejora; sigue la investigación."
     },
     {
       "id": "03126be6ae",
@@ -498,6 +485,32 @@
       "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
     },
     {
+      "id": "9c33194ac5",
+      "titulo": "\"Una pequeña joya de película\": con una calificación de 3,9 sobre 5, es la película que definitivamente debes ver esta semana",
+      "bajada": "Jonás Trueba firma una película protagonizada por Itsaso Arana y Francesco Carril que se adelantó a 'Vidas pasadas'",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000234803/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T15:00:00-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Recomiendan La reconquista, de Jonás Trueba, con Itsaso Arana y Francesco Carril: la historia de dos ex enamorados que se reencuentran años después. Disponible en Filmin."
+    },
+    {
+      "id": "88ad5aae47",
+      "titulo": "Denzel Washington: \"Dedica media hora cada mañana a estar primero en silencio. Cuando te quedas en silencio, empiezas a escuchar cosas. Tómate un tiempo a solas contigo mismo\"",
+      "bajada": "Denzel Washington es uno de los actores más respetados y queridos de Hollywood, pues suma tener un gran talento con ser también una persona cercana y dispuesta a ayudar dentro de lo que le resulta…",
+      "url": "https://www.espinof.com/actores-y-actrices/denzel-washington-dedica-media-hora-cada-manana-a-estar-primero-silencio-cuando-te-quedas-silencio-empiezas-a-escuchar-cosas-tomate-tiempo-a-solas-contigo",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T15:00:22-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
+    },
+    {
       "id": "b13ce41bfd",
       "titulo": "Chris Hemsworth asegura que la escena más importante de Thor en 'Vengadores: Doomday' \"se escribió el día anterior\" de su rodaje",
       "bajada": "No tengo pruebas, pero tampoco dudas, de que, de entre todos los motivos que han impulsado el declive creativo de Marvel Studios desde que concluyó la Saga del Infinito y arrancó la del Multiverso…",
@@ -506,7 +519,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T13:30:23-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Hemsworth contó que una escena clave de Thor en Vengadores: Doomsday se escribió el día anterior a rodarla, algo asociado a la preferencia de los Russo por improvisar."
     },
@@ -524,32 +537,6 @@
       "resumen": ""
     },
     {
-      "id": "42ce503eec",
-      "titulo": "La Ley de Propiedad Horizontal permite utilizar la plaza de garaje como trastero salvo que se \"invadan elementos comunes o dificulten maniobras de otros vecinos de la comunidad\"",
-      "bajada": "Un armario al fondo de la plaza de garaje puede proporcionar ese espacio de almacenamiento que falta en casa. La Ley de Propiedad Horizontal no prohíbe expresamente darle este uso a una plaza de…",
-      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-permite-utilizar-plaza-garaje-como-trastero-salvo-que-se-invadan-elementos-comunes-dificulten-maniobras-otros-vecinos-comunidad",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
-    },
-    {
-      "id": "3e8683cfa8",
-      "titulo": "Harrison Ford (84 años): \"Cuando me muera, estaré retirado\"",
-      "bajada": "Llega un momento en la vida de cualquier estrella consagrada en el que tiene que enfrentarse, sí o sí, a la pregunta de marras: ¿Cuándo vas a retirarte? El icónico Harrison Ford, que sigue al pie…",
-      "url": "https://www.espinof.com/actores-y-actrices/harrison-ford-84-anos-cuando-me-muera-estare-retirado",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T12:00:25-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "ad97be7fd6",
       "titulo": "Tohá afirma que salida de Poduje busca recuperar “autoridad presidencial” de Kast, pero duda del resultado: “Se socava la confianza ciudadana”",
       "bajada": "La exjefa de gabinete del expresidente Boric cuestionó la efectividad de tal estrategia, debido a la falta de \"consistencia\" en el jefe de Estado de aplicar la misma vara para evaluar a otros…",
@@ -561,6 +548,19 @@
       "puntaje": 37,
       "destacada": false,
       "resumen": "Carolina Tohá (PPD) cree que la salida de Poduje busca reforzar la autoridad de Kast, pero duda que funcione porque el Presidente no exige lo mismo a otros ministros."
+    },
+    {
+      "id": "42ce503eec",
+      "titulo": "La Ley de Propiedad Horizontal permite utilizar la plaza de garaje como trastero salvo que se \"invadan elementos comunes o dificulten maniobras de otros vecinos de la comunidad\"",
+      "bajada": "Un armario al fondo de la plaza de garaje puede proporcionar ese espacio de almacenamiento que falta en casa. La Ley de Propiedad Horizontal no prohíbe expresamente darle este uso a una plaza de…",
+      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-permite-utilizar-plaza-garaje-como-trastero-salvo-que-se-invadan-elementos-comunes-dificulten-maniobras-otros-vecinos-comunidad",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T10:00:29-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
     },
     {
       "id": "e17f69bbba",
