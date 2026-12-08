@@ -251,13 +251,10 @@ main {
   overflow: hidden;
 }
 
+/* Resumen o bajada: se muestra completo (ya viene recortado a 200 caracteres). */
 .bajada {
   font-size: 0.92rem;
   color: var(--texto-suave);
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .pie {
