@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T11:20:46-03:00",
+  "actualizado": "2026-12-08T12:21:55-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,136 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T13:45:00-03:00",
-      "puntaje": 98,
+      "puntaje": 94,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9f1f60d085",
+      "titulo": "Trump amenaza con retirar las tropas de Europa y reducir la ayuda a Ucrania si los demócratas fuerzan el cierre del Gobierno",
+      "bajada": "La Administración federal quiere aprobar un aumento del presupuesto para el Pentágono",
+      "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-07T15:56:31-03:00",
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "06da54a82b",
+      "titulo": "Presidente Kast se reúne con Kaiser en medio de creciente molestia de los libertarios con el gobierno",
+      "bajada": "El líder del PNL llegó ayer hasta el Palacio de La Moneda, donde estuvo reunido por cerca de dos horas con el Mandatario. Calificó la conversación como \"muy grata\", aunque descartó un desembarco del…",
+      "url": "https://www.latercera.com/politica/noticia/presidente-kast-se-reune-con-kaiser-en-medio-de-creciente-molestia-de-los-libertarios-con-el-gobierno/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-07T20:37:54-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4ee03ea1ae",
+      "titulo": "Los precedentes de la Fed que ponen en alerta a los mercados",
+      "bajada": "Mañana miércoles la Reserva Federal dará una vuelta de tuerca más en sus presiones monetarias a los mercados. Los analistas observan con inquietud los precedentes de los anteriores ciclos de subidas…",
+      "url": "https://www.expansion.com/mercados/2026/12/08/precedentes-fed-ponen-alerta-mercados.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T03:44:13-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "67e7274eb4",
+      "titulo": "Dólar en América Latina: las monedas que Morgan Stanley ve con mayor potencial de alza en 2027",
+      "bajada": "La recuperación económica de Chile y los avances en materia fiscal en Brasil podrían favorecer a sus monedas, mientras los recortes de tasas limitarían el atractivo del peso colombiano.",
+      "url": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-las-monedas-que-morgan-stanley-ve-con-mayor-potencial-de-alza-en-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "BeInCrypto"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-07T13:49:08-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "21c55e53a0",
+      "titulo": "Gobierno reitera críticas a Mirosevic por demoras en agenda de seguridad y acusa que “no respeta urgencias”",
+      "bajada": "“La urgencia no está siendo respetada, los proyectos que están con discusión inmediata, que es el máximo de urgencia por parte del gobierno, no se citan, se citan otras cosas, y bueno, la agenda de…",
+      "url": "https://www.latercera.com/politica/noticia/gobierno-reitera-criticas-a-mirosevic-por-demoras-en-agenda-de-seguridad-y-acusa-que-no-respeta-urgencias/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T12:02:58-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "cc58de0086",
+      "titulo": "México aumenta 10,5% salario mínimo a 534 dólares mensuales",
+      "bajada": "Para el cierre de este año, el gobierno estima que 17,3 millones de mexicanos habrán dejado de ser pobres.",
+      "url": "https://www.dw.com/es/méxico-aumenta-10-5-salario-mínimo-a-534-dólares-mensuales/a-80162215?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-07T14:20:00-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "cc639eedae",
+      "titulo": "Aguas Andinas advierte que retomará la captación de agua desde el Mapocho solo cuando se garantice su calidad",
+      "bajada": "La sanitaria continúa evaluando las condiciones del río Mapocho, luego de las anomalías registradas a raíz de la actividad minera Los Bronces, que ha impedido la normal potabilización de agua.",
+      "url": "http://www.df.cl/empresas/industria/aguas-andinas-advierte-que-retomara-la-captacion-de-agua-desde-el-mapocho",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-07T18:34:44-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": "Aguas Andinas no volverá a captar agua del Mapocho hasta comprobar que su calidad se normalice, tras anomalías vinculadas a la faena minera Los Bronces."
+    },
+    {
+      "id": "0b577b2afd",
+      "titulo": "¿Por qué sube hoy la acción de Oracle?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-oracle-93CH-3957647",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T11:54:03-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b867b3769e",
+      "titulo": "Varios ejecutivos de Megaspeed tenían contactos con espías chinos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/varios-ejecutivos-de-megaspeed-tenian-contactos-con-espias-chinos-3957658",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T11:59:47-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -35,24 +164,34 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T20:43:04-03:00",
-      "puntaje": 73,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "cc58de0086",
-      "titulo": "México aumenta 10,5% salario mínimo a 534 dólares mensuales",
-      "bajada": "Para el cierre de este año, el gobierno estima que 17,3 millones de mexicanos habrán dejado de ser pobres.",
-      "url": "https://www.dw.com/es/méxico-aumenta-10-5-salario-mínimo-a-534-dólares-mensuales/a-80162215?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24",
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-07T14:20:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
+      "id": "9a69a453fb",
+      "titulo": "Las Bolsas europeas flojean atentas a las tecnológicas y a la Fed",
+      "bajada": "El Ibex 35 reduce las ganancias de primera hora y pierde los 19.600 puntos",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T11:37:20-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e31cf596a8",
+      "titulo": "Hace 42.000 años, unos navegantes cruzaron 133 kilómetros de mar abierto cargados de marsupiales salvajes. Tenían un buen motivo",
+      "bajada": "Durante mucho tiempo, la arqueología ha asumido que viajar por mar llevando a los animales a bordo era algo bastante moderno, vinculado sobre todo a la expansión de las sociedades agrícolas del…",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/hace-42-000-anos-unos-navegantes-cruzaron-133-kilometros-mar-abierto-cargados-marsupiales-salvajes-tenian-buen-motivo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T12:00:25-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -66,8 +205,21 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T08:36:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c099123c36",
+      "titulo": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
+      "bajada": "La congresista aspira a sustituir al líder de los demócratas en la Cámara alta, Chuck Schumer",
+      "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+      "fuente": "El País América",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-08T10:28:19-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -79,100 +231,59 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T09:55:26-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "cf17dc1972",
-      "titulo": "La SEC acusa a 26 personas y 8 entidades en caso de fraude transfronterizo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/la-sec-acusa-a-26-personas-y-8-entidades-en-caso-de-fraude-transfronterizo-93CH-3957497",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T11:08:01-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1f9a9f341a",
-      "titulo": "Dimite el ministro de Defensa de Moldavia tras escándalo de corrupción",
-      "bajada": "Anatolie Nosatîi aseguró que daba un paso al costado por honor y para proteger la credibilidad del Ministerio. Señaló que la corrupción en defensa pone en riesgo la seguridad del país.",
-      "url": "https://www.dw.com/es/dimite-el-ministro-de-defensa-de-moldavia-tras-escándalo-de-corrupción/a-80168764?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-08T10:10:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a5c9b8b621",
-      "titulo": "Las acciones de AGCO caen tras un ciberataque a su unidad de agricultura de precisión",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-agco-caen-tras-un-ciberataque-a-su-unidad-de-agricultura-de-precision-3957398",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T10:41:46-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "e86e6649cc",
-      "titulo": "Las acciones de Ocular Therapeutix suben tras obtener designación Fast Track de la FDA",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-ocular-therapeutix-suben-tras-obtener-designacion-fast-track-de-la-fda-3957423",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T10:45:48-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4dc9a05619",
-      "titulo": "BMO señala esta acción canadiense como su favorita en seguros",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/bmo-senala-esta-accion-canadiense-como-su-favorita-en-seguros-3957498",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T11:02:09-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "19a3f96799",
-      "titulo": "La AfD encabezará el primer Gobierno regional de ultraderecha en Alemania desde 1945: ¿qué implica?",
-      "bajada": "Ulrich Siegmund, candidato del partido ultraderechista Alternativa para Alemania (AfD), fue elegido jefe de Gobierno de Sajonia-Anhalt en la segunda ronda de la votación parlamentaria. Su elección…",
-      "url": "https://www.france24.com/es/europa/20261207-la-ultraderechista-afd-roza-el-poder-en-sajonia-anhalt-qu%C3%A9-significa-para-alemania",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-07T19:49:17-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": "Ulrich Siegmund, de la AfD, fue elegido jefe de Gobierno regional: sería la primera vez desde 1945 que la extrema derecha gobierna un estado alemán. Se teme que apunte a asilo y renovables."
+      "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
     },
     {
-      "id": "2cb7a9ace1",
-      "titulo": "Una góndola de aerogenerador se ha convertido en una casa de 35 m² con cocina, baño y paneles solares",
-      "bajada": "En plena crisis de acceso a la vivienda, una empresa de Países Bajos reutiliza las góndolas de ejemplares que han quedado obsoletos y los transforma en residencias, con un interior sostenible y…",
-      "url": "https://www.xataka.com/energia/gondola-aerogenerador-se-ha-convertido-casa-35-m2-cocina-bano-paneles-solares",
-      "fuente": "Xataka",
+      "id": "f623b40fa5",
+      "titulo": "Ethereum prepara pq-devnet-2 con 65.536 validadores poscuánticos",
+      "bajada": "🆕 El pq-devnet-2 de Ethereum arranca el 8 de diciembre con 65.536 validadores y firmas leanXMSS en 182 nodos. Qué se prueba, qué cambia y qué estaba pendiente.",
+      "url": "https://news.bit2me.com/pq-devnet-2-ethereum-validadores-poscuanticos/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T11:00:30-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2026-12-08T11:40:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "95ebadbd67",
+      "titulo": "La banca europea estrena stablecoin en Ethereum: lo que revela su «letra pequeña»",
+      "bajada": "Con EURqi, tener el dinero en una wallet propia no significa necesariamente tener el control sobre él. La nota La banca europea estrena stablecoin en Ethereum: lo que revela su «letra pequeña» se…",
+      "url": "https://www.criptonoticias.com/regulacion/banca-europea-estrena-stablecoin-ethereum-qivalis-eurqi-letra-pequena/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T11:40:44-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a3a244e41f",
+      "titulo": "Parece que ya tenemos fecha exacta para la muerte del formato físico en las consolas PlayStation",
+      "bajada": "Una de las peores noticias que hemos recibido en todo el año 2026 en el mundo de los videojuegos es el fin del formato físico por parte de PlayStation . Sony ha tomado la decisión de liquidar la…",
+      "url": "https://www.vidaextra.com/ps5/parece-que-tenemos-fecha-exacta-para-muerte-formato-fisico-consolas-playstation",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T12:02:19-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3e8683cfa8",
+      "titulo": "Harrison Ford (84 años): \"Cuando me muera, estaré retirado\"",
+      "bajada": "Llega un momento en la vida de cualquier estrella consagrada en el que tiene que enfrentarse, sí o sí, a la pregunta de marras: ¿Cuándo vas a retirarte? El icónico Harrison Ford, que sigue al pie…",
+      "url": "https://www.espinof.com/actores-y-actrices/harrison-ford-84-anos-cuando-me-muera-estare-retirado",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T12:00:25-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -185,9 +296,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T09:45:57-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Productores proyectan retornos bajo US$ 5 por kilo para 2027 tras los nuevos criterios de AgriChile (Ferrero). La empresa dice que responde a estándares de su matriz y evaluará fruta de menor calidad."
+    },
+    {
+      "id": "2cb7a9ace1",
+      "titulo": "Una góndola de aerogenerador se ha convertido en una casa de 35 m² con cocina, baño y paneles solares",
+      "bajada": "En plena crisis de acceso a la vivienda, una empresa de Países Bajos reutiliza las góndolas de ejemplares que han quedado obsoletos y los transforma en residencias, con un interior sostenible y…",
+      "url": "https://www.xataka.com/energia/gondola-aerogenerador-se-ha-convertido-casa-35-m2-cocina-bano-paneles-solares",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T11:00:30-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La empresa Blade-Made, junto a Vattenfall, convirtió una góndola de aerogenerador retirada en vivienda de 35 m² con bomba de calor, paneles solares y recarga eléctrica, dándole segunda vida."
     },
     {
       "id": "7a22210ed8",
@@ -198,9 +322,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T11:08:25-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La capitalización realizada de bitcoin cayó más de 3,8% en 30 días, la mayor baja mensual desde la crisis de FTX en 2022. El 50,9% del bitcoin de tenedores de largo plazo está en pérdidas."
+    },
+    {
+      "id": "b98edd7434",
+      "titulo": "\"Decidme que es 28 de diciembre\". El Gobierno de España lanza un juego para \"acabar con la democracia\", ha costado un dineral y ya le acusan de plagio",
+      "bajada": "Los videojuegos con carga política no son una \"rara avis\" en nuestra industria y, de hecho, la estrategia suele ser uno de los géneros más usados para hablar de periodos históricos, cambios, luchas…",
+      "url": "https://www.3djuegos.com/ios/noticias/decidme-que-28-diciembre-acusaciones-plagio-pdf-casi-11-000-euros-contrato-millonario-rodean-al-juego-gobierno-espana",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T11:00:00-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El Gobierno de España lanzó 'Kill Democracy', juego sobre el fin de la dictadura, acusado de copiar a Plague Inc. La guía didáctica costó 10.769 euros; BBDO tiene contratos por 11,3 millones en total."
     },
     {
       "id": "868b8371df",
@@ -211,35 +348,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T11:00:29-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b98edd7434",
-      "titulo": "\"Decidme que es 28 de diciembre\". Acusaciones de plagio, un PDF de casi 11.000 euros y un contrato millonario rodean al juego del Gobierno de España",
-      "bajada": "Los videojuegos con carga política no son una \"rara avis\" en nuestra industria y, de hecho, la estrategia suele ser uno de los géneros más usados para hablar de periodos históricos, cambios, luchas…",
-      "url": "https://www.3djuegos.com/ios/noticias/decidme-que-28-diciembre-acusaciones-plagio-pdf-casi-11-000-euros-contrato-millonario-rodean-al-juego-gobierno-espana",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T11:00:30-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9a69a453fb",
-      "titulo": "Las Bolsas europeas flojean atentas a las tecnológicas y a la Fed",
-      "bajada": "El Ibex 35 reduce las ganancias de primera hora y pierde los 19.600 puntos",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T09:52:23-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Francesca Gardiner dice que el equipo avanza lo más rápido posible, pero no garantiza una temporada por año: filmar con niños actores exige pausas y límites de horas por la ley laboral británica."
     },
     {
       "id": "44d9c69c3c",
@@ -250,20 +361,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T09:19:20-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fb7082ebd4",
-      "titulo": "Aena está planeando su futuro en Brasil y no pasa solo por gestionar vuelos: incluye hoteles, hostelería y logística",
-      "bajada": "A Aena no solo le interesan las aerolíneas, las rutas y los pasajeros. Desde hace tiempo explora también el concepto de aerópolis , “ciudades aeroportuarias” que se proyectan más allá de los…",
-      "url": "https://www.xataka.com/magnet/aena-ha-imaginado-su-futuro-brasil-no-pasa-solo-gestionar-vuelos-incluye-hoteles-hosteleria-logistica",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -276,22 +374,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7410855269",
-      "titulo": "El CEO de Cloudflare cree que algo diferente a la computación cuántica podría romper Bitcoin",
-      "bajada": "El CEO de Cloudflare, Matthew Prince, lanzó una nueva advertencia sobre la criptografía de Bitcoin este martes. Esta vez, sugirió que para romperla ni siquiera sería necesario un computador…",
-      "url": "https://es.beincrypto.com/ceo-de-cloudflare-advertencia-sobre-los-riesgos-de-la-criptografia-de-bitcoin/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T10:07:05-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La ley no prohíbe usar el garaje como trastero si no se invaden áreas comunes ni se dificultan maniobras; los estatutos pueden limitarlo y algunos seguros cubren solo vehículos."
     },
     {
       "id": "6d5b2d1000",
@@ -302,9 +387,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T10:17:51-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Mercado Pago lanzó en Brasil una tarjeta que permite pagar en más de 130 divisas con saldo de su stablecoin Meli Dólar. En Argentina, normas del Banco Central impiden ofrecer un producto similar."
     },
     {
       "id": "9022fc4894",
@@ -315,9 +400,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T10:20:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La actualización 2.7.1 prepara a los validadores para producir bloques en Asset Hub, función inactiva hasta que la gobernanza la active. También sube el depósito por claves de sesión a unos 80,1 DOT."
     },
     {
       "id": "790bcaec14",
@@ -328,35 +413,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T10:30:32-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "59e5ce0941",
-      "titulo": "AMD ha encontrado la forma de convertir nuestra desgracia con los precios de la RAM en una ventaja. Van a vender menos PC, pero les da igual",
-      "bajada": "Si algo nos ha quedado claro a lo largo de este 2026 es que los intereses de las grandes compañías tecnológicas distan mucho de los que tenemos los usuarios. La inteligencia artificial y la…",
-      "url": "https://www.3djuegos.com/pc/noticias/amd-ha-encontrado-forma-convertir-nuestra-desgracia-precios-ram-ventaja-van-a-vender-pc-les-da-igual",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T10:16:20-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d80fa0032b",
-      "titulo": "Donantes de Anthropic apoyaron a 14 senadores que interrogaron a Jensen Huang: ¿influyó esto en la audiencia?",
-      "bajada": "Registros de la FEC muestran que dinero de Anthropic llegó a 14 senadores que interrogaron a Jensen Huang. Los críticos más duros no recibieron nada de ese dinero. El post Donantes de Anthropic…",
-      "url": "https://es.beincrypto.com/donaciones-antropicas-senadores-jensen-huang-audiencia/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T09:42:34-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Valve hizo obligatorios los requisitos mínimos del sistema al revisar juegos en Steam, para frenar publicaciones de bajo esfuerzo. Los juegos con IA se permiten si el desarrollador lo declara."
     },
     {
       "id": "977b5dc3b5",
@@ -367,9 +426,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El remake de One Piece de WIT Studio llega a Netflix el 4 de febrero de 2027 con siete episodios del East Blue. Eiichiro Oda, que vio avances, dijo que le dejó sin palabras."
     },
     {
       "id": "50cb39509c",
@@ -380,37 +439,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T08:30:25-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Las salas pequeñas de Madrid dicen que su facturación cayó 30% en 2026 y se suman a las quejas vecinales por los macroeventos. No hay datos de cuánto se debe a ellos ni medidas anunciadas."
-    },
-    {
-      "id": "399be2d2cd",
-      "titulo": "“Eres un gigante”: El mensaje de Lincolao a Poduje que irritó a La Moneda",
-      "bajada": "El mensaje de la ministra de Ciencias irritó a La Moneda, en momentos en que el gobierno busca desactivar el conflicto con Poduje, quien este… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/politica/mensaje-lincolao-poduje-irrito-moneda/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-07T14:30:30-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6b8c56798c",
-      "titulo": "'Solo asesinatos en Londres' me ha embelesado otra vez. Eso sí, es una mera excusa sin mayores novedades exclusivamente para los que no le pidan más",
-      "bajada": "A estas alturas, cada nueva temporada de 'Solo asesinatos en el edificio' no es tanto un evento televisivo como quedar para tomar algo con unos colegas a los que ves de vez en cuando y con los que…",
-      "url": "https://www.espinof.com/criticas/solo-asesinatos-londres-me-ha-embelesado-otra-vez-eso-mera-excusa-mayores-novedades-exclusivamente-no-le-pidan",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T09:00:29-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "6df9217053",
@@ -421,7 +452,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T06:48:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Toyota destina US$3.000 millones a crecer en Argentina y Brasil y busca exportar fuera del Mercosur. Invertirá US$1.300 millones en Zárate para fabricar la Tacoma desde 2030 y una nueva Hilux."
     },
@@ -434,9 +465,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Los CDT captaron 11,8 billones de pesos en noviembre en Colombia, 74% a tasa fija. La reunión del Banco de la República definirá si siguen con tasa fija o vuelven a CDT ligados al IBR."
+    },
+    {
+      "id": "6b8c56798c",
+      "titulo": "'Solo asesinatos en Londres' me ha embelesado otra vez. Eso sí, es una mera excusa sin mayores novedades exclusivamente para los que no le pidan más",
+      "bajada": "A estas alturas, cada nueva temporada de 'Solo asesinatos en el edificio' no es tanto un evento televisivo como quedar para tomar algo con unos colegas a los que ves de vez en cuando y con los que…",
+      "url": "https://www.espinof.com/criticas/solo-asesinatos-londres-me-ha-embelesado-otra-vez-eso-mera-excusa-mayores-novedades-exclusivamente-no-le-pidan",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T09:00:29-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "La crítica de Espinof ve la nueva temporada de la serie como entretenida por el trío protagonista, pero sin novedades reales; el cambio de escenario es estético y la trama depende de cameos."
     },
     {
       "id": "e17f69bbba",
@@ -447,22 +491,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
-    },
-    {
-      "id": "6c5eb1828c",
-      "titulo": "Un aspirante a James Bond protagoniza esta miniserie surrealista que roza la puntuación perfecta. Ha pasado desapercibida, pero acaba de ser nominada al Globo de Oro",
-      "bajada": "Como es habitual, las nominaciones a los Globos de Oro vienen cargadas de series y películas para gusto de todos, algunas de ellas que han pasado de hecho bastante desapercibidas y que no se las…",
-      "url": "https://www.espinof.com/criticas/aspirante-a-james-bond-protagoniza-esta-miniserie-surrealista-que-roza-puntuacion-perfecta-ha-pasado-desapercibida-acaba-ser-nominada-al-globo-oro",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T08:00:22-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Bait, miniserie de seis episodios de Prime Video creada y protagonizada por Riz Ahmed sobre un actor que aspira a ser James Bond, fue nominada a los Globos de Oro como serie limitada y mejor actor."
     },
     {
       "id": "78298c3e07",
@@ -473,7 +504,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T06:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El oleoducto VMOS de Vaca Muerta lleva cerca de 90% de avance. Se llenará en enero de 2027 y cargaría el primer buque entre marzo y abril, con capacidad inicial de 180.000 barriles diarios."
     },
@@ -486,9 +517,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La Audiencia de Madrid avaló que una comunidad ocupe 3,06 m² de dos patios de planta baja para instalar un ascensor, revocando un fallo previo. Demoler la escalera costaría más del doble."
+    },
+    {
+      "id": "6c5eb1828c",
+      "titulo": "Un aspirante a James Bond protagoniza esta miniserie surrealista que roza la puntuación perfecta. Ha pasado desapercibida, pero acaba de ser nominada al Globo de Oro",
+      "bajada": "Como es habitual, las nominaciones a los Globos de Oro vienen cargadas de series y películas para gusto de todos, algunas de ellas que han pasado de hecho bastante desapercibidas y que no se las…",
+      "url": "https://www.espinof.com/criticas/aspirante-a-james-bond-protagoniza-esta-miniserie-surrealista-que-roza-puntuacion-perfecta-ha-pasado-desapercibida-acaba-ser-nominada-al-globo-oro",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T08:00:22-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Bait, miniserie de seis episodios de Prime Video creada y protagonizada por Riz Ahmed sobre un actor que aspira a ser James Bond, fue nominada a los Globos de Oro como serie limitada y mejor actor."
     },
     {
       "id": "4d544da270",
@@ -497,39 +541,14 @@
       "url": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-como-nuevo-ministro-de-vivienda-en-reemplazo-de-ivan-poduje/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Diario Financiero"
+        "Diario Financiero",
+        "Ex-Ante"
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-07T19:15:21-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Kast nombró a Guillermo Rolando, independiente y exsubsecretario de Vivienda con Piñera, tras la salida de Poduje por sus críticas a Dipres. El oficialismo dice que se oficializará el miércoles."
-    },
-    {
-      "id": "0c70b2a0e5",
-      "titulo": "'Los Simpson' estrenan el primer tráiler de su secuela, con una descafeinada parodia de 'Vengadores: Doomsday' digna de una camiseta friki",
-      "bajada": "Hace 20 años exactos, en 'Los Simpson: La película' , Bart se ponía un sujetador en la cabeza, como si fueran las orejas de Mickey Mouse, y afirmaba, con voz aguda, \"¡Soy la mascota de una malvada…",
-      "url": "https://www.espinof.com/trailers/simpson-estrenan-primer-trailer-su-secuela-descafeinada-parodia-vengadores-doomsday-digna-camiseta-friki",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Primer tráiler de la secuela cinematográfica de Los Simpson, que se proyectará antes de Vengadores: Doomsday. Parodia a Thor y al Capitán América; estreno previsto para el 3 de septiembre."
-    },
-    {
-      "id": "32011159ae",
-      "titulo": "Scarlett Johansson, sobre el enigmático final de 'Lost in translation': \"Os garantizo que lo que se dijo realmente seguramente sea mucho menos mágico que lo que os estáis imaginando\"",
-      "bajada": "La intérprete coprotagonizó junto a Bill Murray el filme 'Lost in Translation', una comedia dramática ambientada en Tokio y dirigida por Sofia Coppola.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74567560/lost-in-translation-pelicula-escena-final-explicacion-scarlett-johannsson/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T07:11:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "3bf4131a07",
@@ -542,33 +561,33 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-07T13:36:10-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Las exportaciones chilenas subieron 12,4% en noviembre, impulsadas por el cobre, y en lo que va del año ya superan lo vendido en todo 2025. Las importaciones de bienes de capital bajan."
     },
     {
-      "id": "ad97be7fd6",
-      "titulo": "Tohá afirma que salida de Poduje busca recuperar “autoridad presidencial” de Kast, pero duda del resultado: “Se socava la confianza ciudadana”",
-      "bajada": "La exjefa de gabinete del expresidente Boric cuestionó la efectividad de tal estrategia, debido a la falta de \"consistencia\" en el jefe de Estado de aplicar la misma vara para evaluar a otros…",
-      "url": "https://www.latercera.com/politica/noticia/toha-afirma-que-salida-de-poduje-busca-recuperar-autoridad-presidencial-de-kast-pero-duda-del-resultado-se-socaba-la-confianza-ciudadana/",
-      "fuente": "La Tercera",
+      "id": "0c70b2a0e5",
+      "titulo": "'Los Simpson' estrenan el primer tráiler de su secuela, con una descafeinada parodia de 'Vengadores: Doomsday' digna de una camiseta friki",
+      "bajada": "Hace 20 años exactos, en 'Los Simpson: La película' , Bart se ponía un sujetador en la cabeza, como si fueran las orejas de Mickey Mouse, y afirmaba, con voz aguda, \"¡Soy la mascota de una malvada…",
+      "url": "https://www.espinof.com/trailers/simpson-estrenan-primer-trailer-su-secuela-descafeinada-parodia-vengadores-doomsday-digna-camiseta-friki",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-08T00:49:04-03:00",
-      "puntaje": 43,
+      "categoria": "cine",
+      "publicado": "2026-12-08T07:00:23-03:00",
+      "puntaje": 44,
       "destacada": false,
-      "resumen": "La exministra Carolina Tohá (PPD) cree que la salida de Poduje busca recuperar autoridad presidencial, pero duda del resultado por la falta de consistencia con otros ministros."
+      "resumen": "Primer tráiler de la secuela cinematográfica de Los Simpson, que se proyectará antes de Vengadores: Doomsday. Parodia a Thor y al Capitán América; estreno previsto para el 3 de septiembre."
     },
     {
-      "id": "e3e547e913",
-      "titulo": "Kast define sucesor para Poduje sin abrir el gabinete a los partidos",
-      "bajada": "La Moneda ya zanjó un perfil profesional del área e independiente para encabezar Vivienda, en una decisión con la que el Presidente busca sostener el diseño político con que llegó al gobierno.",
-      "url": "https://www.latercera.com/politica/noticia/kast-define-sucesor-para-poduje-sin-abrir-el-gabinete-a-los-partidos/",
-      "fuente": "La Tercera",
+      "id": "e423cc47b1",
+      "titulo": "Caso Estudiantes UC: Fiscalía pide orden de detención para dos hermanos sospechosos del crimen",
+      "bajada": "Los imputados por el caso de los estudiantes de la UC son los hermanos Camilo y Johnny Ñanco, ambos chilenos. Están identificados desde la semana… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/politica/uc-fiscalia-detencion-dos-hermanos/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-07T13:30:00-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-07T15:31:25-03:00",
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -581,22 +600,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-07T15:28:17-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "cc639eedae",
-      "titulo": "Aguas Andinas advierte que retomará la captación de agua desde el Mapocho solo cuando se garantice su calidad",
-      "bajada": "La sanitaria continúa evaluando las condiciones del río Mapocho, luego de las anomalías registradas a raíz de la actividad minera Los Bronces, que ha impedido la normal potabilización de agua.",
-      "url": "http://www.df.cl/empresas/industria/aguas-andinas-advierte-que-retomara-la-captacion-de-agua-desde-el-mapocho",
-      "fuente": "Diario Financiero",
+      "id": "a9b6e9415f",
+      "titulo": "Ministerio de Minería ficha al Banco Mundial para revisar la institucionalidad minera del Estado",
+      "bajada": "Las actas de julio de Cochilco mostraron que la cartera de Minería mantenía “conversaciones avanzadas” con el Banco Mundial para la ejecución de una evaluación externa de la institucionalidad…",
+      "url": "https://www.latercera.com/pulso/noticia/ministerio-de-mineria-ficha-al-banco-mundial-para-revisar-la-institucionalidad-minera-del-estado/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-07T18:34:44-03:00",
+      "publicado": "2026-12-07T20:45:00-03:00",
       "puntaje": 37,
       "destacada": false,
-      "resumen": "Aguas Andinas no volverá a captar agua del Mapocho hasta comprobar que su calidad se normalice, tras anomalías vinculadas a la faena minera Los Bronces."
+      "resumen": ""
     },
     {
       "id": "70328c2f98",
@@ -607,22 +626,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-07T20:40:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "El IPC de noviembre subió 0,6%, sobre lo previsto, y presiona al Banco Central. Aun así, 9 de 13 economistas creen que mantendrá la tasa en 4,5% en diciembre."
-    },
-    {
-      "id": "2b26d94326",
-      "titulo": "Emisión de licencias médicas vuelve a caer a tasas de dos dígitos en octubre y en el año acumula una baja de 13%",
-      "bajada": "Según la Suseso, en el décimo mes del año se registraron 546.546 licencias de origen común, una reducción de 14% interanual. En paralelo, la disminución en lo que va del año “también se refleja en…",
-      "url": "https://www.latercera.com/pulso/noticia/emision-de-licencias-medicas-vuelve-a-caer-a-tasas-de-dos-digitos-en-octubre-y-en-el-ano-acumula-una-baja-de-13/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-07T20:40:28-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "En octubre las licencias médicas comunes cayeron 14% anual (546.546 emitidas), según Suseso. En el año acumulan una baja de 13%, ligada a más fiscalización y menor gasto en subsidios."
     },
     {
       "id": "62375180dc",
@@ -633,7 +639,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T00:00:00-03:00",
-      "puntaje": 28,
+      "puntaje": 27,
       "destacada": false,
       "resumen": "Seis empresas de IA, entre ellas OpenAI, Anthropic y Google, se comprometieron ante la Casa Blanca a contratar auditores externos antes del 31 de diciembre. El pacto sigue siendo voluntario."
     },
@@ -646,7 +652,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-07T22:00:00-03:00",
-      "puntaje": 26,
+      "puntaje": 25,
       "destacada": false,
       "resumen": "Amazon retiró en EE. UU. la mayoría de los juguetes infantiles con chatbot de IA, pero algunos siguen a la venta y otras tiendas, como eBay, no han hecho lo mismo."
     },
