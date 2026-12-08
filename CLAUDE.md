@@ -50,5 +50,5 @@ Especificación completa: `docs/Al_Dia_contexto.md`. Léela antes de empezar una
 - Fase 0 (preparación): lista. URL: https://pascalreyes.github.io/al-dia/
 - Fase 1 (datos): lista el 2026-12-07 (17 tests OK, top 10 revisado).
 - Fase 2 (automatización): workflow activo; falta confirmar un día completo de ejecuciones automáticas y que respeten la hora de Chile.
-- Fase 3 (app): se adelantó a la Fase 2.5 con acuerdo de Pascal. Pantallas, manifest, íconos y service worker hechos y probados localmente; falta instalar en el celular y usarla una semana.
+- Fase 3 (app): se adelantó a la Fase 2.5 con acuerdo de Pascal. Pantallas, manifest, íconos y service worker hechos y probados. Instalada en el Android de Pascal el 2026-12-07; falta usarla una semana (criterio de terminado). Ojo: la app está en pascalreyes.github.io/al-dia, no en github.com/PascalReyes/al-dia (el repositorio); confundirlas impide instalarla.
 - Al cambiar archivos de la app (index.html, styles.css, app.js, íconos), subir `VERSION` en sw.js.
