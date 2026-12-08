@@ -12,12 +12,12 @@ const HORAS_RECORDAR_LEIDAS = 48;
 const ZONA = "America/Santiago";
 const MAX_POR_CATEGORIA = 5;
 
-// Color e ícono fijos por categoría (el color vive en styles.css: .cat-<clave>)
+// Temas, en el orden de los botones. El color fijo vive en styles.css: .tema-<clave>
 const CATEGORIAS = {
-  chile: { nombre: "Chile", icono: "🏔️" },
-  mundo: { nombre: "Mundo", icono: "🌎" },
-  economia: { nombre: "Economía", icono: "📈" },
-  tecnologia: { nombre: "Tecnología", icono: "💻" },
+  chile: { nombre: "Chile" },
+  mundo: { nombre: "Mundo" },
+  economia: { nombre: "Economía" },
+  tecnologia: { nombre: "Tecnología" },
 };
 
 let datos = null;      // contenido de noticias.json
@@ -107,72 +107,86 @@ function deCategoria(clave) {
 
 // ---------- Piezas de HTML ----------
 
-function htmlCabecera() {
+/** Botones de temas: "Todas" y uno por categoría. El elegido queda marcado. */
+function htmlTemas(temaActivo) {
+  const boton = (clave, nombre, href) => {
+    const activo = clave === temaActivo ? ' aria-current="page"' : "";
+    const punto = clave === "todas" ? "" : '<span class="punto" aria-hidden="true"></span>';
+    return `<a class="tema tema-${clave}" href="${href}"${activo}>${punto}${nombre}</a>`;
+  };
+  return `
+    <nav class="temas" aria-label="Temas">
+      ${boton("todas", "Todas", "#/")}
+      ${Object.entries(CATEGORIAS).map(([clave, c]) => boton(clave, c.nombre, `#/categoria/${clave}`)).join("")}
+    </nav>`;
+}
+
+function htmlCabecera(temaActivo) {
   const lista = destacadas();
   const leidasHoy = lista.filter((n) => leidas[n.id]).length;
-  const porcentaje = lista.length ? Math.round((leidasHoy / lista.length) * 100) : 0;
+  const segmentos = lista.map((_, i) => `<span class="segmento${i < leidasHoy ? " hecho" : ""}"></span>`).join("");
   return `
     <div class="cabecera-interior">
-      <h1>Al Día</h1>
-      <p class="datos">${escapar(fechaLarga(new Date()))} · actualizado ${escapar(haceCuanto(datos.actualizado))}</p>
-      <p class="datos">Lectura de hoy: ~${Number(datos.minutos_lectura) || 1} min</p>
-      <div class="progreso" role="progressbar" aria-valuemin="0" aria-valuemax="${lista.length}"
-           aria-valuenow="${leidasHoy}" aria-label="Noticias leídas">
-        <div class="progreso-barra"><div class="progreso-relleno" style="width:${porcentaje}%"></div></div>
-        <span>${leidasHoy} de ${lista.length} leídas</span>
+      <div class="fila-titulo">
+        <h1>Al Día</h1>
+        <span class="resumen-lectura">${leidasHoy} de ${lista.length} leídas · ~${Number(datos.minutos_lectura) || 1} min</span>
       </div>
+      <p class="fecha">${escapar(fechaLarga(new Date()))} · actualizado ${escapar(haceCuanto(datos.actualizado))}</p>
+      ${htmlTemas(temaActivo)}
+      <div class="progreso" role="progressbar" aria-label="Noticias leídas"
+           aria-valuemin="0" aria-valuemax="${lista.length}" aria-valuenow="${leidasHoy}">${segmentos}</div>
     </div>`;
 }
 
-function htmlTarjeta(noticia, esPrincipal = false) {
-  const categoria = CATEGORIAS[noticia.categoria] || { nombre: noticia.categoria, icono: "📰" };
+function htmlNoticia(noticia, posicion) {
+  const esPrincipal = posicion === 1;
+  const nombreTema = CATEGORIAS[noticia.categoria]?.nombre || noticia.categoria;
   const medios = 1 + (noticia.otras_fuentes?.length || 0);
   const texto = noticia.resumen || noticia.bajada; // resumen de Claude si existe; si no, bajada del medio
   const leida = Boolean(leidas[noticia.id]);
-  const clases = ["tarjeta", `cat-${escapar(noticia.categoria)}`, esPrincipal && "principal", leida && "leida"]
+  const meta = [
+    escapar(noticia.fuente),
+    escapar(haceCuanto(noticia.publicado)),
+    medios > 1 ? `en ${medios} medios` : "",
+    leida ? "✓ Leída" : "",
+  ].filter(Boolean).join(" · ");
+  const clases = ["noticia", `tema-${escapar(noticia.categoria)}`, esPrincipal && "principal", leida && "leida"]
     .filter(Boolean).join(" ");
   return `
     <li>
       <a class="${clases}" href="${escapar(enlaceSeguro(noticia.url))}" target="_blank" rel="noopener"
          data-id="${escapar(noticia.id)}">
-        <span class="etiqueta">${categoria.icono} ${escapar(categoria.nombre)}</span>
-        <h2>${escapar(noticia.titulo)}</h2>
-        ${texto ? `<p>${escapar(texto)}</p>` : ""}
-        <p class="meta">
-          ${escapar(noticia.fuente)} · ${escapar(haceCuanto(noticia.publicado))}${medios > 1 ? ` · en ${medios} medios` : ""}
-          ${leida ? ' · <span class="marca-leida">✓ Leída</span>' : ""}
-        </p>
+        <span class="numero" aria-hidden="true">${posicion}</span>
+        <span class="cuerpo">
+          <span class="etiqueta"><span class="punto" aria-hidden="true"></span>${escapar(nombreTema)}</span>
+          <h2>${escapar(noticia.titulo)}</h2>
+          ${esPrincipal && texto ? `<span class="bajada">${escapar(texto)}</span>` : ""}
+          <span class="meta">${meta}</span>
+        </span>
       </a>
     </li>`;
 }
 
-function htmlBotonesCategoria() {
-  return Object.entries(CATEGORIAS).map(([clave, c]) => `
-    <a class="boton categoria cat-${clave}" href="#/categoria/${clave}">${c.icono} ${c.nombre}</a>`).join("");
+function htmlLista(noticias) {
+  return `<ol class="lista">${noticias.map((n, i) => htmlNoticia(n, i + 1)).join("")}</ol>`;
 }
 
 // ---------- Pantallas ----------
 
 function pantallaHoy() {
-  const lista = destacadas();
   return `
-    <ol class="lista">${lista.map((n, i) => htmlTarjeta(n, i === 0)).join("")}</ol>
-    <h2 class="seccion-titulo">Por categoría</h2>
-    <nav class="categorias" aria-label="Categorías">${htmlBotonesCategoria()}</nav>
-    <a class="boton principal" href="#/listo">Terminé ✓</a>`;
+    <p class="subtitulo">Las ${destacadas().length} más importantes de hoy</p>
+    ${htmlLista(destacadas())}
+    <a class="boton" href="#/listo">Terminé ✓</a>`;
 }
 
 function pantallaCategoria(clave) {
-  const categoria = CATEGORIAS[clave];
-  if (!categoria) return pantallaHoy();
   const lista = deCategoria(clave);
+  const nombre = CATEGORIAS[clave].nombre;
   return `
-    <a class="boton volver" href="#/">← Volver a Hoy</a>
-    <h2 class="seccion-titulo cat-${clave}">${categoria.icono} ${categoria.nombre}</h2>
-    ${lista.length
-      ? `<ol class="lista">${lista.map((n) => htmlTarjeta(n)).join("")}</ol>`
-      : '<p class="aviso">No hay noticias de esta categoría por ahora.</p>'}
-    <a class="boton principal" href="#/listo">Terminé ✓</a>`;
+    <p class="subtitulo">Lo más importante de ${nombre} · ${lista.length} ${lista.length === 1 ? "noticia" : "noticias"}</p>
+    ${lista.length ? htmlLista(lista) : '<p class="aviso">No hay noticias de este tema por ahora.</p>'}
+    <a class="boton" href="#/listo">Terminé ✓</a>`;
 }
 
 function pantallaListo() {
@@ -185,7 +199,7 @@ function pantallaListo() {
       <p>Leíste ${leidasHoy} ${leidasHoy === 1 ? "noticia" : "noticias"}.</p>
       <p>Noticias actualizadas a las ${horaChile(new Date(datos.actualizado))}.</p>
       <p>Próxima actualización cerca de las ${proximaActualizacion()}.</p>
-      <a class="boton principal" href="#/">Volver a la portada</a>
+      <a class="boton" href="#/">Volver a la portada</a>
       ${fallidas.length ? `<p class="nota">Fuentes con problemas: ${fallidas.map(escapar).join(", ")}</p>` : ""}
     </section>`;
 }
@@ -193,7 +207,7 @@ function pantallaListo() {
 function pantallaError() {
   return `
     <p class="aviso">No se pudieron cargar las noticias.<br>Revisa tu conexión e inténtalo otra vez.</p>
-    <button class="boton principal" type="button" id="reintentar">Reintentar</button>`;
+    <button class="boton" type="button" id="reintentar">Reintentar</button>`;
 }
 
 // ---------- Navegación ----------
@@ -207,10 +221,17 @@ function mostrar() {
     return;
   }
   const ruta = location.hash.replace(/^#\/?/, "");
-  cabecera.innerHTML = htmlCabecera();
-  if (ruta === "listo") contenido.innerHTML = pantallaListo();
-  else if (ruta.startsWith("categoria/")) contenido.innerHTML = pantallaCategoria(ruta.split("/")[1]);
-  else contenido.innerHTML = pantallaHoy();
+  const tema = ruta.startsWith("categoria/") ? ruta.split("/")[1] : "";
+  if (ruta === "listo") {
+    cabecera.innerHTML = htmlCabecera("");
+    contenido.innerHTML = pantallaListo();
+  } else if (CATEGORIAS[tema]) {
+    cabecera.innerHTML = htmlCabecera(tema);
+    contenido.innerHTML = pantallaCategoria(tema);
+  } else {
+    cabecera.innerHTML = htmlCabecera("todas");
+    contenido.innerHTML = pantallaHoy();
+  }
 }
 
 function cambiarPantalla() {
@@ -219,9 +240,9 @@ function cambiarPantalla() {
   document.getElementById("contenido").focus({ preventScroll: true });
 }
 
-/** Al tocar una tarjeta: se abre el original (nueva pestaña) y queda marcada como leída. */
+/** Al tocar una noticia: se abre el original (nueva pestaña) y queda marcada como leída. */
 function alTocarTarjeta(evento) {
-  const tarjeta = evento.target.closest("a.tarjeta");
+  const tarjeta = evento.target.closest("a.noticia");
   if (!tarjeta) return;
   marcarLeida(tarjeta.dataset.id);
   // Se redibuja un instante después, para no reemplazar el enlace mientras el navegador lo abre.
