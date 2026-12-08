@@ -183,6 +183,13 @@ Son cinco fases cortas; cada una termina con algo que funciona y se puede probar
 
 **Terminado cuando:** el JSON se actualiza solo durante un día completo.
 
+### Fase 2.5 — Resúmenes con Claude (capa opcional)
+
+- [ ] Tarea programada de Claude en la nube (plan del usuario, sin API pagada) que lee el artículo original de las destacadas y escribe `data/resumenes.json` (máx. 200 caracteres por noticia).
+- [ ] `fetch_news.py` incorpora los resúmenes al campo `resumen` de `noticias.json` (`schema_version` 2).
+
+**Terminado cuando:** las destacadas tienen resumen y, si la tarea falla, la app muestra la bajada.
+
 ### Fase 3 — App MVP
 
 - [ ] Pantallas Hoy, Categoría y Estás al día, con los principios para TDA.

@@ -22,3 +22,6 @@ $RECYCLE.BIN/
 # Variables locales
 .env
 .claude/settings.local.json
+
+# Copia local de calibracion
+.cache/

@@ -1,0 +1,128 @@
+# Configuración de Al Día: medios y reglas del ranking.
+# Se puede editar sin tocar código. Después de cambiar algo, correr los tests.
+
+ranking:
+  # Dos noticias son el mismo hecho si la similitud de titular + bajada es igual o
+  # mayor a este valor. La similitud es Jaccard ponderado por IDF: las palabras raras
+  # del día ("Poduje") pesan más que las comunes ("gobierno").
+  # Calibrado el 2026-12-07 con 421 artículos reales: con 0.10 los grandes temas
+  # quedan en 4-5 medios y los grupos son coherentes; con 0.15 se fragmentan.
+  # Para recalibrar: python scripts/calibrar.py --umbrales 0.08 0.10 0.12
+  umbral_duplicados: 0.1
+
+  # Solo se consideran noticias publicadas en estas últimas horas.
+  horas_ventana: 24
+
+  # Puntos máximos de cada criterio (suman 100).
+  pesos:
+    cobertura: 40   # cuántos medios distintos publican el mismo hecho
+    recencia: 35    # qué tan nueva es
+    portada: 10     # si aparece entre los primeros ítems del feed
+    categoria: 15   # importancia de la categoría (ver factores abajo)
+
+  tope_cobertura: 5               # con 5 medios o más se obtienen los 40 puntos
+  vida_media_recencia_horas: 6    # la recencia baja a la mitad cada 6 horas
+  items_portada: 5                # "estar en portada" = entre los primeros 5 del feed
+
+  factor_categoria:
+    chile: 1.0
+    mundo: 0.9
+    economia: 0.8
+    tecnologia: 0.7
+
+  destacadas: 10                  # noticias en la portada de la app
+  max_destacadas_por_categoria: 5 # para que haya variedad
+  por_categoria: 5                # noticias por pantalla de categoría
+
+  fallos_para_alertar: 3          # horas seguidas fallando para listar la fuente
+  timeout_segundos: 10            # tiempo máximo para descargar cada feed
+
+# Se descarta una noticia si su titular o su enlace contiene alguna de estas palabras.
+excluir:
+  - opinión
+  - opinion
+  - columna
+  - carta al director
+  - patrocinado
+  - publirreportaje
+  - contenido de marca
+  - horóscopo
+  - horoscopo
+  - concurso
+  - sorteo
+  - lo que debes saber   # resúmenes del medio que mezclan varios temas
+
+# Se descarta una noticia si alguna de sus secciones (categoría del RSS o carpeta
+# del enlace) contiene una de estas palabras completas. Deportes queda fuera mientras
+# no se decida si será una categoría opcional (decisión abierta en la especificación).
+excluir_secciones:
+  - opinion
+  - deportes
+  - deporte
+  - futbol
+  - club            # ADN etiqueta por club: "CSD Colo Colo", "Club Universidad Católica"
+  - colo colo
+  - champions league
+  - mundial 2026
+  - tenis
+  - golf
+  - espectaculos
+  - farandula
+  - gente
+  - tiempo libre
+  - dopamina        # sección de entretención de BioBioChile
+  - biobiotv
+  - cine
+  - television
+  - peliculas y series
+  - streaming
+  - seleccion       # en Xataka son ofertas de compras
+
+# Medios. "nombre" se usa para contar cobertura: dos feeds del mismo medio cuentan como uno.
+fuentes:
+  # Chile
+  - nombre: BioBioChile
+    categoria: chile
+    url: https://www.biobiochile.cl/static/feed-rss
+  - nombre: Cooperativa
+    categoria: chile
+    url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml
+  - nombre: La Tercera
+    categoria: chile
+    url: https://www.latercera.com/arc/outboundfeeds/rss/category/nacional/?outputType=xml
+  - nombre: ADN Radio
+    categoria: chile
+    url: https://www.adnradio.cl/arc/outboundfeeds/rss/?outputType=xml
+
+  # Mundo
+  - nombre: BBC Mundo
+    categoria: mundo
+    url: https://feeds.bbci.co.uk/mundo/rss.xml
+  - nombre: El País América
+    categoria: mundo
+    url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada
+  - nombre: DW Español
+    categoria: mundo
+    url: https://rss.dw.com/xml/rss-sp-all
+  - nombre: France 24
+    categoria: mundo
+    url: https://www.france24.com/es/rss
+
+  # Economía
+  - nombre: Diario Financiero
+    categoria: economia
+    url: https://www.df.cl/noticias/site/list/port/rss.xml
+  - nombre: La Tercera
+    categoria: economia
+    url: https://www.latercera.com/arc/outboundfeeds/rss/category/pulso/?outputType=xml
+
+  # Tecnología
+  - nombre: Xataka
+    categoria: tecnologia
+    url: https://www.xataka.com/feedburner.xml
+  - nombre: Genbeta
+    categoria: tecnologia
+    url: https://www.genbeta.com/feedburner.xml
+  - nombre: Hipertextual
+    categoria: tecnologia
+    url: https://hipertextual.com/feed/

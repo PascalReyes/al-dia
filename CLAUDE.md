@@ -13,7 +13,7 @@ Especificación completa: `docs/Al_Dia_contexto.md`. Léela antes de empezar una
 
 1. Empezar cada respuesta con: "Fase X – Paso Y: <qué hacemos>".
 2. Un objetivo a la vez. Si algo es grande, dividirlo y avanzar solo con la primera parte.
-3. Antes de cualquier acción difícil de deshacer (crear repositorios, hacer push, cambiar configuración de GitHub), explicar qué se hará y esperar un "sí".
+3. Modo autónomo: avanzar solo entre pasos de una fase sin pedir aprobación, probando cada paso (tests y ejecuciones reales) antes de seguir. Decidir con criterio propio y reportar qué se decidió y por qué. Excepción: antes de acciones difíciles de deshacer (crear repositorios, hacer push, cambiar configuración de GitHub), explicar qué se hará y esperar un "sí".
 4. Cuando Pascal deba hacer algo (instalar, iniciar sesión, aprobar en el navegador), dar pasos numerados con los nombres exactos de los botones.
 5. Terminar cada respuesta con "Cómo comprobar que funcionó" (1–3 checks) y "Siguiente paso" (una línea).
 6. Explicaciones breves: qué hace y por qué. En decisiones, máximo 2–3 opciones con una recomendación.
@@ -22,20 +22,29 @@ Especificación completa: `docs/Al_Dia_contexto.md`. Léela antes de empezar una
 
 ## Reglas técnicas (no negociables salvo que Pascal las cambie)
 
-- Sin IA en tiempo de ejecución y sin servidores pagados: GitHub Actions (cron cada hora) + GitHub Pages.
-- Backend: Python 3.12 + feedparser + librería estándar; versiones fijadas en `requirements.txt`.
+- Arquitectura de dos capas, sin servidores pagados ni API con créditos:
+  - Capa 1 (base, obligatoria): GitHub Actions (cron cada hora) + RSS + GitHub Pages, sin IA. La app debe funcionar solo con esta capa.
+  - Capa 2 (opcional): tarea programada de Claude con el plan de Pascal (nunca API pagada) que escribe resúmenes en `data/resumenes.json`; la capa 1 los incorpora a `noticias.json`. Si falla, se muestra la bajada del medio.
+- Backend: Python 3.12 + feedparser + PyYAML + librería estándar; versiones fijadas en `requirements.txt`. Tests con `unittest`.
 - Frontend: HTML, CSS y JavaScript puro, sin frameworks ni build. PWA con `manifest.json` y service worker.
 - El único contrato entre backend y frontend es `data/noticias.json` con el esquema del documento. Si cambia el esquema, subir `schema_version` y actualizar ambos lados.
-- Contenido: solo titular, bajada (máx. 200 caracteres), fuente, fecha y enlace al original. Nunca el artículo completo.
+- Contenido: solo titular, bajada (máx. 200 caracteres), resumen opcional de Claude (máx. 200 caracteres), fuente, fecha y enlace al original. Nunca el artículo completo.
+- No saltarse bloqueos de los medios (por ejemplo, Emol corta a los lectores automáticos): si un medio bloquea, se deja fuera.
 - Si una fuente falla, se registra y se sigue; si todas fallan, se conserva el JSON anterior.
 - Código legible: nombres en español para conceptos del negocio, comentarios breves, funciones pequeñas y tests para el ranking.
 
-## Pendiente para proponer al iniciar la Fase 1 (no implementar antes)
+## Decisiones tomadas (cambian la especificación)
 
-a) Umbral de duplicados configurable en `fuentes.yml`, comparando titular + bajada; probar 0,3 / 0,4 / 0,5 con datos reales.
-b) Bajar "posición en portada" a 10 puntos y subir recencia a 35, porque el orden del RSS suele ser cronológico.
-c) Agregar `data/estado_fuentes.json` para contar fallos seguidos por fuente (la regla de las 3 horas).
+- Fase 1, aprobado: a) umbral de duplicados configurable en `fuentes.yml`, comparando titular + bajada; calibrar 0,3 / 0,4 / 0,5 con datos reales. b) Pesos: cobertura 40, recencia 35, portada 10, categoría 15. c) `data/estado_fuentes.json` cuenta fallos seguidos por fuente (regla de las 3 horas).
+- Fuentes: CNN Chile (feed roto), Emol (bloquea robots) y El Mostrador (sin feed) quedan fuera; se agregan ADN Radio e Hipertextual.
+- Nueva Fase 2.5 (entre automatización y app): capa 2 de resúmenes con una tarea programada de Claude en la nube; `schema_version` sube a 2 con el campo `resumen`.
+- Idea para Fase 4: usar "Lo más leído" de algunos medios como señal extra pequeña.
+- Duplicados: Jaccard ponderado por IDF (palabras raras del día pesan más) sobre titular + bajada, umbral 0.1, calibrado con datos reales. Herramienta: `scripts/calibrar.py`.
+- Deportes, farándula, cine/TV, opinión y ofertas se excluyen por sección (`excluir_secciones` en `fuentes.yml`). Solo se usa la primera categoría del RSS, porque BioBio agrega palabras clave sueltas.
+- `tzdata` en requirements.txt: Windows no trae la zona horaria de Chile.
 
 ## Estado
 
-- Fase 0 (preparación): en curso.
+- Fase 0 (preparación): lista. URL: https://pascalreyes.github.io/al-dia/
+- Fase 1 (datos): lista el 2026-12-07 (17 tests OK, top 10 revisado).
+- Próxima: Fase 2 (automatización con GitHub Actions).
