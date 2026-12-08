@@ -23,7 +23,8 @@ La app funciona sin esta tarea: si falla, muestra la bajada del medio.
      seguir con las de otros dominios. Al final, listar esos dominios en el mensaje.
    - Si carga: escribir el resumen y guardarlo en `resumenes[id]` como
      `{"resumen": "...", "url": "<url>", "fecha": "<ahora ISO>"}`.
-   - Medios que ya se sabe que rechazan al lector (DW, El País): anotarlos directo en
+   - Medios que ya se sabe que rechazan al lector (DW, El País, Cinco Días, BBC Mundo,
+     Eurogamer, Fotogramas, Ex-Ante, BeInCrypto): anotarlos directo en
      `sin_resumen` con 2 intentos, sin abrirlos.
 6. Limpiar: borrar de `resumenes` y de `sin_resumen` los `id` que ya no están en `noticias.json`.
 7. Poner `actualizado` con la hora actual de Chile (ISO 8601, con -03:00 o -04:00).

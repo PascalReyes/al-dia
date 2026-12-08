@@ -1,7 +1,9 @@
 # Actualiza data/noticias.json cada hora, de 8:07 a 00:07 (hora de Chile),
 # y lo sube al repositorio. GitHub Pages publica el cambio solo; la app lo lee desde ahí.
-# Además, cuando la tarea de Claude sube data/resumenes.json, agrega esos resúmenes
-# al noticias.json actual sin volver a descargar los feeds.
+# Además corre cuando la tarea de Claude sube data/resumenes.json (cada hora a las :20):
+# GitHub a veces se salta el cron (el 2026-12-08 corrió 1 de 6 veces), así que esa
+# subida sirve de respaldo y hace la actualización completa con los resúmenes nuevos.
+# Si la tarea de Claude falla, el cron sigue siendo la base (capa 1 no depende de la 2).
 name: Actualizar noticias
 
 on:
@@ -13,7 +15,7 @@ on:
   workflow_dispatch:       # botón "Run workflow" para ejecutarlo a mano
   push:
     branches: [main]
-    paths: [data/resumenes.json]   # llegó un resumen nuevo de Claude
+    paths: [data/resumenes.json]   # llegaron resúmenes nuevos de Claude
 
 permissions:
   contents: write          # necesario para hacer commit del JSON
@@ -44,15 +46,10 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Generar noticias
-        if: github.event_name != 'push'
         # Si todas las fuentes fallan, el script conserva el JSON anterior y
         # devuelve 1: se avisa, pero igual se guarda estado_fuentes.json.
         run: |
           python scripts/fetch_news.py || echo "::warning::Todas las fuentes fallaron; se conserva el JSON anterior"
-
-      - name: Agregar resúmenes nuevos
-        if: github.event_name == 'push'
-        run: python scripts/fetch_news.py --solo-resumenes
 
       - name: Guardar cambios (solo si hay)
         run: |
