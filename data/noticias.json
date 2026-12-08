@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T18:21:17-03:00",
+  "actualizado": "2026-12-08T19:21:28-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,67 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T07:09:00-03:00",
-      "puntaje": 98,
+      "puntaje": 94,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "60fb826312",
+      "titulo": "Trump amenaza con retirar tropas y cortar la ayuda a Ucrania si no se aprueba el presupuesto",
+      "bajada": "El presidente ucraniano, Volodímir Zelenski, defendió este martes la presencia militar de Estados Unidos en Europa como un elemento clave para disuadir a Rusia y reclamó a Washington que aumente la…",
+      "url": "https://www.france24.com/es/europa/20261208-trump-amenaza-con-retirar-tropas-y-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-08T12:08:15-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4d833446a3",
+      "titulo": "EE.UU. acusa a tres sujetos de enviar chips de Nvidia a China",
+      "bajada": "La Fiscalía estadounidense asegura que los acusados habrían creado un sistema para contrabandear y transferir tecnología sensible a Pekín.",
+      "url": "https://www.dw.com/es/ee-uu-acusa-a-tres-sujetos-de-enviar-chips-de-nvidia-a-china/a-80173960?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-08T18:55:00-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "07e701e458",
+      "titulo": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
+      "bajada": "El S&P 500 equilibrado, donde todos los valores pesan lo mismo, adelanta al índice tradicional por primera vez desde 2021, impulsado por la rotación hacia otros sectores",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/los-inversores-amplian-sus-apuestas-mas-alla-de-las-grandes-tecnologicas.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T01:25:00-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e73a4e52d3",
+      "titulo": "Las acciones de Manchester United suben un 16% ante el interés saudí por adquirir el club",
+      "bajada": "Las conversaciones sobre una posible venta se producen en un momento delicado para el club por el mal rendimiento deportivo del equipo. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/08/acciones-manchester-united-suben-16-interes-saudi-adquirir-club.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [
+        "Cinco Días"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T18:00:22-03:00",
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -33,22 +93,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-08T14:10:56-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "68a6625226",
-      "titulo": "El Manchester United se dispara un 16% en Bolsa ante el interés de inversores saudíes por comprar el club",
-      "bajada": "La posible operación valoraría al equipo inglés entre 8.000 y 10.000 millones de dólares en plena crisis deportiva",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Expansión"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T14:12:13-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -63,9 +108,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T17:25:00-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
     },
     {
       "id": "e038aed891",
@@ -78,7 +123,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T20:34:04-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -91,7 +136,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T17:54:19-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
     },
@@ -106,9 +151,9 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-08T07:40:00-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Banco de Inglaterra y la FCA preparan una hoja de ruta para tokenizar mercados mayoristas: régimen permanente hacia mediados de 2028 y un bono digital, DIGIT, en 2027."
     },
     {
       "id": "06ba913e29",
@@ -121,8 +166,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T15:02:59-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f6fcc187c1",
+      "titulo": "La Fed reprime la tecnología, pero una acción elegida por IA sube 40% en diciembre",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/la-fed-reprime-la-tecnologia-pero-una-accion-elegida-por-ia-sube-40-en-diciembre-3958097",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T18:36:13-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -134,72 +192,33 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T17:54:06-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Copahue acordó comprar el Paseo San Damián, en Las Condes, por unos US$43 millones. Planea torres de viviendas y un mall con una inversión cercana a US$200 millones."
     },
     {
-      "id": "a612caeb91",
-      "titulo": "Wall Street abre al alza y luego se estabiliza, pero el repunte de sector tecnológico se tambalea previo a la Fed",
-      "bajada": "Tras la apertura al alza, los principales índices de Estados Unidos oscilaban con ganancias y pérdidas. Las acciones del sector de la IA, que habían subido a primera hora de la sesión, cotizaban a…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/wall-street-abre-al-alza-y-se-estabiliza-pero-el-repunte-de-sector",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T18:10:24-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "810f5a41ad",
-      "titulo": "Esta acción de BMV ha brillado en 2026: +68% desde que la IA detectó, ¿la tienes?",
+      "id": "2f9651546a",
+      "titulo": "Movimientos en el mercado fuera de horario: SNPS, SMCI, AVAV, NAVN, NRIX, LULU",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/esta-accion-de-bmv-ha-brillado-en-2026-68-desde-que-la-ia-detecto-la-tienes-3958026",
+      "url": "https://es.investing.com/news/stock-market-news/movimientos-en-el-mercado-fuera-de-horario-snps-smci-avav-navn-nrix-lulu-432SI-3958079",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-08T18:12:10-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-08T18:29:03-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "5452cee8f5",
-      "titulo": "Hutíes de Yemen amenazan rascacielos de Riad tras nuevo ataque saudita",
-      "bajada": "La advertencia de los rebeldes se produce después de numerosos ataques sauditas contra Saná y varias regiones controladas por las fuerzas insurgentes.",
-      "url": "https://www.dw.com/es/hutíes-de-yemen-amenazan-rascacielos-de-riad-tras-nuevo-ataque-saudita/a-80173624?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "0f5c581417",
+      "titulo": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
+      "bajada": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa , probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o…",
+      "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-08T17:02:00-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e350e9068e",
-      "titulo": "China y el G20: así quiere Pekín cambiar las reglas del juego",
-      "bajada": "El gigante asiático busca moldear el orden económico mundial más a la medida de sus intereses. En la cumbre de Miami, tendrá oportunidad de obtener mayor influencia y reconocimiento, y consolidar su…",
-      "url": "https://www.dw.com/es/china-y-el-g20-así-quiere-pekín-cambiar-las-reglas-del-juego/a-80173616?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-08T17:14:00-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4929d5a928",
-      "titulo": "Anthropic veta el uso de Claude para romper sistemas de cifrado",
-      "bajada": "La empresa dirigida por Dario Amodei y OpenAI anunciaron que reducirán el ritmo de desarrollo de sus modelos. “La IA se nos está escapando de las manos”, ha señalado el presidente de Microsoft, Brad…",
-      "url": "https://cincodias.elpais.com/companias/2026-12-08/anthropic-veta-el-uso-de-claude-para-romper-sistemas-de-cifrado.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T17:56:47-03:00",
-      "puntaje": 62,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T18:40:01-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -214,7 +233,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T13:52:47-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
     },
@@ -227,61 +246,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T18:07:38-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1997fe7512",
-      "titulo": "Entre el futuro cuántico y un presente bajista: la paradoja de Hyperliquid",
-      "bajada": "Hyperliquid registra ingresos récord y prepara su infraestructura para resistir la amenaza cuántica. Sin embargo, HYPE sigue perdiendo valor. La nota Entre el futuro cuántico y un presente bajista…",
-      "url": "https://www.criptonoticias.com/mercados/entre-futuro-cuantico-presente-bajista-paradoja-hyperliquid/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T17:44:13-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0fbfb1fe03",
-      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "bajada": "Cuando ChatGPT llegó al público en noviembre de 2022 , era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto…",
-      "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
-    },
-    {
-      "id": "c8c2e1b8b1",
-      "titulo": "La identidad digital de China nacerá vulnerable a la computación cuántica",
-      "bajada": "China estrenará su red en marzo de 2027, tres meses antes de que termine la primera ronda del concurso que elegirá sus nuevos algoritmos. La nota La identidad digital de China nacerá vulnerable a la…",
-      "url": "https://www.criptonoticias.com/tecnologia/identidad-digital-china-nacera-vulnerable-computacion-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T17:28:03-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9f681a678f",
-      "titulo": "Christopher Nolan, sobre la película de ciencia ficción que le cambió la vida: \"Cada vez que hago una película, quiero transmitir al público la misma experiencia que tuve al verla\"",
-      "bajada": "Christopher Nolan es uno de los directores más importantes del cine actual, logrando que incluso proyectos tan arriesgados como 'La odisea' se conviertan en éxitos arrolladores. Es cuestión de…",
-      "url": "https://www.espinof.com/directores-y-guionistas/christopher-nolan-pelicula-ciencia-ficcion-que-le-cambio-vida-cada-vez-que-hago-pelicula-quiero-transmitir-al-publico-experiencia-que-tuve-al-verla",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T18:00:24-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Un laboratorio chino logró operaciones cuánticas con corrección de errores en su chip Zuchongzhi 3.2. Google estima que atacar Bitcoin requeriría 1.200 a 1.450 qubits lógicos."
     },
     {
       "id": "06da54a82b",
@@ -294,9 +261,61 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-07T20:37:54-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Johannes Kaiser, líder del PNL, se reunió casi dos horas con Kast en La Moneda en medio del malestar libertario. Descartó que su partido se sume al gabinete."
+    },
+    {
+      "id": "0fbfb1fe03",
+      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "bajada": "Cuando ChatGPT llegó al público en noviembre de 2022 , era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto…",
+      "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-08T17:00:26-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
+    },
+    {
+      "id": "1997fe7512",
+      "titulo": "Entre el futuro cuántico y un presente bajista: la paradoja de Hyperliquid",
+      "bajada": "Hyperliquid registra ingresos récord y prepara su infraestructura para resistir la amenaza cuántica. Sin embargo, HYPE sigue perdiendo valor. La nota Entre el futuro cuántico y un presente bajista…",
+      "url": "https://www.criptonoticias.com/mercados/entre-futuro-cuantico-presente-bajista-paradoja-hyperliquid/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T17:44:13-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Hyperliquid logró ingresos semanales récord de US$32,8 millones y prepara su red ante la amenaza cuántica, aunque su token HYPE acumula una caída de 23,6% en 30 días."
+    },
+    {
+      "id": "9f681a678f",
+      "titulo": "Christopher Nolan, sobre la película de ciencia ficción que le cambió la vida: \"Cada vez que hago una película, quiero transmitir al público la misma experiencia que tuve al verla\"",
+      "bajada": "Christopher Nolan es uno de los directores más importantes del cine actual, logrando que incluso proyectos tan arriesgados como 'La odisea' se conviertan en éxitos arrolladores. Es cuestión de…",
+      "url": "https://www.espinof.com/directores-y-guionistas/christopher-nolan-pelicula-ciencia-ficcion-que-le-cambio-vida-cada-vez-que-hago-pelicula-quiero-transmitir-al-publico-experiencia-que-tuve-al-verla",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T18:00:24-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Christopher Nolan cuenta que Star Wars: Una nueva esperanza cambió su forma de ver el cine, y que busca transmitir al público esa misma sensación de que todo es posible."
+    },
+    {
+      "id": "c8c2e1b8b1",
+      "titulo": "La identidad digital de China nacerá vulnerable a la computación cuántica",
+      "bajada": "China estrenará su red en marzo de 2027, tres meses antes de que termine la primera ronda del concurso que elegirá sus nuevos algoritmos. La nota La identidad digital de China nacerá vulnerable a la…",
+      "url": "https://www.criptonoticias.com/tecnologia/identidad-digital-china-nacera-vulnerable-computacion-cuantica/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T17:28:03-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "China lanzará en marzo de 2027 su identidad digital estatal con algoritmos vulnerables a la computación cuántica, al rechazar los estándares poscuánticos de EE. UU."
     },
     {
       "id": "8dde206f07",
@@ -307,9 +326,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T16:53:23-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "BitMine acumula 6,1 millones de ETH (4,99% del suministro), pero sus acciones cotizan bajo el valor de sus activos. La caída del ether cuestiona su modelo de negocio."
     },
     {
       "id": "1690c7d0c0",
@@ -322,7 +341,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T09:57:20-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -335,7 +354,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T15:43:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -348,7 +367,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un fan propone en Reddit que Nilfgaard y Redania se alíen para someter Kovir, adaptando el poder según las decisiones de The Witcher 3. Es solo una teoría; CD Projekt no ha confirmado nada."
     },
@@ -361,7 +380,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T13:00:27-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Una pareja de León puede cerrar el portón que usaba el vecindario. La Audiencia consideró que los vecinos pueden abrir accesos propios y pagar las obras."
     },
@@ -374,7 +393,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T16:02:19-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Kiruna, en el norte de Suecia, se movió unos 3 km porque la minera LKAB seguía excavando bajo sus edificios. El traslado supera los 3.000 millones de euros y busca proteger el empleo local."
     },
@@ -387,7 +406,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T16:32:10-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -400,35 +419,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T16:29:25-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
     },
     {
-      "id": "cc639eedae",
-      "titulo": "Aguas Andinas advierte que retomará la captación de agua desde el Mapocho solo cuando se garantice su calidad",
-      "bajada": "La sanitaria continúa evaluando las condiciones del río Mapocho, luego de las anomalías registradas a raíz de la actividad minera Los Bronces, que ha impedido la normal potabilización de agua.",
-      "url": "http://www.df.cl/empresas/industria/aguas-andinas-advierte-que-retomara-la-captacion-de-agua-desde-el-mapocho",
+      "id": "19de3d2c56",
+      "titulo": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
+      "bajada": "La compañía indicó que se continúa hacia la estabilización de los sistemas, lo que está permitiendo una mejora de los indicadores de calidad del agua en el río Mapocho, que se verá reflejada…",
+      "url": "http://www.df.cl/empresas/mineria/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-07T18:34:44-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-07T20:37:30-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "Aguas Andinas no volverá a captar agua del Mapocho hasta comprobar que su calidad se normalice, tras anomalías vinculadas a la faena minera Los Bronces."
-    },
-    {
-      "id": "7daa418e41",
-      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
-      "bajada": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T15:00:20-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
+      "resumen": ""
     },
     {
       "id": "21c55e53a0",
@@ -439,22 +445,35 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T12:02:58-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El ministro Arrau acusó al senador Mirosevic, presidente de la comisión de Seguridad, de frenar proyectos urgentes. Mirosevic calificó las críticas de insulto."
     },
     {
-      "id": "f0e602c2f5",
-      "titulo": "La historia de Lonbali, la marca española ligada a la diseñadora Purificación García que una chilena trajo a Parque Arauco",
-      "bajada": "Fundada en 2016 por los tres hijos de la reconocida diseñadora española Purificación García, la firma abrió su primera tienda en Chile bajo un modelo… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/negocios/marca-espanola-lonbali-llega-parque-arauco/",
-      "fuente": "Ex-Ante",
+      "id": "7daa418e41",
+      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+      "bajada": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la…",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T15:00:20-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
+    },
+    {
+      "id": "9181fb6b56",
+      "titulo": "Ante el alza del combustible, Latam recurre a la tecnología para ahorrar hasta US$ 30 millones al año",
+      "bajada": "La aerolínea comenzó a implementar en su flota un software que entrega a los pilotos recomendaciones de velocidad y altitud en tiempo real y que permitiría reducir el consumo en hasta 7 millones de…",
+      "url": "http://www.df.cl/empresas/industria/ante-el-alza-del-combustible-latam-recurre-a-la-tecnologia-para-ahorrar",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-08T13:07:10-03:00",
-      "puntaje": 50,
+      "publicado": "2026-12-08T12:25:33-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Latam incorporó un software que indica a los pilotos la velocidad y altitud más eficientes en vuelo, con un ahorro estimado de entre US$ 18 y 30 millones al año."
     },
     {
       "id": "9c33194ac5",
@@ -465,7 +484,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:00-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Recomiendan La reconquista, de Jonás Trueba, con Itsaso Arana y Francesco Carril: la historia de dos ex enamorados que se reencuentran años después. Disponible en Filmin."
     },
@@ -478,22 +497,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:22-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
-    },
-    {
-      "id": "9181fb6b56",
-      "titulo": "Ante el alza del combustible, Latam recurre a la tecnología para ahorrar hasta US$ 30 millones al año",
-      "bajada": "La aerolínea comenzó a implementar en su flota un software que entrega a los pilotos recomendaciones de velocidad y altitud en tiempo real y que permitiría reducir el consumo en hasta 7 millones de…",
-      "url": "http://www.df.cl/empresas/industria/ante-el-alza-del-combustible-latam-recurre-a-la-tecnologia-para-ahorrar",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T12:25:33-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Latam incorporó un software que indica a los pilotos la velocidad y altitud más eficientes en vuelo, con un ahorro estimado de entre US$ 18 y 30 millones al año."
     },
     {
       "id": "03126be6ae",
@@ -504,7 +510,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T09:55:26-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
     },
@@ -517,7 +523,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T13:30:23-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Hemsworth contó que una escena clave de Thor en Vengadores: Doomsday se escribió el día anterior a rodarla, algo asociado a la preferencia de los Russo por improvisar."
     },
@@ -530,7 +536,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T09:19:20-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -543,9 +549,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
+    },
+    {
+      "id": "f0e602c2f5",
+      "titulo": "La historia de Lonbali, la marca española ligada a la diseñadora Purificación García que una chilena trajo a Parque Arauco",
+      "bajada": "Fundada en 2016 por los tres hijos de la reconocida diseñadora española Purificación García, la firma abrió su primera tienda en Chile bajo un modelo… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/negocios/marca-espanola-lonbali-llega-parque-arauco/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T13:07:10-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "ad97be7fd6",
@@ -556,7 +575,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T00:49:04-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Carolina Tohá (PPD) cree que la salida de Poduje busca reforzar la autoridad de Kast, pero duda que funcione porque el Presidente no exige lo mismo a otros ministros."
     },
@@ -569,35 +588,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
-    },
-    {
-      "id": "50cb39509c",
-      "titulo": "Las pequeñas salas de Madrid se suman a las quejas vecinales por el “chorreo” de macroeventos: “Baja la facturación”",
-      "bajada": "Bad Bunny ha sido uno de los artistas que ha tenido una residencia en Madrid. Diez conciertos en el Metropolitano de mayo a junio de 2026. Otro caso es Shakira. Esta cantante ha estado en Madrid…",
-      "url": "https://www.genbeta.com/nuevo/pequenas-salas-madrid-se-suman-a-quejas-vecinales-chorreo-macroeventos-baja-facturacion",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T08:30:25-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "70328c2f98",
-      "titulo": "Alto IPC eleva presión sobre el Banco Central, pero economistas siguen apostando que no subirá tasas este mes",
-      "bajada": "De acuerdo al Instituto Nacional de Estadísticas (INE) el registro del mes fue de 0,6% y acumuló un avance de 5,0% en lo que va de año y 4,8% en doce meses. Con todo, la caída de la economía durante…",
-      "url": "https://www.latercera.com/pulso/noticia/ipc-sobre-lo-esperado-suma-presion-al-banco-central-pero-mayoria-de-economistas-aun-ve-tasa-de-interes-sin-cambios-en-proxima-reunion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-07T20:40:00-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "c4d44d7137",
@@ -635,6 +628,19 @@
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T01:30:01-03:00",
       "puntaje": 34,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "abde1c3c1f",
+      "titulo": "“El deporte es un activo único e irremplazable”: Fanatiz eleva su apuesta para diversificar la distribución de derechos de eventos deportivos",
+      "bajada": "La plataforma chilena, que forma parte del Grupo FZ Sports, registra más de 4 millones de usuarios y destina US$ 10 millones anuales para capturar derechos de transmisión y producción de los mismos…",
+      "url": "http://www.df.cl/empresas/el-deporte-es-un-activo-unico-e-irremplazable-fanatiz-eleva-su-apuesta",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-07T19:51:27-03:00",
+      "puntaje": 33,
       "destacada": false,
       "resumen": ""
     }
