@@ -1,9 +1,25 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-07T21:17:38-03:00",
+  "actualizado": "2026-12-07T21:22:58-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "e7c2f27692",
+      "titulo": "Seremi de Salud instruyó dos sumarios contra Anglo American por derrames en afluente del Mapocho",
+      "bajada": "La Seremi de Salud de la Región Metropolitana afirmó que se instruyeron dos sumarios contra la empresa Anglo American por los dos incidentes que implicaron el derrame de químicos en el estero San…",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/seremi-de-salud-instruyo-dos-sumarios-contra-anglo-american-por-derrames/2026-12-07/134023.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [
+        "ADN Radio",
+        "La Tercera",
+        "Diario Financiero"
+      ],
+      "categoria": "chile",
+      "publicado": "2026-12-07T13:40:23-03:00",
+      "puntaje": 89,
+      "destacada": true
+    },
     {
       "id": "f6e35bae55",
       "titulo": "Gobierno confirma fecha para anunciar al sucesor de Poduje en el Minvu: “Es el mejor perfil que pueda existir”",
@@ -80,37 +96,21 @@
       ],
       "categoria": "chile",
       "publicado": "2026-12-07T17:18:09-03:00",
-      "puntaje": 82,
-      "destacada": true
-    },
-    {
-      "id": "ab5b3e7bb5",
-      "titulo": "Anglo American reporta avances en contención de emergencia en Los Bronces y reducción de descargas al estero San Francisco",
-      "bajada": "La minera informó que las medidas implementadas han permitido disminuir significativamente las descargas de agua neutralizada hacia el cauce, lo que debiera reflejarse en una mejora gradual de la…",
-      "url": "https://www.latercera.com/nacional/noticia/anglo-american-reporta-avances-en-contencion-de-emergencia-en-los-bronces-y-reduccion-de-descargas-al-estero-san-francisco/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "ADN Radio",
-        "Diario Financiero"
-      ],
-      "categoria": "chile",
-      "publicado": "2026-12-06T21:18:12-03:00",
       "puntaje": 81,
       "destacada": true
     },
     {
-      "id": "53d8e939b6",
-      "titulo": "Caso Maximiliano Rosas: PDI retira vehículo desde desarmaduría tras operativo en Puente Alto",
-      "bajada": "El procedimiento no contempló allanamientos y buscaba obtener nuevos antecedentes para esclarecer la muerte del estudiante universitario.",
-      "url": "https://www.adnradio.cl/2026/12/07/caso-maximiliano-rosas-pdi-retira-vehiculo-desde-desarmaduria-tras-operativo-en-puente-alto/",
-      "fuente": "ADN Radio",
+      "id": "7873d7c831",
+      "titulo": "Carabineros detiene a sujeto con un lápiz-pistola en San Bernardo",
+      "bajada": "El sujeto de 23 años portaba, además, 51 cartuchos de calibres .22 y 9 milímetros.",
+      "url": "https://www.latercera.com/nacional/noticia/carabineros-detiene-a-sujeto-con-un-lapiz-pistola-en-san-bernardo/",
+      "fuente": "La Tercera",
       "otras_fuentes": [
-        "Cooperativa",
         "BioBioChile"
       ],
       "categoria": "chile",
-      "publicado": "2026-12-07T13:02:50-03:00",
-      "puntaje": 81,
+      "publicado": "2026-12-07T10:25:19-03:00",
+      "puntaje": 76,
       "destacada": true
     },
     {
@@ -138,7 +138,7 @@
       ],
       "categoria": "mundo",
       "publicado": "2026-12-06T22:19:43-03:00",
-      "puntaje": 72,
+      "puntaje": 71,
       "destacada": true
     },
     {
@@ -152,7 +152,7 @@
       ],
       "categoria": "economia",
       "publicado": "2026-12-07T13:09:50-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true
     },
     {
@@ -166,7 +166,7 @@
       ],
       "categoria": "economia",
       "publicado": "2026-12-07T13:36:10-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": false
     },
     {
@@ -187,30 +187,6 @@
       "destacada": false
     },
     {
-      "id": "70328c2f98",
-      "titulo": "Alto IPC eleva presión sobre el Banco Central, pero economistas siguen apostando que no subirá tasas este mes",
-      "bajada": "De acuerdo al Instituto Nacional de Estadísticas (INE) el registro del mes fue de 0,6% y acumuló un avance de 5,0% en lo que va de año y 4,8% en doce meses. Con todo, la caída de la economía durante…",
-      "url": "https://www.latercera.com/pulso/noticia/ipc-sobre-lo-esperado-suma-presion-al-banco-central-pero-mayoria-de-economistas-aun-ve-tasa-de-interes-sin-cambios-en-proxima-reunion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia",
-      "publicado": "2026-12-07T20:40:00-03:00",
-      "puntaje": 63,
-      "destacada": false
-    },
-    {
-      "id": "2b26d94326",
-      "titulo": "Emisión de licencias médicas vuelve a caer a tasas de dos dígitos en octubre y en el año acumula una baja de 13%",
-      "bajada": "Según la Suseso, en el décimo mes del año se registraron 546.546 licencias de origen común, una reducción de 14% interanual. En paralelo, la disminución en lo que va del año “también se refleja en…",
-      "url": "https://www.latercera.com/pulso/noticia/emision-de-licencias-medicas-vuelve-a-caer-a-tasas-de-dos-digitos-en-octubre-y-en-el-ano-acumula-una-baja-de-13/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia",
-      "publicado": "2026-12-07T20:40:28-03:00",
-      "puntaje": 63,
-      "destacada": false
-    },
-    {
       "id": "a9b6e9415f",
       "titulo": "Ministerio de Minería ficha al Banco Mundial para revisar la institucionalidad minera del Estado",
       "bajada": "Las actas de julio de Cochilco mostraron que la cartera de Minería mantenía “conversaciones avanzadas” con el Banco Mundial para la ejecución de una evaluación externa de la institucionalidad…",
@@ -223,6 +199,30 @@
       "destacada": false
     },
     {
+      "id": "70328c2f98",
+      "titulo": "Alto IPC eleva presión sobre el Banco Central, pero economistas siguen apostando que no subirá tasas este mes",
+      "bajada": "De acuerdo al Instituto Nacional de Estadísticas (INE) el registro del mes fue de 0,6% y acumuló un avance de 5,0% en lo que va de año y 4,8% en doce meses. Con todo, la caída de la economía durante…",
+      "url": "https://www.latercera.com/pulso/noticia/ipc-sobre-lo-esperado-suma-presion-al-banco-central-pero-mayoria-de-economistas-aun-ve-tasa-de-interes-sin-cambios-en-proxima-reunion/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia",
+      "publicado": "2026-12-07T20:40:00-03:00",
+      "puntaje": 62,
+      "destacada": false
+    },
+    {
+      "id": "2b26d94326",
+      "titulo": "Emisión de licencias médicas vuelve a caer a tasas de dos dígitos en octubre y en el año acumula una baja de 13%",
+      "bajada": "Según la Suseso, en el décimo mes del año se registraron 546.546 licencias de origen común, una reducción de 14% interanual. En paralelo, la disminución en lo que va del año “también se refleja en…",
+      "url": "https://www.latercera.com/pulso/noticia/emision-de-licencias-medicas-vuelve-a-caer-a-tasas-de-dos-digitos-en-octubre-y-en-el-ano-acumula-una-baja-de-13/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia",
+      "publicado": "2026-12-07T20:40:28-03:00",
+      "puntaje": 62,
+      "destacada": false
+    },
+    {
       "id": "7a5ba94194",
       "titulo": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
       "bajada": "Si algo estamos viendo en los últimos años es que el interés por reducir el consumo de combustible de los grandes barcos ha vuelto a poner el viento sobre la mesa. No se trata de recuperar los…",
@@ -231,7 +231,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T16:00:24-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false
     },
     {
@@ -243,7 +243,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T16:00:24-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false
     },
     {
@@ -255,7 +255,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T15:04:20-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false
     },
     {
@@ -267,7 +267,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-07T14:00:30-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false
     },
     {
