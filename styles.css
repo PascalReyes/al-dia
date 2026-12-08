@@ -19,10 +19,13 @@
   --sobre-destaque: var(--papel);
 
   /* Punto de color fijo por tema */
-  --chile: #c0352b;
-  --mundo: #2463d6;
-  --economia: #1d7f4e;
+  --politica-chile: #c0352b;
+  --politica-mundo: #2463d6;
+  --economia-chile: #1d7f4e;
+  --economia-mundo: #0b7285;
   --tecnologia: #7b3fc4;
+  --ia: #b8327a;
+  --gaming: #b36200;
 
   /* Escala tipográfica (razón ~1,2 sobre 18 px) */
   --t-chico: 0.8rem;    /* 14,4 px */
@@ -42,10 +45,13 @@
     --superficie: #232a3c;
     --destaque: #eef0f5;
     --sobre-destaque: #1a1f2e;
-    --chile: #f19a92;
-    --mundo: #8db4ff;
-    --economia: #7fd3a4;
+    --politica-chile: #f19a92;
+    --politica-mundo: #8db4ff;
+    --economia-chile: #7fd3a4;
+    --economia-mundo: #6fd0dc;
     --tecnologia: #c9a6ff;
+    --ia: #f29ac6;
+    --gaming: #f5b66a;
   }
 }
 
@@ -135,12 +141,24 @@ main {
 .estado strong { color: var(--texto); font-weight: 700; }
 
 /* Temas */
+/* Una sola fila que se desliza con el dedo: con 8 temas, envolverlos ocupaba
+   4 filas y empujaba la noticia #1 fuera de la pantalla. El borde derecho se
+   desvanece para indicar que hay más. */
 .temas {
   display: flex;
-  flex-wrap: wrap;
   gap: 0.45rem;
-  margin-top: 0.15rem;
+  margin: 0.15rem -1.1rem 0;
+  padding: 0 1.1rem 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-padding-inline: 1.1rem;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.2rem), transparent);
+          mask-image: linear-gradient(to right, #000 calc(100% - 2.2rem), transparent);
 }
+
+.temas::-webkit-scrollbar { display: none; }
+
+.temas .tema { flex-shrink: 0; white-space: nowrap; }
 
 .tema {
   display: inline-flex;
@@ -273,10 +291,13 @@ main {
 }
 
 /* Color fijo por tema */
-.tema-chile { --color-tema: var(--chile); }
-.tema-mundo { --color-tema: var(--mundo); }
-.tema-economia { --color-tema: var(--economia); }
+.tema-politica_chile { --color-tema: var(--politica-chile); }
+.tema-politica_mundo { --color-tema: var(--politica-mundo); }
+.tema-economia_chile { --color-tema: var(--economia-chile); }
+.tema-economia_mundo { --color-tema: var(--economia-mundo); }
 .tema-tecnologia { --color-tema: var(--tecnologia); }
+.tema-ia { --color-tema: var(--ia); }
+.tema-gaming { --color-tema: var(--gaming); }
 
 /* ---------- Botón y pantallas ---------- */
 

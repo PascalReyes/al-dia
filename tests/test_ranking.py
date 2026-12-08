@@ -23,14 +23,15 @@ CONFIG = {
     "tope_cobertura": 5,
     "vida_media_recencia_horas": 6,
     "items_portada": 5,
-    "factor_categoria": {"chile": 1.0, "mundo": 0.9, "economia": 0.8, "tecnologia": 0.7},
+    "factor_categoria": {"politica_chile": 1.0, "politica_mundo": 0.9, "economia_chile": 0.85,
+                         "economia_mundo": 0.75, "ia": 0.7, "tecnologia": 0.6, "gaming": 0.5},
     "destacadas": 10,
     "max_destacadas_por_categoria": 5,
     "por_categoria": 5,
 }
 
 
-def articulo(titulo, fuente, horas_atras=1, categoria="chile", posicion=0, bajada="", url=None):
+def articulo(titulo, fuente, horas_atras=1, categoria="politica_chile", posicion=0, bajada="", url=None):
     """Atajo para crear artículos de prueba."""
     return {
         "titulo": titulo,
@@ -98,7 +99,7 @@ class TestDuplicados(unittest.TestCase):
 
     def test_temas_distintos_no_se_agrupan(self):
         articulos = [
-            articulo("SpaceX y Tesla cancelan su fusión", "El País América", categoria="mundo"),
+            articulo("SpaceX y Tesla cancelan su fusión", "El País América", categoria="politica_mundo"),
             articulo("Aguas Andinas suspende captación del río Mapocho", "La Tercera"),
             articulo("Senado aprueba reforma de pensiones", "BioBioChile"),
         ]
@@ -123,8 +124,8 @@ class TestPuntaje(unittest.TestCase):
                            ranking.puntuar(grupo_uno, AHORA, config_real))
 
     def test_el_mismo_medio_dos_veces_cuenta_como_uno(self):
-        grupo = [articulo("Dólar sube", "La Tercera", categoria="economia"),
-                 articulo("Dólar sube", "La Tercera", categoria="chile")]
+        grupo = [articulo("Dólar sube", "La Tercera", categoria="economia_chile"),
+                 articulo("Dólar sube", "La Tercera", categoria="politica_chile")]
         self.assertEqual(ranking.puntos_cobertura(grupo, CONFIG), 8)
 
     def test_recencia_baja_a_la_mitad_cada_6_horas(self):
@@ -158,20 +159,38 @@ class TestElegir(unittest.TestCase):
     def test_diez_destacadas_y_maximo_cinco_por_categoria(self):
         noticias = []
         for i in range(8):
-            noticias.append({"id": f"c{i}", "categoria": "chile", "puntaje": 90 - i, "destacada": False})
+            noticias.append({"id": f"c{i}", "categoria": "politica_chile", "puntaje": 90 - i, "destacada": False})
         for i in range(8):
-            noticias.append({"id": f"m{i}", "categoria": "mundo", "puntaje": 50 - i, "destacada": False})
+            noticias.append({"id": f"m{i}", "categoria": "politica_mundo", "puntaje": 50 - i, "destacada": False})
         elegidas = ranking.elegir(noticias, CONFIG)
         destacadas = [n for n in elegidas if n["destacada"]]
         self.assertEqual(len(destacadas), 10)
-        self.assertEqual(sum(n["categoria"] == "chile" for n in destacadas), 5)
-        self.assertEqual(sum(n["categoria"] == "mundo" for n in destacadas), 5)
+        self.assertEqual(sum(n["categoria"] == "politica_chile" for n in destacadas), 5)
+        self.assertEqual(sum(n["categoria"] == "politica_mundo" for n in destacadas), 5)
 
     def test_proceso_completo_descarta_excluidas(self):
         articulos = [articulo("Columna de opinión sobre el Senado", "Emol"),
                      articulo("Sismo de magnitud 6 en Antofagasta", "BioBioChile")]
         noticias = ranking.rankear(articulos, AHORA, CONFIG, ["opinión"])
         self.assertEqual([n["fuente"] for n in noticias], ["BioBioChile"])
+
+
+    def test_categoria_del_grupo_es_la_mas_repetida(self):
+        grupo = [articulo("SpaceX y Tesla", "France 24", horas_atras=3, categoria="politica_mundo"),
+                 articulo("SpaceX y Tesla", "El País", categoria="economia_mundo"),
+                 articulo("SpaceX y Tesla", "Bloomberg Línea", categoria="economia_mundo")]
+        self.assertEqual(ranking.categoria_del_grupo(grupo), "economia_mundo")
+
+    def test_categoria_del_grupo_en_empate_gana_la_del_representante(self):
+        grupo = [articulo("Hecho", "La Tercera", horas_atras=3, categoria="politica_chile"),
+                 articulo("Hecho", "DF", categoria="economia_chile")]
+        self.assertEqual(ranking.categoria_del_grupo(grupo), "politica_chile")
+
+    def test_tiene_seccion_busca_palabras_completas(self):
+        nota = articulo("Senado aprueba", "Cooperativa")
+        nota["secciones"] = ["País", "noticias", "pais", "politica", "senado"]
+        self.assertTrue(ranking.tiene_seccion(nota, ["política"]))
+        self.assertFalse(ranking.tiene_seccion(nota, ["economia"]))
 
 
 if __name__ == "__main__":

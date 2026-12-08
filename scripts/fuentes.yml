@@ -25,13 +25,16 @@ ranking:
   items_portada: 5                # "estar en portada" = entre los primeros 5 del feed
 
   factor_categoria:
-    chile: 1.0
-    mundo: 0.9
-    economia: 0.8
-    tecnologia: 0.7
+    politica_chile: 1.0
+    politica_mundo: 0.9
+    economia_chile: 0.85
+    economia_mundo: 0.75
+    ia: 0.7
+    tecnologia: 0.6
+    gaming: 0.5
 
   destacadas: 10                  # noticias en la portada de la app
-  max_destacadas_por_categoria: 5 # para que haya variedad
+  max_destacadas_por_categoria: 4 # para que haya variedad (7 temas)
   por_categoria: 5                # noticias por pantalla de categoría
 
   fallos_para_alertar: 3          # horas seguidas fallando para listar la fuente
@@ -77,44 +80,76 @@ excluir_secciones:
   - peliculas y series
   - streaming
   - seleccion       # en Xataka son ofertas de compras
+  - cultura         # premios de cine, música (DW, France 24)
+  - entretenimiento # El País
+  - estilo de vida  # Bloomberg Línea
 
 # Medios. "nombre" se usa para contar cobertura: dos feeds del mismo medio cuentan como uno.
+# Filtros opcionales por feed, para medios que mezclan temas en un solo feed:
+#   solo_secciones: se queda solo con lo que tenga una de estas secciones.
+#   sin_secciones:  descarta lo que tenga una de estas secciones.
+# (Sección = primera categoría del RSS o carpeta del enlace, como en excluir_secciones.)
+# BioBioChile y ADN Radio salieron: sus feeds no separan política del resto de Chile.
 fuentes:
-  # Chile
-  - nombre: BioBioChile
-    categoria: chile
-    url: https://www.biobiochile.cl/static/feed-rss
-  - nombre: Cooperativa
-    categoria: chile
-    url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml
+  # Política Chile
   - nombre: La Tercera
-    categoria: chile
-    url: https://www.latercera.com/arc/outboundfeeds/rss/category/nacional/?outputType=xml
-  - nombre: ADN Radio
-    categoria: chile
-    url: https://www.adnradio.cl/arc/outboundfeeds/rss/?outputType=xml
+    categoria: politica_chile
+    url: https://www.latercera.com/arc/outboundfeeds/rss/category/politica/?outputType=xml
+  - nombre: Cooperativa
+    categoria: politica_chile
+    url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml
+    solo_secciones: [politica, gobierno]
+  - nombre: Ex-Ante
+    categoria: politica_chile
+    url: https://www.ex-ante.cl/feed/
+    solo_secciones: [politica]
 
-  # Mundo
+  # Política Mundo
   - nombre: BBC Mundo
-    categoria: mundo
+    categoria: politica_mundo
     url: https://feeds.bbci.co.uk/mundo/rss.xml
   - nombre: El País América
-    categoria: mundo
+    categoria: politica_mundo
     url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada
   - nombre: DW Español
-    categoria: mundo
+    categoria: politica_mundo
     url: https://rss.dw.com/xml/rss-sp-all
   - nombre: France 24
-    categoria: mundo
+    categoria: politica_mundo
     url: https://www.france24.com/es/rss
 
-  # Economía
+  # Economía Chile
   - nombre: Diario Financiero
-    categoria: economia
+    categoria: economia_chile
     url: https://www.df.cl/noticias/site/list/port/rss.xml
+    sin_secciones: [internacional, df sud]
   - nombre: La Tercera
-    categoria: economia
+    categoria: economia_chile
     url: https://www.latercera.com/arc/outboundfeeds/rss/category/pulso/?outputType=xml
+  - nombre: Cooperativa
+    categoria: economia_chile
+    url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_6___1.xml
+    solo_secciones: [economia]
+  - nombre: Ex-Ante
+    categoria: economia_chile
+    url: https://www.ex-ante.cl/feed/
+    solo_secciones: [negocios]
+
+  # Economía Mundial
+  - nombre: Diario Financiero
+    categoria: economia_mundo
+    url: https://www.df.cl/noticias/site/list/port/rss.xml
+    solo_secciones: [internacional]
+  - nombre: DW Español
+    categoria: economia_mundo
+    url: https://rss.dw.com/xml/rss-sp-eco
+  - nombre: El País
+    categoria: economia_mundo
+    url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada
+  - nombre: Bloomberg Línea
+    categoria: economia_mundo
+    url: https://www.bloomberglinea.com/arc/outboundfeeds/rss/?outputType=xml
+    sin_secciones: [estilo de vida]
 
   # Tecnología
   - nombre: Xataka
@@ -126,3 +161,29 @@ fuentes:
   - nombre: Hipertextual
     categoria: tecnologia
     url: https://hipertextual.com/feed/
+
+  # IA
+  - nombre: Xataka
+    categoria: ia
+    url: https://www.xataka.com/tag/inteligencia-artificial/rss2.xml
+  - nombre: Genbeta
+    categoria: ia
+    url: https://www.genbeta.com/categoria/inteligencia-artificial/rss2.xml
+  - nombre: Hipertextual
+    categoria: ia
+    url: https://hipertextual.com/inteligencia-artificial/feed
+  - nombre: WWWhat's new
+    categoria: ia
+    url: https://wwwhatsnew.com/feed/
+    solo_secciones: [inteligencia artificial]
+
+  # Gaming
+  - nombre: 3DJuegos
+    categoria: gaming
+    url: https://www.3djuegos.com/feedburner.xml
+  - nombre: Vida Extra
+    categoria: gaming
+    url: https://www.vidaextra.com/feedburner.xml
+  - nombre: Eurogamer
+    categoria: gaming
+    url: https://www.eurogamer.es/feed

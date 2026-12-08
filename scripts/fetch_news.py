@@ -115,6 +115,16 @@ def secciones_de(entrada, url):
     return [s for s in categorias + carpetas if s]
 
 
+def es_de_esta_fuente(articulo, fuente):
+    """Filtro propio de cada feed (opcional en fuentes.yml), para medios que mezclan temas:
+    - solo_secciones: se queda solo con lo que tenga una de estas secciones.
+    - sin_secciones: descarta lo que tenga una de estas secciones."""
+    solo = fuente.get("solo_secciones")
+    if solo and not ranking.tiene_seccion(articulo, solo):
+        return False
+    return not ranking.tiene_seccion(articulo, fuente.get("sin_secciones", ()))
+
+
 def leer_fuente(fuente, timeout, desde):
     """Devuelve los artículos recientes de un feed. Lanza excepción si falla."""
     feed = feedparser.parse(descargar(fuente["url"], timeout))
@@ -128,7 +138,7 @@ def leer_fuente(fuente, timeout, desde):
         url = entrada.get("link")
         if not (publicado and titulo and url) or publicado < desde:
             continue
-        articulos.append({
+        articulo = {
             "titulo": titulo,
             "bajada": recortar(limpiar_html(entrada.get("summary"))),
             "url": url,
@@ -137,7 +147,9 @@ def leer_fuente(fuente, timeout, desde):
             "publicado": publicado,
             "posicion": posicion,
             "secciones": secciones_de(entrada, url),  # solo para filtrar; no va al JSON
-        })
+        }
+        if es_de_esta_fuente(articulo, fuente):
+            articulos.append(articulo)
     return articulos
 
 
@@ -152,7 +164,15 @@ def leer_todas(fuentes, timeout, desde):
         except Exception as error:  # cualquier problema de red o formato
             fallidas.append(etiqueta(fuente))
             print(f"FALLA  {etiqueta(fuente):28} {type(error).__name__}: {str(error)[:80]}")
-    return articulos, fallidas
+    return quitar_repetidos(articulos), fallidas
+
+
+def quitar_repetidos(articulos):
+    """Un mismo enlace puede venir en dos feeds del mismo medio (Xataka general y
+    Xataka IA), a veces con distinto "?parámetro". Se queda el del último feed de
+    fuentes.yml, que es el más específico."""
+    por_url = {a["url"].split("?")[0].split("#")[0]: a for a in articulos}
+    return list(por_url.values())
 
 
 # ---------- Estado de fuentes (regla de las N horas) ----------

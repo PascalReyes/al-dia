@@ -54,9 +54,15 @@ def es_excluida(articulo, palabras_excluidas, secciones_excluidas=()):
     texto = quitar_tildes(f"{articulo['titulo']} {articulo['url']}".lower())
     if any(quitar_tildes(p.lower()) in texto for p in palabras_excluidas):
         return True
+    return tiene_seccion(articulo, secciones_excluidas)
+
+
+def tiene_seccion(articulo, secciones_buscadas):
+    """True si alguna sección del artículo (categoría del RSS o carpeta del enlace)
+    contiene una de las secciones buscadas como palabras completas."""
     secciones = quitar_tildes(" | ".join(articulo.get("secciones", ())).lower())
     secciones = re.sub(r"[-_]", " ", secciones)
-    return any(contiene_frase(secciones, quitar_tildes(s.lower())) for s in secciones_excluidas)
+    return any(contiene_frase(secciones, quitar_tildes(s.lower())) for s in secciones_buscadas)
 
 
 # ---------- Duplicados ----------
@@ -130,6 +136,16 @@ def representante(grupo):
     return min(grupo, key=lambda a: a["publicado"])
 
 
+def categoria_del_grupo(grupo):
+    """La categoría que más se repite en el grupo; si hay empate, la del representante.
+
+    Ejemplo: la fusión SpaceX-Tesla sale en feeds de Mundo y de Economía Mundial;
+    gana Economía Mundial si la publican más medios ahí."""
+    conteo = Counter(a["categoria"] for a in grupo)
+    preferida = representante(grupo)["categoria"]
+    return max(conteo, key=lambda c: (conteo[c], c == preferida))
+
+
 def puntos_cobertura(grupo, config):
     tope = config["tope_cobertura"]
     return config["pesos"]["cobertura"] * min(len(medios_distintos(grupo)), tope) / tope
@@ -148,7 +164,7 @@ def puntos_portada(grupo, config):
 
 
 def puntos_categoria(grupo, config):
-    categoria = representante(grupo)["categoria"]
+    categoria = categoria_del_grupo(grupo)
     return config["pesos"]["categoria"] * config["factor_categoria"].get(categoria, 0.0)
 
 
@@ -178,7 +194,7 @@ def construir_noticia(grupo, puntaje):
         "url": principal["url"],
         "fuente": principal["fuente"],
         "otras_fuentes": [m for m in medios_distintos(grupo) if m != principal["fuente"]],
-        "categoria": principal["categoria"],
+        "categoria": categoria_del_grupo(grupo),
         "publicado": principal["publicado"].isoformat(timespec="seconds"),
         "puntaje": puntaje,
         "destacada": False,

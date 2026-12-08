@@ -14,10 +14,13 @@ const MAX_POR_CATEGORIA = 5;
 
 // Temas, en el orden de los botones. El color fijo vive en styles.css: .tema-<clave>
 const CATEGORIAS = {
-  chile: { nombre: "Chile" },
-  mundo: { nombre: "Mundo" },
-  economia: { nombre: "Economía" },
+  politica_chile: { nombre: "Política Chile" },
+  politica_mundo: { nombre: "Política Mundo" },
+  economia_chile: { nombre: "Economía Chile" },
+  economia_mundo: { nombre: "Economía Mundial" },
   tecnologia: { nombre: "Tecnología" },
+  ia: { nombre: "IA" },
+  gaming: { nombre: "Gaming" },
 };
 
 let datos = null;      // contenido de noticias.json
@@ -229,6 +232,8 @@ function mostrar() {
   } else if (CATEGORIAS[tema]) {
     cabecera.innerHTML = htmlCabecera(tema);
     contenido.innerHTML = pantallaCategoria(tema);
+    // Deja visible el tema elegido aunque esté al final de la fila deslizable.
+    cabecera.querySelector('.tema[aria-current="page"]')?.scrollIntoView({ block: "nearest", inline: "center" });
   } else {
     cabecera.innerHTML = htmlCabecera("todas");
     contenido.innerHTML = pantallaHoy();
