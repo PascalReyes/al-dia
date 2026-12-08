@@ -1,10 +1,13 @@
-# Actualiza data/noticias.json cada hora y lo sube al repositorio.
-# GitHub Pages publica el cambio solo; la app lo lee desde ahí.
+# Actualiza data/noticias.json cada hora, de 8:07 a 00:07 (hora de Chile),
+# y lo sube al repositorio. GitHub Pages publica el cambio solo; la app lo lee desde ahí.
 name: Actualizar noticias
 
 on:
   schedule:
-    - cron: "7 * * * *"   # minuto 7 de cada hora (UTC), para evitar la congestión del minuto 0
+    # Minuto 7 (evita la congestión del minuto 0), a las 00 y de 08 a 23 horas: 17 veces al día.
+    # La zona horaria hace que GitHub respete el horario de verano/invierno de Chile.
+    - cron: "7 0,8-23 * * *"
+      timezone: "America/Santiago"
   workflow_dispatch:       # botón "Run workflow" para ejecutarlo a mano
 
 permissions:

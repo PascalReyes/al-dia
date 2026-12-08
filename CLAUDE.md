@@ -42,6 +42,8 @@ Especificación completa: `docs/Al_Dia_contexto.md`. Léela antes de empezar una
 - Duplicados: Jaccard ponderado por IDF (palabras raras del día pesan más) sobre titular + bajada, umbral 0.1, calibrado con datos reales. Herramienta: `scripts/calibrar.py`.
 - Deportes, farándula, cine/TV, opinión y ofertas se excluyen por sección (`excluir_secciones` en `fuentes.yml`). Solo se usa la primera categoría del RSS, porque BioBio agrega palabras clave sueltas.
 - `tzdata` en requirements.txt: Windows no trae la zona horaria de Chile.
+- Horario de actualización: 17 veces al día, de 08:07 a 00:07 hora de Chile (`timezone: America/Santiago` en el cron, soportado por GitHub desde marzo 2026). En la Fase 3, "próxima actualización" debe respetar este horario (tras las 00:07, la próxima es a las 08:07).
+- La actualización corre en GitHub Actions, no en las tareas programadas de Windows ni de Claude.
 
 ## Estado
 
