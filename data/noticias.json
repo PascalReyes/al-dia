@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T17:21:25-03:00",
+  "actualizado": "2026-12-08T18:21:17-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,52 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T07:09:00-03:00",
-      "puntaje": 94,
+      "puntaje": 98,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b421a5d5e8",
+      "titulo": "El Ibex se deja un 0,51% y pierde los 19.400 puntos",
+      "bajada": "El Ibex-35 cerró este martes en los 19.399,8 puntos, con lo que experimentó una caída diaria del 0,51% que le deja por debajo de los 19.400 puntos. Leer",
+      "url": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/08/ibex-deja-0-51-pierde-19-400-puntos.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [
+        "Cinco Días"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T14:10:56-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "68a6625226",
+      "titulo": "El Manchester United se dispara un 16% en Bolsa ante el interés de inversores saudíes por comprar el club",
+      "bajada": "La posible operación valoraría al equipo inglés entre 8.000 y 10.000 millones de dólares en plena crisis deportiva",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Expansión"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T14:12:13-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1dd4b0f611",
+      "titulo": "XBOX acaba de eliminar otra barrera para jugar a GTA 6. Ya no necesitas una consola",
+      "bajada": "Una de las grandes ventajas de comprar Grand Theft Auto VI en XBOX es que ni siquiera necesitas tener una consola de la actual generación para disfrutar del nuevo juego de mundo abierto de Rockstar…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/xbox-acaba-eliminar-otra-barrera-para-jugar-a-gta-6-no-necesitas-consola",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [
+        "Eurogamer"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T17:25:00-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -33,22 +78,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-07T20:34:04-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "7967dc12f3",
-      "titulo": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
-      "bajada": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y…",
-      "url": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "008f386446",
+      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
+      "bajada": "La presencia de la titular de Ciencia en la ceremonia estaba en duda debido a un despliegue en la Región de Coquimbo, por actividades relacionadas con la inauguración de la cámara del Observatorio…",
+      "url": "https://www.latercera.com/politica/noticia/por-compromisos-previos-en-coquimbo-lincolao-se-resta-de-la-ceremonia-de-cambio-de-gabinete-tras-salida-de-poduje/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T17:54:19-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
+    },
+    {
+      "id": "ddf9e8d16b",
+      "titulo": "Tokenización en Reino Unido, el BoE y la FCA fijan 2028 como meta",
+      "bajada": "🆕 La tokenización en Reino Unido ya tiene hoja de ruta del Banco de Inglaterra y la FCA, con 2028 como horizonte. Qué está en marcha en los mercados mayoristas.",
+      "url": "https://news.bit2me.com/tokenizacion-reino-unido-hoja-de-ruta-2028/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [
-        "CriptoNoticias"
+        "BeInCrypto"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-08T11:19:33-03:00",
-      "puntaje": 68,
+      "categoria": "cripto",
+      "publicado": "2026-12-08T07:40:00-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -63,34 +121,47 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T15:02:59-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "cc639eedae",
-      "titulo": "Aguas Andinas advierte que retomará la captación de agua desde el Mapocho solo cuando se garantice su calidad",
-      "bajada": "La sanitaria continúa evaluando las condiciones del río Mapocho, luego de las anomalías registradas a raíz de la actividad minera Los Bronces, que ha impedido la normal potabilización de agua.",
-      "url": "http://www.df.cl/empresas/industria/aguas-andinas-advierte-que-retomara-la-captacion-de-agua-desde-el-mapocho",
+      "id": "f6cf6c5b3c",
+      "titulo": "Inmobiliaria Copahue acuerda compra del Paseo San Damián: levantará edificios de viviendas y un centro comercial",
+      "bajada": "La empresa, ligada a los hermanos Michel Antoine y Jean Paul Filippi y a Eduardo Correa Mendoza, proyecta una inversión de unosUS$ 200 millones para el desarrollo del complejo denominado Paseo San…",
+      "url": "http://www.df.cl/empresas/construccion/inmobiliaria-copahue-acuerda-compra-del-paseo-san-damian-levantara",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-07T18:34:44-03:00",
-      "puntaje": 65,
+      "publicado": "2026-12-08T17:54:06-03:00",
+      "puntaje": 64,
       "destacada": true,
-      "resumen": "Aguas Andinas no volverá a captar agua del Mapocho hasta comprobar que su calidad se normalice, tras anomalías vinculadas a la faena minera Los Bronces."
+      "resumen": ""
     },
     {
-      "id": "008f386446",
-      "titulo": "Por compromisos previos en Coquimbo: Lincolao se resta de la ceremonia de cambio de gabinete tras salida de Poduje",
-      "bajada": "El itinerario de la ministra estará centrado en el hito astronómico más importante del año en Chile.",
-      "url": "https://www.latercera.com/politica/noticia/por-compromisos-previos-en-coquimbo-lincolao-se-resta-de-la-ceremonia-de-cambio-de-gabinete-tras-salida-de-poduje/",
-      "fuente": "La Tercera",
+      "id": "a612caeb91",
+      "titulo": "Wall Street abre al alza y luego se estabiliza, pero el repunte de sector tecnológico se tambalea previo a la Fed",
+      "bajada": "Tras la apertura al alza, los principales índices de Estados Unidos oscilaban con ganancias y pérdidas. Las acciones del sector de la IA, que habían subido a primera hora de la sesión, cotizaban a…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/wall-street-abre-al-alza-y-se-estabiliza-pero-el-repunte-de-sector",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-08T16:27:01-03:00",
-      "puntaje": 65,
+      "categoria": "acciones",
+      "publicado": "2026-12-08T18:10:24-03:00",
+      "puntaje": 63,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "810f5a41ad",
+      "titulo": "Esta acción de BMV ha brillado en 2026: +68% desde que la IA detectó, ¿la tienes?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/esta-accion-de-bmv-ha-brillado-en-2026-68-desde-que-la-ia-detecto-la-tienes-3958026",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T18:12:10-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -102,7 +173,33 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T17:02:00-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e350e9068e",
+      "titulo": "China y el G20: así quiere Pekín cambiar las reglas del juego",
+      "bajada": "El gigante asiático busca moldear el orden económico mundial más a la medida de sus intereses. En la cumbre de Miami, tendrá oportunidad de obtener mayor influencia y reconocimiento, y consolidar su…",
+      "url": "https://www.dw.com/es/china-y-el-g20-así-quiere-pekín-cambiar-las-reglas-del-juego/a-80173616?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-08T17:14:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4929d5a928",
+      "titulo": "Anthropic veta el uso de Claude para romper sistemas de cifrado",
+      "bajada": "La empresa dirigida por Dario Amodei y OpenAI anunciaron que reducirán el ritmo de desarrollo de sus modelos. “La IA se nos está escapando de las manos”, ha señalado el presidente de Microsoft, Brad…",
+      "url": "https://cincodias.elpais.com/companias/2026-12-08/anthropic-veta-el-uso-de-claude-para-romper-sistemas-de-cifrado.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T17:56:47-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -117,23 +214,34 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T13:52:47-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
     },
     {
-      "id": "8428ad3831",
-      "titulo": "Anthropic prohibirá que Claude ayude a romper cifrados",
-      "bajada": "Anthropic bloquea a Claude para que no ayude a romper cifrados, días después de que su IA encontrara fallos en las matemáticas que protegen internet. El post Anthropic prohibirá que Claude ayude a…",
-      "url": "https://es.beincrypto.com/anthropic-prohibe-claude-romper-cifrado/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
+      "id": "22814f5db0",
+      "titulo": "El nuevo chip cuántico de China pone cifras reales a la amenaza sobre Bitcoin",
+      "bajada": "Un experimento de científicos chinos logra cálculos sin errores, pero una barrera técnica todavía resguarda las wallets digitales. La nota El nuevo chip cuántico de China pone cifras reales a la…",
+      "url": "https://www.criptonoticias.com/tecnologia/nuevo-chip-cuantico-china-pone-cifras-reales-amenaza-bitcoin/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-08T15:18:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "publicado": "2026-12-08T18:07:38-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1997fe7512",
+      "titulo": "Entre el futuro cuántico y un presente bajista: la paradoja de Hyperliquid",
+      "bajada": "Hyperliquid registra ingresos récord y prepara su infraestructura para resistir la amenaza cuántica. Sin embargo, HYPE sigue perdiendo valor. La nota Entre el futuro cuántico y un presente bajista…",
+      "url": "https://www.criptonoticias.com/mercados/entre-futuro-cuantico-presente-bajista-paradoja-hyperliquid/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T17:44:13-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -145,74 +253,33 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "9a69a453fb",
-      "titulo": "La indecisión se instala en las Bolsas antes de la reunión de la Reserva Federal",
-      "bajada": "El Ibex 35 se despide de los 19.400 puntos con el castigo a la banca y las energéticas",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Expansión"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T14:04:44-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "f78cbb568e",
-      "titulo": "Acciones de Owens Corning suben tras presión de Ancora para posible venta",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/acciones-de-owens-corning-suben-tras-presion-de-ancora-para-posible-venta-3957903",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T15:47:29-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
     },
     {
-      "id": "1cd46c49a4",
-      "titulo": "Las empresas europeas vuelven a solicitar préstamos",
-      "bajada": "Los directivos de la región empiezan, por fin, a recuperar la confianza. Leer",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/08/empresas-europeas-vuelven-solicitar-prestamos.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T16:33:15-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bb2d0723c5",
-      "titulo": "Gobernanza de Compound, 30.000 $ para sus delegados en noviembre",
-      "bajada": "🆕 La gobernanza de Compound paga 30.000 $ a sus delegados en el primer mes de la Season 1. Cómo funciona el programa, quién vota y qué critican sus detractores.",
-      "url": "https://news.bit2me.com/gobernanza-compound-delegados-season-1/",
-      "fuente": "Bit2Me News",
+      "id": "c8c2e1b8b1",
+      "titulo": "La identidad digital de China nacerá vulnerable a la computación cuántica",
+      "bajada": "China estrenará su red en marzo de 2027, tres meses antes de que termine la primera ronda del concurso que elegirá sus nuevos algoritmos. La nota La identidad digital de China nacerá vulnerable a la…",
+      "url": "https://www.criptonoticias.com/tecnologia/identidad-digital-china-nacera-vulnerable-computacion-cuantica/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-08T17:00:00-03:00",
-      "puntaje": 60,
+      "publicado": "2026-12-08T17:28:03-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "fc6d7e851a",
-      "titulo": "Resumen cripto del 8 de diciembre: mercado mixto, Ethena +24 %",
-      "bajada": "🆕 Mercado mixto: 6 de las 10 mayores criptomonedas suben y 4 caen en las últimas 24 horas. Ethena lidera las subidas (+23,79%) y Bitcoin cede un 0,37% hasta 43.8…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-08/",
-      "fuente": "Bit2Me News",
+      "id": "9f681a678f",
+      "titulo": "Christopher Nolan, sobre la película de ciencia ficción que le cambió la vida: \"Cada vez que hago una película, quiero transmitir al público la misma experiencia que tuve al verla\"",
+      "bajada": "Christopher Nolan es uno de los directores más importantes del cine actual, logrando que incluso proyectos tan arriesgados como 'La odisea' se conviertan en éxitos arrolladores. Es cuestión de…",
+      "url": "https://www.espinof.com/directores-y-guionistas/christopher-nolan-pelicula-ciencia-ficcion-que-le-cambio-vida-cada-vez-que-hago-pelicula-quiero-transmitir-al-publico-experiencia-que-tuve-al-verla",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T17:00:57-03:00",
-      "puntaje": 60,
+      "categoria": "cine",
+      "publicado": "2026-12-08T18:00:24-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -227,22 +294,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-07T20:37:54-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Johannes Kaiser, líder del PNL, se reunió casi dos horas con Kast en La Moneda en medio del malestar libertario. Descartó que su partido se sume al gabinete."
-    },
-    {
-      "id": "24a9d4a5bc",
-      "titulo": "Ananym presiona a Sotera Health para aumentar la recompra de acciones",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/ananym-presiona-a-sotera-health-para-aumentar-la-recompra-de-acciones-93CH-3957923",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T16:17:38-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "8dde206f07",
@@ -253,48 +307,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T16:53:23-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "8f0d72c64c",
-      "titulo": "Esta teoría de un fan intenta adivinar cómo hará The Witcher 4 para conciliar los finales de The Witcher 3 y tiene sentido",
-      "bajada": "Uno de los mayores quebraderos de cabeza para cualquier jugador que esté esperando The Witcher 4 es el mapa político del Continente. The Witcher 3: Wild Hunt dejaba el tablero patas arriba con tres…",
-      "url": "https://www.vidaextra.com/rpg/esta-teoria-fan-intenta-adivinar-como-hara-the-witcher-4-para-conciliar-finales-the-witcher-3-tiene-sentido",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "426869bf67",
-      "titulo": "Alza de precios: ¿podrán los bancos centrales controlar la inflación?",
-      "bajada": "Los índices de precios en la zona euro y EE. UU. se mantienen elevados, lo que ha obligado al Banco Central Europeo y a la Reserva Federal a equilibrar sus esfuerzos para devolver la inflación a los…",
-      "url": "https://www.dw.com/es/alza-de-precios-¿podrán-los-bancos-centrales-controlar-la-inflación/a-80172736?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-08T15:43:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7aece28c76",
-      "titulo": "Nubank celebró su quinto aniversario en Wall Street con el tradicional toque de campana en el NYSE",
-      "bajada": "El banco digital tuvo su primer Investors Day. En una carta a clientes, su fundador y CEO, David Vélez, expuso la estrategia de la compañía y se mostró confiado en que liderará una revolución del…",
-      "url": "https://www.bloomberglinea.com/mercados/nubank-celebro-su-quinto-aniversario-en-wall-street-con-el-tradicional-toque-de-campana-en-el-nyse/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T15:53:14-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "En su primer Investors Day, Nubank destacó más de 143 millones de clientes en cuatro países e ingresos anualizados cercanos a US$22.000 millones, aunque la acción sigue lejos de sus máximos."
     },
     {
       "id": "1690c7d0c0",
@@ -307,9 +322,35 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T09:57:20-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "426869bf67",
+      "titulo": "Alza de precios: ¿podrán los bancos centrales controlar la inflación?",
+      "bajada": "Los índices de precios en la zona euro y EE. UU. se mantienen elevados, lo que ha obligado al Banco Central Europeo y a la Reserva Federal a equilibrar sus esfuerzos para devolver la inflación a los…",
+      "url": "https://www.dw.com/es/alza-de-precios-¿podrán-los-bancos-centrales-controlar-la-inflación/a-80172736?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-08T15:43:00-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8f0d72c64c",
+      "titulo": "Esta teoría de un fan intenta adivinar cómo hará The Witcher 4 para conciliar los finales de The Witcher 3 y tiene sentido",
+      "bajada": "Uno de los mayores quebraderos de cabeza para cualquier jugador que esté esperando The Witcher 4 es el mapa político del Continente. The Witcher 3: Wild Hunt dejaba el tablero patas arriba con tres…",
+      "url": "https://www.vidaextra.com/rpg/esta-teoria-fan-intenta-adivinar-como-hara-the-witcher-4-para-conciliar-finales-the-witcher-3-tiene-sentido",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T17:00:26-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Un fan propone en Reddit que Nilfgaard y Redania se alíen para someter Kovir, adaptando el poder según las decisiones de The Witcher 3. Es solo una teoría; CD Projekt no ha confirmado nada."
     },
     {
       "id": "8d2a91d4d5",
@@ -320,7 +361,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T13:00:27-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Una pareja de León puede cerrar el portón que usaba el vecindario. La Audiencia consideró que los vecinos pueden abrir accesos propios y pagar las obras."
     },
@@ -333,7 +374,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T16:02:19-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Kiruna, en el norte de Suecia, se movió unos 3 km porque la minera LKAB seguía excavando bajo sus edificios. El traslado supera los 3.000 millones de euros y busca proteger el empleo local."
     },
@@ -346,33 +387,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T16:32:10-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b7957899cd",
-      "titulo": "Anunciado Cairn para Xbox Series X/S",
-      "bajada": "The Game Bakers ha anunciado oficialmente la versión para Xbox Series X/S de Cairn. Leer más",
-      "url": "https://www.eurogamer.es/anunciado-cairn-para-xbox-series-xs",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T14:03:30-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e452b583a4",
-      "titulo": "Estados Unidos da luz verde a bitcoin en los planes de jubilación 401(k)",
-      "bajada": "La administración de Donald Trump abre las puertas de un mercado de USD 15 billones a nuevas alternativas de inversión. La nota Estados Unidos da luz verde a bitcoin en los planes de jubilación…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/estados-unidos-luz-verde-bitcoin-jubilacion/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T15:53:46-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -385,9 +400,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T16:29:25-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
+    },
+    {
+      "id": "cc639eedae",
+      "titulo": "Aguas Andinas advierte que retomará la captación de agua desde el Mapocho solo cuando se garantice su calidad",
+      "bajada": "La sanitaria continúa evaluando las condiciones del río Mapocho, luego de las anomalías registradas a raíz de la actividad minera Los Bronces, que ha impedido la normal potabilización de agua.",
+      "url": "http://www.df.cl/empresas/industria/aguas-andinas-advierte-que-retomara-la-captacion-de-agua-desde-el-mapocho",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-07T18:34:44-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Aguas Andinas no volverá a captar agua del Mapocho hasta comprobar que su calidad se normalice, tras anomalías vinculadas a la faena minera Los Bronces."
     },
     {
       "id": "7daa418e41",
@@ -398,7 +426,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T15:00:20-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
     },
@@ -411,7 +439,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T12:02:58-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El ministro Arrau acusó al senador Mirosevic, presidente de la comisión de Seguridad, de frenar proyectos urgentes. Mirosevic calificó las críticas de insulto."
     },
@@ -424,22 +452,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T13:07:10-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "9181fb6b56",
-      "titulo": "Ante el alza del combustible, Latam recurre a la tecnología para ahorrar hasta US$ 30 millones al año",
-      "bajada": "La aerolínea comenzó a implementar en su flota un software que entrega a los pilotos recomendaciones de velocidad y altitud en tiempo real y que permitiría reducir el consumo en hasta 7 millones de…",
-      "url": "http://www.df.cl/empresas/industria/ante-el-alza-del-combustible-latam-recurre-a-la-tecnologia-para-ahorrar",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T12:25:33-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Latam incorporó un software que indica a los pilotos la velocidad y altitud más eficientes en vuelo, con un ahorro estimado de entre US$ 18 y 30 millones al año."
     },
     {
       "id": "9c33194ac5",
@@ -450,9 +465,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Recomiendan La reconquista, de Jonás Trueba, con Itsaso Arana y Francesco Carril: la historia de dos ex enamorados que se reencuentran años después. Disponible en Filmin."
     },
     {
       "id": "88ad5aae47",
@@ -463,9 +478,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:22-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
+    },
+    {
+      "id": "9181fb6b56",
+      "titulo": "Ante el alza del combustible, Latam recurre a la tecnología para ahorrar hasta US$ 30 millones al año",
+      "bajada": "La aerolínea comenzó a implementar en su flota un software que entrega a los pilotos recomendaciones de velocidad y altitud en tiempo real y que permitiría reducir el consumo en hasta 7 millones de…",
+      "url": "http://www.df.cl/empresas/industria/ante-el-alza-del-combustible-latam-recurre-a-la-tecnologia-para-ahorrar",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T12:25:33-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Latam incorporó un software que indica a los pilotos la velocidad y altitud más eficientes en vuelo, con un ahorro estimado de entre US$ 18 y 30 millones al año."
     },
     {
       "id": "03126be6ae",
@@ -476,7 +504,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T09:55:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
     },
@@ -489,22 +517,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T13:30:23-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Hemsworth contó que una escena clave de Thor en Vengadores: Doomsday se escribió el día anterior a rodarla, algo asociado a la preferencia de los Russo por improvisar."
-    },
-    {
-      "id": "3e8683cfa8",
-      "titulo": "Harrison Ford (84 años): \"Cuando me muera, estaré retirado\"",
-      "bajada": "Llega un momento en la vida de cualquier estrella consagrada en el que tiene que enfrentarse, sí o sí, a la pregunta de marras: ¿Cuándo vas a retirarte? El icónico Harrison Ford, que sigue al pie…",
-      "url": "https://www.espinof.com/actores-y-actrices/harrison-ford-84-anos-cuando-me-muera-estare-retirado",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T12:00:25-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Harrison Ford, de 84 años, dice que no piensa jubilarse y que solo dejará de trabajar cuando muera. Afirma que el calificativo de leyenda no le significa nada."
     },
     {
       "id": "44d9c69c3c",
@@ -515,7 +530,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T09:19:20-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -528,35 +543,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
-    },
-    {
-      "id": "73e38374cf",
-      "titulo": "Dos amigos buceaban en una cala de Alicante cuando encontraron algo que parecía calderilla. Eran monedas romanas de oro",
-      "bajada": "Quién tuviera tanta suerte (no es como si te tocara el Gordo de la Navidad, pero la ilusión tiene que ser parecida): dos cuñados que veraneaban en Xàbia (Alicante) salieron en barco un agosto de…",
-      "url": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T14:00:22-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Dos buceadores hallaron en 2021 en Xàbia (Alicante) 53 monedas romanas de oro de los siglos IV y V. Es uno de los mayores hallazgos así en España y se exhibe en un museo local."
-    },
-    {
-      "id": "e17f69bbba",
-      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
-      "bajada": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol…",
-      "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
     },
     {
       "id": "ad97be7fd6",
@@ -572,6 +561,45 @@
       "resumen": "Carolina Tohá (PPD) cree que la salida de Poduje busca reforzar la autoridad de Kast, pero duda que funcione porque el Presidente no exige lo mismo a otros ministros."
     },
     {
+      "id": "e17f69bbba",
+      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+      "bajada": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol…",
+      "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-08T07:00:23-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
+    },
+    {
+      "id": "50cb39509c",
+      "titulo": "Las pequeñas salas de Madrid se suman a las quejas vecinales por el “chorreo” de macroeventos: “Baja la facturación”",
+      "bajada": "Bad Bunny ha sido uno de los artistas que ha tenido una residencia en Madrid. Diez conciertos en el Metropolitano de mayo a junio de 2026. Otro caso es Shakira. Esta cantante ha estado en Madrid…",
+      "url": "https://www.genbeta.com/nuevo/pequenas-salas-madrid-se-suman-a-quejas-vecinales-chorreo-macroeventos-baja-facturacion",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T08:30:25-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "70328c2f98",
+      "titulo": "Alto IPC eleva presión sobre el Banco Central, pero economistas siguen apostando que no subirá tasas este mes",
+      "bajada": "De acuerdo al Instituto Nacional de Estadísticas (INE) el registro del mes fue de 0,6% y acumuló un avance de 5,0% en lo que va de año y 4,8% en doce meses. Con todo, la caída de la economía durante…",
+      "url": "https://www.latercera.com/pulso/noticia/ipc-sobre-lo-esperado-suma-presion-al-banco-central-pero-mayoria-de-economistas-aun-ve-tasa-de-interes-sin-cambios-en-proxima-reunion/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-07T20:40:00-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "c4d44d7137",
       "titulo": "Los tribunales ponen coto al “negocio de costas” que rodea las reclamaciones masivas contra la banca",
       "bajada": "Juzgados, audiencias provinciales y el Supremo cuestionan las estrategias legales orientadas a multiplicar pleitos para obtener beneficios",
@@ -580,7 +608,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T01:15:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     },
@@ -593,7 +621,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T01:30:01-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     },
@@ -606,35 +634,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T01:30:01-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "63fecaf795",
-      "titulo": "Productores de avellano europeo de La Araucanía advierten que nueva temporada tendrá menores retornos tras cambios en estándar de AgriChile",
-      "bajada": "La filial del Grupo Ferrero actualizó los criterios de clasificación de calidad a tres meses de la cosecha. La Asociación de Agricultores de Malleco cuestionó la oportunidad del ajuste y advirtió…",
-      "url": "http://www.df.cl/regiones/la-araucania/empresas/productores-de-avellano-europeo-de-la-araucania-advierten-que-produccion-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T09:45:57-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "Productores proyectan retornos bajo US$ 5 por kilo para 2027 tras los nuevos criterios de AgriChile (Ferrero). La empresa dice que responde a estándares de su matriz y evaluará fruta de menor calidad."
-    },
-    {
-      "id": "abde1c3c1f",
-      "titulo": "“El deporte es un activo único e irremplazable”: Fanatiz eleva su apuesta para diversificar la distribución de derechos de eventos deportivos",
-      "bajada": "La plataforma chilena, que forma parte del Grupo FZ Sports, registra más de 4 millones de usuarios y destina US$ 10 millones anuales para capturar derechos de transmisión y producción de los mismos…",
-      "url": "http://www.df.cl/empresas/el-deporte-es-un-activo-unico-e-irremplazable-fanatiz-eleva-su-apuesta",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-07T19:51:27-03:00",
       "puntaje": 34,
       "destacada": false,
-      "resumen": "Fanatiz, del Grupo FZ Sports, quiere que entre 25 % y 30 % de sus ingresos de 2027 no venga de suscripciones, sino de publicidad, patrocinios y distribución, como Fanatiz1 con Zapping y Entel."
+      "resumen": ""
     }
   ]
 }
