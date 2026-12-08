@@ -22,6 +22,7 @@ const CATEGORIAS = {
 
 let datos = null;      // contenido de noticias.json
 let leidas = {};       // { id: fecha en milisegundos }
+let recienLeida = "";  // id de la última noticia tocada, para animar su ✓ una sola vez
 
 // ---------- Utilidades ----------
 
@@ -125,16 +126,18 @@ function htmlCabecera(temaActivo) {
   const lista = destacadas();
   const leidasHoy = lista.filter((n) => leidas[n.id]).length;
   const segmentos = lista.map((_, i) => `<span class="segmento${i < leidasHoy ? " hecho" : ""}"></span>`).join("");
+  const minutos = Number(datos.minutos_lectura) || 1;
   return `
     <div class="cabecera-interior">
       <div class="fila-titulo">
         <h1>Al Día</h1>
-        <span class="resumen-lectura">${leidasHoy} de ${lista.length} leídas · ~${Number(datos.minutos_lectura) || 1} min</span>
+        <span class="contador">${leidasHoy} <span>de ${lista.length}</span></span>
       </div>
-      <p class="fecha">${escapar(fechaLarga(new Date()))} · actualizado ${escapar(haceCuanto(datos.actualizado))}</p>
-      ${htmlTemas(temaActivo)}
       <div class="progreso" role="progressbar" aria-label="Noticias leídas"
            aria-valuemin="0" aria-valuemax="${lista.length}" aria-valuenow="${leidasHoy}">${segmentos}</div>
+      <p class="estado"><strong>${escapar(fechaLarga(new Date()))}.</strong>
+        Actualizado ${escapar(haceCuanto(datos.actualizado))}, unos ${minutos} min de lectura.</p>
+      ${htmlTemas(temaActivo)}
     </div>`;
 }
 
@@ -144,24 +147,24 @@ function htmlNoticia(noticia, posicion) {
   const medios = 1 + (noticia.otras_fuentes?.length || 0);
   const texto = noticia.resumen || noticia.bajada; // resumen de Claude si existe; si no, bajada del medio
   const leida = Boolean(leidas[noticia.id]);
-  const meta = [
-    escapar(noticia.fuente),
-    escapar(haceCuanto(noticia.publicado)),
-    medios > 1 ? `en ${medios} medios` : "",
-    leida ? "✓ Leída" : "",
-  ].filter(Boolean).join(" · ");
-  const clases = ["noticia", `tema-${escapar(noticia.categoria)}`, esPrincipal && "principal", leida && "leida"]
-    .filter(Boolean).join(" ");
+  const clases = [
+    "noticia", `tema-${escapar(noticia.categoria)}`,
+    esPrincipal && "principal", leida && "leida", noticia.id === recienLeida && "recien-leida",
+  ].filter(Boolean).join(" ");
   return `
     <li>
       <a class="${clases}" href="${escapar(enlaceSeguro(noticia.url))}" target="_blank" rel="noopener"
          data-id="${escapar(noticia.id)}">
-        <span class="numero" aria-hidden="true">${posicion}</span>
+        <span class="marca" aria-hidden="true">${leida ? "✓" : posicion}</span>
         <span class="cuerpo">
-          <span class="etiqueta"><span class="punto" aria-hidden="true"></span>${escapar(nombreTema)}</span>
+          <span class="tema-nombre"><span class="punto" aria-hidden="true"></span>${escapar(nombreTema)}</span>
           <h2>${escapar(noticia.titulo)}</h2>
           ${esPrincipal && texto ? `<span class="bajada">${escapar(texto)}</span>` : ""}
-          <span class="meta">${meta}</span>
+          <span class="pie">
+            <span><span class="fuente">${escapar(noticia.fuente)}</span>, ${escapar(haceCuanto(noticia.publicado))}</span>
+            ${medios > 1 ? `<span class="cobertura">${medios} medios</span>` : ""}
+            ${leida ? '<span class="solo-lector">Leída</span>' : ""}
+          </span>
         </span>
       </a>
     </li>`;
@@ -175,18 +178,17 @@ function htmlLista(noticias) {
 
 function pantallaHoy() {
   return `
-    <p class="subtitulo">Las ${destacadas().length} más importantes de hoy</p>
     ${htmlLista(destacadas())}
-    <a class="boton" href="#/listo">Terminé ✓</a>`;
+    <a class="boton" href="#/listo">Terminé por hoy</a>`;
 }
 
 function pantallaCategoria(clave) {
   const lista = deCategoria(clave);
-  const nombre = CATEGORIAS[clave].nombre;
   return `
-    <p class="subtitulo">Lo más importante de ${nombre} · ${lista.length} ${lista.length === 1 ? "noticia" : "noticias"}</p>
-    ${lista.length ? htmlLista(lista) : '<p class="aviso">No hay noticias de este tema por ahora.</p>'}
-    <a class="boton" href="#/listo">Terminé ✓</a>`;
+    ${lista.length
+      ? htmlLista(lista)
+      : '<p class="aviso">Hoy no hay noticias de este tema. Prueba con otro.</p>'}
+    <a class="boton" href="#/listo">Terminé por hoy</a>`;
 }
 
 function pantallaListo() {
@@ -194,19 +196,18 @@ function pantallaListo() {
   const fallidas = datos.fuentes_fallidas || [];
   return `
     <section class="listo">
-      <p class="check" aria-hidden="true">✓</p>
+      <span class="sello" aria-hidden="true">✓</span>
       <h2>Estás al día</h2>
       <p>Leíste ${leidasHoy} ${leidasHoy === 1 ? "noticia" : "noticias"}.</p>
-      <p>Noticias actualizadas a las ${horaChile(new Date(datos.actualizado))}.</p>
-      <p>Próxima actualización cerca de las ${proximaActualizacion()}.</p>
-      <a class="boton" href="#/">Volver a la portada</a>
+      <p>Las próximas llegan cerca de las ${proximaActualizacion()}.</p>
+      <a class="boton" href="#/">Volver a las noticias</a>
       ${fallidas.length ? `<p class="nota">Fuentes con problemas: ${fallidas.map(escapar).join(", ")}</p>` : ""}
     </section>`;
 }
 
 function pantallaError() {
   return `
-    <p class="aviso">No se pudieron cargar las noticias.<br>Revisa tu conexión e inténtalo otra vez.</p>
+    <p class="aviso">No hay conexión y aún no hay noticias guardadas.<br>Conéctate a internet y toca Reintentar.</p>
     <button class="boton" type="button" id="reintentar">Reintentar</button>`;
 }
 
@@ -244,9 +245,10 @@ function cambiarPantalla() {
 function alTocarTarjeta(evento) {
   const tarjeta = evento.target.closest("a.noticia");
   if (!tarjeta) return;
+  if (!leidas[tarjeta.dataset.id]) recienLeida = tarjeta.dataset.id;
   marcarLeida(tarjeta.dataset.id);
   // Se redibuja un instante después, para no reemplazar el enlace mientras el navegador lo abre.
-  setTimeout(mostrar, 0);
+  setTimeout(() => { mostrar(); recienLeida = ""; }, 0);
 }
 
 async function iniciar() {

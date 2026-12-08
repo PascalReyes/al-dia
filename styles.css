@@ -1,47 +1,52 @@
-/* Al Día — estilos (diseño A · Sereno).
-   Principios TDA: texto grande, alto contraste, sin animaciones, botones de 44 px o más. */
+/* Al Día — estilos.
+   Idea: un diario que se termina. Lo memorable es el avance: cada número se
+   vuelve ✓ al leer y la barra de 10 segmentos se llena. Todo lo demás, tranquilo.
+   Principios TDA: texto grande, alto contraste, botones de 44 px o más. */
 
 :root {
-  --fondo: #fafaf7;
-  --superficie: #ffffff;
-  --texto: #1a1a1a;
-  --texto-suave: #5c5c57;
-  --numero: #8a8a84;
-  --linea: #e4e4df;
-  --borde-boton: #d6d6d0;
-  --acento: #2f5bd3;
-  --sobre-acento: #ffffff;
+  /* Paleta con nombre */
+  --tinta: #1b2030;
+  --papel: #f6f7f9;
+  --pizarra: #5a6172;
+  --linea: #dce0e7;
+  --blanco: #ffffff;
 
-  /* Color fijo por tema (siempre el mismo) */
-  --chile: #b42318;
-  --mundo: #1d4ed8;
-  --economia: #15803d;
-  --tecnologia: #7e22ce;
+  --fondo: var(--papel);
+  --texto: var(--tinta);
+  --texto-suave: var(--pizarra);
+  --superficie: var(--blanco);
+  --destaque: var(--tinta);      /* seleccionado y progreso */
+  --sobre-destaque: var(--papel);
 
-  font-size: 18px; /* texto base ≥ 17 px */
+  /* Punto de color fijo por tema */
+  --chile: #c0352b;
+  --mundo: #2463d6;
+  --economia: #1d7f4e;
+  --tecnologia: #7b3fc4;
+
+  /* Escala tipográfica (razón ~1,2 sobre 18 px) */
+  --t-chico: 0.8rem;    /* 14,4 px */
+  --t-base: 1rem;       /* 18 px   */
+  --t-medio: 1.2rem;    /* 21,6 px */
+  --t-grande: 1.44rem;  /* 26 px   */
+
+  font-size: 18px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --fondo: #121214;
-    --superficie: #1c1c20;
-    --texto: #f2f2f0;
-    --texto-suave: #a3a39e;
-    --numero: #8f8f8a;
-    --linea: #2e2e33;
-    --borde-boton: #3a3a40;
-    --acento: #8fb0ff;
-    --sobre-acento: #121214;
-    --chile: #fca5a5;
-    --mundo: #93c5fd;
-    --economia: #86efac;
-    --tecnologia: #d8b4fe;
+    --fondo: #1a1f2e;
+    --texto: #eef0f5;
+    --texto-suave: #a7aebf;
+    --linea: #323a50;
+    --superficie: #232a3c;
+    --destaque: #eef0f5;
+    --sobre-destaque: #1a1f2e;
+    --chile: #f19a92;
+    --mundo: #8db4ff;
+    --economia: #7fd3a4;
+    --tecnologia: #c9a6ff;
   }
-}
-
-/* Respeta "reducir movimiento": no usamos animaciones, y por si acaso: */
-@media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
 * { box-sizing: border-box; }
@@ -50,121 +55,126 @@ body {
   margin: 0;
   background: var(--fondo);
   color: var(--texto);
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  line-height: 1.4;
+  font-family: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
 }
 
 a { color: inherit; text-decoration: none; }
 
-:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--mundo); outline-offset: 3px; border-radius: 6px; }
 
-/* ---------- Cabecera ---------- */
-
-.cabecera { border-bottom: 1px solid var(--linea); }
+.solo-lector {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 
 .cabecera-interior,
 main {
-  max-width: 640px;
+  max-width: 620px;
   margin: 0 auto;
+  padding-left: 1.1rem;
+  padding-right: 1.1rem;
 }
 
+/* ---------- Cabecera ---------- */
+
 .cabecera-interior {
-  padding: 1.1rem 1.1rem 0.8rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
+  padding-top: 1.2rem;
+  padding-bottom: 0.9rem;
+  display: grid;
+  gap: 0.7rem;
 }
 
 .fila-titulo {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 0.75rem;
 }
 
 .cabecera h1 {
   margin: 0;
-  font-size: 1.45rem;
+  font-size: var(--t-grande);
+  font-weight: 800;
   letter-spacing: -0.02em;
 }
 
-.resumen-lectura {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--texto-suave);
-  white-space: nowrap;
+.contador {
+  font-size: var(--t-base);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
-.fecha {
-  margin: 0;
-  font-size: 0.85rem;
-  color: var(--texto-suave);
-}
-
-/* Botones de temas */
-.temas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-}
-
-.tema {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  min-height: 44px;
-  padding: 0 0.8rem;
-  border: 1px solid var(--borde-boton);
-  border-radius: 22px;
-  background: var(--superficie);
-  font-size: 0.85rem;
-  font-weight: 600;
-}
-
-.tema[aria-current="page"] {
-  background: var(--acento);
-  border-color: var(--acento);
-  color: var(--sobre-acento);
-}
-
-.punto {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-tema);
-  flex-shrink: 0;
-}
-
-.tema[aria-current="page"] .punto { background: var(--sobre-acento); }
+.contador span { color: var(--texto-suave); font-weight: 400; }
 
 /* Progreso: 10 segmentos */
 .progreso {
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: minmax(0, 1fr);
-  gap: 4px;
+  gap: 5px;
 }
 
 .segmento {
-  height: 6px;
-  border-radius: 3px;
+  height: 8px;
+  border-radius: 4px;
   background: var(--linea);
 }
 
-.segmento.hecho { background: var(--acento); }
+.segmento.hecho { background: var(--destaque); }
 
-/* ---------- Lista de noticias ---------- */
-
-main {
-  padding: 0 1.1rem 3rem;
-  outline: none;
+.estado {
+  margin: 0;
+  font-size: var(--t-chico);
+  color: var(--texto-suave);
 }
 
-.subtitulo {
-  margin: 0.8rem 0 0;
-  font-size: 0.8rem;
+.estado strong { color: var(--texto); font-weight: 700; }
+
+/* Temas */
+.temas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.15rem;
+}
+
+.tema {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 0.85rem;
+  border: 1.5px solid var(--linea);
+  border-radius: 999px;
+  background: var(--superficie);
+  font-size: 0.88rem;
   font-weight: 600;
-  color: var(--texto-suave);
+}
+
+.tema[aria-current="page"] {
+  background: var(--destaque);
+  border-color: var(--destaque);
+  color: var(--sobre-destaque);
+}
+
+.punto {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-tema);
+  flex-shrink: 0;
+}
+
+/* ---------- Lista ---------- */
+
+main {
+  padding-bottom: 3rem;
+  outline: none;
+  border-top: 1px solid var(--linea);
 }
 
 .lista {
@@ -173,48 +183,44 @@ main {
   padding: 0;
 }
 
-.lista li { border-bottom: 1px solid var(--linea); }
+.lista li + li { border-top: 1px solid var(--linea); }
 
 .noticia {
-  display: flex;
-  gap: 0.8rem;
-  padding: 0.9rem 0;
-  min-height: 44px;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  column-gap: 0.75rem;
+  padding: 1.05rem 0;
 }
 
-.noticia.leida { opacity: 0.5; }
-
-.numero {
-  width: 1.5rem;
-  flex-shrink: 0;
-  font-size: 1.2rem;
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--numero);
+.marca {
+  font-size: var(--t-medio);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--texto-suave);
+  font-variant-numeric: tabular-nums;
 }
 
 .cuerpo {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
+  display: grid;
+  gap: 0.35rem;
   min-width: 0;
 }
 
-.etiqueta {
+.tema-nombre {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
-  font-size: 0.75rem;
+  gap: 0.4rem;
+  font-size: var(--t-chico);
   font-weight: 600;
-  color: var(--color-tema);
+  color: var(--texto-suave);
 }
 
 .noticia h2 {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.28;
+  font-size: var(--t-base);
+  line-height: 1.3;
   font-weight: 700;
-  /* máximo 3 líneas */
+  text-wrap: pretty;
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -222,8 +228,7 @@ main {
 }
 
 .bajada {
-  margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--texto-suave);
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -231,16 +236,41 @@ main {
   overflow: hidden;
 }
 
-.meta {
-  margin: 0;
-  font-size: 0.78rem;
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  font-size: var(--t-chico);
   color: var(--texto-suave);
 }
 
-/* La noticia #1, más grande */
-.noticia.principal { padding: 1rem 0; }
-.noticia.principal .numero { font-size: 1.65rem; line-height: 1; color: var(--acento); }
-.noticia.principal h2 { font-size: 1.22rem; line-height: 1.25; -webkit-line-clamp: 4; }
+.pie .fuente { color: var(--texto); font-weight: 600; }
+
+.cobertura {
+  padding: 0.05rem 0.5rem;
+  border: 1.5px solid var(--linea);
+  border-radius: 999px;
+  font-weight: 600;
+  color: var(--texto);
+  white-space: nowrap;
+}
+
+/* La noticia #1: la más grande */
+.noticia.principal { padding: 1.3rem 0 1.2rem; }
+.noticia.principal .marca { font-size: 2.1rem; line-height: 0.95; color: var(--texto); }
+.noticia.principal h2 { font-size: var(--t-grande); line-height: 1.18; letter-spacing: -0.01em; -webkit-line-clamp: 4; }
+
+/* Leída: el número se vuelve ✓ y el resto se apaga */
+.noticia.leida .cuerpo { opacity: 0.55; }
+.noticia.leida .marca { color: var(--texto); }
+
+.recien-leida .marca { animation: marcar 260ms ease-out; }
+
+@keyframes marcar {
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
 
 /* Color fijo por tema */
 .tema-chile { --color-tema: var(--chile); }
@@ -248,52 +278,59 @@ main {
 .tema-economia { --color-tema: var(--economia); }
 .tema-tecnologia { --color-tema: var(--tecnologia); }
 
-/* ---------- Botones ---------- */
+/* ---------- Botón y pantallas ---------- */
 
 .boton {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 52px;
-  margin-top: 1.5rem;
-  padding: 0.6rem 1rem;
+  width: 100%;
+  min-height: 54px;
+  margin-top: 1.4rem;
   border: 0;
-  border-radius: 12px;
-  background: var(--acento);
-  color: var(--sobre-acento);
+  border-radius: 14px;
+  background: var(--destaque);
+  color: var(--sobre-destaque);
   font: inherit;
-  font-size: 1.05rem;
+  font-size: var(--t-base);
   font-weight: 700;
   cursor: pointer;
-  width: 100%;
 }
-
-/* ---------- Estás al día ---------- */
 
 .listo {
   text-align: center;
-  padding-top: 2.5rem;
+  padding-top: 2.75rem;
 }
 
-.listo .check {
-  font-size: 3.5rem;
-  line-height: 1;
-  margin: 0;
-  color: var(--acento);
+.listo .sello {
+  display: inline-grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: var(--destaque);
+  color: var(--sobre-destaque);
+  font-size: 2.6rem;
+  font-weight: 800;
 }
 
-.listo h2 { font-size: 1.6rem; margin: 0.75rem 0 0.5rem; }
-.listo p { color: var(--texto-suave); margin: 0.35rem 0; }
+.listo h2 { font-size: var(--t-grande); margin: 1rem 0 0.4rem; }
+.listo p { color: var(--texto-suave); margin: 0.3rem 0; }
 
 .aviso {
   text-align: center;
   color: var(--texto-suave);
-  padding: 2rem 0;
+  padding: 2rem 0 0;
 }
 
 .nota {
   margin-top: 2rem;
-  font-size: 0.75rem;
+  font-size: var(--t-chico);
   color: var(--texto-suave);
   text-align: center;
+}
+
+/* Respeta "reducir movimiento" */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
 }
