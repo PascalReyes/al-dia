@@ -25,6 +25,12 @@ class TestFiltrosPorFeed(unittest.TestCase):
         self.assertFalse(fetch_news.es_de_esta_fuente(nota("u", ["DF SUD", "df-sud"]), fuente))
         self.assertTrue(fetch_news.es_de_esta_fuente(nota("u", ["Empresas", "mineria"]), fuente))
 
+    def test_sin_palabras_descarta_por_titular(self):
+        fuente = {"sin_palabras": ["bitcoin"]}
+        cripto = dict(nota("u", ["Mercados"]), titulo="El bitcoin rebota un 10%")
+        self.assertFalse(fetch_news.es_de_esta_fuente(cripto, fuente))
+        self.assertTrue(fetch_news.es_de_esta_fuente(nota("u", ["Mercados"]), fuente))
+
     def test_sin_filtros_pasa_todo(self):
         self.assertTrue(fetch_news.es_de_esta_fuente(nota("u", ["lo que sea"]), {}))
 

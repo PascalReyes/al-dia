@@ -192,6 +192,15 @@ class TestElegir(unittest.TestCase):
         self.assertTrue(ranking.tiene_seccion(nota, ["política"]))
         self.assertFalse(ranking.tiene_seccion(nota, ["economia"]))
 
+    def test_secciones_permitidas_salvan_al_cine_de_la_exclusion(self):
+        estreno = articulo("Estreno de la semana", "SensaCine")
+        estreno["secciones"] = ["Estrenos", "cine"]
+        self.assertTrue(ranking.es_excluida(estreno, [], ["cine", "gente"]))
+        estreno["secciones_permitidas"] = ["cine"]
+        self.assertFalse(ranking.es_excluida(estreno, [], ["cine", "gente"]))
+        estreno["secciones"] = ["Gente"]  # la farándula sigue fuera
+        self.assertTrue(ranking.es_excluida(estreno, [], ["cine", "gente"]))
+
 
 if __name__ == "__main__":
     unittest.main()

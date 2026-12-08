@@ -26,6 +26,9 @@
   --tecnologia: #7b3fc4;
   --ia: #b8327a;
   --gaming: #b36200;
+  --acciones: #4a5a8c;
+  --cripto: #8f6c00;
+  --cine: #8f3f2a;
 
   /* Escala tipográfica (razón ~1,2 sobre 18 px) */
   --t-chico: 0.8rem;    /* 14,4 px */
@@ -52,6 +55,9 @@
     --tecnologia: #c9a6ff;
     --ia: #f29ac6;
     --gaming: #f5b66a;
+    --acciones: #aab8e8;
+    --cripto: #e8c65a;
+    --cine: #eba590;
   }
 }
 
@@ -298,6 +304,9 @@ main {
 .tema-tecnologia { --color-tema: var(--tecnologia); }
 .tema-ia { --color-tema: var(--ia); }
 .tema-gaming { --color-tema: var(--gaming); }
+.tema-acciones { --color-tema: var(--acciones); }
+.tema-cripto { --color-tema: var(--cripto); }
+.tema-cine { --color-tema: var(--cine); }
 
 /* ---------- Botón y pantallas ---------- */
 

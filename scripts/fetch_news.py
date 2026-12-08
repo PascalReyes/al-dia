@@ -118,11 +118,13 @@ def secciones_de(entrada, url):
 def es_de_esta_fuente(articulo, fuente):
     """Filtro propio de cada feed (opcional en fuentes.yml), para medios que mezclan temas:
     - solo_secciones: se queda solo con lo que tenga una de estas secciones.
-    - sin_secciones: descarta lo que tenga una de estas secciones."""
+    - sin_secciones: descarta lo que tenga una de estas secciones.
+    - sin_palabras: descarta lo que tenga una de estas palabras en el titular o enlace."""
     solo = fuente.get("solo_secciones")
     if solo and not ranking.tiene_seccion(articulo, solo):
         return False
-    return not ranking.tiene_seccion(articulo, fuente.get("sin_secciones", ()))
+    return not ranking.es_excluida(articulo, fuente.get("sin_palabras", ()),
+                                   fuente.get("sin_secciones", ()))
 
 
 def leer_fuente(fuente, timeout, desde):
@@ -147,6 +149,7 @@ def leer_fuente(fuente, timeout, desde):
             "publicado": publicado,
             "posicion": posicion,
             "secciones": secciones_de(entrada, url),  # solo para filtrar; no va al JSON
+            "secciones_permitidas": fuente.get("permitir_secciones", []),
         }
         if es_de_esta_fuente(articulo, fuente):
             articulos.append(articulo)

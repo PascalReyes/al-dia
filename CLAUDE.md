@@ -43,7 +43,7 @@ Especificación completa: `docs/Al_Dia_contexto.md`. Léela antes de empezar una
 - Deportes, farándula, cine/TV, opinión y ofertas se excluyen por sección (`excluir_secciones` en `fuentes.yml`). Solo se usa la primera categoría del RSS, porque BioBio agrega palabras clave sueltas.
 - `tzdata` en requirements.txt: Windows no trae la zona horaria de Chile.
 - Horario de actualización: 17 veces al día, de 08:07 a 00:07 hora de Chile (`timezone: America/Santiago` en el cron, soportado por GitHub desde marzo 2026). En la Fase 3, "próxima actualización" debe respetar este horario (tras las 00:07, la próxima es a las 08:07).
-- Categorías (2026-12-07): Política Chile, Política Mundo, Economía Chile, Economía Mundial, Tecnología, IA y Gaming (claves `politica_chile`, `politica_mundo`, `economia_chile`, `economia_mundo`, `tecnologia`, `ia`, `gaming`). BioBioChile y ADN Radio salieron porque sus feeds no separan política. Máximo 4 destacadas por categoría. Los botones de temas van en una fila deslizable.
+- Categorías (2026-12-07): Política Chile, Política Mundo, Economía Chile, Economía Mundial, Acciones, Cripto, Tecnología, IA, Gaming y Cine (claves `politica_chile`, `politica_mundo`, `economia_chile`, `economia_mundo`, `acciones`, `cripto`, `tecnologia`, `ia`, `gaming`, `cine`). Cine es la excepción acordada a "sin cine/TV": solo entra en su categoría (`permitir_secciones`). BioBioChile y ADN Radio salieron porque sus feeds no separan política. Máximo 4 destacadas por categoría. Los botones de temas van en una fila deslizable.
 - La actualización corre en GitHub Actions, no en las tareas programadas de Windows ni de Claude.
 
 ## Estado

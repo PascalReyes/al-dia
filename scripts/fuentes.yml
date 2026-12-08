@@ -29,9 +29,12 @@ ranking:
     politica_mundo: 0.9
     economia_chile: 0.85
     economia_mundo: 0.75
+    acciones: 0.7
     ia: 0.7
     tecnologia: 0.6
+    cripto: 0.55
     gaming: 0.5
+    cine: 0.45
 
   destacadas: 10                  # noticias en la portada de la app
   max_destacadas_por_categoria: 4 # para que haya variedad (7 temas)
@@ -88,6 +91,8 @@ excluir_secciones:
 # Filtros opcionales por feed, para medios que mezclan temas en un solo feed:
 #   solo_secciones: se queda solo con lo que tenga una de estas secciones.
 #   sin_secciones:  descarta lo que tenga una de estas secciones.
+#   sin_palabras:   descarta lo que tenga una de estas palabras en el titular o enlace.
+#   permitir_secciones: secciones de excluir_secciones que este feed sí acepta (Cine).
 # (Sección = primera categoría del RSS o carpeta del enlace, como en excluir_secciones.)
 # BioBioChile y ADN Radio salieron: sus feeds no separan política del resto de Chile.
 fuentes:
@@ -151,6 +156,37 @@ fuentes:
     url: https://www.bloomberglinea.com/arc/outboundfeeds/rss/?outputType=xml
     sin_secciones: [estilo de vida]
 
+  # Acciones (después de Economía: si un enlace sale en ambas, queda aquí)
+  - nombre: Diario Financiero
+    categoria: acciones
+    url: https://www.df.cl/noticias/site/list/port/rss.xml
+    solo_secciones: [bolsa monedas]
+  - nombre: Investing.com
+    categoria: acciones
+    url: https://es.investing.com/rss/news_25.rss
+  - nombre: Cinco Días
+    categoria: acciones
+    url: https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/mercados-financieros/portada
+  - nombre: Expansión
+    categoria: acciones
+    url: https://e00-expansion.uecdn.es/rss/mercados.xml
+    sin_palabras: [bitcoin, cripto, ethereum]   # eso va en Cripto
+  - nombre: Bloomberg Línea
+    categoria: acciones
+    url: https://www.bloomberglinea.com/arc/outboundfeeds/rss/category/mercados/?outputType=xml
+
+  # Cripto
+  - nombre: CriptoNoticias
+    categoria: cripto
+    url: https://www.criptonoticias.com/feed/
+    sin_secciones: [seguridad]
+  - nombre: BeInCrypto
+    categoria: cripto
+    url: https://es.beincrypto.com/feed/
+  - nombre: Bit2Me News
+    categoria: cripto
+    url: https://news.bit2me.com/feed
+
   # Tecnología
   - nombre: Xataka
     categoria: tecnologia
@@ -187,3 +223,17 @@ fuentes:
   - nombre: Eurogamer
     categoria: gaming
     url: https://www.eurogamer.es/feed
+
+  # Cine (único tema que acepta las secciones de cine que el resto excluye)
+  - nombre: SensaCine
+    categoria: cine
+    url: https://www.sensacine.com/rss/noticias-cine.xml
+    permitir_secciones: [cine, peliculas y series, estrenos]
+  - nombre: Espinof
+    categoria: cine
+    url: https://www.espinof.com/feedburner.xml
+    permitir_secciones: [cine, peliculas y series, streaming]
+  - nombre: Fotogramas
+    categoria: cine
+    url: https://www.fotogramas.es/rss/all.xml/
+    permitir_secciones: [cine, peliculas y series, streaming]

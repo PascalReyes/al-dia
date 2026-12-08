@@ -18,9 +18,12 @@ const CATEGORIAS = {
   politica_mundo: { nombre: "Política Mundo" },
   economia_chile: { nombre: "Economía Chile" },
   economia_mundo: { nombre: "Economía Mundial" },
+  acciones: { nombre: "Acciones" },
+  cripto: { nombre: "Cripto" },
   tecnologia: { nombre: "Tecnología" },
   ia: { nombre: "IA" },
   gaming: { nombre: "Gaming" },
+  cine: { nombre: "Cine" },
 };
 
 let datos = null;      // contenido de noticias.json

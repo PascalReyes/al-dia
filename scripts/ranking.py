@@ -50,11 +50,15 @@ def es_excluida(articulo, palabras_excluidas, secciones_excluidas=()):
     - palabras_excluidas se buscan en el titular y el enlace.
     - secciones_excluidas se buscan en las secciones del artículo (categorías del RSS
       y carpetas del enlace), por ejemplo 'deportes' o 'espectaculos'.
+    - secciones_permitidas (opcional, en el artículo) se salvan de esa exclusión:
+      así la categoría Cine acepta 'cine' aunque el resto de los temas lo excluya.
     """
     texto = quitar_tildes(f"{articulo['titulo']} {articulo['url']}".lower())
     if any(quitar_tildes(p.lower()) in texto for p in palabras_excluidas):
         return True
-    return tiene_seccion(articulo, secciones_excluidas)
+    permitidas = {quitar_tildes(s.lower()) for s in articulo.get("secciones_permitidas", ())}
+    return tiene_seccion(articulo, [s for s in secciones_excluidas
+                                    if quitar_tildes(s.lower()) not in permitidas])
 
 
 def tiene_seccion(articulo, secciones_buscadas):

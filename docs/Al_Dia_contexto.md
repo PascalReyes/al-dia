@@ -38,7 +38,7 @@ Al Día responde una sola pregunta: ¿qué pasó hoy que vale la pena saber? Deb
 ### Pantallas del MVP
 
 1. **Hoy** (portada): cabecera con fecha, hora de actualización y tiempo de lectura; las 10 destacadas; acceso a categorías.
-2. **Categoría**: las 3–5 principales de Política Chile, Política Mundo, Economía Chile, Economía Mundial, Tecnología, IA o Gaming.
+2. **Categoría**: las 3–5 principales de Política Chile, Política Mundo, Economía Chile, Economía Mundial, Acciones, Cripto, Tecnología, IA, Gaming o Cine.
 3. **Estás al día**: cierre con resumen ("Leíste 7 noticias") y hora de la próxima actualización.
 
 Tocar una tarjeta abre el artículo original en el navegador y la marca como leída (se guarda en el celular).
@@ -132,11 +132,14 @@ La lista vive en `scripts/fuentes.yml`, para agregar o quitar medios sin tocar c
 | Política Mundo | BBC Mundo, El País América, DW Español, France 24 Español |
 | Economía Chile | Diario Financiero (sin internacional), La Tercera Pulso, Cooperativa Economía, Ex-Ante Negocios |
 | Economía Mundial | Diario Financiero Internacional, DW Economía, El País Economía, Bloomberg Línea |
+| Acciones | Diario Financiero (Bolsa y monedas), Investing.com, Cinco Días, Expansión (sin cripto), Bloomberg Línea Mercados |
+| Cripto | CriptoNoticias, BeInCrypto, Bit2Me News |
 | Tecnología | Xataka, Genbeta, Hipertextual |
 | IA | Xataka (etiqueta IA), Genbeta IA, Hipertextual IA, WWWhat's new (solo IA) |
 | Gaming | 3DJuegos, Vida Extra, Eurogamer España |
+| Cine | SensaCine, Espinof, Fotogramas (la farándula, sección "Gente", sigue fuera) |
 
-Si un feed mezcla temas, `fuentes.yml` lo filtra con `solo_secciones` o `sin_secciones`. Una noticia que aparece en varias categorías queda en la que más se repite en su grupo.
+Si un feed mezcla temas, `fuentes.yml` lo filtra con `solo_secciones`, `sin_secciones` o `sin_palabras`. Cine usa `permitir_secciones` para aceptar las secciones de cine que los demás temas excluyen. Una noticia que aparece en varias categorías queda en la que más se repite en su grupo.
 
 ### Algoritmo de importancia
 
@@ -147,7 +150,7 @@ Si un feed mezcla temas, `fuentes.yml` lo filtra con `solo_secciones` o `sin_sec
     - Cobertura, 40 puntos: cantidad de medios distintos en el grupo (tope de 5).
     - Recencia, 25 puntos: baja a la mitad cada 6 horas.
     - Posición en portada, 20 puntos: estar entre los primeros 5 ítems del feed.
-    - Categoría, 15 puntos: Política Chile 1,0; Política Mundo 0,9; Economía Chile 0,85; Economía Mundial 0,75; IA 0,7; Tecnología 0,6; Gaming 0,5.
+    - Categoría, 15 puntos: Política Chile 1,0; Política Mundo 0,9; Economía Chile 0,85; Economía Mundial 0,75; Acciones 0,7; IA 0,7; Tecnología 0,6; Cripto 0,55; Gaming 0,5; Cine 0,45.
 5. **Elegir:** 10 destacadas con un máximo de 4 de la misma categoría, para que haya variedad. Luego las 3–5 mejores por categoría.
 
 Los pesos viven en `fuentes.yml` y se ajustan tras 1–2 semanas de uso real. Los tests de `test_ranking.py` fijan casos conocidos: un mismo hecho en 3 medios debe superar a uno exclusivo.
