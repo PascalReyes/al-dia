@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T23:21:11-03:00",
+  "actualizado": "2026-12-09T00:21:01-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T07:09:00-03:00",
-      "puntaje": 83,
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3067bf1342",
+      "titulo": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-caen-antes-de-la-decision-de-la-fed-y-el-caso-nvidia-3958278",
+      "fuente": "Investing.com",
+      "otras_fuentes": [
+        "BeInCrypto"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T21:38:59-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -33,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T15:02:59-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -48,37 +63,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T15:54:18-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "Jacky Cai Liang murió tras ser golpeado por tres adolescentes en el metro de Nueva York. La comunidad asiática pide investigar si hubo un móvil de odio."
     },
     {
-      "id": "ecdd74d088",
-      "titulo": "Las acciones de Northern Star caen tras retirada de oferta de Gold Fields",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-northern-star-caen-tras-retirada-de-oferta-de-gold-fields-3958262",
-      "fuente": "Investing.com",
-      "otras_fuentes": [
-        "BeInCrypto"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T21:23:36-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": "Northern Star cayó cerca de 9,6% después de que Gold Fields retirara su oferta de compra, tras el rechazo del consejo, que la consideró baja y negó acceso a información reservada."
-    },
-    {
-      "id": "4a8e3a943e",
-      "titulo": "La SEC abre camino para que los brókeres custodien criptomonedas con nueva propuesta de reglas financieras",
-      "bajada": "La SEC propone reglas de custodia cripto para brókeres-dealers. La cripto de los clientes seguiría quedando fuera de la protección de SIPA. El post La SEC abre camino para que los brókeres custodien…",
-      "url": "https://es.beincrypto.com/reglas-de-custodia-cripto-corredores-agentes-sec/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [
-        "CriptoNoticias"
-      ],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T13:44:14-03:00",
-      "puntaje": 64,
+      "id": "37b575bf79",
+      "titulo": "De Washington a Moscú: ¿un misterioso Boeing aterriza discretamente en Rusia?",
+      "bajada": "El Boeing N874TW, que pertenece al Departamento de Justicia de Estados Unidos, ha volado desde Estados Unidos a Moscú dos veces desde el domingo 6 de diciembre. Es la primera vez que este avión…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261209-por-qu%C3%A9-un-boeing-del-gobierno-estadounidense-viaj%C3%B3-en-secreto-dos-veces-a-rusia",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-08T23:15:57-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -93,7 +91,61 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T10:28:19-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4a8e3a943e",
+      "titulo": "La SEC abre camino para que los brókeres custodien criptomonedas con nueva propuesta de reglas financieras",
+      "bajada": "La SEC propone reglas de custodia cripto para brókeres-dealers. La cripto de los clientes seguiría quedando fuera de la protección de SIPA. El post La SEC abre camino para que los brókeres custodien…",
+      "url": "https://es.beincrypto.com/reglas-de-custodia-cripto-corredores-agentes-sec/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [
+        "CriptoNoticias"
+      ],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T13:44:14-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "72d23ce09d",
+      "titulo": "Hasta un 40% y subiendo: las selecciones de IA que mantuvimos y añadimos en diciembre",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/hasta-un-40-y-subiendo-las-selecciones-de-ia-que-mantuvimos-y-anadimos-en-diciembre-3958322",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T23:35:50-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "51996f3372",
+      "titulo": "Cloudflare sufre interrupciones del servicio, según Downdetector",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/cloudflare-sufre-interrupciones-del-servicio-segun-downdetector-3958325",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T23:41:38-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "146e829bb3",
+      "titulo": "La Bolsa de Singapur planea lanzar un mercado de predicción regulado",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/la-bolsa-de-singapur-planea-lanzar-un-mercado-de-prediccion-regulado-3958326",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T23:41:41-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -106,8 +158,21 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T22:57:58-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": true,
+      "resumen": "Luis Munguía, de Conasami, dice que Heath no ha mostrado pruebas de que el salario mínimo suba la inflación, y prevé que el alza de 10,5% para 2027 no afecte los precios."
+    },
+    {
+      "id": "5b10c00dfe",
+      "titulo": "BID aprueba préstamo de USD 2.870 millones para inversión en Venezuela",
+      "bajada": "El organismo financiero reanudó sus relaciones con Caracas en junio pasado, tras el nombramiento de Calixto Ortega como gobernador de Venezuela ante el BID.",
+      "url": "https://www.dw.com/es/bid-aprueba-préstamo-de-usd-2-870-millones-para-inversión-en-venezuela/a-80174191?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-08T22:31:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -119,36 +184,21 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-08T22:56:09-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4d833446a3",
-      "titulo": "EE.UU. acusa a tres sujetos de enviar chips de Nvidia a China",
-      "bajada": "La Fiscalía estadounidense asegura que los acusados habrían creado un sistema para contrabandear y transferir tecnología sensible a Pekín.",
-      "url": "https://www.dw.com/es/ee-uu-acusa-a-tres-sujetos-de-enviar-chips-de-nvidia-a-china/a-80173960?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-08T18:55:00-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Investing.com presenta selecciones de acciones globales de su herramienta de IA ProPicks; la sueca Yubico sube 453% desde mayo. Es contenido promocional de la plataforma."
     },
     {
-      "id": "5b10c00dfe",
-      "titulo": "BID aprueba préstamo de USD 2.870 millones para inversión en Venezuela",
-      "bajada": "El organismo financiero reanudó sus relaciones con Caracas en junio pasado, tras el nombramiento de Calixto Ortega como gobernador de Venezuela ante el BID.",
-      "url": "https://www.dw.com/es/bid-aprueba-préstamo-de-usd-2-870-millones-para-inversión-en-venezuela/a-80174191?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
+      "id": "1bfb43e93f",
+      "titulo": "Deja de intentar predecir el suelo de Bitcoin, dice Benjamin Cowen: este es su plan",
+      "bajada": "Benjamin Cowen tiene un mensaje para los inversores que buscan el fondo exacto de Bitcoin (BTC): dejen de hacerlo. El fundador de Into the Cryptoverse prefiere el promedio de costo en dólares (DCA)…",
+      "url": "https://es.beincrypto.com/benjamin-cowen-fondo-bitcoin-dca/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-08T22:31:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "categoria": "cripto",
+      "publicado": "2026-12-08T23:30:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -160,22 +210,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T21:05:10-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": "Kast nombra a Guillermo Rolando, exsubsecretario con Piñera, en Vivienda por la salida de Poduje. Los partidos piden un ajuste mayor del gabinete y el Presidente se resiste."
-    },
-    {
-      "id": "ed5e4c1fbc",
-      "titulo": "Apple alerta de fallos en App Store, música y streaming de TV",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T22:24:20-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Kast nombra a Guillermo Rolando, exsubsecretario con Piñera, en Vivienda por la salida de Poduje. Los partidos piden un ajuste mayor del gabinete y el Presidente se resiste."
     },
     {
       "id": "4c85a2d46a",
@@ -186,7 +223,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T21:35:46-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "La cadena de cuatro locales espera vender US$60 millones en 2026 tras perder tres puntos de margen. Se reestructura hace seis meses y ve en la construcción privada su oportunidad."
     },
@@ -199,45 +236,19 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T21:36:51-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Copahue acordó comprar el Paseo San Damián, en Las Condes, por unos US$43 millones. Planea torres de viviendas y un mall con una inversión cercana a US$200 millones."
     },
     {
-      "id": "5452c58360",
-      "titulo": "Gorilla Technology busca préstamo de 1.700 millones para hub de IA en India",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/gorilla-technology-busca-prestamo-de-1700-millones-para-hub-de-ia-en-india-93CH-3958285",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T22:02:56-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Según Bloomberg, la firma busca un crédito de US$1.700 millones para infraestructura de IA con chips Nvidia en India. Morgan Stanley coordina la oferta a bancos e inversores."
-    },
-    {
-      "id": "ff0710750a",
-      "titulo": "Philip Lane: el BCE solo ayudará a Francia ante un pánico \"injustificado\" en los mercados",
-      "bajada": "El Banco Central Europeo (BCE) solo intervendrá para contener una escalada de los costes de financiación de Francia si detecta una situación de pánico \"desordenado e injustificado\" en los mercados…",
-      "url": "https://www.expansion.com/mercados/2026/12/09/philip-lane-bce-ayudara-francia-panico-injustificado-mercados.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T21:27:29-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0e65027422",
-      "titulo": "Analista de Bloomberg advierte que Bitcoin podría provocar una caída más amplia en el oro y las acciones",
-      "bajada": "Bitcoin podría ser la primera ficha de dominó en una venta masiva más amplia del mercado, advirtió el estratega de Bloomberg Intelligence, Mike McGlone, el martes. Él cree que el oro, las acciones y…",
-      "url": "https://es.beincrypto.com/bloomberg-mcglone-oro-bitcoin-pico-fed/",
+      "id": "0c135e5571",
+      "titulo": "Ethereum entra en “modo guerra” cuántica con objetivo para el primer trimestre de 2027. ETH no se mueve",
+      "bajada": "La Ethereum Foundation (EF) ha puesto las defensas contra la computación cuántica y la inteligencia artificial (IA) por delante de otros trabajos en su hoja de ruta. Declaró “modo de guerra” hasta…",
+      "url": "https://es.beincrypto.com/fundacion-ethereum-modo-guerra-poscuantico/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-08T21:49:42-03:00",
+      "publicado": "2026-12-08T23:05:00-03:00",
       "puntaje": 56,
       "destacada": false,
       "resumen": ""
@@ -251,22 +262,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T20:15:47-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "96072bdba7",
-      "titulo": "Tether planea invertir en Ethena y amplía su apuesta por DeFi",
-      "bajada": "Bitcoin, ether y oro físico podrían convertirse en garantías para préstamos institucionales en dólares que Ethena prepara para 2027. La nota Tether planea invertir en Ethena y amplía su apuesta por…",
-      "url": "https://www.criptonoticias.com/mercados/tether-planea-invertir-ethena-amplia-su-apuesta-defi/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T21:35:50-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Tether planea invertir en Ethena Labs, creadora de la stablecoin USDe, para profundizar su apuesta en finanzas descentralizadas y preparar productos como préstamos institucionales en 2027."
     },
     {
       "id": "ebd25fc413",
@@ -277,21 +275,32 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T19:00:24-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El alcalde Wainraihgt plantea que basta con medidas administrativas para reactivar concesiones salmoneras y bajar la cesantía de 10% en la zona."
     },
     {
-      "id": "ddf9e8d16b",
-      "titulo": "Tokenización en Reino Unido, el BoE y la FCA fijan 2028 como meta",
-      "bajada": "🆕 La tokenización en Reino Unido ya tiene hoja de ruta del Banco de Inglaterra y la FCA, con 2028 como horizonte. Qué está en marcha en los mercados mayoristas.",
-      "url": "https://news.bit2me.com/tokenizacion-reino-unido-hoja-de-ruta-2028/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [
-        "BeInCrypto"
-      ],
+      "id": "96072bdba7",
+      "titulo": "Tether planea invertir en Ethena y amplía su apuesta por DeFi",
+      "bajada": "Bitcoin, ether y oro físico podrían convertirse en garantías para préstamos institucionales en dólares que Ethena prepara para 2027. La nota Tether planea invertir en Ethena y amplía su apuesta por…",
+      "url": "https://www.criptonoticias.com/mercados/tether-planea-invertir-ethena-amplia-su-apuesta-defi/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-08T07:40:00-03:00",
+      "publicado": "2026-12-08T21:35:50-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Tether planea invertir en Ethena Labs, creadora de la stablecoin USDe, para profundizar su apuesta en finanzas descentralizadas y preparar productos como préstamos institucionales en 2027."
+    },
+    {
+      "id": "0e65027422",
+      "titulo": "Analista de Bloomberg advierte que Bitcoin podría provocar una caída más amplia en el oro y las acciones",
+      "bajada": "Bitcoin podría ser la primera ficha de dominó en una venta masiva más amplia del mercado, advirtió el estratega de Bloomberg Intelligence, Mike McGlone, el martes. Él cree que el oro, las acciones y…",
+      "url": "https://es.beincrypto.com/bloomberg-mcglone-oro-bitcoin-pico-fed/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-08T21:49:42-03:00",
       "puntaje": 52,
       "destacada": false,
       "resumen": ""
@@ -307,7 +316,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T17:25:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
     },
@@ -320,22 +329,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T17:54:19-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
-    },
-    {
-      "id": "353f1c1bcb",
-      "titulo": "Fundador de Cardano llama «enemiga de la humanidad» a Microsoft por su plan para la IA",
-      "bajada": "La propuesta apunta a los modelos más avanzados y enfrenta la seguridad de la IA con la libertad para desarrollar sistemas abiertos. La nota Fundador de Cardano llama «enemiga de la humanidad» a…",
-      "url": "https://www.criptonoticias.com/comunidad/fundador-cardano-llama-enemiga-humanidad-microsoft/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T20:32:25-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "81981c5327",
@@ -348,22 +344,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T13:52:47-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
-    },
-    {
-      "id": "035d8b0887",
-      "titulo": "Bonfire Studios anuncia su cierre once días después de publicar su primer juego",
-      "bajada": "Bonfire Studios ha anunciado su cierre apenas once días después de publicar el acceso anticipado de su primer juego, Arkheron. Leer más",
-      "url": "https://www.eurogamer.es/bonfire-studios-anuncia-su-cierre-once-dias-despues-de-publicar-su-primer-juego",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T19:49:50-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b7957899cd",
@@ -374,7 +357,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T14:03:30-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "035d8b0887",
+      "titulo": "Bonfire Studios anuncia su cierre once días después de publicar su primer juego",
+      "bajada": "Bonfire Studios ha anunciado su cierre apenas once días después de publicar el acceso anticipado de su primer juego, Arkheron. Leer más",
+      "url": "https://www.eurogamer.es/bonfire-studios-anuncia-su-cierre-once-dias-despues-de-publicar-su-primer-juego",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T19:49:50-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -387,7 +383,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T18:40:01-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Meta lanzó en España y la UE Muse, agente de IA gratuito que ejecuta compras, correos y reservas en un computador virtual en la nube y sigue trabajando con la app cerrada. Hay dudas de privacidad."
     },
@@ -402,7 +398,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T09:57:20-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -415,22 +411,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
-    },
-    {
-      "id": "52373293dc",
-      "titulo": "Ranking: Las estaciones de Metro con más departamentos multifamily (y dónde es más caro arrendar)",
-      "bajada": "La estación de Metro Alberto Hurtado es la que lidera en número de unidades, con más de 3.500 departamentos, pero Irarrázaval tiene los arriendos más… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/negocios/metro-ranking-estaciones-caras-arrendar/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T20:12:40-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "426869bf67",
@@ -441,7 +424,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T15:43:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -454,20 +437,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T18:00:24-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Christopher Nolan cuenta que Star Wars: Una nueva esperanza cambió su forma de ver el cine, y que busca transmitir al público esa misma sensación de que todo es posible."
     },
     {
-      "id": "1db4aede3d",
-      "titulo": "Qué hay detrás del interés de Enap por el negocio de los data centers en Magallanes (y su potencial a nivel país)",
-      "bajada": "La estatal Enap firmó un acuerdo con la española Ignis para estudiar una solución energética que combine generación eólica y gas natural. La apuesta busca… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/negocios/enap-desarrollar-data-centers-magallanes/",
+      "id": "52373293dc",
+      "titulo": "Ranking: Las estaciones de Metro con más departamentos multifamily (y dónde es más caro arrendar)",
+      "bajada": "La estación de Metro Alberto Hurtado es la que lidera en número de unidades, con más de 3.500 departamentos, pero Irarrázaval tiene los arriendos más… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/negocios/metro-ranking-estaciones-caras-arrendar/",
       "fuente": "Ex-Ante",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-08T19:27:56-03:00",
-      "puntaje": 43,
+      "publicado": "2026-12-08T20:12:40-03:00",
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -480,48 +463,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T12:02:58-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El ministro Arrau acusó al senador Mirosevic, presidente de la comisión de Seguridad, de frenar proyectos urgentes. Mirosevic calificó las críticas de insulto."
     },
     {
-      "id": "8d2a91d4d5",
-      "titulo": "Un matrimonio pierde el derecho a usar el portón de los vecinos para llegar a su propiedad: la justicia dicta que pueden hacer obras en su casa para entrar y no invadir otra finca por “comodidad”",
-      "bajada": "Por 314 euros de indemnización, un matrimonio de León tendría que permitir que sus vecinos siguiesen pasando por su terreno. Así lo dictaminó inicialmente el Juzgado de Primera Instancia e…",
-      "url": "https://www.genbeta.com/actualidad/matrimonio-pierde-derecho-a-usar-porton-vecinos-para-llegar-a-su-propiedad-justicia-dicta-que-pueden-hacer-obras-su-casa-para-entrar-no-invadir-otra-finca-comodidad",
-      "fuente": "Genbeta",
+      "id": "1db4aede3d",
+      "titulo": "Qué hay detrás del interés de Enap por el negocio de los data centers en Magallanes (y su potencial a nivel país)",
+      "bajada": "La estatal Enap firmó un acuerdo con la española Ignis para estudiar una solución energética que combine generación eólica y gas natural. La apuesta busca… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/enap-desarrollar-data-centers-magallanes/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T13:00:27-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Una pareja de León puede cerrar el portón que usaba el vecindario. La Audiencia consideró que los vecinos pueden abrir accesos propios y pagar las obras."
-    },
-    {
-      "id": "967e8c5902",
-      "titulo": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
-      "bajada": "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo…",
-      "url": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T16:02:19-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Kiruna, en el norte de Suecia, se movió unos 3 km porque la minera LKAB seguía excavando bajo sus edificios. El traslado supera los 3.000 millones de euros y busca proteger el empleo local."
-    },
-    {
-      "id": "b1bc6dd3f1",
-      "titulo": "Las entradas para ver 'Vengadores Doomsday' y 'Dune 3' serán más caras que las del resto de películas: los precios dinámicos llegan a los cines de Estados Unidos",
-      "bajada": "Una cosa a la que nos hemos acostumbrado los espectadores es a pagar lo mismo por ver las películas en la gran pantalla. Bueno, siempre que sea en las mismas condiciones, pues hay casos especiales…",
-      "url": "https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T16:29:25-03:00",
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T19:27:56-03:00",
       "puntaje": 41,
       "destacada": false,
-      "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
+      "resumen": ""
     },
     {
       "id": "03126be6ae",
@@ -537,6 +494,32 @@
       "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
     },
     {
+      "id": "8d2a91d4d5",
+      "titulo": "Un matrimonio pierde el derecho a usar el portón de los vecinos para llegar a su propiedad: la justicia dicta que pueden hacer obras en su casa para entrar y no invadir otra finca por “comodidad”",
+      "bajada": "Por 314 euros de indemnización, un matrimonio de León tendría que permitir que sus vecinos siguiesen pasando por su terreno. Así lo dictaminó inicialmente el Juzgado de Primera Instancia e…",
+      "url": "https://www.genbeta.com/actualidad/matrimonio-pierde-derecho-a-usar-porton-vecinos-para-llegar-a-su-propiedad-justicia-dicta-que-pueden-hacer-obras-su-casa-para-entrar-no-invadir-otra-finca-comodidad",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T13:00:27-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Una pareja de León puede cerrar el portón que usaba el vecindario. La Audiencia consideró que los vecinos pueden abrir accesos propios y pagar las obras."
+    },
+    {
+      "id": "967e8c5902",
+      "titulo": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
+      "bajada": "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo…",
+      "url": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T16:02:19-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Kiruna, en el norte de Suecia, se movió unos 3 km porque la minera LKAB seguía excavando bajo sus edificios. El traslado supera los 3.000 millones de euros y busca proteger el empleo local."
+    },
+    {
       "id": "7daa418e41",
       "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
       "bajada": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la…",
@@ -545,9 +528,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T15:00:20-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
+    },
+    {
+      "id": "b1bc6dd3f1",
+      "titulo": "Las entradas para ver 'Vengadores Doomsday' y 'Dune 3' serán más caras que las del resto de películas: los precios dinámicos llegan a los cines de Estados Unidos",
+      "bajada": "Una cosa a la que nos hemos acostumbrado los espectadores es a pagar lo mismo por ver las películas en la gran pantalla. Bueno, siempre que sea en las mismas condiciones, pues hay casos especiales…",
+      "url": "https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T16:29:25-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
     },
     {
       "id": "9c33194ac5",
@@ -558,7 +554,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Recomiendan La reconquista, de Jonás Trueba, con Itsaso Arana y Francesco Carril: la historia de dos ex enamorados que se reencuentran años después. Disponible en Filmin."
     },
@@ -571,7 +567,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:22-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
     },
@@ -584,7 +580,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T09:19:20-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -597,22 +593,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T13:30:23-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Hemsworth contó que una escena clave de Thor en Vengadores: Doomsday se escribió el día anterior a rodarla, algo asociado a la preferencia de los Russo por improvisar."
-    },
-    {
-      "id": "e17f69bbba",
-      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
-      "bajada": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol…",
-      "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
     },
     {
       "id": "42ce503eec",
@@ -626,6 +609,19 @@
       "puntaje": 34,
       "destacada": false,
       "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
+    },
+    {
+      "id": "e17f69bbba",
+      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+      "bajada": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol…",
+      "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-08T07:00:23-03:00",
+      "puntaje": 33,
+      "destacada": false,
+      "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
     },
     {
       "id": "c4d44d7137",
