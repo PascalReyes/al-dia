@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T20:28:28-03:00",
-  "minutos_lectura": 4,
+  "actualizado": "2026-12-08T21:21:26-03:00",
+  "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -18,7 +18,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T07:09:00-03:00",
-      "puntaje": 90,
+      "puntaje": 88,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "28f1271af9",
+      "titulo": "Muerte de un hombre asiático tras una agresión en el metro de Nueva York desata indignación",
+      "bajada": "Jie Cai Liang, conocido como Jacky, regresaba a casa tras una larga jornada de trabajo en un restaurante chino cuando fue agredido por tres adolescentes en el metro de Nueva York. El ataque comenzó…",
+      "url": "https://www.france24.com/es/video/20261208-muerte-de-un-hombre-asi%C3%A1tico-tras-una-agresi%C3%B3n-en-el-metro-de-nueva-york-desata-indignaci%C3%B3n",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-08T15:54:18-03:00",
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
     },
@@ -33,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T10:28:19-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -48,7 +63,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T12:08:15-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Trump advierte que sin extensión presupuestaria antes del 11 de diciembre habría cierre parcial del Gobierno, sin fondos para Ucrania y con retiro de tropas. Zelenski pide presionar a Moscú."
     },
@@ -63,22 +78,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T18:55:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9c0899ce7d",
+      "titulo": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor",
+      "bajada": "Este miércoles en la mañana el Mandatario anunciará el arribo del nuevo ministro de Vivienda tras la polémica salida de Iván Poduje el viernes pasado. Aunque en los partidos hay una buena opinión…",
+      "url": "https://www.latercera.com/politica/noticia/kast-encabeza-cambio-de-gabinete-en-vivienda-inviste-a-guillermo-rolando-en-medio-de-presion-de-los-partidos-por-un-ajuste-mayor/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T21:05:10-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "07e701e458",
-      "titulo": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
-      "bajada": "El S&P 500 equilibrado, donde todos los valores pesan lo mismo, adelanta al índice tradicional por primera vez desde 2021, impulsado por la rotación hacia otros sectores",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/los-inversores-amplian-sus-apuestas-mas-alla-de-las-grandes-tecnologicas.html",
-      "fuente": "Cinco Días",
+      "id": "7e637b22ac",
+      "titulo": "Las acciones de Microsoft suben después de la apertura en Estados Unidos: Brad Smith explica por qué con una propuesta de 5 puntos",
+      "bajada": "La acción de Microsoft subió un 3,55% después de la apertura en Estados Unidos cuando Brad Smith presentó un plan de seguridad en IA de cinco puntos para el Congreso. El post Las acciones de…",
+      "url": "https://es.beincrypto.com/por-que-subieron-las-acciones-de-microsoft-brad-smith/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [
-        "Diario Financiero"
+        "CriptoNoticias"
       ],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T01:25:00-03:00",
-      "puntaje": 64,
+      "categoria": "cripto",
+      "publicado": "2026-12-08T12:08:16-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -93,21 +121,36 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-08T18:00:22-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "9e449a8cbb",
-      "titulo": "Siria, dos años después de al-Assad: una reconstrucción que no termina de llegar",
-      "bajada": "Dos años después de la caída de Bashar al-Assad, Siria se enfrenta a múltiples crisis, desde tensiones sectarias hasta incursiones israelíes, infraestructuras en ruinas y una economía en deterioro a…",
-      "url": "https://www.france24.com/es/medio-oriente/20261208-siria-dos-a%C3%B1os-despu%C3%A9s-de-al-assad-una-reconstrucci%C3%B3n-que-no-termina-de-llegar",
-      "fuente": "France 24",
+      "id": "52373293dc",
+      "titulo": "Ranking: Las estaciones de Metro con más departamentos multifamily (y dónde es más caro arrendar)",
+      "bajada": "La estación de Metro Alberto Hurtado es la que lidera en número de unidades, con más de 3.500 departamentos, pero Irarrázaval tiene los arriendos más… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/negocios/metro-ranking-estaciones-caras-arrendar/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-08T13:59:49-03:00",
-      "puntaje": 63,
-      "destacada": false,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T20:15:40-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "07e701e458",
+      "titulo": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
+      "bajada": "El S&P 500 equilibrado, donde todos los valores pesan lo mismo, adelanta al índice tradicional por primera vez desde 2021, impulsado por la rotación hacia otros sectores",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/los-inversores-amplian-sus-apuestas-mas-alla-de-las-grandes-tecnologicas.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T01:25:00-03:00",
+      "puntaje": 61,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -121,46 +164,59 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-08T14:10:56-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1db4aede3d",
-      "titulo": "Qué hay detrás del interés de Enap por el negocio de los data centers en Magallanes (y su potencial a nivel país)",
-      "bajada": "La estatal Enap firmó un acuerdo con la española Ignis para estudiar una solución energética que combine generación eólica y gas natural. La apuesta busca… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/negocios/enap-desarrollar-data-centers-magallanes/",
+      "id": "8f5b50ee17",
+      "titulo": "Mayor proyecto de inversión de la era Kast suspende su tramitación hasta marzo tras recibir 1.894 exigencias",
+      "bajada": "El proyecto minero El Abra, ligado a Freeport-McMoRan y Codelco, consiguió una nueva suspensión de su evaluación ambiental y postergó su tramitación hasta marzo de… Lee la nota completa en Ex-Ante |…",
+      "url": "https://www.ex-ante.cl/negocios/el-abra-proyecto-minero-kast-gobierno/",
       "fuente": "Ex-Ante",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-08T19:27:56-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b79036fa30",
-      "titulo": "¿Por qué cae hoy la acción de Casey’s General Stores?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-caseys-general-stores-93CH-3958216",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T19:57:26-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c91638cff1",
-      "titulo": "Tenedores de bonos convertibles de Hertz contratan a Piper Sandler y Akin Gump",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/tenedores-de-bonos-convertibles-de-hertz-contratan-a-piper-sandler-y-akin-gump-93CH-3958214",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T19:51:55-03:00",
+      "publicado": "2026-12-08T20:10:47-03:00",
       "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c7880695f9",
+      "titulo": "Los cincos valores del Ibex que ningún analista aconseja vender",
+      "bajada": "El ejercicio 2026 afronta su recta final con múltiples incógnitas aún por desvelar, comenzado hoy mismo por la Fed. De los 35 valores del Ibex, solo cinco se mantienen inmunes a las recomendaciones…",
+      "url": "https://www.expansion.com/mercados/2026/12/09/cincos-valores-ibex-analista-aconseja-vender.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T20:36:46-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ebd25fc413",
+      "titulo": "Ante el alto desempleo, Puerto Montt solicitó al Gobierno agilizar concesiones salmoneras",
+      "bajada": "El alcalde de Puerto Montt, Rodrigo Wainraihgt, emplazó al Gobierno a agilizar las concesiones salmoneras como una medida para impulsar la inversión, reactivar la economía y generar empleo, ante la…",
+      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/ante-el-alto-desempleo-puerto-montt-solicito-al-gobierno-agilizar/2026-12-08/190024.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T19:00:24-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e97424a9e6",
+      "titulo": "Samsung adquiere Modexus Solutions por 14.500 millones de dólares para refrigeración con IA",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/samsung-adquiere-modexus-solutions-por-14500-millones-de-dolares-para-refrigeracion-con-ia-3958242",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T20:23:10-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -175,22 +231,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T17:25:00-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
-    },
-    {
-      "id": "008f386446",
-      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
-      "bajada": "La presencia de la titular de Ciencia en la ceremonia estaba en duda debido a un despliegue en la Región de Coquimbo, por actividades relacionadas con la inauguración de la cámara del Observatorio…",
-      "url": "https://www.latercera.com/politica/noticia/por-compromisos-previos-en-coquimbo-lincolao-se-resta-de-la-ceremonia-de-cambio-de-gabinete-tras-salida-de-poduje/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-08T17:54:19-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
+      "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
     },
     {
       "id": "ddf9e8d16b",
@@ -203,9 +246,35 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-08T07:40:00-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El Banco de Inglaterra y la FCA preparan una hoja de ruta para tokenizar mercados mayoristas: régimen permanente hacia mediados de 2028 y un bono digital, DIGIT, en 2027."
+    },
+    {
+      "id": "008f386446",
+      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
+      "bajada": "La presencia de la titular de Ciencia en la ceremonia estaba en duda debido a un despliegue en la Región de Coquimbo, por actividades relacionadas con la inauguración de la cámara del Observatorio…",
+      "url": "https://www.latercera.com/politica/noticia/por-compromisos-previos-en-coquimbo-lincolao-se-resta-de-la-ceremonia-de-cambio-de-gabinete-tras-salida-de-poduje/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T17:54:19-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
+    },
+    {
+      "id": "4c85a2d46a",
+      "titulo": "Ferretería Yolito reordena su operación para 2027 y evalúa expandirse hacia el sur con bodegas",
+      "bajada": "La empresa familiar de origen asturiano, que desde 1966 está en el rubro, ve en la reactivación de la construcción privada una oportunidad para crecer durante el próximo año.",
+      "url": "http://www.df.cl/empresas/industria/ferreteria-yolito-reordena-su-operacion-para-2027-y-evalua-expandirse-hacia",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T18:05:37-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "La cadena de cuatro locales espera vender US$60 millones en 2026 tras perder tres puntos de margen. Se reestructura hace seis meses y ve en la construcción privada su oportunidad."
     },
     {
       "id": "c4c0d5975c",
@@ -216,9 +285,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T19:45:31-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "EthLabs lanzó tres redes de prueba para medir cuán rápido Ethereum procesa votos con firmas poscuánticas, con la meta de estar lista hacia 2027."
     },
     {
       "id": "035d8b0887",
@@ -229,7 +298,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T19:49:50-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -242,7 +311,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T14:03:30-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -255,22 +324,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T17:54:06-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Copahue acordó comprar el Paseo San Damián, en Las Condes, por unos US$43 millones. Planea torres de viviendas y un mall con una inversión cercana a US$200 millones."
-    },
-    {
-      "id": "4c85a2d46a",
-      "titulo": "Ferretería Yolito reordena su operación para 2027 y evalúa expandirse hacia el sur con bodegas",
-      "bajada": "La empresa familiar de origen asturiano, que desde 1966 está en el rubro, ve en la reactivación de la construcción privada una oportunidad para crecer durante el próximo año.",
-      "url": "http://www.df.cl/empresas/industria/ferreteria-yolito-reordena-su-operacion-para-2027-y-evalua-expandirse-hacia",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T18:05:37-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "0ee85d2e5a",
@@ -281,9 +337,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T19:24:27-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Usuarios bitcoiner se burlaron de la advertencia del CEO de Cloudflare sobre la criptografía de Bitcoin, imitando su tono sin aportar pruebas técnicas de fallas."
     },
     {
       "id": "81981c5327",
@@ -296,7 +352,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T13:52:47-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
     },
@@ -309,22 +365,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T18:40:01-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Meta lanzó en España y la UE Muse, agente de IA gratuito que ejecuta compras, correos y reservas en un computador virtual en la nube y sigue trabajando con la app cerrada. Hay dudas de privacidad."
-    },
-    {
-      "id": "22814f5db0",
-      "titulo": "El nuevo chip cuántico de China pone cifras reales a la amenaza sobre Bitcoin",
-      "bajada": "Un experimento de científicos chinos logra operaciones lógicas con corrección de errores, pero una barrera técnica todavía resguarda las wallets digitales. La nota El nuevo chip cuántico de China…",
-      "url": "https://www.criptonoticias.com/tecnologia/nuevo-chip-cuantico-china-pone-cifras-reales-amenaza-bitcoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T18:07:38-03:00",
       "puntaje": 53,
       "destacada": false,
-      "resumen": "Un laboratorio chino logró operaciones cuánticas con corrección de errores en su chip Zuchongzhi 3.2. Google estima que atacar Bitcoin requeriría 1.200 a 1.450 qubits lógicos."
+      "resumen": "Meta lanzó en España y la UE Muse, agente de IA gratuito que ejecuta compras, correos y reservas en un computador virtual en la nube y sigue trabajando con la app cerrada. Hay dudas de privacidad."
     },
     {
       "id": "0fbfb1fe03",
@@ -335,22 +378,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
     },
     {
-      "id": "1997fe7512",
-      "titulo": "Entre el futuro cuántico y un presente bajista: la paradoja de Hyperliquid",
-      "bajada": "Hyperliquid registra ingresos récord y prepara su infraestructura para resistir la amenaza cuántica. Sin embargo, HYPE sigue perdiendo valor. La nota Entre el futuro cuántico y un presente bajista…",
-      "url": "https://www.criptonoticias.com/mercados/entre-futuro-cuantico-presente-bajista-paradoja-hyperliquid/",
+      "id": "22814f5db0",
+      "titulo": "El nuevo chip cuántico de China pone cifras reales a la amenaza sobre Bitcoin",
+      "bajada": "Un experimento de científicos chinos logra operaciones lógicas con corrección de errores, pero una barrera técnica todavía resguarda las wallets digitales. La nota El nuevo chip cuántico de China…",
+      "url": "https://www.criptonoticias.com/tecnologia/nuevo-chip-cuantico-china-pone-cifras-reales-amenaza-bitcoin/",
       "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-08T17:44:13-03:00",
-      "puntaje": 52,
+      "publicado": "2026-12-08T18:07:38-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Hyperliquid logró ingresos semanales récord de US$32,8 millones y prepara su red ante la amenaza cuántica, aunque su token HYPE acumula una caída de 23,6% en 30 días."
+      "resumen": "Un laboratorio chino logró operaciones cuánticas con corrección de errores en su chip Zuchongzhi 3.2. Google estima que atacar Bitcoin requeriría 1.200 a 1.450 qubits lógicos."
     },
     {
       "id": "9f681a678f",
@@ -361,9 +404,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T18:00:24-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Christopher Nolan cuenta que Star Wars: Una nueva esperanza cambió su forma de ver el cine, y que busca transmitir al público esa misma sensación de que todo es posible."
+    },
+    {
+      "id": "1db4aede3d",
+      "titulo": "Qué hay detrás del interés de Enap por el negocio de los data centers en Magallanes (y su potencial a nivel país)",
+      "bajada": "La estatal Enap firmó un acuerdo con la española Ignis para estudiar una solución energética que combine generación eólica y gas natural. La apuesta busca… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/enap-desarrollar-data-centers-magallanes/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T19:27:56-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1690c7d0c0",
@@ -376,7 +432,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T09:57:20-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -389,7 +445,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T15:43:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -402,7 +458,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T13:00:27-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Una pareja de León puede cerrar el portón que usaba el vecindario. La Audiencia consideró que los vecinos pueden abrir accesos propios y pagar las obras."
     },
@@ -415,22 +471,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T16:02:19-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Kiruna, en el norte de Suecia, se movió unos 3 km porque la minera LKAB seguía excavando bajo sus edificios. El traslado supera los 3.000 millones de euros y busca proteger el empleo local."
-    },
-    {
-      "id": "b1bc6dd3f1",
-      "titulo": "Las entradas para ver 'Vengadores Doomsday' y 'Dune 3' serán más caras que las del resto de películas: los precios dinámicos llegan a los cines de Estados Unidos",
-      "bajada": "Una cosa a la que nos hemos acostumbrado los espectadores es a pagar lo mismo por ver las películas en la gran pantalla. Bueno, siempre que sea en las mismas condiciones, pues hay casos especiales…",
-      "url": "https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-08T16:29:25-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
     },
     {
       "id": "21c55e53a0",
@@ -441,9 +484,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T12:02:58-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El ministro Arrau acusó al senador Mirosevic, presidente de la comisión de Seguridad, de frenar proyectos urgentes. Mirosevic calificó las críticas de insulto."
+    },
+    {
+      "id": "b1bc6dd3f1",
+      "titulo": "Las entradas para ver 'Vengadores Doomsday' y 'Dune 3' serán más caras que las del resto de películas: los precios dinámicos llegan a los cines de Estados Unidos",
+      "bajada": "Una cosa a la que nos hemos acostumbrado los espectadores es a pagar lo mismo por ver las películas en la gran pantalla. Bueno, siempre que sea en las mismas condiciones, pues hay casos especiales…",
+      "url": "https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-08T16:29:25-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
     },
     {
       "id": "7daa418e41",
@@ -454,22 +510,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T15:00:20-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
-    },
-    {
-      "id": "19de3d2c56",
-      "titulo": "SMA dicta nuevas medidas urgentes a Anglo American por contingencia en Los Bronces y minera informa avances",
-      "bajada": "La compañía indicó que se continúa hacia la estabilización de los sistemas, lo que está permitiendo una mejora de los indicadores de calidad del agua en el río Mapocho, que se verá reflejada…",
-      "url": "http://www.df.cl/empresas/mineria/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-07T20:37:30-03:00",
       "puntaje": 44,
       "destacada": false,
-      "resumen": "La SMA ordenó a Anglo American nuevas medidas urgentes para vigilar Los Bronces durante el deshielo. La descarga al río bajó casi por completo y el agua mejora; sigue la investigación."
+      "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
     },
     {
       "id": "03126be6ae",
@@ -480,7 +523,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T09:55:26-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
     },
@@ -493,7 +536,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Recomiendan La reconquista, de Jonás Trueba, con Itsaso Arana y Francesco Carril: la historia de dos ex enamorados que se reencuentran años después. Disponible en Filmin."
     },
@@ -506,7 +549,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:22-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
     },
@@ -519,7 +562,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T13:30:23-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Hemsworth contó que una escena clave de Thor en Vengadores: Doomsday se escribió el día anterior a rodarla, algo asociado a la preferencia de los Russo por improvisar."
     },
@@ -532,22 +575,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T09:19:20-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "ad97be7fd6",
-      "titulo": "Tohá afirma que salida de Poduje busca recuperar “autoridad presidencial” de Kast, pero duda del resultado: “Se socava la confianza ciudadana”",
-      "bajada": "La exjefa de gabinete del expresidente Boric cuestionó la efectividad de tal estrategia, debido a la falta de \"consistencia\" en el jefe de Estado de aplicar la misma vara para evaluar a otros…",
-      "url": "https://www.latercera.com/politica/noticia/toha-afirma-que-salida-de-poduje-busca-recuperar-autoridad-presidencial-de-kast-pero-duda-del-resultado-se-socaba-la-confianza-ciudadana/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-08T00:49:04-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "Carolina Tohá (PPD) cree que la salida de Poduje busca reforzar la autoridad de Kast, pero duda que funcione porque el Presidente no exige lo mismo a otros ministros."
     },
     {
       "id": "42ce503eec",
@@ -558,7 +588,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
     },
@@ -571,35 +601,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T07:00:23-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
-    },
-    {
-      "id": "06da54a82b",
-      "titulo": "Presidente Kast se reúne con Kaiser en medio de creciente molestia de los libertarios con el gobierno",
-      "bajada": "El líder del PNL llegó ayer hasta el Palacio de La Moneda, donde estuvo reunido por cerca de dos horas con el Mandatario. Calificó la conversación como \"muy grata\", aunque descartó un desembarco del…",
-      "url": "https://www.latercera.com/politica/noticia/presidente-kast-se-reune-con-kaiser-en-medio-de-creciente-molestia-de-los-libertarios-con-el-gobierno/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-07T20:37:54-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "Johannes Kaiser, líder del PNL, se reunió casi dos horas con Kast en La Moneda en medio del malestar libertario. Descartó que su partido se sume al gabinete."
-    },
-    {
-      "id": "9181fb6b56",
-      "titulo": "Ante el alza del combustible, Latam recurre a la tecnología para ahorrar hasta US$ 30 millones al año",
-      "bajada": "La aerolínea comenzó a implementar en su flota un software que entrega a los pilotos recomendaciones de velocidad y altitud en tiempo real y que permitiría reducir el consumo en hasta 7 millones de…",
-      "url": "http://www.df.cl/empresas/industria/ante-el-alza-del-combustible-latam-recurre-a-la-tecnologia-para-ahorrar",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T12:25:33-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "Latam incorporó un software que indica a los pilotos la velocidad y altitud más eficientes en vuelo, con un ahorro estimado de entre US$ 18 y 30 millones al año."
     },
     {
       "id": "c4d44d7137",
