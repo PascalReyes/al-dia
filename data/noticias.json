@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-09T08:02:52-03:00",
+  "actualizado": "2026-12-09T08:21:43-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,9 +17,24 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T13:52:47-03:00",
-      "puntaje": 80,
+      "puntaje": 79,
       "destacada": true,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
+    },
+    {
+      "id": "9c0899ce7d",
+      "titulo": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor",
+      "bajada": "Este miércoles en la mañana el Mandatario anunciará el arribo del nuevo ministro de Vivienda tras la polémica salida de Iván Poduje el viernes pasado. Aunque en los partidos hay una buena opinión…",
+      "url": "https://www.latercera.com/politica/noticia/kast-encabeza-cambio-de-gabinete-en-vivienda-inviste-a-guillermo-rolando-en-medio-de-presion-de-los-partidos-por-un-ajuste-mayor/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T21:05:10-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "Kast nombra a Guillermo Rolando, exsubsecretario con Piñera, en Vivienda por la salida de Poduje. Los partidos piden un ajuste mayor del gabinete y el Presidente se resiste."
     },
     {
       "id": "1dd4b0f611",
@@ -33,7 +48,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T17:25:00-03:00",
-      "puntaje": 73,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
     },
@@ -50,7 +65,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T09:36:00-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -65,7 +80,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-09T05:02:18-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -80,9 +95,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T02:49:00-03:00",
-      "puntaje": 69,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "008f386446",
+      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
+      "bajada": "La presencia de la titular de Ciencia en la ceremonia estaba en duda debido a un despliegue en la Región de Coquimbo, por actividades relacionadas con la inauguración de la cámara del Observatorio…",
+      "url": "https://www.latercera.com/politica/noticia/por-compromisos-previos-en-coquimbo-lincolao-se-resta-de-la-ceremonia-de-cambio-de-gabinete-tras-salida-de-poduje/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-08T17:54:19-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
     },
     {
       "id": "84d583e2a7",
@@ -95,19 +123,6 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T14:09:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a8ccc4f3cd",
-      "titulo": "Acción de Stellantis cae a mínimos desde su creación en medio de dudas sobre su plan de recuperación",
-      "bajada": "Analistas ponen en duda el plan de recuperación de 60.000 millones de euros de la dueña de Jeep, Fiat y Peugeot, mientras Moody’s cambió a negativa la perspectiva de sus bonos.",
-      "url": "https://www.latercera.com/pulso/noticia/accion-de-stellantis-cae-a-minimos-desde-su-creacion-en-medio-de-dudas-sobre-su-plan-de-recuperacion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-09T07:59:21-03:00",
       "puntaje": 66,
       "destacada": true,
       "resumen": ""
@@ -121,8 +136,34 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T07:37:02-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a8ccc4f3cd",
+      "titulo": "Acción de Stellantis cae a mínimos desde su creación en medio de dudas sobre su plan de recuperación",
+      "bajada": "Analistas ponen en duda el plan de recuperación de 60.000 millones de euros de la dueña de Jeep, Fiat y Peugeot, mientras Moody’s cambió a negativa la perspectiva de sus bonos.",
+      "url": "https://www.latercera.com/pulso/noticia/accion-de-stellantis-cae-a-minimos-desde-su-creacion-en-medio-de-dudas-sobre-su-plan-de-recuperacion/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-09T07:59:21-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": "Stellantis llegó a su menor valor bursátil desde 2021, con una caída cercana a 69% en el año, por dudas sobre su plan de recuperación, rebajas de bancos y perspectiva negativa de Moody's."
+    },
+    {
+      "id": "243d9e7c45",
+      "titulo": "¿Por qué sube hoy la acción de Zimmer Biomet?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-zimmer-biomet-93CH-3958765",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T07:25:01-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -134,21 +175,21 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T07:44:50-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "Hoy la Fed decide su tasa y el mercado da por hecha un alza de 0,25 puntos, a 4,25%. El dólar se mantiene estable y Wall Street baja, atento a las proyecciones y al mensaje de Kevin Warsh."
     },
     {
-      "id": "8b2cfa3a01",
-      "titulo": "La Fed decide hoy y arranca la ola final de reuniones de bancos centrales de 2026: qué esperar",
-      "bajada": "La Reserva Federal se encamina hacia una nueva subida de tasas, mientras los bancos centrales de América Latina enfrentan renovadas presiones inflacionarias. El calendario también incluye decisiones…",
-      "url": "https://www.bloomberglinea.com/mercados/la-fed-decide-hoy-y-arranca-la-ola-final-de-reuniones-de-bancos-centrales-de-2026-que-esperar/",
-      "fuente": "Bloomberg Línea",
+      "id": "105a290add",
+      "titulo": "BME y el Banco Europeo de Inversiones se alían para incentivar las salidas a Bolsa",
+      "bajada": "Bolsas y Mercados Españoles (BME) ha firmado un acuerdo con el Banco Europeo de Inversiones (BEI) con el objetivo de impulsar las salidas a Bolsa. En un acto celebrado en la Bolsa de Madrid ambas…",
+      "url": "https://www.expansion.com/mercados/2026/12/09/bme-banco-europeo-inversiones-alian-incentivar-salidas-bolsa.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-09T08:00:01-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "categoria": "acciones",
+      "publicado": "2026-12-09T08:13:39-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -162,9 +203,9 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-09T06:09:24-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
-      "resumen": ""
+      "resumen": "GameStop vendió unos 3.858 bitcoin por US$328,7 millones, a un promedio de US$85.200, bajo los cerca de US$106.000 que pagó en 2025, según su 10-Q ante la SEC."
     },
     {
       "id": "f4ce1a3e14",
@@ -175,7 +216,33 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T07:12:00-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8b2cfa3a01",
+      "titulo": "La Fed decide hoy y arranca la ola final de reuniones de bancos centrales de 2026: qué esperar",
+      "bajada": "La Reserva Federal se encamina hacia una nueva subida de tasas, mientras los bancos centrales de América Latina enfrentan renovadas presiones inflacionarias. El calendario también incluye decisiones…",
+      "url": "https://www.bloomberglinea.com/mercados/la-fed-decide-hoy-y-arranca-la-ola-final-de-reuniones-de-bancos-centrales-de-2026-que-esperar/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T08:00:01-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "La Fed da hoy su última decisión del año, con alza de 0,25 puntos descontada. Siguen reuniones de bancos centrales donde la inflación limita los recortes en Brasil, Perú, Chile, México y Colombia."
+    },
+    {
+      "id": "d4d153680b",
+      "titulo": "¿Por qué las acciones de Gloo se disparan hoy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-gloo-se-disparan-hoy-93CH-3958807",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T08:01:28-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -188,9 +255,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La CPC proyecta que el PIB de Chile caerá 0,3% en 2026 y crecerá cerca de 3,3% en 2027. El desempleo, hoy en 10%, promediaría unos 8,6% el próximo año."
     },
     {
       "id": "88dc170afb",
@@ -201,9 +268,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Economistas esperan que el Banco Central confirme en el Ipom una caída del PIB de 0,3% a 0,5% en 2026, inflación cercana a 5% este año y crecimiento de unos 3% en 2027."
     },
     {
       "id": "1ffa44cc47",
@@ -214,22 +281,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "159dc8acf9",
-      "titulo": "Nvidia hoy: vence el plazo del 10-Q y el mercado en vilo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/nvidia-hoy-vence-el-plazo-del-10q-y-el-mercado-en-vilo-3958789",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T07:40:56-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Para Ignacio Pérez, el proyecto MK4 bajaría la mayoría exigida en decisiones clave de dos tercios a cuatro séptimos, debilitando a los minoritarios y yendo contra el objetivo de atraer inversión."
     },
     {
       "id": "c6ba5c442f",
@@ -240,20 +294,46 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T07:44:20-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Samsung comprará en efectivo la estadounidense Modexus Solutions, de refrigeración de centros de datos, por unos US$14.500 millones. Sería su mayor adquisición y cerraría a mediados de 2027."
+    },
+    {
+      "id": "447c3f1d93",
+      "titulo": "Los expertos lo tienen claro: \"No hay más calvicie que antes, pero ya no se asume la pérdida de cabello por la presión estética\"",
+      "bajada": "Basta con asomarse a las redes sociales para tener la impresión de que vivimos en una epidemia de alopecia, puesto que las clínicas capilares se multiplican y los famosos hablan abiertamente de sus…",
+      "url": "https://www.xataka.com/medicina-y-salud/expertos-tienen-claro-no-hay-calvicie-que-antes-no-se-asume-perdida-cabello-presion-estetica",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-09T08:01:59-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8f236f8333",
-      "titulo": "En su afán por rentabilizar el fútbol, Movistar ha tomado una decisión histórica: abrir la Champions a clientes de otro operador",
-      "bajada": "Por primera vez en su historia, Movistar va a permitir a clientes de otros operadores ver todos los partidos de Champions (y no uno por jornada como hasta ahora) a través de la app de Movistar Plus…",
-      "url": "https://www.xataka.com/telecomunicaciones/su-afan-rentabilizar-futbol-movistar-ha-tomado-decision-historica-abrir-champions-a-clientes-otro-operador",
+      "id": "7c1e3b75d3",
+      "titulo": "Cambios en los sueldos de 2027: una posible derogación de la legislación laboral de Sánchez y subidas en ciertos sectores",
+      "bajada": "Parece que haya pasado un mes, pero todavía no hacen ni diez días de las Elecciones Generales que dieron la ansiada victoria a la coalición entre derecha y ultraderecha española . Aunque todavía se…",
+      "url": "https://www.xataka.com/empresas-y-economia/cambios-sueldos-2027-posible-derogacion-legislacion-laboral-sanchez-subidas-ciertos-sectores",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-09T07:56:46-03:00",
-      "puntaje": 62,
+      "publicado": "2026-12-09T08:07:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bdf6884ce1",
+      "titulo": "\"Han prohibido las matemáticas\": Anthropic prohíbe usar Claude para investigar cómo romper el cifrado de internet",
+      "bajada": "La ola de descubrimientos matemáticos que la semana pasada hizo tambalearse los cimientos de toda la criptografía de internet ya están teniendo sus primeras consecuencias. Anthropic ha actualizado…",
+      "url": "https://www.xataka.com/seguridad/han-prohibido-matematicas-anthropic-prohibe-usar-claude-para-investigar-como-romper-cifrado-internet",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-09T08:10:00-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -266,9 +346,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T06:00:01-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Hacienda incorporará al menos tres indicaciones de la UDI, la DC y el FA al reajuste del sector público, entre ellas eliminar el Consejo de Asignaciones Parlamentarias, para sumar apoyos."
     },
     {
       "id": "cad7fbd6d5",
@@ -279,35 +359,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T06:00:01-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El diputado Cristián Tapia (PPD) acusa al PS de endurecer el trato hacia su partido y propone buscar un camino propio con la DC, el PL y otros movimientos, citando el cambio en Constitución."
     },
     {
-      "id": "798cca8bf5",
-      "titulo": "¿Por qué cae hoy la acción de Uber?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-uber-93CH-3958760",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T07:22:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ae70a0d6a7",
-      "titulo": "Una noche de incertidumbre en torno a Mercurio: la ESA y JAXA separan hoy las dos naves de BepiColombo",
-      "bajada": "En 2018, una nave europea y otra japonesa comenzaron un viaje unidas como siamesas para estudiar Mercurio como nadie lo ha hecho antes. El trayecto ha sido largo y no exento de dificultades, pero…",
-      "url": "https://www.xataka.com/espacio/noche-incertidumbre-torno-a-mercurio-esa-jaxa-separan-hoy-dos-naves-bepicolombo",
+      "id": "8f236f8333",
+      "titulo": "En su afán por rentabilizar el fútbol, Movistar ha tomado una decisión histórica: abrir la Champions a clientes de otro operador",
+      "bajada": "Por primera vez en su historia, Movistar va a permitir a clientes de otros operadores ver todos los partidos de Champions (y no uno por jornada como hasta ahora) a través de la app de Movistar Plus…",
+      "url": "https://www.xataka.com/telecomunicaciones/su-afan-rentabilizar-futbol-movistar-ha-tomado-decision-historica-abrir-champions-a-clientes-otro-operador",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-09T07:40:50-03:00",
-      "puntaje": 61,
+      "publicado": "2026-12-09T07:56:46-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Movistar permite que clientes de otros operadores vean la Champions y otras copas hasta junio de 2027 con una tarjeta de 49 euros que compra un abonado al paquete de fútbol, para una sola persona."
     },
     {
       "id": "88d49b228f",
@@ -318,9 +385,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Autoridades regionales de Colombia, como la gobernadora del Chocó, se forman en MIT y Harvard con LDG Corporation. El plan incluye acuerdos por más de US$145 millones, sobre todo para el Chocó."
     },
     {
       "id": "27fd5cdfa7",
@@ -331,9 +398,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La Fundación Rockefeller ve en la falta de financiamiento energético de Colombia un espacio para capital filantrópico que asuma riesgos. Firmará un memorando con Energy Valley y evalúa La Guajira."
     },
     {
       "id": "55d1dcb5e6",
@@ -344,9 +411,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La inflación anual de Colombia subió a 6,62% en noviembre, la mayor desde julio de 2024. Podría mantener la tasa en 12,25% por más tiempo y complicar la negociación del salario mínimo de 2027."
     },
     {
       "id": "1cd39c7e84",
@@ -357,7 +424,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T07:00:18-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -370,9 +437,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T07:10:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Anthropic prohíbe usar Claude para crear métodos que rompan el cifrado de uso masivo o resolver los problemas matemáticos que lo sustentan, tras reconocer con OpenAI fallos detectados por sus modelos."
     },
     {
       "id": "e6bb721124",
@@ -383,7 +450,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T07:40:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5fb9311922",
+      "titulo": "\"ChatGPT es el juego que más me entusiasma\". El cofundador de EA quiere hacer con la IA lo que Duolingo hizo con el aprendizaje de idiomas",
+      "bajada": "Mientras buena parte de la industria, incluidos muchos jugadores, sigue mirando con recelo y dudas la irrupción de la IA en el desarrollo activo de videojuegos, cada vez más veteranos y compañías…",
+      "url": "https://www.3djuegos.com/pc/noticias/chatgpt-juego-que-me-entusiasma-cofundador-ea-quiere-hacer-ia-que-duolingo-hizo-aprendizaje-idiomas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-09T08:00:53-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -398,35 +478,9 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
-    },
-    {
-      "id": "c1ea7e6323",
-      "titulo": "Gijón ya multa con 200 euros a los dueños que pasean perros con una correa superior a dos metros",
-      "bajada": "Gijón ya cuenta con una norma que dice cuánto puede medir una correa. Desde el 1 de diciembre, pasear a un perro con una de más de dos metros cuesta 200 euros . La Ordenanza de Protección y…",
-      "url": "https://www.xataka.com/magnet/gijon-multa-200-euros-a-duenos-que-pasean-perros-correa-superior-a-dos-metros",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-09T07:20:53-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "56d2e5bff2",
-      "titulo": "¿Claude acaba de encontrar un nuevo planeta? Así está el candidato ahora",
-      "bajada": "Claude, la inteligencia artificial de Anthropic, ayudó a identificar un nuevo candidato a planeta enano usando datos públicos de telescopios. La búsqueda originalmente era para encontrar el Planeta…",
-      "url": "https://es.beincrypto.com/claude-planeta-nueve-candidato-a-planeta-enano/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-09T07:21:53-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "76aa4bd96d",
@@ -437,7 +491,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T07:37:24-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -450,7 +504,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T07:01:01-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -463,7 +517,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T07:19:22-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -476,20 +530,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T07:20:00-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "9f8481de93",
-      "titulo": "'La bola negra' se marca 7 nominaciones históricas a los Globos de Oro. Naturalmente, los Javis están como unas castañuelas: \"Es un honor\"",
-      "bajada": "Tras su éxito en la taquilla nacional e internacional, 'La bola negra' continúa haciendo historia. Ya tenemos la lista completa a los candidatos para los Globos de Oro 2027 , y la película de Javier…",
-      "url": "https://www.espinof.com/globos-de-oro/bola-negra-se-marca-7-nominaciones-historicas-a-globos-oro-naturalmente-javis-estan-como-unas-castanuelas-honor",
-      "fuente": "Espinof",
+      "id": "56d2e5bff2",
+      "titulo": "¿Claude acaba de encontrar un nuevo planeta? Así está el candidato ahora",
+      "bajada": "Claude, la inteligencia artificial de Anthropic, ayudó a identificar un nuevo candidato a planeta enano usando datos públicos de telescopios. La búsqueda originalmente era para encontrar el Planeta…",
+      "url": "https://es.beincrypto.com/claude-planeta-nueve-candidato-a-planeta-enano/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-09T07:30:56-03:00",
-      "puntaje": 58,
+      "categoria": "cripto",
+      "publicado": "2026-12-09T07:21:53-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -502,45 +556,19 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T06:56:47-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d407960ea8",
-      "titulo": "South of Midnight se adaptará a serie de televisión",
-      "bajada": "Higher Ground Productions, la compañía fundada por Barack y Michelle Obama, se encargará de adaptar el videojuego South of Midnight a televisión. Leer más",
-      "url": "https://www.eurogamer.es/south-of-midnight-se-adaptara-a-serie-de-television",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-09T07:01:20-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7aece28c76",
-      "titulo": "Nubank celebró su quinto aniversario en Wall Street con el tradicional toque de campana en el NYSE",
-      "bajada": "El banco digital tuvo su primer Investors Day. En una carta a clientes, su fundador y CEO, David Vélez, expuso la estrategia de la compañía y se mostró confiado en que liderará una revolución del…",
-      "url": "https://www.bloomberglinea.com/mercados/nubank-celebro-su-quinto-aniversario-en-wall-street-con-el-tradicional-toque-de-campana-en-el-nyse/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T15:53:14-03:00",
       "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "1f70da171f",
-      "titulo": "El nuevo papel de Millie Bobby Brown en Netflix tras 'Stranger Things' y 'Enola Holmes': ya están disponibles las primeras imágenes de 'Just Picture It'",
-      "bajada": "Con tan solo 22 años, Brown es una de las mayores estrellas de la plataforma de 'streaming' y regresa con una nueva comedia romántica",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236188/",
-      "fuente": "SensaCine",
+      "id": "9f8481de93",
+      "titulo": "'La bola negra' se marca 7 nominaciones históricas a los Globos de Oro. Naturalmente, los Javis están como unas castañuelas: \"Es un honor\"",
+      "bajada": "Tras su éxito en la taquilla nacional e internacional, 'La bola negra' continúa haciendo historia. Ya tenemos la lista completa a los candidatos para los Globos de Oro 2027 , y la película de Javier…",
+      "url": "https://www.espinof.com/globos-de-oro/bola-negra-se-marca-7-nominaciones-historicas-a-globos-oro-naturalmente-javis-estan-como-unas-castanuelas-honor",
+      "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-09T07:00:00-03:00",
+      "publicado": "2026-12-09T07:30:56-03:00",
       "puntaje": 56,
       "destacada": false,
       "resumen": ""
@@ -554,7 +582,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T06:30:56-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -567,19 +595,6 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T06:36:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5a1a2b4809",
-      "titulo": "SpaceX calienta motores: a por la directriz bajista",
-      "bajada": "Tesla y SpaceX no logran ponerse de acuerdo en los términos de su unión, dando al traste con la macrooperación que habría dado lugar a un gigante de más de 3,5 billones de dólares. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/09/spacex-calienta-motores-directriz-bajista.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T04:49:10-03:00",
       "puntaje": 53,
       "destacada": false,
       "resumen": ""
@@ -593,7 +608,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T04:57:59-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -606,61 +621,48 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T06:11:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d91ac2f4ba",
-      "titulo": "Mundial 2026, Ceuta, farmear aura, ‘La Bola Negra’ y más: Google revela lo más buscado en España este año",
-      "bajada": "Con el final de 2026 a pocos días de distancia, Google ha revelado lo más buscado del año en España. Como ya se ha vuelto una costumbre, la empresa de Mountain View ha publicado los listados con los…",
-      "url": "https://hipertextual.com/internet/esto-ha-sido-lo-mas-buscado-en-google-espana-en-2026/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-09T05:00:00-03:00",
       "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "9c0899ce7d",
-      "titulo": "Kast encabeza cambio de gabinete en Vivienda: inviste a Guillermo Rolando en medio de presión de los partidos por un ajuste mayor",
-      "bajada": "Este miércoles en la mañana el Mandatario anunciará el arribo del nuevo ministro de Vivienda tras la polémica salida de Iván Poduje el viernes pasado. Aunque en los partidos hay una buena opinión…",
-      "url": "https://www.latercera.com/politica/noticia/kast-encabeza-cambio-de-gabinete-en-vivienda-inviste-a-guillermo-rolando-en-medio-de-presion-de-los-partidos-por-un-ajuste-mayor/",
-      "fuente": "La Tercera",
+      "id": "f5f60e365f",
+      "titulo": "272 millones de visualizaciones en 24 horas. La película de ciencia ficción de 2027 que rompe récords seis meses antes de su estreno",
+      "bajada": "Un buen medidor para conocer el interés del público es la respuesta que provoca su tráiler. Luego no es necesariamente una garantía de éxito, pero que mucha gente se moleste en verlo deja claro que…",
+      "url": "https://www.espinof.com/estrenos/272-millones-visualizaciones-24-horas-pelicula-ciencia-ficcion-2027-que-rompe-records-seis-meses-antes-su-estreno",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-08T21:05:10-03:00",
-      "puntaje": 43,
+      "categoria": "cine",
+      "publicado": "2026-12-09T06:00:57-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Kast nombra a Guillermo Rolando, exsubsecretario con Piñera, en Vivienda por la salida de Poduje. Los partidos piden un ajuste mayor del gabinete y el Presidente se resiste."
+      "resumen": ""
     },
     {
-      "id": "008f386446",
-      "titulo": "Pese a dudas sobre su asistencia: Lincolao participará en ceremonia de cambio de gabinete tras salida de Poduje",
-      "bajada": "La presencia de la titular de Ciencia en la ceremonia estaba en duda debido a un despliegue en la Región de Coquimbo, por actividades relacionadas con la inauguración de la cámara del Observatorio…",
-      "url": "https://www.latercera.com/politica/noticia/por-compromisos-previos-en-coquimbo-lincolao-se-resta-de-la-ceremonia-de-cambio-de-gabinete-tras-salida-de-poduje/",
-      "fuente": "La Tercera",
+      "id": "9ee6000295",
+      "titulo": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+      "bajada": "Hacienda ingresa entre enero y octubre 42.500 millones, más que en el mismo periodo de 2007, que hasta ahora marcaba el tope histórico de este tributo",
+      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-08T17:54:19-03:00",
-      "puntaje": 40,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-09T01:45:01-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
+      "resumen": ""
     },
     {
-      "id": "21c55e53a0",
-      "titulo": "Gobierno reitera críticas a Mirosevic por demoras en agenda de seguridad y acusa que “no respeta urgencias”",
-      "bajada": "“La urgencia no está siendo respetada, los proyectos que están con discusión inmediata, que es el máximo de urgencia por parte del gobierno, no se citan, se citan otras cosas, y bueno, la agenda de…",
-      "url": "https://www.latercera.com/politica/noticia/gobierno-reitera-criticas-a-mirosevic-por-demoras-en-agenda-de-seguridad-y-acusa-que-no-respeta-urgencias/",
-      "fuente": "La Tercera",
+      "id": "ebd25fc413",
+      "titulo": "Ante el alto desempleo, Puerto Montt solicitó al Gobierno agilizar concesiones salmoneras",
+      "bajada": "El alcalde de Puerto Montt, Rodrigo Wainraihgt, emplazó al Gobierno a agilizar las concesiones salmoneras como una medida para impulsar la inversión, reactivar la economía y generar empleo, ante la…",
+      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/ante-el-alto-desempleo-puerto-montt-solicito-al-gobierno-agilizar/2026-12-08/190024.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-08T12:02:58-03:00",
-      "puntaje": 36,
+      "publicado": "2026-12-08T19:00:24-03:00",
+      "puntaje": 30,
       "destacada": false,
-      "resumen": "El ministro Arrau acusó al senador Mirosevic, presidente de la comisión de Seguridad, de frenar proyectos urgentes. Mirosevic calificó las críticas de insulto."
+      "resumen": ""
     }
   ]
 }
