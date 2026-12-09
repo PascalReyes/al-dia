@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-08T22:21:11-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-08T23:21:11-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -18,7 +18,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T07:09:00-03:00",
-      "puntaje": 85,
+      "puntaje": 83,
       "destacada": true,
       "resumen": ""
     },
@@ -33,7 +33,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T15:02:59-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -48,9 +48,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T15:54:18-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Jacky Cai Liang murió tras ser golpeado por tres adolescentes en el metro de Nueva York. La comunidad asiática pide investigar si hubo un móvil de odio."
+    },
+    {
+      "id": "ecdd74d088",
+      "titulo": "Las acciones de Northern Star caen tras retirada de oferta de Gold Fields",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-northern-star-caen-tras-retirada-de-oferta-de-gold-fields-3958262",
+      "fuente": "Investing.com",
+      "otras_fuentes": [
+        "BeInCrypto"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T21:23:36-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "Northern Star cayó cerca de 9,6% después de que Gold Fields retirara su oferta de compra, tras el rechazo del consejo, que la consideró baja y negó acceso a información reservada."
     },
     {
       "id": "4a8e3a943e",
@@ -63,7 +78,7 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-08T13:44:14-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -78,7 +93,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T10:28:19-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3830c9f895",
+      "titulo": "Jonathan Heath nunca ha mostrado evidencia del impacto de salario mínimo en inflación: presidente de Conasami",
+      "bajada": "Luis Munguía, presidente de la Comisión Nacional de los Salarios Mínimos, dijo que no se espera que el incremento del salario mínimo para 2027 genere efectos sobre los precios al consumidor.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/jonathan-heath-nunca-ha-mostrado-evidencia-del-impacto-de-salario-minimo-en-inflacion-presidente-de-conasami/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-08T22:57:58-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "116db92be5",
+      "titulo": "+453%, +121%, +113%: Las mejores selecciones globales de la IA. Tu próximo ganador podría estar aquí",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/453-121-113-las-mejores-selecciones-globales-de-la-ia-tu-proximo-ganador-podria-estar-aqui-3958312",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T22:56:09-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -93,22 +134,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-08T18:55:00-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "7e637b22ac",
-      "titulo": "Las acciones de Microsoft suben después de la apertura en Estados Unidos: Brad Smith explica por qué con una propuesta de 5 puntos",
-      "bajada": "La acción de Microsoft subió un 3,55% después de la apertura en Estados Unidos cuando Brad Smith presentó un plan de seguridad en IA de cinco puntos para el Congreso. El post Las acciones de…",
-      "url": "https://es.beincrypto.com/por-que-subieron-las-acciones-de-microsoft-brad-smith/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [
-        "CriptoNoticias"
-      ],
-      "categoria": "cripto",
-      "publicado": "2026-12-08T12:08:16-03:00",
-      "puntaje": 63,
+      "id": "5b10c00dfe",
+      "titulo": "BID aprueba préstamo de USD 2.870 millones para inversión en Venezuela",
+      "bajada": "El organismo financiero reanudó sus relaciones con Caracas en junio pasado, tras el nombramiento de Calixto Ortega como gobernador de Venezuela ante el BID.",
+      "url": "https://www.dw.com/es/bid-aprueba-préstamo-de-usd-2-870-millones-para-inversión-en-venezuela/a-80174191?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-08T22:31:00-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -121,9 +160,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T21:05:10-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "Kast nombra a Guillermo Rolando, exsubsecretario con Piñera, en Vivienda por la salida de Poduje. Los partidos piden un ajuste mayor del gabinete y el Presidente se resiste."
+    },
+    {
+      "id": "ed5e4c1fbc",
+      "titulo": "Apple alerta de fallos en App Store, música y streaming de TV",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-08T22:24:20-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "4c85a2d46a",
@@ -134,8 +186,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T21:35:46-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "La cadena de cuatro locales espera vender US$60 millones en 2026 tras perder tres puntos de margen. Se reestructura hace seis meses y ve en la construcción privada su oportunidad."
     },
     {
@@ -147,35 +199,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T21:36:51-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": "Copahue acordó comprar el Paseo San Damián, en Las Condes, por unos US$43 millones. Planea torres de viviendas y un mall con una inversión cercana a US$200 millones."
-    },
-    {
-      "id": "1513a603dc",
-      "titulo": "¿Por qué las acciones de Navan se disparan hoy?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-navan-se-disparan-hoy-93CH-3958218",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T19:57:52-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "ecdd74d088",
-      "titulo": "Las acciones de Northern Star caen tras retirada de oferta de Gold Fields",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-northern-star-caen-tras-retirada-de-oferta-de-gold-fields-3958262",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T21:23:36-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Copahue acordó comprar el Paseo San Damián, en Las Condes, por unos US$43 millones. Planea torres de viviendas y un mall con una inversión cercana a US$200 millones."
     },
     {
       "id": "5452c58360",
@@ -186,9 +212,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-08T22:02:56-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según Bloomberg, la firma busca un crédito de US$1.700 millones para infraestructura de IA con chips Nvidia en India. Morgan Stanley coordina la oferta a bancos e inversores."
     },
     {
       "id": "ff0710750a",
@@ -199,22 +225,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-08T21:27:29-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "07e701e458",
-      "titulo": "La vieja economía de Wall Street recupera el brillo gracias a las dudas tecnológicas",
-      "bajada": "El S&P 500 equilibrado, donde todos los valores pesan lo mismo, adelanta al índice tradicional por primera vez desde 2021, impulsado por la rotación hacia otros sectores",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/los-inversores-amplian-sus-apuestas-mas-alla-de-las-grandes-tecnologicas.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-08T01:25:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -227,7 +238,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T21:49:42-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -239,21 +250,8 @@
       "fuente": "Ex-Ante",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-08T20:10:47-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "52373293dc",
-      "titulo": "Ranking: Las estaciones de Metro con más departamentos multifamily (y dónde es más caro arrendar)",
-      "bajada": "La estación de Metro Alberto Hurtado es la que lidera en número de unidades, con más de 3.500 departamentos, pero Irarrázaval tiene los arriendos más… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/negocios/metro-ranking-estaciones-caras-arrendar/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-08T20:15:40-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-08T20:15:47-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -266,9 +264,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-08T21:35:50-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tether planea invertir en Ethena Labs, creadora de la stablecoin USDe, para profundizar su apuesta en finanzas descentralizadas y preparar productos como préstamos institucionales en 2027."
     },
     {
       "id": "ebd25fc413",
@@ -279,20 +277,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T19:00:24-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El alcalde Wainraihgt plantea que basta con medidas administrativas para reactivar concesiones salmoneras y bajar la cesantía de 10% en la zona."
     },
     {
-      "id": "d4d0a5a26d",
-      "titulo": "¿Podría XRP desplomarse otra vez? Un indicador clave de liquidez acaba de alcanzar su nivel más bajo desde 2019",
-      "bajada": "El colchón de XRP contra fuertes movimientos de precio en Binance está en su nivel más delgado desde 2019, según datos de CryptoQuant. Esto deja al token expuesto cerca de 0.79 dólares, todavía…",
-      "url": "https://es.beincrypto.com/xrp-liquidez-minimo-siete-anos-caida-precio/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
+      "id": "ddf9e8d16b",
+      "titulo": "Tokenización en Reino Unido, el BoE y la FCA fijan 2028 como meta",
+      "bajada": "🆕 La tokenización en Reino Unido ya tiene hoja de ruta del Banco de Inglaterra y la FCA, con 2028 como horizonte. Qué está en marcha en los mercados mayoristas.",
+      "url": "https://news.bit2me.com/tokenizacion-reino-unido-hoja-de-ruta-2028/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [
+        "BeInCrypto"
+      ],
       "categoria": "cripto",
-      "publicado": "2026-12-08T20:51:42-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-08T07:40:00-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -307,7 +307,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T17:25:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Con Xbox Cloud Gaming, GTA 6 podrá jugarse en televisores Samsung de 2021 o más nuevos, sin consola ni Game Pass, comprando horas o con sesiones gratis con anuncios."
     },
@@ -320,19 +320,19 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T17:54:19-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La ministra de Ciencia sí asistirá al cambio de gabinete tras volver de Coquimbo. Guillermo Rolando asumirá en Vivienda en reemplazo de Iván Poduje."
     },
     {
-      "id": "035d8b0887",
-      "titulo": "Bonfire Studios anuncia su cierre once días después de publicar su primer juego",
-      "bajada": "Bonfire Studios ha anunciado su cierre apenas once días después de publicar el acceso anticipado de su primer juego, Arkheron. Leer más",
-      "url": "https://www.eurogamer.es/bonfire-studios-anuncia-su-cierre-once-dias-despues-de-publicar-su-primer-juego",
-      "fuente": "Eurogamer",
+      "id": "353f1c1bcb",
+      "titulo": "Fundador de Cardano llama «enemiga de la humanidad» a Microsoft por su plan para la IA",
+      "bajada": "La propuesta apunta a los modelos más avanzados y enfrenta la seguridad de la IA con la libertad para desarrollar sistemas abiertos. La nota Fundador de Cardano llama «enemiga de la humanidad» a…",
+      "url": "https://www.criptonoticias.com/comunidad/fundador-cardano-llama-enemiga-humanidad-microsoft/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-08T19:49:50-03:00",
+      "categoria": "cripto",
+      "publicado": "2026-12-08T20:32:25-03:00",
       "puntaje": 52,
       "destacada": false,
       "resumen": ""
@@ -348,9 +348,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T13:52:47-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Frank Miller, autor de Sin City y 300, murió a los 69 años en Nueva York por una enfermedad cardiovascular, según su hermano. Trabajaba en una nueva entrega de Sin City."
+    },
+    {
+      "id": "035d8b0887",
+      "titulo": "Bonfire Studios anuncia su cierre once días después de publicar su primer juego",
+      "bajada": "Bonfire Studios ha anunciado su cierre apenas once días después de publicar el acceso anticipado de su primer juego, Arkheron. Leer más",
+      "url": "https://www.eurogamer.es/bonfire-studios-anuncia-su-cierre-once-dias-despues-de-publicar-su-primer-juego",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-08T19:49:50-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b7957899cd",
@@ -361,7 +374,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-08T14:03:30-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -374,7 +387,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T18:40:01-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Meta lanzó en España y la UE Muse, agente de IA gratuito que ejecuta compras, correos y reservas en un computador virtual en la nube y sigue trabajando con la app cerrada. Hay dudas de privacidad."
     },
@@ -389,7 +402,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-08T09:57:20-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -402,9 +415,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-08T17:00:26-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Brad Smith propone que el Congreso de EE. UU. apruebe en 2027 una ley de seguridad de la IA con evaluaciones previas obligatorias. Algunos legisladores temen que dé ventaja a China."
+    },
+    {
+      "id": "52373293dc",
+      "titulo": "Ranking: Las estaciones de Metro con más departamentos multifamily (y dónde es más caro arrendar)",
+      "bajada": "La estación de Metro Alberto Hurtado es la que lidera en número de unidades, con más de 3.500 departamentos, pero Irarrázaval tiene los arriendos más… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/negocios/metro-ranking-estaciones-caras-arrendar/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-08T20:12:40-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "426869bf67",
@@ -415,7 +441,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T15:43:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -428,7 +454,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T18:00:24-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Christopher Nolan cuenta que Star Wars: Una nueva esperanza cambió su forma de ver el cine, y que busca transmitir al público esa misma sensación de que todo es posible."
     },
@@ -441,7 +467,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-08T19:27:56-03:00",
-      "puntaje": 46,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -454,7 +480,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T12:02:58-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El ministro Arrau acusó al senador Mirosevic, presidente de la comisión de Seguridad, de frenar proyectos urgentes. Mirosevic calificó las críticas de insulto."
     },
@@ -467,7 +493,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T13:00:27-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Una pareja de León puede cerrar el portón que usaba el vecindario. La Audiencia consideró que los vecinos pueden abrir accesos propios y pagar las obras."
     },
@@ -480,7 +506,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-08T16:02:19-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Kiruna, en el norte de Suecia, se movió unos 3 km porque la minera LKAB seguía excavando bajo sus edificios. El traslado supera los 3.000 millones de euros y busca proteger el empleo local."
     },
@@ -493,22 +519,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T16:29:25-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Cines de EE. UU. prueban precios dinámicos: las entradas de estos estrenos cuestan en promedio un dólar más, según EntTelligence. Regal no comentó y se espera que la práctica se extienda."
-    },
-    {
-      "id": "7daa418e41",
-      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
-      "bajada": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T15:00:20-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
     },
     {
       "id": "03126be6ae",
@@ -519,9 +532,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-08T09:55:26-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La presidenta del Senado, Paulina Núñez, se reunió en China con China Minmetals para ampliar cooperación en refinación e innovación; Chile propuso un centro de investigación en Antofagasta."
+    },
+    {
+      "id": "7daa418e41",
+      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+      "bajada": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la…",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T15:00:20-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Un estudio en Proceedings of the Royal Society B sitúa a la humanidad como el segundo mayor factor de degradación de la biosfera, aunque menos brusco que el impacto de Chicxulub."
     },
     {
       "id": "9c33194ac5",
@@ -532,7 +558,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Recomiendan La reconquista, de Jonás Trueba, con Itsaso Arana y Francesco Carril: la historia de dos ex enamorados que se reencuentran años después. Disponible en Filmin."
     },
@@ -545,7 +571,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T15:00:22-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El actor recomienda partir el día en silencio, sin móvil ni computador, comenzando con cinco minutos, para reaccionar a la calma y no al caos."
     },
@@ -558,7 +584,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T09:19:20-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -571,22 +597,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-08T13:30:23-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Hemsworth contó que una escena clave de Thor en Vengadores: Doomsday se escribió el día anterior a rodarla, algo asociado a la preferencia de los Russo por improvisar."
-    },
-    {
-      "id": "42ce503eec",
-      "titulo": "La Ley de Propiedad Horizontal permite utilizar la plaza de garaje como trastero salvo que se \"invadan elementos comunes o dificulten maniobras de otros vecinos de la comunidad\"",
-      "bajada": "Un armario al fondo de la plaza de garaje puede proporcionar ese espacio de almacenamiento que falta en casa. La Ley de Propiedad Horizontal no prohíbe expresamente darle este uso a una plaza de…",
-      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-permite-utilizar-plaza-garaje-como-trastero-salvo-que-se-invadan-elementos-comunes-dificulten-maniobras-otros-vecinos-comunidad",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-08T10:00:29-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
     },
     {
       "id": "e17f69bbba",
@@ -602,6 +615,19 @@
       "resumen": "Con modelos de IA ya capaces para casi cualquier tarea, la competencia pasa del precio por token al costo por tarea: uno más barato puede salir más caro si genera mucho más texto o reintentos."
     },
     {
+      "id": "42ce503eec",
+      "titulo": "La Ley de Propiedad Horizontal permite utilizar la plaza de garaje como trastero salvo que se \"invadan elementos comunes o dificulten maniobras de otros vecinos de la comunidad\"",
+      "bajada": "Un armario al fondo de la plaza de garaje puede proporcionar ese espacio de almacenamiento que falta en casa. La Ley de Propiedad Horizontal no prohíbe expresamente darle este uso a una plaza de…",
+      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-permite-utilizar-plaza-garaje-como-trastero-salvo-que-se-invadan-elementos-comunes-dificulten-maniobras-otros-vecinos-comunidad",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-08T10:00:29-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": "La ley no prohíbe expresamente usar la plaza como bodega si no ocupa zonas comunes ni estorba maniobras. Conviene revisar estatutos y seguro, que podría no cubrir incendios."
+    },
+    {
       "id": "c4d44d7137",
       "titulo": "Los tribunales ponen coto al “negocio de costas” que rodea las reclamaciones masivas contra la banca",
       "bajada": "Juzgados, audiencias provinciales y el Supremo cuestionan las estrategias legales orientadas a multiplicar pleitos para obtener beneficios",
@@ -610,32 +636,6 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-08T01:15:00-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4f931f5e67",
-      "titulo": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-      "bajada": "Todos los grupos políticos del Parlamento Europeo usaron guante blanco en la comparecencia de Hernández de Cos para convertirse en presidente del BCE",
-      "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-08T01:30:01-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bf46454f89",
-      "titulo": "Hacienda exige a los no residentes acreditar sus impuestos en el extranjero para poder reducirse en España el de patrimonio",
-      "bajada": "El TEAC defiende que es necesario acreditar la liquidación del impuesto equivalente al IRPF y la tributación efectivamente soportada en otro país",
-      "url": "https://elpais.com/economia/2026-12-08/hacienda-exige-a-los-no-residentes-acreditar-sus-impuestos-en-el-extranjero-para-poder-reducirse-en-espana-el-de-patrimonio.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-08T01:30:01-03:00",
       "puntaje": 32,
       "destacada": false,
       "resumen": ""
