@@ -1,9 +1,28 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-09T23:21:10-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-10T00:21:08-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "e203cf6a55",
+      "titulo": "Trump sigue presionando a la Fed para que baje la tasa: una asistente escribió a los gobernadores antes de la reunión",
+      "bajada": "Natalie Harp envió el fin de semana a los miembros de la Junta de Gobernadores un mensaje del presidente que exige recortes, según CNBC. En su reunión de diciembre, se espera que el banco central…",
+      "url": "https://www.latercera.com/pulso/noticia/trump-sigue-presionando-a-la-fed-para-que-baje-la-tasa-una-asistente-escribio-a-los-gobernadores-antes-de-la-reunion/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Bloomberg Línea",
+        "Cooperativa",
+        "BBC Mundo",
+        "France 24"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-09T08:33:23-03:00",
+      "puntaje": 92,
+      "destacada": true,
+      "resumen": "Una asistente de Trump escribió a los gobernadores de la Fed para exigir una baja de tasas, antes de una reunión donde se esperaba un alza de 25 puntos base."
+    },
     {
       "id": "56bb734272",
       "titulo": "Minuto a Minuto: Gonzalo Arenas y Guillermo Rolando asumen como ministros en tercer cambio de gabinete de Kast",
@@ -17,27 +36,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T08:06:18-03:00",
-      "puntaje": 87,
+      "puntaje": 84,
       "destacada": true,
       "resumen": "Rolando asume en Vivienda y Arenas en Segegob tras la salida de Iván Poduje, quien dejó el cargo por polémicas y críticas a Dipres por la ejecución presupuestaria."
-    },
-    {
-      "id": "e203cf6a55",
-      "titulo": "Trump sigue presionando a la Fed para que baje la tasa: una asistente escribió a los gobernadores antes de la reunión",
-      "bajada": "Natalie Harp envió el fin de semana a los miembros de la Junta de Gobernadores un mensaje del presidente que exige recortes, según CNBC. En su reunión de diciembre, se espera que el banco central…",
-      "url": "https://www.latercera.com/pulso/noticia/trump-sigue-presionando-a-la-fed-para-que-baje-la-tasa-una-asistente-escribio-a-los-gobernadores-antes-de-la-reunion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Bloomberg Línea",
-        "Cooperativa",
-        "BBC Mundo"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-09T08:33:23-03:00",
-      "puntaje": 86,
-      "destacada": true,
-      "resumen": "Una asistente de Trump escribió a los gobernadores de la Fed para exigir una baja de tasas, antes de una reunión donde se esperaba un alza de 25 puntos base."
     },
     {
       "id": "04bf27a690",
@@ -52,23 +53,20 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-09T16:00:19-03:00",
-      "puntaje": 82,
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "516a1c2040",
-      "titulo": "Samsung compra Modexus por 14.500 millones en la mayor adquisición de su historia",
-      "bajada": "La empresa estadounidense está especializada en sistemas de refrigeración para centros de datos para IA",
-      "url": "https://cincodias.elpais.com/companias/2026-12-09/samsung-compra-modexus-por-14500-millones-en-la-mayor-adquisicion-de-su-historia.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Xataka",
-        "Investing.com"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-09T06:35:22-03:00",
-      "puntaje": 70,
+      "id": "485c7bb0a6",
+      "titulo": "Las acciones de NEXTDC suben tras rechazar la oferta de Goodman",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-nextdc-suben-tras-rechazar-la-oferta-de-goodman-3960014",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T21:08:12-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -81,22 +79,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T23:01:58-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El senador Bianchi acusa que Arrau y sus subsecretarios no van hace dos meses a la comisión de Seguridad y advierte que no llegarán los 30 proyectos prometidos antes de Navidad."
     },
     {
-      "id": "f0cd7637ed",
-      "titulo": "Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot",
-      "bajada": "El exjefe militar alcanzó un acuerdo con un partido ultraortodoxo que aumentó considerablemente las probabilidades de que su intento de convertirse en primer ministro tenga éxito.",
-      "url": "https://www.dw.com/es/parlamento-de-israel-votará-el-jueves-sobre-el-gobierno-de-eisenkot/a-80183277?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-09T13:02:00-03:00",
-      "puntaje": 65,
+      "id": "77e76509c9",
+      "titulo": "¿Por qué cae hoy la acción de Endeavour?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-endeavour-93CH-3960067",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-10T00:08:59-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -111,9 +107,24 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T14:18:13-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "La Anef contabiliza unas 2.000 no renovaciones en el gobierno central, muy sobre años anteriores, y pide a Kast revertirlo. Los mayores casos: Desarrollo Social y Prevención del Delito."
+    },
+    {
+      "id": "b175798fe2",
+      "titulo": "El presidente de Colombia afirma que él era el blanco del ataque que dejó una mujer muerta en el sur del país",
+      "bajada": "El presidente de Colombia, Abelardo De La Espriella, dijo el miércoles 9 de diciembre que el ataque en el departamento de Nariño, en el que murió una persona, iba dirigido, al parecer, contra él.",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261209-el-presidente-de-colombia-afirma-que-%C3%A9l-era-el-blanco-del-ataque-que-dej%C3%B3-una-mujer-muerta-en-el-sur-del-pa%C3%ADs",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-09T17:57:30-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "cc3671f9ca",
@@ -126,35 +137,48 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T19:21:42-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "Forestal Arauco se asocia con MBI para producir paltas en Licantén, Maule. Aún no se informan el monto de inversión ni la superficie, y la FNE ya inició la revisión de la operación."
     },
     {
-      "id": "e1ada4dc45",
-      "titulo": "BMO elige a los ganadores del petróleo canadiense ante un panorama más difícil en 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/bmo-elige-a-los-ganadores-del-petroleo-canadiense-ante-un-panorama-mas-dificil-en-2027-3959980",
-      "fuente": "Investing.com",
+      "id": "0d3310a11c",
+      "titulo": "¿Puede el documental 'Naza' cambiar la percepción internacional sobre la guerra en Gaza?",
+      "bajada": "Naza, el documental de los realizadores israelíes Yishai Avrahami y Rachel Ben David, reúne testimonios de militares y exagentes de inteligencia sobre la planificación de operaciones en Gaza y el…",
+      "url": "https://www.france24.com/es/video/20261210-puede-el-documental-naza-cambiar-la-percepci%C3%B3n-internacional-sobre-la-guerra-en-gaza",
+      "fuente": "France 24",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T20:00:28-03:00",
-      "puntaje": 62,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-09T22:54:11-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "3ca8d3ee7c",
-      "titulo": "Eisenkot: el antiguo halcón marcado por la guerra en Gaza que sacudió el poder de Netanyahu",
-      "bajada": "El líder de Yashar está encaminado a acabar con la larga hegemonía de Benjamin Netanyahu y marcar una diferencia con respecto a la polémica gestión del primer ministro. Sin embargo, su agenda…",
-      "url": "https://www.france24.com/es/medio-oriente/20261210-eisenkot-un-antiguo-halc%C3%B3n-marcado-personalmente-por-la-guerra-en-gaza-y-que-sacudi%C3%B3-el-poder-de-netanyahu",
-      "fuente": "France 24",
+      "id": "520cc918b8",
+      "titulo": "La UE mantiene suspendida la importación de carne de ave de Brasil",
+      "bajada": "Brasilia, que recibió con \"indignación\" y \"decepción\", dijo que está considerando adoptar medidas recíprocas.",
+      "url": "https://www.dw.com/es/la-ue-mantiene-suspendida-la-importación-de-carne-de-ave-de-brasil/a-80186002?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-09T22:01:58-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": "Eisenkot, líder del partido Yashar, dice estar listo para formar gobierno tras las elecciones. Coincide con Netanyahu en Irán y Palestina, pero critica cómo se condujo la guerra en Gaza."
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-09T23:34:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8de95c0728",
+      "titulo": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/nscale-pausa-temporalmente-la-construccion-de-su-centro-de-datos-para-anthropic-3960052",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T23:30:17-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "e6341f2353",
@@ -165,7 +189,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T22:11:46-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "276f71dd75",
+      "titulo": "CYBER MONDAY EXTENDIDO: Accede a acciones seleccionadas por IA con hasta un 119%, ahora con un 55% de descuento",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/cyber-monday-extendido-accede-a-acciones-seleccionadas-por-ia-con-hasta-un-119-ahora-con-un-55-de-descuento-3960050",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T23:09:08-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -178,7 +215,33 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T21:53:00-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3ca8d3ee7c",
+      "titulo": "Eisenkot: el antiguo halcón marcado por la guerra en Gaza que sacudió el poder de Netanyahu",
+      "bajada": "El líder de Yashar está encaminado a acabar con la larga hegemonía de Benjamin Netanyahu y marcar una diferencia con respecto a la polémica gestión del primer ministro. Sin embargo, su agenda…",
+      "url": "https://www.france24.com/es/medio-oriente/20261210-eisenkot-un-antiguo-halc%C3%B3n-marcado-personalmente-por-la-guerra-en-gaza-y-que-sacudi%C3%B3-el-poder-de-netanyahu",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-09T22:01:58-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Eisenkot, líder del partido Yashar, dice estar listo para formar gobierno tras las elecciones. Coincide con Netanyahu en Irán y Palestina, pero critica cómo se condujo la guerra en Gaza."
+    },
+    {
+      "id": "142a3b38e8",
+      "titulo": "Mientras Bitcoin supera los 50 000 dólares, las posiciones largas se acercan a máximos históricos",
+      "bajada": "Las posiciones largas especulativas en futuros de Bitcoin alcanzan el 12% del interés abierto, cerca de un récord, mientras BTC se negocia alrededor de $50,000 tras la venta masiva. El post Mientras…",
+      "url": "https://es.beincrypto.com/posiciones-largas-de-bitcoin-en-futuros-en-maximos-historicos/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-09T23:28:00-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -191,22 +254,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T20:59:25-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Republicanos, RN y UDI piden gestos al PS para sostener el pacto del Senado, tensionado por la remoción de Pedro Araya de la Comisión de Constitución y el retiro de permisos a dos senadores."
-    },
-    {
-      "id": "bbe5ce147b",
-      "titulo": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-oro-cotiza-mixto-mientras-la-fed-senala-mas-subidas-de-tipos-y-los-inversores-esperan-el-ipc-3960039",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T22:29:12-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "5ef2569b36",
@@ -217,7 +267,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T19:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -230,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T20:51:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Un libro con testimonios de su asesor Sergio Rillon revela que Pinochet dejó escritas instrucciones para su funeral, que nunca se aplicaron cuando murió, en 2006."
     },
@@ -243,9 +293,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T23:01:19-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según el dataminer OatmealDome, Nintendo usa NDSR, un reescalador con redes neuronales en el chip de Switch 2, en al menos diez juegos. No iguala al DLSS, pero puede combinarse con él."
     },
     {
       "id": "6b8749c3d6",
@@ -256,7 +306,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T21:03:27-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La SMA fiscaliza de nuevo a Anglo American en Los Bronces por el riesgo de deshielos. Seis de ocho plantas de Aguas Cordillera siguen paralizadas y aún se evalúan cargos contra la minera."
     },
@@ -269,35 +319,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T21:18:41-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El acreedor del complejo Arboretum Oaks, en Austin, no quiere extender el crédito que vence en mayo de 2027. Una pérdida total bajaría cerca de 77% las series no preferentes del fondo."
-    },
-    {
-      "id": "2d0a836505",
-      "titulo": "Así es la nueva estrategia de Cathie Wood en Bolsa para afrontar 2027",
-      "bajada": "Es una de las reinas de Wall Street y destaca por su visión positiva. Recientemente ha hecho cambios en su cartera, con apuestas importantes en la tecnológica AMD, dedicada al diseño y fabricación…",
-      "url": "https://www.expansion.com/inversion/2026/12/10/asi-nueva-estrategia-cathie-wood-bolsa-afrontar-2027.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T21:56:56-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "33782f009d",
-      "titulo": "El tesoro oculto en la Bolsa en horas bajas que puede ganar más del 95%",
-      "bajada": "Una de las compañías más bajistas del Índice General este año es una joya escondida en el parqué. Los expertos confían en el valor y creen que puede subir remontar hasta un 95% a doce meses. Leer",
-      "url": "https://www.expansion.com/inversion/2026/12/10/tesoro-oculto-bolsa-horas-bajas-ganar-95.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T21:57:08-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "2ae04cf720",
@@ -308,7 +332,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T21:37:44-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -321,35 +345,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T21:53:40-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Techland regala en Steam Call of Juarez: Gunslinger por su 35.º aniversario. Es para quedárselo y se puede reclamar hasta el viernes 11 de diciembre."
-    },
-    {
-      "id": "ff9448e054",
-      "titulo": "Proponen que los ETF de bitcoin retengan activos 180 días ante una bifurcación",
-      "bajada": "La medida introduce una condición poco habitual para los fondos: conservar ciertos activos durante seis meses antes de disponer de ellos. La nota Proponen que los ETF de bitcoin retengan activos 180…",
-      "url": "https://www.criptonoticias.com/regulacion/proponen-etf-bitcoin-retengan-activos-180-dias-bifurcacion/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-09T21:14:12-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "La senadora Lummis propone la ley HOLD: los emisores de ETF de bitcoin deberían informar cómo tratarán activos de una bifurcación y conservarlos 180 días antes de venderlos."
-    },
-    {
-      "id": "470a50dc39",
-      "titulo": "Lundin Gold invertirá US$ 300 millones en Ecuador para ampliar su mina Fruta del Norte",
-      "bajada": "La minera canadiense destinará US$ 170 millones a elevar la capacidad de su planta de 5.500 a 7.000 toneladas diarias, su primera producción de la expansión se prevé para 2029.",
-      "url": "http://www.df.cl/internacional/multinacionales/lundin-gold-invertira-us-300-millones-en-ecuador-para-ampliar-su-mina",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-09T19:55:44-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Lundin Gold aprobó US$300 millones para ampliar Fruta del Norte en Ecuador. La planta pasará a 7.000 t/día; las obras terminan en 2027 y la producción llegaría en 2029."
     },
     {
       "id": "806f33177e",
@@ -360,9 +358,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T20:09:27-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Banxico ve temporal el repunte de la inflación de noviembre, causado por choques de oferta. Mantiene su tasa y espera que el proceso desinflacionario siga en 2027."
+    },
+    {
+      "id": "ff9448e054",
+      "titulo": "Proponen que los ETF de bitcoin retengan activos 180 días ante una bifurcación",
+      "bajada": "La medida introduce una condición poco habitual para los fondos: conservar ciertos activos durante seis meses antes de disponer de ellos. La nota Proponen que los ETF de bitcoin retengan activos 180…",
+      "url": "https://www.criptonoticias.com/regulacion/proponen-etf-bitcoin-retengan-activos-180-dias-bifurcacion/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-09T21:14:12-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "La senadora Lummis propone la ley HOLD: los emisores de ETF de bitcoin deberían informar cómo tratarán activos de una bifurcación y conservarlos 180 días antes de venderlos."
     },
     {
       "id": "1f70da171f",
@@ -375,22 +386,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Millie Bobby Brown protagoniza 'Just Picture It', comedia romántica de Netflix que llega el 29 de enero de 2027. Ya circulan las primeras imágenes."
     },
     {
-      "id": "5233b89883",
-      "titulo": "Airtm activa pagos QR con USDC en Venezuela mientras su web sigue bloqueada",
-      "bajada": "El crecimiento del uso de stablecoins abre espacio para nuevas formas de pago en los comercios venezolanos. La nota Airtm activa pagos QR con USDC en Venezuela mientras su web sigue bloqueada se…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/airtm-activa-pagos-qr-usdc-venezuela-bloqueo/",
-      "fuente": "CriptoNoticias",
+      "id": "470a50dc39",
+      "titulo": "Lundin Gold invertirá US$ 300 millones en Ecuador para ampliar su mina Fruta del Norte",
+      "bajada": "La minera canadiense destinará US$ 170 millones a elevar la capacidad de su planta de 5.500 a 7.000 toneladas diarias, su primera producción de la expansión se prevé para 2029.",
+      "url": "http://www.df.cl/internacional/multinacionales/lundin-gold-invertira-us-300-millones-en-ecuador-para-ampliar-su-mina",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-09T20:39:29-03:00",
-      "puntaje": 52,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-09T19:55:44-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Usuarios de Airtm en Venezuela ya pueden pagar con QR usando saldo en USDC, con 20% de reembolso en el primer pago (tope 5 USDC) y límite de USD 500 por operación."
+      "resumen": "Lundin Gold aprobó US$300 millones para ampliar Fruta del Norte en Ecuador. La planta pasará a 7.000 t/día; las obras terminan en 2027 y la producción llegaría en 2029."
     },
     {
       "id": "3f995fba6c",
@@ -403,61 +414,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T17:20:51-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Guillermo Rolando, nuevo ministro de Vivienda, propone priorizar los casos más urgentes en la lista de espera y dar más rol a los municipios y a la industria de la construcción."
     },
     {
-      "id": "7b0233b52a",
-      "titulo": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
-      "bajada": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la…",
-      "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-09T20:02:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Bruselas declaró a Amazon y Microsoft guardianes de la nube según la DMA: tienen seis meses para cumplir reglas de datos y contratos. Amazon recurrirá."
-    },
-    {
-      "id": "8a1e2d2db3",
-      "titulo": "Solana convoca a Coinbase, Tether y Ledger para blindar su red del riesgo cuántico",
-      "bajada": "La solución para resistir futuros ataques trae otro problema: las pruebas revelaron un costo que podría afectar a toda la red. La nota Solana convoca a Coinbase, Tether y Ledger para blindar su red…",
-      "url": "https://www.criptonoticias.com/tecnologia/solana-coinbase-tether-ledger-blindar-riesgo-cuantico/",
+      "id": "5233b89883",
+      "titulo": "Airtm activa pagos QR con USDC en Venezuela mientras su web sigue bloqueada",
+      "bajada": "El crecimiento del uso de stablecoins abre espacio para nuevas formas de pago en los comercios venezolanos. La nota Airtm activa pagos QR con USDC en Venezuela mientras su web sigue bloqueada se…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/airtm-activa-pagos-qr-usdc-venezuela-bloqueo/",
       "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-09T20:19:56-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-09T20:39:29-03:00",
+      "puntaje": 49,
       "destacada": false,
-      "resumen": "Solana reunió a unas 60 empresas, entre ellas Coinbase, Tether y Ledger, para blindar su red ante la amenaza cuántica. Una prueba mostró una fuerte caída de rendimiento."
-    },
-    {
-      "id": "4992ae77a8",
-      "titulo": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone",
-      "bajada": "El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que…",
-      "url": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-09T19:50:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Apple publicó el ranking de apps más descargadas de 2026. En España, ChatGPT y Gemini lideran las gratuitas del iPhone y del iPad; en México y Argentina gana WhatsApp."
-    },
-    {
-      "id": "4622d66dba",
-      "titulo": "China cada vez controla una parte más grande de Ubisoft. Una nueva inversión le da aún más poder sobre el futuro de sus videojuegos",
-      "bajada": "A través de un comunicado dirigido a sus accionistas, Ubisoft ha confirmado que Tencent ha llevado a cabo una nueva inversión en la compañía. La empresa china ha inyectado 448 millones de euros en…",
-      "url": "https://www.3djuegos.com/juegos/assassins-creed-shadows/noticias/china-cada-vez-controla-parte-grande-ubisoft-nueva-inversion-le-da-poder-futuro-sus-videojuegos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-09T20:15:23-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Tencent inyectó 448 M€ en Ubisoft para paliar su falta de liquidez y podría quedarse con casi un tercio de Vantage Studios. Ubisoft busca volver a generar caja en 2027-28."
+      "resumen": "Usuarios de Airtm en Venezuela ya pueden pagar con QR usando saldo en USDC, con 20% de reembolso en el primer pago (tope 5 USDC) y límite de USD 500 por operación."
     },
     {
       "id": "e2cc7ee772",
@@ -470,9 +442,48 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T12:29:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Renfe, Iryo y Ouigo venden billetes del AVE a Andalucía desde el 17 de diciembre, pero Adif aún no confirma cuándo reabrirá la línea tras el accidente de Urda."
+    },
+    {
+      "id": "4992ae77a8",
+      "titulo": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone",
+      "bajada": "El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que…",
+      "url": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-09T19:50:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Apple publicó el ranking de apps más descargadas de 2026. En España, ChatGPT y Gemini lideran las gratuitas del iPhone y del iPad; en México y Argentina gana WhatsApp."
+    },
+    {
+      "id": "7b0233b52a",
+      "titulo": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
+      "bajada": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la…",
+      "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-09T20:02:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Bruselas declaró a Amazon y Microsoft guardianes de la nube según la DMA: tienen seis meses para cumplir reglas de datos y contratos. Amazon recurrirá."
+    },
+    {
+      "id": "4622d66dba",
+      "titulo": "China cada vez controla una parte más grande de Ubisoft. Una nueva inversión le da aún más poder sobre el futuro de sus videojuegos",
+      "bajada": "A través de un comunicado dirigido a sus accionistas, Ubisoft ha confirmado que Tencent ha llevado a cabo una nueva inversión en la compañía. La empresa china ha inyectado 448 millones de euros en…",
+      "url": "https://www.3djuegos.com/juegos/assassins-creed-shadows/noticias/china-cada-vez-controla-parte-grande-ubisoft-nueva-inversion-le-da-poder-futuro-sus-videojuegos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-09T20:15:23-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Tencent inyectó 448 M€ en Ubisoft para paliar su falta de liquidez y podría quedarse con casi un tercio de Vantage Studios. Ubisoft busca volver a generar caja en 2027-28."
     },
     {
       "id": "c35c95700b",
@@ -483,7 +494,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T17:17:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -496,22 +507,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T10:26:13-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El 7 de diciembre la poca generación eólica y solar y errores de previsión de demanda tensaron la red europea: la frecuencia bajó 27 minutos, pero no hubo apagón."
-    },
-    {
-      "id": "1b5da3abeb",
-      "titulo": "Sylvester Stallone celebra los 50 años de 'Rocky': \"Nunca imaginé que esta pequeña historia tocaría a tanta gente en todo el mundo\"",
-      "bajada": "Hay personajes que terminan escapando de sus creadores. Sylvester Stallone lo sabe bien. Cuando escribió y protagonizó 'Rocky' en 1976, difícilmente podía imaginar que aquel boxeador de Filadelfia…",
-      "url": "https://www.espinof.com/actores-y-actrices/sylvester-stallone-celebra-50-anos-rocky-nunca-imagine-que-esta-pequena-historia-tocaria-a-tanta-gente-todo-mundo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-09T19:01:24-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Por los 50 años de Rocky, Stallone agradeció a los fans en Instagram. La cinta costó cerca de US$1 millón, recaudó unos US$225 millones y ganó tres Oscar."
     },
     {
       "id": "f8c466f3e1",
@@ -524,9 +522,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-09T13:03:29-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Sony lanzó el informe anual con horas jugadas, géneros, mando más usado y trofeos en PS4 y PS5. Estará disponible hasta el 8 de enero e incluye un avatar exclusivo."
+    },
+    {
+      "id": "1b5da3abeb",
+      "titulo": "Sylvester Stallone celebra los 50 años de 'Rocky': \"Nunca imaginé que esta pequeña historia tocaría a tanta gente en todo el mundo\"",
+      "bajada": "Hay personajes que terminan escapando de sus creadores. Sylvester Stallone lo sabe bien. Cuando escribió y protagonizó 'Rocky' en 1976, difícilmente podía imaginar que aquel boxeador de Filadelfia…",
+      "url": "https://www.espinof.com/actores-y-actrices/sylvester-stallone-celebra-50-anos-rocky-nunca-imagine-que-esta-pequena-historia-tocaria-a-tanta-gente-todo-mundo",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-09T19:01:24-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Por los 50 años de Rocky, Stallone agradeció a los fans en Instagram. La cinta costó cerca de US$1 millón, recaudó unos US$225 millones y ganó tres Oscar."
     },
     {
       "id": "6f7afa84c1",
@@ -537,48 +548,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T17:44:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Una filtración indica que Samsung volvería a 128 GB de almacenamiento base en el Galaxy S27 para contener costos, por el encarecimiento de la memoria que provoca la demanda de IA."
     },
     {
-      "id": "4ed5382fb6",
-      "titulo": "Banco central de Brasil mantiene tasa de referencia Selic en 13,75%, en decisión unánime",
-      "bajada": "El organismo advirtió sobre un aumento significativo de la incertidumbre y señaló que la conducción de la política monetaria exige \"serenidad y cautela\".",
-      "url": "http://www.df.cl/internacional/economia/banco-central-de-brasil-mantiene-tasa-de-referencia-selic-en-13-75-en",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-09T19:50:07-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "El Banco Central de Brasil mantuvo la Selic en 13,75%, por unanimidad, ante mayor incertidumbre y menor actividad. Seguirá vigilando; crecen las presiones para bajar tasas."
-    },
-    {
-      "id": "46a556bf7e",
-      "titulo": "La gran obra de Akira Toriyama, el castillo volador de Hayao Miyazaki, y más. Estos 4 icónicos animes cumplen 40 años en 2026 y siguen estando como una rosa",
-      "bajada": "Vamos ya casi, casi apurando para el final del año. Así que es el momento ideal para echar la vista atrás... Y seguir mirando hasta retroceder unas cuantas décadas. 2026 ha sido un año tremendamente…",
-      "url": "https://www.espinof.com/listas/gran-obra-akira-toriyama-castillo-volador-hayao-miyazaki-estos-4-iconicos-animes-cumplen-40-anos-2026-siguen-estando-como-rosa",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-09T17:00:56-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Dragon Ball, Mobile Suit Gundam ZZ, Saint Seiya y El castillo en el cielo, primera película de Studio Ghibli, cumplen 40 años y están disponibles en streaming."
-    },
-    {
-      "id": "824041db5c",
-      "titulo": "Nubank ve demanda para desembarcar en Argentina, pero aún evalúa sus próximos pasos de expansión en la región",
-      "bajada": "David Vélez, cofundador y CEO del banco digital más grande de América Latina, reconoció que el Gobierno de Milei invitó a la compañía a ingresar al país y que las condiciones regulatorias ya están…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/nubank-ve-demanda-para-desembarcar-en-argentina-pero-aun-evalua-sus-proximos-pasos-de-expansion-en-la-region/",
+      "id": "394f6f2a42",
+      "titulo": "CEO de Vicuña confirma a Milei inversión multimillonaria y explica planes aun con cambio de gobierno",
+      "bajada": "Antes de reunirse con el presidente, Ron Hochstein confirmó el presupuesto para 2027 del megaproyecto de cobre en San Juan, cuya primera etapa demandará US$8.700 millones. Detalló cómo financiarán…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ceo-de-vicuna-confirma-a-milei-inversion-multimillonaria-y-explica-planes-aun-con-cambio-de-gobierno/",
       "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-09T06:00:00-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-09T15:17:43-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "El CEO de Nubank dice que hay mucha demanda en Argentina y que el Gobierno la invitó a entrar sin requerir cambios regulatorios, pero la fintech aún no define cuándo llegará."
+      "resumen": ""
     },
     {
       "id": "9f8481de93",
@@ -591,9 +576,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-09T07:30:56-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "'La bola negra' logra 7 nominaciones a los Globos de Oro, la cifra más alta para una película española. Los Javis celebran el hito. La gala será el 10 de enero de 2027."
+    },
+    {
+      "id": "46a556bf7e",
+      "titulo": "La gran obra de Akira Toriyama, el castillo volador de Hayao Miyazaki, y más. Estos 4 icónicos animes cumplen 40 años en 2026 y siguen estando como una rosa",
+      "bajada": "Vamos ya casi, casi apurando para el final del año. Así que es el momento ideal para echar la vista atrás... Y seguir mirando hasta retroceder unas cuantas décadas. 2026 ha sido un año tremendamente…",
+      "url": "https://www.espinof.com/listas/gran-obra-akira-toriyama-castillo-volador-hayao-miyazaki-estos-4-iconicos-animes-cumplen-40-anos-2026-siguen-estando-como-rosa",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-09T17:00:56-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Dragon Ball, Mobile Suit Gundam ZZ, Saint Seiya y El castillo en el cielo, primera película de Studio Ghibli, cumplen 40 años y están disponibles en streaming."
     },
     {
       "id": "a343c124f2",
@@ -604,7 +602,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T16:16:55-03:00",
-      "puntaje": 41,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Una actualización de Xbox, primero para Insiders Alpha, traerá una app en Windows 11 para crear fondos animados, una insignia de logros míticos y mejoras en el seguimiento de logros."
     },
@@ -617,7 +615,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T16:00:58-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Cavill admite que el físico de Ben Affleck en el rodaje de Batman v Superman le intimidó y le hizo entrenar más. Affleck sintió lo mismo ante Cavill."
     },
@@ -630,7 +628,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T12:00:59-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Los Dots, agentes de ChatGPT siempre activos, llegan a Europa para suscriptores Plus o superior. Hacen tareas como vigilar precios o responder correos y consumen la cuota de uso."
     },
@@ -643,7 +641,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T11:16:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Según The Washington Post, la CIA habría creado una unidad para compartir inteligencia sobre IA china con laboratorios como OpenAI o Anthropic. Pekín lo critica."
     },
@@ -656,7 +654,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T09:46:52-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Brad Smith, de Microsoft, propone cinco límites a la IA, entre ellos que las nubes verifiquen a clientes de IA de alto riesgo. Xataka advierte que eso daría el control a Azure y AWS. Aún no hay ley."
     },
@@ -669,7 +667,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T10:03:18-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "El autor probó seis meses el ecosistema Samsung SmartThings: la lavadora elige programa sola, controla el horno desde el móvil y hace automatizaciones con Matter y luces Philips Hue."
     },
@@ -682,7 +680,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T09:00:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "Tras un mes de pruebas, Xataka concluye que la RTX 5090 es hoy la mejor opción para IA local rápida, aunque el Mac Studio la supera en eficiencia y memoria."
     }
