@@ -1,27 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-09T21:21:41-03:00",
+  "actualizado": "2026-12-09T22:21:22-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "e203cf6a55",
-      "titulo": "Trump sigue presionando a la Fed para que baje la tasa: una asistente escribió a los gobernadores antes de la reunión",
-      "bajada": "Natalie Harp envió el fin de semana a los miembros de la Junta de Gobernadores un mensaje del presidente que exige recortes, según CNBC. En su reunión de diciembre, se espera que el banco central…",
-      "url": "https://www.latercera.com/pulso/noticia/trump-sigue-presionando-a-la-fed-para-que-baje-la-tasa-una-asistente-escribio-a-los-gobernadores-antes-de-la-reunion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Bloomberg Línea",
-        "Cooperativa",
-        "BBC Mundo"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-09T08:33:23-03:00",
-      "puntaje": 92,
-      "destacada": true,
-      "resumen": "Una asistente de Trump escribió a los gobernadores de la Fed para exigir una baja de tasas, antes de una reunión donde se esperaba un alza de 25 puntos base."
-    },
     {
       "id": "56bb734272",
       "titulo": "Minuto a Minuto: Gonzalo Arenas y Guillermo Rolando asumen como ministros en tercer cambio de gabinete de Kast",
@@ -37,7 +19,25 @@
       "publicado": "2026-12-09T08:06:18-03:00",
       "puntaje": 91,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Rolando asume en Vivienda y Arenas en Segegob tras la salida de Iván Poduje, quien dejó el cargo por polémicas y críticas a Dipres por la ejecución presupuestaria."
+    },
+    {
+      "id": "e203cf6a55",
+      "titulo": "Trump sigue presionando a la Fed para que baje la tasa: una asistente escribió a los gobernadores antes de la reunión",
+      "bajada": "Natalie Harp envió el fin de semana a los miembros de la Junta de Gobernadores un mensaje del presidente que exige recortes, según CNBC. En su reunión de diciembre, se espera que el banco central…",
+      "url": "https://www.latercera.com/pulso/noticia/trump-sigue-presionando-a-la-fed-para-que-baje-la-tasa-una-asistente-escribio-a-los-gobernadores-antes-de-la-reunion/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Bloomberg Línea",
+        "Cooperativa",
+        "BBC Mundo"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-09T08:33:23-03:00",
+      "puntaje": 89,
+      "destacada": true,
+      "resumen": "Una asistente de Trump escribió a los gobernadores de la Fed para exigir una baja de tasas, antes de una reunión donde se esperaba un alza de 25 puntos base."
     },
     {
       "id": "33f9b339f2",
@@ -52,9 +52,26 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T11:34:13-03:00",
-      "puntaje": 88,
+      "puntaje": 85,
       "destacada": true,
       "resumen": "Gadi Eisenkot, líder de Yashar, cerró un pacto con el ultraortodoxo Judaísmo Unido de la Torá. La Knéset votará su investidura este jueves; si prospera, reemplazaría a Netanyahu."
+    },
+    {
+      "id": "04bf27a690",
+      "titulo": "La Reserva Federal sube los tipos pese a las presiones de Trump y augura más alzas en 2027",
+      "bajada": "Trump vuelve a cargar contra la Fed: “Está haciendo todo lo posible por acabar con la mejor economía de la historia”",
+      "url": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "Expansión",
+        "BeInCrypto",
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T16:00:19-03:00",
+      "puntaje": 85,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "516a1c2040",
@@ -68,7 +85,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T06:35:22-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
     },
@@ -83,7 +100,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T14:18:13-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "La Anef contabiliza unas 2.000 no renovaciones en el gobierno central, muy sobre años anteriores, y pide a Kast revertirlo. Los mayores casos: Desarrollo Social y Prevención del Delito."
     },
@@ -98,7 +115,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-09T05:33:16-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -113,23 +130,34 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T19:21:42-03:00",
-      "puntaje": 70,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Forestal Arauco se asocia con MBI para producir paltas en Licantén, Maule. Aún no se informan el monto de inversión ni la superficie, y la FNE ya inició la revisión de la operación."
     },
     {
-      "id": "19d72e15d9",
-      "titulo": "¿Por qué está subiendo Bitcoin cuando la Fed está a punto de subir las tasas?",
-      "bajada": "Bitcoin subió un 9% a $50,700 horas antes de una subida de tasas de la Fed ya descontada. Los traders dicen que la verdadera prueba es la trayectoria de tasas para 2027. El post ¿Por qué está…",
-      "url": "https://es.beincrypto.com/repunte-bitcoin-alza-tasas-fed-warsh/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "cripto",
-      "publicado": "2026-12-09T14:41:34-03:00",
-      "puntaje": 68,
+      "id": "e6341f2353",
+      "titulo": "El cementerio de elefantes prehistórico que ayuda a entender el comportamiento de los primeros humanos",
+      "bajada": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos.",
+      "url": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-09T22:11:46-03:00",
+      "puntaje": 66,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "34bc5ccfb5",
+      "titulo": "Director del FBI realizó una visita no anunciada a Moscú",
+      "bajada": "El jefe de la agencia Kash Patel se reunió con funcionarios rusos, confirmó un alto cargo de Estados Unidos.",
+      "url": "https://www.dw.com/es/director-del-fbi-realizó-una-visita-no-anunciada-a-moscú/a-80185924?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-09T21:53:00-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -141,9 +169,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T20:59:25-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Republicanos, RN y UDI piden gestos al PS para sostener el pacto del Senado, tensionado por la remoción de Pedro Araya de la Comisión de Constitución y el retiro de permisos a dos senadores."
     },
     {
       "id": "b9a80b44bc",
@@ -154,9 +182,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T20:47:23-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "28 figuras históricas del PPD, entre ellas Francisco Vidal, firmaron una carta contra la idea de Araya de aliarse con DC y Liberales sin el PS, y piden convocar a la comisión política."
     },
     {
       "id": "e0314bcdc2",
@@ -167,22 +195,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-09T20:51:00-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "405dc2b5bc",
-      "titulo": "EE. UU.: fracasa una votación clave en el Senado para evitar un cierre de gobierno",
-      "bajada": "El Senado de Estados Unidos, controlado por ahora por los republicanos, no logró una luz verde este miércoles 9 de diciembre a un megaproyecto de ley que evitaría un cierre del gobierno a finales de…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261210-ee-uu-fracasa-una-votaci%C3%B3n-clave-en-el-senado-para-evitar-un-cierre-de-gobierno",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-09T21:14:44-03:00",
-      "puntaje": 66,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Un libro con testimonios de su asesor Sergio Rillon revela que Pinochet dejó escritas instrucciones para su funeral, que nunca se aplicaron cuando murió, en 2006."
     },
     {
       "id": "0186acba6a",
@@ -193,7 +208,46 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T21:18:41-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "El acreedor del complejo Arboretum Oaks, en Austin, no quiere extender el crédito que vence en mayo de 2027. Una pérdida total bajaría cerca de 77% las series no preferentes del fondo."
+    },
+    {
+      "id": "2d0a836505",
+      "titulo": "Así es la nueva estrategia de Cathie Wood en Bolsa para afrontar 2027",
+      "bajada": "Es una de las reinas de Wall Street y destaca por su visión positiva. Recientemente ha hecho cambios en su cartera, con apuestas importantes en la tecnológica AMD, dedicada al diseño y fabricación…",
+      "url": "https://www.expansion.com/inversion/2026/12/10/asi-nueva-estrategia-cathie-wood-bolsa-afrontar-2027.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T21:56:56-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "33782f009d",
+      "titulo": "El tesoro oculto en la Bolsa en horas bajas que puede ganar más del 95%",
+      "bajada": "Una de las compañías más bajistas del Índice General este año es una joya escondida en el parqué. Los expertos confían en el valor y creen que puede subir remontar hasta un 95% a doce meses. Leer",
+      "url": "https://www.expansion.com/inversion/2026/12/10/tesoro-oculto-bolsa-horas-bajas-ganar-95.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T21:57:08-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b87bc85196",
+      "titulo": "Los bajistas elevan la presión sobre los valores del Ibex",
+      "bajada": "Las fechas propias del tradicional rally bursátil de fin de año incluyen un aumento de la presión de las firmas bajistas sobre los integrantes del Ibex. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/10/bajistas-elevan-presion-sobre-valores-ibex.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-09T22:00:26-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -206,35 +260,48 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-09T21:03:27-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La SMA fiscaliza de nuevo a Anglo American en Los Bronces por el riesgo de deshielos. Seis de ocho plantas de Aguas Cordillera siguen paralizadas y aún se evalúan cargos contra la minera."
     },
     {
-      "id": "a22fb4b0d5",
-      "titulo": "Acciones de Brookfield Renewable suben tras aprobación de simplificación corporativa",
+      "id": "ced670b945",
+      "titulo": "Suzhou Ribo firma un acuerdo de siRNA con Sobi de hasta 4.400 millones de dólares",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/acciones-de-brookfield-renewable-suben-tras-aprobacion-de-simplificacion-corporativa-3959917",
+      "url": "https://es.investing.com/news/stock-market-news/suzhou-ribo-firma-un-acuerdo-de-sirna-con-sobi-de-hasta-4400-millones-de-dolares-3960027",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-09T19:11:30-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-09T21:34:42-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "0e3c365499",
-      "titulo": "Irán: la crisis energética obliga a cerrar bancos, colegios y empresas en día festivo",
-      "bajada": "Irán decretó un día festivo nacional y cerró bancos, colegios y empresas en medio de una crisis energética que las autoridades atribuyen a la escasez de combustible. Mientras Teherán enfrenta…",
-      "url": "https://www.france24.com/es/video/20261209-ir%C3%A1n-la-crisis-energ%C3%A9tica-obliga-a-cerrar-bancos-colegios-y-empresas-en-d%C3%ADa-festivo",
-      "fuente": "France 24",
+      "id": "018cb7a7a7",
+      "titulo": "Los creadores de Dying Light se adelantan a las Navidades y regalan uno de sus mejores juegos. Está gratis y te lo puedes quedar para siempre",
+      "bajada": "Antes de que Tecland se convirtiera en uno de los grandes referentes en los juegos de zombies con la saga Dying Light , el estudio polaco había conquistado a muchos jugadores con una franquicia…",
+      "url": "https://www.3djuegos.com/juegos/call-of-juarez-gunslinger/noticias/creadores-dying-light-se-adelantan-a-navidades-regalan-uno-sus-mejores-juegos-esta-gratis-te-puedes-quedar-para-siempre",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-09T20:09:34-03:00",
-      "puntaje": 62,
+      "categoria": "gaming",
+      "publicado": "2026-12-09T21:53:40-03:00",
+      "puntaje": 59,
       "destacada": false,
-      "resumen": "Irán cerró bancos, colegios y empresas en un día festivo por la escasez de combustible y daños en su energía. Busca más comercio con Irak y mantiene su peso en Ormuz."
+      "resumen": ""
+    },
+    {
+      "id": "2ae04cf720",
+      "titulo": "Analista cripto que predijo con un año de anticipación la caída del precio de Bitcoin (BTC) a 40.000 dólares comparte su hoja de ruta hacia 160.000 dólares",
+      "bajada": "Bitcoin recuperó brevemente los 50,000 dólares el miércoles después de la venta bajista impulsada por la computación cuántica la semana pasada. El analista cripto NoLimit, quien había señalado el…",
+      "url": "https://es.beincrypto.com/bitcoin-40k-inversor-perspectiva-tres-anos/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-09T21:37:44-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "ff9448e054",
@@ -245,48 +312,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T21:14:12-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "806f33177e",
-      "titulo": "Proceso desinflacionario retornará en 2027, afirma gobernadora de Banxico tras repunte de precios en noviembre",
-      "bajada": "La gobernadora Victoria Rodríguez Ceja dijo que la postura monetaria actual es adecuada para que el siguiente año continúe el proceso de desinflación.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/proceso-desinflacionario-retornara-en-2027-afirma-gobernadora-de-banxico-tras-repunte-de-precios-en-noviembre/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-09T20:09:27-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Banxico ve temporal el repunte de la inflación de noviembre, causado por choques de oferta. Mantiene su tasa y espera que el proceso desinflacionario siga en 2027."
-    },
-    {
-      "id": "204b05d826",
-      "titulo": "¿Es el oro la apuesta contra la amenaza de los robots?",
-      "bajada": "¿Qué está pasando con el oro y por qué? Podemos responder a la primera pregunta. Quizás no a la segunda Leer",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/10/oro-apuesta-amenaza-robots.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T20:30:11-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6a639bcf90",
-      "titulo": "Amazon, Alphabet y Oracle: los gigantes tecnológicos más sensibles a la Fed",
-      "bajada": "Amazon, Alphabet y Oracle son las tres grandes compañías del sector tecnológico con más deuda, en un momento en que se descuentan hasta tres subidas de los tipos de interés de la Reserva Federal…",
-      "url": "https://www.expansion.com/inversion/2026/12/10/amazon-alphabet-oracle-gigantes-tecnologicos-sensibles-fed.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T20:33:21-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La senadora Lummis propone la ley HOLD: los emisores de ETF de bitcoin deberían informar cómo tratarán activos de una bifurcación y conservarlos 180 días antes de venderlos."
     },
     {
       "id": "470a50dc39",
@@ -297,35 +325,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T19:55:44-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Lundin Gold aprobó US$300 millones para ampliar Fruta del Norte en Ecuador. La planta pasará a 7.000 t/día; las obras terminan en 2027 y la producción llegaría en 2029."
     },
     {
-      "id": "727457d7c4",
-      "titulo": "OpenAI prueba llamadas telefónicas salientes para su agente de IA Dots en ChatGPT",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/openai-prueba-llamadas-telefonicas-salientes-para-su-agente-de-ia-dots-en-chatgpt-3959983",
-      "fuente": "Investing.com",
+      "id": "806f33177e",
+      "titulo": "Proceso desinflacionario retornará en 2027, afirma gobernadora de Banxico tras repunte de precios en noviembre",
+      "bajada": "La gobernadora Victoria Rodríguez Ceja dijo que la postura monetaria actual es adecuada para que el siguiente año continúe el proceso de desinflación.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/proceso-desinflacionario-retornara-en-2027-afirma-gobernadora-de-banxico-tras-repunte-de-precios-en-noviembre/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T20:02:02-03:00",
-      "puntaje": 59,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-09T20:09:27-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "OpenAI prueba con pocos usuarios llamadas salientes de su agente Dots en ChatGPT, que se identificará como IA. Sin fecha de lanzamiento; las empresas decidirán si las aceptan."
-    },
-    {
-      "id": "af2ce5c4ac",
-      "titulo": "Los movimientos del dólar golpean el ‘carry trade’",
-      "bajada": "El reciente repunte del dólar frente a otras divisas está golpeando algunas de las operaciones cambiarias más lucrativas de este año, ya que la perspectiva de unos tipos de interés más altos en EEUU…",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/10/movimientos-dolar-golpean-carry-trade.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-09T20:15:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Banxico ve temporal el repunte de la inflación de noviembre, causado por choques de oferta. Mantiene su tasa y espera que el proceso desinflacionario siga en 2027."
     },
     {
       "id": "5233b89883",
@@ -336,9 +351,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T20:39:29-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Usuarios de Airtm en Venezuela ya pueden pagar con QR usando saldo en USDC, con 20% de reembolso en el primer pago (tope 5 USDC) y límite de USD 500 por operación."
     },
     {
       "id": "1f70da171f",
@@ -351,9 +366,24 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-09T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Millie Bobby Brown protagoniza 'Just Picture It', comedia romántica de Netflix que llega el 29 de enero de 2027. Ya circulan las primeras imágenes."
+    },
+    {
+      "id": "3f995fba6c",
+      "titulo": "Priorizar lo urgente y presencia de la industria de la construcción: la mirada del nuevo titular del Minvu en política habitacional",
+      "bajada": "El flamante ministro Guillermo Rolando, previo a ser reclutado por el Presidente Kast, dio luces de su visión sobre el déficit de viviendas en el país.",
+      "url": "https://www.latercera.com/politica/noticia/priorizar-lo-urgente-y-presencia-de-la-industria-de-la-construccion-la-mirada-del-nuevo-titular-del-minvu-en-politica-habitacional/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-09T17:20:51-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7b0233b52a",
@@ -364,7 +394,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T20:02:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Bruselas declaró a Amazon y Microsoft guardianes de la nube según la DMA: tienen seis meses para cumplir reglas de datos y contratos. Amazon recurrirá."
     },
@@ -377,7 +407,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T20:19:56-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Solana reunió a unas 60 empresas, entre ellas Coinbase, Tether y Ledger, para blindar su red ante la amenaza cuántica. Una prueba mostró una fuerte caída de rendimiento."
     },
@@ -390,7 +420,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T19:50:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Apple publicó el ranking de apps más descargadas de 2026. En España, ChatGPT y Gemini lideran las gratuitas del iPhone y del iPad; en México y Argentina gana WhatsApp."
     },
@@ -403,7 +433,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-09T19:55:50-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La EBA advierte que la banca europea no sabe si sus proveedores están listos para la amenaza cuántica. Solo el 8% de los bancos tiene una hoja de ruta operativa."
     },
@@ -416,22 +446,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T20:15:23-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Tencent inyectó 448 M€ en Ubisoft para paliar su falta de liquidez y podría quedarse con casi un tercio de Vantage Studios. Ubisoft busca volver a generar caja en 2027-28."
-    },
-    {
-      "id": "315f6d96b4",
-      "titulo": "Con música de Myriam Hernández, Franco Parisi salió al rescate de Iván Poduje",
-      "bajada": "",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/con-musica-de-myriam-hernandez-franco-parisi-salio-al-rescate-de-ivan/2026-12-09/171914.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-09T17:19:14-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Franco Parisi difundió un video hecho con IA en defensa de Iván Poduje, salido del Ministerio de Vivienda, en medio de rumores sobre una eventual candidatura presidencial."
     },
     {
       "id": "e2cc7ee772",
@@ -444,22 +461,9 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T12:29:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Renfe, Iryo y Ouigo venden billetes del AVE a Andalucía desde el 17 de diciembre, pero Adif aún no confirma cuándo reabrirá la línea tras el accidente de Urda."
-    },
-    {
-      "id": "c083597fc1",
-      "titulo": "Europa revive el fantasma del apagón: 27 minutos de tensión en la red por falta de viento y sol",
-      "bajada": "Por los pelos. La falta simultánea de viento y sol, unida a una demanda eléctrica superior a la prevista, ha puesto en jaque al sistema eléctrico europeo. El pasado lunes 7 de diciembre, el…",
-      "url": "https://www.xataka.com/energia/europa-revive-fantasma-apagon-27-minutos-tension-red-falta-viento-sol",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-09T10:26:13-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "El 7 de diciembre la poca generación eólica y solar y errores de previsión de demanda tensaron la red europea: la frecuencia bajó 27 minutos, pero no hubo apagón."
+      "resumen": "Renfe, Iryo y Ouigo venden billetes del AVE a Andalucía desde el 17 de diciembre, pero Adif aún no confirma cuándo reabrirá la línea tras el accidente de Urda."
     },
     {
       "id": "c35c95700b",
@@ -470,7 +474,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T17:17:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -483,9 +487,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T19:01:24-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Por los 50 años de Rocky, Stallone agradeció a los fans en Instagram. La cinta costó cerca de US$1 millón, recaudó unos US$225 millones y ganó tres Oscar."
+    },
+    {
+      "id": "c083597fc1",
+      "titulo": "Europa revive el fantasma del apagón: 27 minutos de tensión en la red por falta de viento y sol",
+      "bajada": "Por los pelos. La falta simultánea de viento y sol, unida a una demanda eléctrica superior a la prevista, ha puesto en jaque al sistema eléctrico europeo. El pasado lunes 7 de diciembre, el…",
+      "url": "https://www.xataka.com/energia/europa-revive-fantasma-apagon-27-minutos-tension-red-falta-viento-sol",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-09T10:26:13-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "El 7 de diciembre la poca generación eólica y solar y errores de previsión de demanda tensaron la red europea: la frecuencia bajó 27 minutos, pero no hubo apagón."
     },
     {
       "id": "6f7afa84c1",
@@ -496,22 +513,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-09T17:44:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Una filtración indica que Samsung volvería a 128 GB de almacenamiento base en el Galaxy S27 para contener costos, por el encarecimiento de la memoria que provoca la demanda de IA."
-    },
-    {
-      "id": "4ed5382fb6",
-      "titulo": "Banco central de Brasil mantiene tasa de referencia Selic en 13,75%, en decisión unánime",
-      "bajada": "El organismo advirtió sobre un aumento significativo de la incertidumbre y señaló que la conducción de la política monetaria exige \"serenidad y cautela\".",
-      "url": "http://www.df.cl/internacional/economia/banco-central-de-brasil-mantiene-tasa-de-referencia-selic-en-13-75-en",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-09T19:50:07-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "El Banco Central de Brasil mantuvo la Selic en 13,75%, por unanimidad, ante mayor incertidumbre y menor actividad. Seguirá vigilando; crecen las presiones para bajar tasas."
     },
     {
       "id": "f8c466f3e1",
@@ -524,9 +528,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-09T13:03:29-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Sony lanzó el informe anual con horas jugadas, géneros, mando más usado y trofeos en PS4 y PS5. Estará disponible hasta el 8 de enero e incluye un avatar exclusivo."
+    },
+    {
+      "id": "4ed5382fb6",
+      "titulo": "Banco central de Brasil mantiene tasa de referencia Selic en 13,75%, en decisión unánime",
+      "bajada": "El organismo advirtió sobre un aumento significativo de la incertidumbre y señaló que la conducción de la política monetaria exige \"serenidad y cautela\".",
+      "url": "http://www.df.cl/internacional/economia/banco-central-de-brasil-mantiene-tasa-de-referencia-selic-en-13-75-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-09T19:50:07-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "El Banco Central de Brasil mantuvo la Selic en 13,75%, por unanimidad, ante mayor incertidumbre y menor actividad. Seguirá vigilando; crecen las presiones para bajar tasas."
     },
     {
       "id": "46a556bf7e",
@@ -537,22 +554,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T17:00:56-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Dragon Ball, Mobile Suit Gundam ZZ, Saint Seiya y El castillo en el cielo, primera película de Studio Ghibli, cumplen 40 años y están disponibles en streaming."
-    },
-    {
-      "id": "a343c124f2",
-      "titulo": "XBOX cierra el 2026 con una sorpresa que alegrará a más de un jugador. Pronto tendrás opciones 'infinitas' para decorar tu menú y eso no es lo único",
-      "bajada": "Una vez más, Microsoft saca el altavoz para anunciar una nueva actualización que beneficiará al ecosistema de XBOX . Con las fiestas navideñas a la vuelta de la esquina, la compañía ha decidido…",
-      "url": "https://www.3djuegos.com/xbox-series-xs/noticias/xbox-cierra-2026-sorpresa-que-alegrara-a-jugador-pronto-tendras-opciones-infinitas-para-decorar-tu-menu-eso-no-unico",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-09T16:16:55-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Una actualización de Xbox, primero para Insiders Alpha, traerá una app en Windows 11 para crear fondos animados, una insignia de logros míticos y mejoras en el seguimiento de logros."
     },
     {
       "id": "824041db5c",
@@ -563,9 +567,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-09T06:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El CEO de Nubank dice que hay mucha demanda en Argentina y que el Gobierno la invitó a entrar sin requerir cambios regulatorios, pero la fintech aún no define cuándo llegará."
+    },
+    {
+      "id": "a343c124f2",
+      "titulo": "XBOX cierra el 2026 con una sorpresa que alegrará a más de un jugador. Pronto tendrás opciones 'infinitas' para decorar tu menú y eso no es lo único",
+      "bajada": "Una vez más, Microsoft saca el altavoz para anunciar una nueva actualización que beneficiará al ecosistema de XBOX . Con las fiestas navideñas a la vuelta de la esquina, la compañía ha decidido…",
+      "url": "https://www.3djuegos.com/xbox-series-xs/noticias/xbox-cierra-2026-sorpresa-que-alegrara-a-jugador-pronto-tendras-opciones-infinitas-para-decorar-tu-menu-eso-no-unico",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-09T16:16:55-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Una actualización de Xbox, primero para Insiders Alpha, traerá una app en Windows 11 para crear fondos animados, una insignia de logros míticos y mejoras en el seguimiento de logros."
     },
     {
       "id": "62a47d6f99",
@@ -576,7 +593,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-09T16:00:58-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Cavill admite que el físico de Ben Affleck en el rodaje de Batman v Superman le intimidó y le hizo entrenar más. Affleck sintió lo mismo ante Cavill."
     },
@@ -591,7 +608,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-09T07:30:56-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "'La bola negra' logra 7 nominaciones a los Globos de Oro, la cifra más alta para una película española. Los Javis celebran el hito. La gala será el 10 de enero de 2027."
     },
@@ -604,22 +621,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-09T15:30:56-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Los hermanos Russo piden no destripar Vengadores: Doomsday, pero ya circulan descripciones de lo mostrado. El artículo ofrece trucos para evitar spoilers en redes y WhatsApp."
-    },
-    {
-      "id": "f250e00a39",
-      "titulo": "Los autores de The Witcher 3 ya piensan en su futuro y los fans de los RPG lo tienen claro: \"Una versión de Mass Effect a cargo de CD Projekt sería una locura\"",
-      "bajada": "CD Projekt RED no pretende dedicarse únicamente a The Witcher y Cyberpunk , así que ya tiene en mente un plan de futuro que pasa por estudiar posibles compras de IPs existentes . La estrategia no…",
-      "url": "https://www.3djuegos.com/juegos/mass-effect-andromeda/noticias/autores-the-witcher-3-piensan-su-futuro-fans-rpg-tienen-claro-version-mass-effect-a-cargo-cd-projekt-seria-locura",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-09T14:46:54-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "CD Projekt RED valora comprar franquicias ajenas sin perder su independencia. Los fans piden que se quede con Mass Effect tras el cierre de BioWare, sin señales oficiales."
     },
     {
       "id": "617aa5f726",
@@ -630,7 +634,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T12:00:59-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Los Dots, agentes de ChatGPT siempre activos, llegan a Europa para suscriptores Plus o superior. Hacen tareas como vigilar precios o responder correos y consumen la cuota de uso."
     },
@@ -643,7 +647,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T11:16:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Según The Washington Post, la CIA habría creado una unidad para compartir inteligencia sobre IA china con laboratorios como OpenAI o Anthropic. Pekín lo critica."
     },
@@ -656,7 +660,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T09:46:52-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Brad Smith, de Microsoft, propone cinco límites a la IA, entre ellos que las nubes verifiquen a clientes de IA de alto riesgo. Xataka advierte que eso daría el control a Azure y AWS. Aún no hay ley."
     },
@@ -669,7 +673,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T10:03:18-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "El autor probó seis meses el ecosistema Samsung SmartThings: la lavadora elige programa sola, controla el horno desde el móvil y hace automatizaciones con Matter y luces Philips Hue."
     },
@@ -682,7 +686,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-09T09:00:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Tras un mes de pruebas, Xataka concluye que la RTX 5090 es hoy la mejor opción para IA local rápida, aunque el Mac Studio la supera en eficiencia y memoria."
     }
