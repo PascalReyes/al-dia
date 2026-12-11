@@ -1,9 +1,75 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-11T12:22:26-03:00",
+  "actualizado": "2026-12-11T13:21:20-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "8bd97fdf34",
+      "titulo": "Israel: Eisenkot presenta su plan en la Knesset y Netanyahu promete combatir su gobierno",
+      "bajada": "La Knesset debatió la investidura del gobierno de Gadi Eisenkot, líder de Yashar. En su discurso, Eisenkot presentó su plan, recordó el ataque de Hamás del 7 de octubre de 2023, dijo que Israel no…",
+      "url": "https://www.france24.com/es/video/20261210-israel-eisenkot-presenta-su-plan-en-la-knesset-y-netanyahu-promete-combatir-su-gobierno",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "El País América",
+        "DW Español",
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-10T15:41:05-03:00",
+      "puntaje": 98,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "fd1b41823f",
+      "titulo": "Varios muertos al explotar un automóvil en el centro de Kiev",
+      "bajada": "Una explosión en el centro de Kiev dejó al menos cuatro personas muertas, según informaron la Policía y el alcalde de la capital ucraniana. La Fiscalía habla de \"acto terrorista\".",
+      "url": "https://www.dw.com/es/varios-muertos-al-explotar-un-automóvil-en-el-centro-de-kiev/a-80198578?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24",
+        "El País América",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T09:11:00-03:00",
+      "puntaje": 88,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3a9fb771b8",
+      "titulo": "Lecornu supera dos mociones de censura gracias al apoyo de Marine Le Pen",
+      "bajada": "El primer ministro francés logra aprobar la primera parte de los presupuestos y anuncia que recurrirá a otro decreto para que el resto de las cuentas vean la luz",
+      "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T08:42:57-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "562b85d01d",
+      "titulo": "Plan de empleo: Por qué Quiroz bajó las expectativas ante confuso anuncio del presidente de la UDI",
+      "bajada": "El ministro Quiroz descartó que Hacienda esté preparando un nuevo paquete de medidas de corto plazo para enfrentar el desempleo, como lo afirmó el presidente… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/politica/empleo-quiroz-baja-expectivas-ramirez/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-10T14:55:45-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "84636f3d7d",
       "titulo": "Mr. Records se publicará el 25 de marzo de 2027",
@@ -16,54 +82,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-10T15:26:10-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b4f6bac87f",
-      "titulo": "Precios del petróleo se hunden y el Brent quiebra los US$ 90",
-      "bajada": "El barril cae casi 5% tanto en Nueva York como en Londres. Giros políticos en EE.UU. e Israel alimentan expectativas de distensión con Irán.",
-      "url": "https://www.latercera.com/pulso/noticia/precios-del-petroleo-se-hunden-brent-quiebra-90-dolares/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-11T07:41:01-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": "El Brent cae cerca de 5 % y se transa en US$ 86 por barril, y el WTI baja a US$ 78, por expectativas de desescalada con Irán."
-    },
-    {
-      "id": "0770fc30d0",
-      "titulo": "Gadi Eisenkot, un general pragmático para reconducir Israel",
-      "bajada": "El exjefe del Estado Mayor llega al poder con mucho más bagaje militar que político y con la intención de “sanar” el país gracias a su imagen de temple y diálogo",
-      "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "BBC Mundo",
-        "Diario Financiero",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-10T17:20:07-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "7c0f4ecdd2",
-      "titulo": "Victoria's Secret llega a Concepción con catálogo completo de ropa y lencería, la primera tienda de estas condiciones en el sur de Chile",
-      "bajada": "Con una inversión que supera US$ 1 millón, el nuevo local ocupa más de 500 metros cuadrados en Mallplaza Trébol, y forma parte de la estrategia de expansión regional impulsada por Grupo AXO, el…",
-      "url": "http://www.df.cl/regiones/biobio/empresas/victoria-s-secret-desembarca-en-concepcion-con-formato-full-assortment",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-10T18:54:04-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -78,9 +97,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-11T09:23:07-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Bill Gates advierte que el próximo año habrá ciberataques cada semana, con hackers usando IA cada vez más sofisticada. Señala que podrían hacer perder datos o cerrar empresas."
     },
     {
       "id": "ab0b22b7ce",
@@ -93,24 +112,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-11T11:27:04-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "fd1b41823f",
-      "titulo": "Varios muertos al explotar un automóvil en el centro de Kiev",
-      "bajada": "Una explosión en el centro de Kiev dejó al menos cuatro personas muertas, según informaron la Policía y el alcalde de la capital ucraniana. La Fiscalía habla de \"acto terrorista\".",
-      "url": "https://www.dw.com/es/varios-muertos-al-explotar-un-automóvil-en-el-centro-de-kiev/a-80198578?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-11T09:11:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "La FTC criticó a Fontaine, presidente de Codelco, por cuestionar sus fundiciones, que perderían US$700 millones. Pide un plan de modernización, pues Chile usa solo el 60% de su capacidad."
     },
     {
       "id": "6c290b47ad",
@@ -123,9 +127,61 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-10T20:24:39-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Bachelet y Boric reúnen a 30 dirigentes opositores, cinco por partido, en medio de la tensión PS-PPD por el caso Firmas. Buscan formalizar la coordinación frente al gobierno de Kast."
+    },
+    {
+      "id": "715e946966",
+      "titulo": "Llamado a evitar peleas por la prensa y dardo al gobierno: Bachelet y Boric entregan declaración conjunta tras cónclave opositor",
+      "bajada": "El frenteamplista tuvo las palabras más duras con la actual administración de José Antonio Kast, al señalar que “andar permanente echándole la culpa al clima, a la minería, a la guerra, al gobierno…",
+      "url": "https://www.latercera.com/politica/noticia/llamado-a-evitar-peleas-por-la-prensa-y-dardo-al-gobierno-bachelet-y-boric-entregan-declaracion-conjunta-tras-conclave-opositor/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-11T12:51:41-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "15d8bbe8f4",
+      "titulo": "Damien Mercier va por cuarto local, el primero en Las Condes",
+      "bajada": "Actualmente tienen tres locales: el original en Las Hualtatas, uno en el Mall Vivo Los Trapenses y una tienda que abrieron hace poco más de un año en Zapallar. Ahora se sumará el cuarto, ubicado en…",
+      "url": "http://www.df.cl/damien-mercier-va-por-cuarto-local-el-primero-en-las-condes",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-11T13:18:50-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "18045d6fcf",
+      "titulo": "McDonald's se enfrenta a la Municipalidad de Quilicura por su local de Américo Vespucio",
+      "bajada": "Arcos Dorados, la empresa que opera la marca en Chile, reclama que la Dirección de Obras rechazó todos los cambios del restaurante, desde una rampa hasta los lavamanos, por un reparo que solo tocaba…",
+      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/mcdonald-s-se-enfrenta-a-la-municipalidad-de-quilicura-por-su-local-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-11T13:19:39-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d9e5991ced",
+      "titulo": "A un año de su venta, Frontal Trust lanza su primer fondo bajo la era Toesca para financiar a Copec Flux",
+      "bajada": "La firma en proceso de fusión con Toesca alista su regreso con el fondo Rentas de Energía Renovable - Copec Flux. El vehículo partiría con activos por 750 mil UF (unos US$ 30 millones) para comprar…",
+      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/a-un-ano-de-su-venta-frontal-trust-lanza-su-primer-fondo-bajo-la-era",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-11T13:15:44-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "966f04767a",
@@ -139,8 +195,8 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-10T17:21:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -154,23 +210,46 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-11T05:41:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4bb382291d",
-      "titulo": "CD Projekt ha confirmado que The Witcher 4 contará con la presencia de Lady Gaga",
-      "bajada": "CD Projekt ha publicado un nuevo tráiler de The Witcher 4. Leer más",
-      "url": "https://www.eurogamer.es/cd-projekt-ha-confirmado-que-the-witcher-4-contara-con-la-presencia-de-lady-gaga",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "Vida Extra",
-        "3DJuegos"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-10T22:26:40-03:00",
-      "puntaje": 66,
+      "id": "80d9a9c8ce",
+      "titulo": "Bill Gates critica la \"inusual presión\" de Trump para restituir a Huang como CEO de Nvidia",
+      "bajada": "Además, cuestionó que el gobierno influya en los directorios y señaló que la compañía puede seguir adelante sin él.",
+      "url": "http://www.df.cl/internacional/multinacionales/bill-gates-critica-la-inusual-presion-de-trump-para-restituir-a-huang",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-11T13:13:55-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b85148f355",
+      "titulo": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
+      "bajada": "La Encuesta Empresarial 2026 revela que es la medida mejor valoradada en su impacto sobre la competitividad, aunque un tercio de compañías la rechazan",
+      "url": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-11T12:58:05-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9ebf35c69d",
+      "titulo": "ING prevé caídas del petróleo y el café en 2027, pero una recuperación del oro y el cobre",
+      "bajada": "El banco neerlandés prevé una recuperación de los metales, presiones bajistas sobre el petróleo y el café, y restricciones de suministro en algunos mercados agrícolas.",
+      "url": "https://www.bloomberglinea.com/mercados/ing-preve-caidas-del-petroleo-y-el-cafe-en-2027-pero-una-recuperacion-del-oro-y-el-cobre/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-11T13:08:57-03:00",
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
@@ -183,20 +262,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-11T12:10:00-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "562b85d01d",
-      "titulo": "Plan de empleo: Por qué Quiroz bajó las expectativas ante confuso anuncio del presidente de la UDI",
-      "bajada": "El ministro Quiroz descartó que Hacienda esté preparando un nuevo paquete de medidas de corto plazo para enfrentar el desempleo, como lo afirmó el presidente… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/empleo-quiroz-baja-expectivas-ramirez/",
-      "fuente": "Ex-Ante",
+      "id": "3e50e365d3",
+      "titulo": "¿Por qué sube hoy la acción de Carnival?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-carnival-93CH-3962972",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-10T14:55:45-03:00",
-      "puntaje": 65,
+      "categoria": "acciones",
+      "publicado": "2026-12-11T12:49:03-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -211,7 +290,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-11T07:50:00-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -224,22 +303,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T08:13:14-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "69ecd6b5d4",
-      "titulo": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
-      "bajada": "Según ‘The New York Times’, los dirigentes del castrismo se han negado a ceder el poder en La Habana a pesar de la oferta de un exilio en Turquía, la misma que hicieron a Nicolás Maduro",
-      "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
-      "fuente": "El País América",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-11T11:41:39-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Ministro Arrau dijo que falta para recuperar el Chile de los 80. Aclaró que se refería a caminar tranquilos. El PS lo llamó aberrante, recordando torturas y desapariciones en dictadura."
     },
     {
       "id": "b5eb3cf6f5",
@@ -250,37 +316,35 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-11T11:49:35-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "292cbb9067",
-      "titulo": "Las empresas donde las AFP subieron con mayor fuerza su participación en 2026",
-      "bajada": "En términos de flujos, en los últimos doce meses los fondos de pensiones han acumulado una inversión neta en acciones chilenas por US$ 84,5 millones.",
-      "url": "https://www.latercera.com/pulso/noticia/las-empresas-donde-las-afp-subieron-con-mayor-fuerza-su-participacion-en-2026/",
-      "fuente": "La Tercera",
+      "id": "ada8d44e7e",
+      "titulo": "Nvidia cambia el juego a servidores IA y Dell se desploma: ¿pánico u oportunidad?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/nvidia-cambia-el-juego-a-servidores-ia-y-dell-se-desploma-panico-u-oportunidad-3962962",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-11T11:50:00-03:00",
-      "puntaje": 64,
+      "categoria": "acciones",
+      "publicado": "2026-12-11T12:42:09-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ee4982ff4f",
-      "titulo": "Hace 22 años, Will Smith no pudo responder a un robot. Ahora, su pregunta está más de actualidad que nunca con la IA",
-      "bajada": "En 'Yo, robot', el actor tiene un debate dialéctico con un robot sobre lo que significa ser humano y crear arte. Hoy, con millones de personas que se creen artistas por escribir una frase y darle a…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236515/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-10T12:30:00-03:00",
-      "puntaje": 63,
+      "id": "2ad9b055c2",
+      "titulo": "Todos los niños de los años 90 y 2000 quedamos profundamente conmovidos por este episodio de 'Dragon Ball Z': 32 años después, su poder emocional sigue siendo igual de fuerte",
+      "bajada": "Cuando Vegeta llegó a la Tierra acompañado de Nappa, poco hacía pensar que aquel personaje acabaría formando una familia con Bulma. En una entrevista concedida a Shonen Jump en 2003, Akira Toriyama…",
+      "url": "https://www.genbeta.com/actualidad/todos-ninos-anos-90-2000-quedamos-profundamente-conmovidos-este-episodio-dragon-ball-z-32-anos-despues-su-poder-emocional-sigue-siendo-igual-fuerte",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-11T13:01:23-03:00",
+      "puntaje": 61,
       "destacada": false,
-      "resumen": "Una columna recuerda la escena de «Yo, robot» en que un androide cuestiona a Will Smith si puede crear arte, y sostiene que la IA hoy compone y pinta, pero que eso no sería hacer arte."
+      "resumen": ""
     },
     {
       "id": "18970aceb1",
@@ -293,48 +357,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-10T16:17:16-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Dirigida por Denis Villeneuve y basada en «Dune Messiah», la tercera parte muestra a Paul Atreides gobernando con mano dura ante una conspiración. Se estrena el 18 de diciembre de 2026."
-    },
-    {
-      "id": "acca2b9720",
-      "titulo": "Las opciones de Carnival Corp. anticipan un movimiento del 5,2% en los resultados del 18 de diciembre",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-opciones-de-carnival-corp-anticipan-un-movimiento-del-52-en-los-resultados-del-18-de-diciembre-93CH-3962946",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-11T12:08:15-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c0b73ef126",
-      "titulo": "IPSA recupera los 10.700 puntos gracias a un fuerte impulso de Latam por el desplome de los precios energéticos",
-      "bajada": "El petróleo Brent se hundía 5,9% a US$ 84,9 por barril, su menor nivel desde agosto. En este contexto, los bonos del Tesoro seguían recibiendo demanda, y el rendimiento a 10 años perdía aún más…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-zxbf9",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-11T12:08:31-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "276c4e38a9",
-      "titulo": "William Blair advierte que una pausa prolongada de la Fed podría presionar las bolsas y el crédito",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/william-blair-advierte-que-una-pausa-prolongada-de-la-fed-podria-presionar-las-bolsas-y-el-credito-3962949",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-11T12:10:45-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "340a3925f1",
@@ -345,22 +370,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T10:45:24-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "El diputado Nelson Venegas (PS) dijo que la respuesta del gobierno de Boric a los ingresos desde Argentina a Campos de Hielo Sur en 2025 pudo ser desprolija y debió marcar más la soberanía."
-    },
-    {
-      "id": "681914f9c2",
-      "titulo": "¿Por qué caen hoy las acciones de ExxonMobil?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-exxonmobil-93CH-3962929",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-11T11:53:36-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "d850591c4c",
@@ -371,20 +383,59 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-11T11:54:27-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Las acciones de Oracle caen cerca de 70% desde sus máximos de sept. 2025 por dudas sobre el costo de su expansión en IA, su dependencia de OpenAI, deuda y flujo de caja negativo."
+    },
+    {
+      "id": "582f3e196c",
+      "titulo": "Zoomex cumple 5 años: “HIGH FIVE. LET'S THRIVE” Lanzamiento de la campaña de aniversario con hasta $500,000 en premios totales",
+      "bajada": "La plataforma de trading Zoomex ha iniciado oficialmente la celebración de su quinto aniversario bajo el lema “HIGH FIVE. LET’S THRIVE”, lanzando una campaña de aniversario que ofrece hasta 500.000…",
+      "url": "https://es.beincrypto.com/quinto-aniversario-zoomex-500k-en-premios-totales/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-11T12:23:21-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "79690bd5ec",
-      "titulo": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
-      "bajada": "Cada gobierno suele estrenarse con una ley estrella como quien inaugura un pantano. El de Castilla y León, al que Vox volvió en junio tras el pacto con el PP que invistió a Mañueco , ha encontrado…",
-      "url": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
-      "fuente": "Xataka",
+      "id": "6f08365c1a",
+      "titulo": "Cómo acceder al DLC Sea of Sorrow en Hollow Knight Silksong",
+      "bajada": "Sea of Sorrow es la primera expansión de contenido que nos da Team Cherry en Hollow Knight Silksong , y este no se activa hasta llegar a mitad del Acto 2 de la historia principal. Aún así, tendremos…",
+      "url": "https://www.3djuegos.com/juegos/hollow-knight-silksong/guias-y-trucos/como-acceder-al-dlc-sea-of-sorrow-hollow-knight-silksong",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-11T12:01:25-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-11T12:45:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "84b44bd5ed",
+      "titulo": "James Cameron deja tirada a Disney y ficha por Skydance. Esto es lo que supone para 'Avatar 4' y el futuro de la saga de ciencia ficción",
+      "bajada": "James Cameron ha decidido dejar tirada a Disney para fichar por Skydance , la compañía que engloba actualmente a Paramount y Warner. No es un movimiento tan sorprendente por parte de Cameron, pues…",
+      "url": "https://www.espinof.com/directores-y-guionistas/james-cameron-deja-tirada-a-disney-ficha-skydance-esto-que-supone-para-avatar-4-futuro-saga-ciencia-ficcion",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-11T13:01:23-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6c11437e08",
+      "titulo": "Wall Street sufre una ola de ventas generalizada y el dólar toca máximos de 20 meses",
+      "bajada": "Los temores sobre la financiación de la inteligencia artificial y las expectativas de nuevas alzas de tasas golpearon a Wall Street.",
+      "url": "https://www.bloomberglinea.com/mercados/sp-500-repunta-pese-a-temores-por-tasas-de-la-fed-y-problemas-de-nscale-con-centros-de-datos/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-10T18:07:41-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -397,7 +448,59 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-11T11:31:21-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Huang propone que Nvidia alquile sus sistemas de IA en vez de venderlos, para seguir su rastro y frenar desvíos a China. Los clientes deberán identificar a los usuarios finales y aceptar inspecciones."
+    },
+    {
+      "id": "79690bd5ec",
+      "titulo": "Castilla y León ha encontrado la solución al problema del lobo: matar 2.000 ejemplares y esperar que funcione",
+      "bajada": "Cada gobierno suele estrenarse con una ley estrella como quien inaugura un pantano. El de Castilla y León, al que Vox volvió en junio tras el pacto con el PP que invistió a Mañueco , ha encontrado…",
+      "url": "https://www.xataka.com/magnet/plan-para-abatir-cerca-2-000-ejemplares-cuatro-anos-enfrenta-a-castilla-leon-organizaciones-agrarias-cientificos-colectivos-ecologistas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-11T12:01:25-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Castilla y León plantea abatir casi 2.000 lobos entre 2027 y 2030, aún sin aprobar. Las agrarias lo respaldan; científicos y ecologistas lo critican y anuncian acciones judiciales."
+    },
+    {
+      "id": "ed218a4f8b",
+      "titulo": "Los 50 mil millones de dólares en Bitcoin de Satoshi nunca se movieron, y su estilo de programación apunta a Microsoft",
+      "bajada": "BitOK encontró 1.1 millones de BTC de Satoshi sin tocar desde 2010, rastreó la transferencia de la semana pasada a otro minero y vinculó su código a Microsoft. El post Los 50 mil millones de dólares…",
+      "url": "https://es.beincrypto.com/satoshi-nakamoto-bitcoin-microsoft-codigo-bitok/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-11T12:19:42-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "59eeb94bd5",
+      "titulo": "Nintendo vuelve a decepcionar a miles de jugadores. The Duskbloods confirma la peor noticia para los fans del formato físico",
+      "bajada": "A pesar de las críticas, Nintendo vuelve a apostar por el formato Tarjeta Llave para uno de los próximos exclusivos de Nintendo Switch 2: The Duskbloods . La gala de The Game Awards 2026 ya ha…",
+      "url": "https://www.3djuegos.com/juegos/the-duskbloods/noticias/nintendo-vuelve-a-decepcionar-a-miles-jugadores-the-duskbloods-confirma-peor-noticia-para-fans-formato-fisico",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-11T12:31:27-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "da74864a14",
+      "titulo": "Javier Calvo (35 años): \"Cuando estudiaba en Nueva York me pasaba todos los días por Times Square a comprar libros de teatro, deseando, suspirando por un hueco\"",
+      "bajada": "Durante años, Javier Calvo fue conocido como Fer, de 'Física o química' , antes de ponerse detrás de la cámara para dirigir, junto con Javier Ambrossi, obras tan míticas del audiovisual español como…",
+      "url": "https://www.espinof.com/directores-y-guionistas/javier-calvo-35-anos-cuando-estudiaba-nueva-york-me-pasaba-todos-dias-times-square-a-comprar-libros-teatro-deseando-suspirando-hueco",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-11T12:31:27-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -410,9 +513,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T12:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Stripe permite a empresas estadounidenses pagar con stablecoins que llegan en moneda local a cuentas bancarias de 69 países, incluida España. Sigue en vista previa privada."
+    },
+    {
+      "id": "9ab67b2094",
+      "titulo": "Tras el enorme éxito de la película de Zach Cregger, Resident Evil anuncia una nueva adaptación animada que repasará al completo la saga de Capcom",
+      "bajada": "El año de Resident Evil está siendo para enmarcar. Tras el gran recibimiento de Resident Evil Requiem y el peliculón de Zach Cregger (que ganó el premio a mejor adaptación en los GOTY), parecía que…",
+      "url": "https://www.vidaextra.com/series/enorme-exito-pelicula-zach-cregger-resident-evil-anuncia-nueva-adaptacion-animada-que-repasara-al-completo-saga-capcom",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-11T12:01:25-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Capcom presentó en The Game Awards 2026 Resident Evil Fragments, una antología animada de nueve episodios de estudios como MAPPA y Wit Studio, ambientada entre Resident Evil 0 y Village."
     },
     {
       "id": "a3d0be1298",
@@ -423,7 +539,33 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T12:05:34-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Unos 129.653 BTC guardados en frío tienen claves públicas expuestas por operaciones en otras cadenas. Un análisis halló 111.631 direcciones vulneradas en Bitcoin Cash y otras redes."
+    },
+    {
+      "id": "ccd46c015b",
+      "titulo": "Cada vez que veo esta película descubro algo nuevo, y la he visto al menos 40 veces: no es de las más conocidas de Christopher Nolan pero merece todo tu tiempo",
+      "bajada": "Christopher Nolan hizo 'El truco final' entre 'Batman Begins' y 'El caballero oscuro', y por eso la mayoría de la gente se la salta, pero no debería. Realmente es uno de sus mejores trabajos…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236776/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-11T12:30:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7204e765e8",
+      "titulo": "La cumbre del G20 y el reto de tender puentes en un mundo dividido",
+      "bajada": "En un contexto marcado por el aumento de las tensiones geopolíticas y la fragmentación del comercio internacional, los expertos consideran que el G20 sigue siendo un foro indispensable.",
+      "url": "https://www.dw.com/es/la-cumbre-del-g20-y-el-reto-de-tender-puentes-en-un-mundo-dividido/a-80195070?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-11T10:33:00-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -436,76 +578,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T11:31:21-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9ab67b2094",
-      "titulo": "Tras el enorme éxito de la película de Zach Cregger, Resident Evil anuncia una nueva adaptación animada que repasará al completo la saga de Capcom",
-      "bajada": "El año de Resident Evil está siendo para enmarcar. Tras el gran recibimiento de Resident Evil Requiem y el peliculón de Zach Cregger (que ganó el premio a mejor adaptación en los GOTY), parecía que…",
-      "url": "https://www.vidaextra.com/series/enorme-exito-pelicula-zach-cregger-resident-evil-anuncia-nueva-adaptacion-animada-que-repasara-al-completo-saga-capcom",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-11T12:01:25-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ae485d4760",
-      "titulo": "Mientras Hollywood experimenta con la Inteligencia Artificial en el ‘streaming’, ahora se enfrentan a un nuevo peligro: un agente que les hace perder dinero",
-      "bajada": "Una nueva herramienta propulsada por los gigantes de la IA ataca directamente al modelo de suscripción",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236501/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "BeInCrypto"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-10T17:00:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Meta lanzó Muse, agente personal de IA con más de 10 millones de usuarios que gestiona trámites y busca ahorros. Al cancelar suscripciones poco usadas, inquieta a las plataformas de streaming."
-    },
-    {
-      "id": "445bf24e58",
-      "titulo": "Schubert por acusación constitucional del PNL a ministros de la Corte Suprema: “No sé si están los votos para aprobar una cosa así”",
-      "bajada": "El parlamentario sostuvo que este tipo de herramientas se deben utilizar \"de manera oportuna y sabia\", añadiendo que por el momento desconoce su contenido y si tiene mérito o no para ser aprobada.",
-      "url": "https://www.latercera.com/politica/noticia/schubert-por-acusacion-constitucional-del-pnl-a-ministros-de-la-corte-suprema-no-se-si-estan-los-votos-para-aprobar-una-cosa-asi/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-11T09:27:13-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "El diputado republicano Schubert dice no saber si hay votos para la acusación constitucional del PNL contra ministros de la Suprema, y pide prudencia; aún no conoce el libelo."
-    },
-    {
-      "id": "7204e765e8",
-      "titulo": "La cumbre del G20 y el reto de tender puentes en un mundo dividido",
-      "bajada": "En un contexto marcado por el aumento de las tensiones geopolíticas y la fragmentación del comercio internacional, los expertos consideran que el G20 sigue siendo un foro indispensable.",
-      "url": "https://www.dw.com/es/la-cumbre-del-g20-y-el-reto-de-tender-puentes-en-un-mundo-dividido/a-80195070?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-11T10:33:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2cca8ddc0b",
-      "titulo": "Por qué los brókeres tradicionales arriesgan perder a la Generación Z por los perpetuos de acciones",
-      "bajada": "Tres CEOs cripto reaccionan al informe de BeInCrypto sobre Perps de acciones vs. CFDs en cuanto a comisiones de bróker, liquidaciones de fin de semana y el movimiento de Wall Street hacia el…",
-      "url": "https://es.beincrypto.com/corredores-legacy-gen-z-ceos-reaccionan-a-perpetuos-de-acciones/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-11T11:24:45-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "En 1973, Marlon Brando criticó en una entrevista con Dick Cavett que los westerns ocultaban la violencia contra los pueblos indígenas. Según él, EE. UU. incumplió unos 400 tratados con ellos."
     },
     {
       "id": "5aab4c71f1",
@@ -516,7 +591,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T11:32:41-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -529,46 +604,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T11:01:22-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "La segunda edición del Madrid Foro Urbano Internacional será el 14 y 15 de diciembre en el COAM, sobre calidad del entorno urbano. Habrá una muestra de 16 proyectos hasta el 9 de enero."
     },
     {
-      "id": "861f26c4a8",
-      "titulo": "Guatemala da 60 días a los exchanges de bitcoin para inscribirse ante el Estado",
-      "bajada": "La vigilancia estatal sobre las operaciones con bitcoin entra en una nueva etapa: las autoridades ya fijaron los plazos para aplicar los controles. La nota Guatemala da 60 días a los exchanges de…",
-      "url": "https://www.criptonoticias.com/regulacion/guatemala-60-dias-exchanges-bitcoin-inscribirse-estado/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-11T11:16:14-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Guatemala dará 60 días hábiles a los exchanges de cripto no inscritos para registrarse ante la Superintendencia de Bancos. El plazo parte con la vigencia del reglamento antilavado, el 18 de dic."
-    },
-    {
-      "id": "6a4b4c43f1",
-      "titulo": "GTA 6: Todos los finales disponibles del juego de Rockstar y cómo conseguirlos",
-      "bajada": "Aviso: Spoilers del final de GTA VI Han pasado ya casi tres semanas desde que GTA VI se lanzó al mercado y muchos están acercándose poco a poco a su final . Después de una aventura llena de baches…",
-      "url": "https://www.vidaextra.com/accion/gta-6-todos-finales-disponibles-juego-rockstar-como-conseguirlos",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-11T11:03:27-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Una guía explica que GTA VI tiene unos ocho finales principales, que se ramifican en cerca de catorce. Dependen del perfil criminal, la relación de Jason y Lucía, el ahorro y las misiones finales."
-    },
-    {
       "id": "2752058b1b",
-      "titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario su entorno laboral",
+      "titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario en su entorno laboral",
       "bajada": "Una macroencuesta de la OCDE avisa del riesgo de una creciente brecha entre economías desarrolladas y de bajos ingresos",
       "url": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
       "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-11T09:49:07-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -581,22 +630,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T10:01:25-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Anastasia (1997), película animada de Fox dirigida por Don Bluth y Gary Goldman, recaudó cerca de US$140 millones. Pasó a Disney tras comprar Fox y hoy está en Disney+."
-    },
-    {
-      "id": "ba11a1707f",
-      "titulo": "Ninguna película de animación para adultos de este año va tan a saco como ésta. Una desmadrada fantasía que se estrena en streaming",
-      "bajada": "La considerada “animación para adultos” se ha vuelto su propio nicho de mercado con tendencias muy gastadas y repetidas, apelando a un público realmente específico. Al estar demasiado orientado…",
-      "url": "https://www.espinof.com/en-digital/ninguna-pelicula-animacion-para-adultos-este-ano-va-a-saco-como-esta-desmadrada-fantasia-que-se-estrena-streaming",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-11T10:30:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "«Jim Queen», fantasía animada para adultos de Marco Nguyen y Nicolas Athane, llega a Filmin tras pasar por cines y Cannes. Es una sátira exagerada sobre la homofobia y la comunidad LGTBIQ."
     },
     {
       "id": "853b29f483",
@@ -607,61 +643,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-11T08:59:24-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "En una entrevista con 60 Minutes de CBS, el CEO de Anthropic dijo que ejecutivos del mundo de los chips y el software tradicional no entienden cómo funcionan los sistemas de IA."
-    },
-    {
-      "id": "ac30472d05",
-      "titulo": "UGREEN tiene los regalos más originales y útiles para estas Navidades",
-      "bajada": "Cuando uno piensa en regalar algo a alguien, piensa en tres ideas: que le guste, que sea práctico y que no sea demasiado caro. UGREEN ha lanzado una campaña estas Navidades con productos muy útiles…",
-      "url": "https://hipertextual.com/brands/ugreen-regalos-navidad/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-11T08:12:39-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Contenido patrocinado de UGREEN con ideas de regalos navideños (cargadores, bases inalámbricas, powerbank y NAS) con descuentos de hasta 45 %."
-    },
-    {
-      "id": "7c939b8405",
-      "titulo": "Reino Unido prepara represalias contra Argentina por las sanciones de Milei vinculadas a Malvinas",
-      "bajada": "El gobierno británico redacta una norma que prohibiría a sus empresas acatar las penalidades de Buenos Aires y habilitaría el embargo de activos argentinos en ese país, según The Telegraph.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/reino-unido-prepara-represalias-contra-argentina-por-las-sanciones-de-milei-en-malvinas/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-11T11:02:59-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "The Telegraph: Londres prepara una norma que haría ilegal acatar las sanciones argentinas por el petróleo en Malvinas y permitiría embargar activos argentinos. Argentina sancionó a unas 70 entidades."
-    },
-    {
-      "id": "9189dd7f4d",
-      "titulo": "Colombia debe repensar qué y cómo enseña ante el avance de la inteligencia artificial, dice experta",
-      "bajada": "Lorena Pardo Rojas, experta en política educativa formada en Harvard, plantea abandonar el modelo de memorización, acercar la educación a las empresas y priorizar la inversión en primera infancia y…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-debe-repensar-que-y-como-ensena-ante-el-avance-de-la-inteligencia-artificial/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-11T07:00:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "La experta Lorena Pardo, de LDG Corp, plantea que Colombia deje la educación basada en memorizar, la acerque a las empresas e invierta en primera infancia y docentes."
-    },
-    {
-      "id": "986614317a",
-      "titulo": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
-      "bajada": "Google sigue añadiendo funciones de IA en todas sus aplicaciones y servicios y la más reciente tiene que ver con el hogar conectado. Gemini for Home recibirá una función que te ayudará a recordar…",
-      "url": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-10T15:10:45-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": "Gemini for Home suma Saved Info, que guarda datos del hogar y ayuda a ubicar objetos con cámaras. Por ahora solo en EE.UU. para suscriptores Google Home Premium."
     },
     {
       "id": "6bedd0e14f",
@@ -675,6 +659,19 @@
       "puntaje": 32,
       "destacada": false,
       "resumen": "La india Zoho cerró la admisión de nuevos alumnos de programación en su escuela, por las pocas perspectivas laborales, y la reorienta al diseño de chips. Más adelante sumaría robótica."
+    },
+    {
+      "id": "986614317a",
+      "titulo": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
+      "bajada": "Google sigue añadiendo funciones de IA en todas sus aplicaciones y servicios y la más reciente tiene que ver con el hogar conectado. Gemini for Home recibirá una función que te ayudará a recordar…",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-10T15:10:45-03:00",
+      "puntaje": 31,
+      "destacada": false,
+      "resumen": "Gemini for Home suma Saved Info, que guarda datos del hogar y ayuda a ubicar objetos con cámaras. Por ahora solo en EE.UU. para suscriptores Google Home Premium."
     }
   ]
 }
