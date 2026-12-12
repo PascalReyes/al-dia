@@ -1,25 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-12T11:21:15-03:00",
+  "actualizado": "2026-12-12T12:21:24-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "4c4f4142eb",
-      "titulo": "Empiezan los preparativos para el regreso de Puigdemont a España",
-      "bajada": "Carles Puigdemont volverá a España el 12 de diciembre, nueve años después de huir a Bélgica tras el referéndum del 1-O, y los preparativos ya están en marcha. Tras el aval europeo a la amnistía, el…",
-      "url": "https://www.france24.com/es/video/20261212-empiezan-los-preparativos-para-el-regreso-de-puigdemont-a-espa%C3%B1a",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español",
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-11T22:09:05-03:00",
-      "puntaje": 82,
-      "destacada": true,
-      "resumen": "Puigdemont vuelve a España el 12 de diciembre tras casi una década en Bélgica. El Supremo anuló su orden de detención tras el aval europeo a la amnistía."
-    },
     {
       "id": "3c2a9db36a",
       "titulo": "Potentes explosiones sacuden un complejo industrial en Serbia",
@@ -37,6 +21,51 @@
       "resumen": ""
     },
     {
+      "id": "34ef171b0d",
+      "titulo": "EE. UU.: al menos dos muertos deja un tiroteo en un centro islámico de Milwaukee",
+      "bajada": "Un hombre de 19 años vestido con ropa militar mató este viernes a una persona y dejó otra herida, antes de ser abatido a las puertas de una mezquita de la ciudad de Milwaukee y fallecer después en…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261211-ee-uu-al-menos-dos-muertos-deja-un-tiroteo-en-un-centro-isl%C3%A1mico-de-milwaukee",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T18:20:09-03:00",
+      "puntaje": 80,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4c4f4142eb",
+      "titulo": "Empiezan los preparativos para el regreso de Puigdemont a España",
+      "bajada": "Carles Puigdemont volverá a España el 12 de diciembre, nueve años después de huir a Bélgica tras el referéndum del 1-O, y los preparativos ya están en marcha. Tras el aval europeo a la amnistía, el…",
+      "url": "https://www.france24.com/es/video/20261212-empiezan-los-preparativos-para-el-regreso-de-puigdemont-a-espa%C3%B1a",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T22:09:05-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": "Puigdemont vuelve a España el 12 de diciembre tras casi una década en Bélgica. El Supremo anuló su orden de detención tras el aval europeo a la amnistía."
+    },
+    {
+      "id": "a95fe33aea",
+      "titulo": "SPD elige a Manuela Schwesig como colíder del partido",
+      "bajada": "La ministra presidenta de Mecklemburgo-Pomerania Occidental es vista como posible candidata a la cancillería en las elecciones de 2029.",
+      "url": "https://www.dw.com/es/spd-elige-a-manuela-schwesig-como-colíder-del-partido/a-80208822?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-12T11:45:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "bb8aa2cfc8",
       "titulo": "Francia: Asamblea aprueba poner fin al \"deber conyugal\"",
       "bajada": "Un caso presentado ante el Tribunal Europeo de Derechos Humanos abrió el debate sobre la obligación de mantener relaciones sexuales dentro del matrimonio.",
@@ -45,7 +74,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T11:10:00-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4e4abe9307",
+      "titulo": "De Itaú a Cielo: las mejores empresas financieras para trabajar en Brasil, según GPTW",
+      "bajada": "Itaú Unibanco, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo encabezan sus categorías en la 8ª edición del ranking; 60 instituciones fueron reconocidas entre 386 evaluadas.",
+      "url": "https://www.bloomberglinea.com/negocios/de-itau-a-cielo-las-mejores-empresas-financieras-para-trabajar-en-brasil-segun-gptw/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-12T11:53:30-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -58,33 +100,33 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T11:04:59-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030."
+    },
+    {
+      "id": "98bbe3a0c0",
+      "titulo": "Una duna ocultó durante 2.600 años una muralla fenicia en Alicante: tenía dos torres y 52 metros",
+      "bajada": "En el municipio alicantino de Guardamar del Segura, están los restos de La Fonteta , una antigua ciudad fenicia que destacó dentro del imperio en los siglos VIII y VII a. C. Pese a que hace más de…",
+      "url": "https://www.xataka.com/magnet/duna-oculto-durante-2-600-anos-muralla-fenicia-alicante-tenia-dos-torres-52-metros",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T12:01:24-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "7cb95c9afd",
-      "titulo": "El Niño de récord de 2026 deja hambre en Centroamérica",
-      "bajada": "Las temperaturas en las zonas del océano Pacífico que vigilan los científicos batieron todos los registros. Un patrón que afecta a todo el planeta, y una de las regiones más vulnerables es el…",
-      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261212-el-ni%C3%B1o-de-r%C3%A9cord-de-2026-deja-hambre-en-centroam%C3%A9rica",
-      "fuente": "France 24",
+      "id": "c3dcec99e3",
+      "titulo": "Qué fue de PSP Go, la desgraciada historia de la única consola que las tiendas se negaron a vender",
+      "bajada": "¿Hubiese funcionado hoy en día? Todo apunta a que tendría más posibilidades gracias a ejemplos como Xbox Game Pass , pero está claro que PSP Go fue demasiado adelantada a su tiempo . El viento…",
+      "url": "https://www.vidaextra.com/industria/que-fue-psp-go-desgraciada-historia-unica-consola-que-tiendas-se-negaron-a-vender-1",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-12T10:45:13-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "992416fbb5",
-      "titulo": "Aerolíneas europeas sacudidas por una oleada de ciberataques y filtraciones de datos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/aerolineas-europeas-sacudidas-por-una-oleada-de-ciberataques-y-filtraciones-de-datos-3963372",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-12T11:08:19-03:00",
-      "puntaje": 63,
+      "categoria": "gaming",
+      "publicado": "2026-12-12T12:15:26-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -97,9 +139,74 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T09:48:20-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "Un académico de la U. de Chile dice que Chile Vamos presiona al Gobierno para que admita que no controla el desempleo y aplique subsidios y medidas urgentes de corto plazo."
+    },
+    {
+      "id": "992416fbb5",
+      "titulo": "Aerolíneas europeas sacudidas por una oleada de ciberataques y filtraciones de datos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/aerolineas-europeas-sacudidas-por-una-oleada-de-ciberataques-y-filtraciones-de-datos-3963372",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-12T11:08:19-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": "Proveedores externos de aerolíneas europeas fueron vulnerados: LOT confirmó una brecha tras las de Ryanair, Jet2 y Wizz Air, que expusieron datos de más de 575.000 pasajeros."
+    },
+    {
+      "id": "ba0c5ca564",
+      "titulo": "Andrés Roca Rey, tras cumplir 30 años: “Vivo solo en una casa de campo porque necesito estar metido en mí y estar concentrado, pero lo disfruto mucho”",
+      "bajada": "Andrés Roca Rey no siempre ha disfrutado de estar solo. Cuando dejó Perú para dedicarse profesionalmente al toreo en España, echaba tanto de menos a sus familiares y amigos que llegó a organizar…",
+      "url": "https://www.genbeta.com/actualidad/andres-roca-rey-cumplir-30-anos-vivo-solo-casa-campo-porque-necesito-estar-metido-mi-estar-concentrado-disfruto-mucho",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T11:31:29-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "719dd27428",
+      "titulo": "Dyson CameraJet, análisis: cuando un cepillo de 500 euros con cámara te obliga a reaprender a lavarte los dientes",
+      "bajada": "Permitidme que empiece esta review con una confesión: soy una auténtica maniática de la higiene bucodental. Tanto, que me llevo mi cepillo de dientes a todos lados. Y sí, lo he probado todo: hilo…",
+      "url": "https://www.xataka.com/analisis/dyson-camerajet-analisis-caracteristicas-precio-especificaciones",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T11:35:30-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "42bd91cde1",
+      "titulo": "¿Tiene razón Tom Lee sobre las acciones tecnológicas en 2027? Dos fechas en enero lo pondrán a prueba",
+      "bajada": "Tom Lee respalda las acciones tecnológicas para 2027 mientras las empresas estadounidenses gastan solo $16 por trabajador en IA. Consulta su argumento y el riesgo de la Fed. El post ¿Tiene razón Tom…",
+      "url": "https://es.beincrypto.com/tom-lee-acciones-tecnologicas-2027-gasto-ia/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-12T11:23:13-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "335f5bca76",
+      "titulo": "Akira Toriyama se plagió a sí mismo en 'Dragon Ball', aunque el reciclaje le salió redondo: \"Pensé que nadie se acordaría\"",
+      "bajada": "Llegar a tiempo a las entregas semanales es una pesadilla habitual para los creadores de manga. La semana esta movidita, entre la escritura del guion, los borradores de las páginas, entintado…",
+      "url": "https://www.espinof.com/anime/akira-toriyama-se-plagio-a-dragon-ball-reciclaje-le-salio-redondo-pense-que-nadie-se-acordaria",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-12T12:01:24-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "af6dcb4ba7",
@@ -110,22 +217,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T11:01:21-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "f706594b9e",
-      "titulo": "Ataques informáticos afectan a miles de clientes de Ryanair y Wizz Air",
-      "bajada": "Las compañías reportaron las brechas de seguridad, aunque aseguraron que no hubo acceso a los datos de pago. También la aerolínea Jet2 sufrió un ataque similar.",
-      "url": "https://www.dw.com/es/ataques-informáticos-afectan-a-miles-de-clientes-de-ryanair-y-wizz-air/a-80208200?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-12T09:23:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un doctorando de la U. de Toronto usó Claude para analizar datos de telescopios y obtuvo en cinco horas un candidato a planeta enano. La validación del hallazgo siguió en manos humanas."
     },
     {
       "id": "7976cc1591",
@@ -136,8 +230,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T09:35:58-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "El economista de Princeton Richard Rogerson dice que los datos aún no muestran una crisis laboral por la IA y propone más flexibilidad laboral, incentivos a innovar y el modelo danés."
     },
     {
@@ -149,9 +243,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T10:31:27-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El gasoducto Medgaz alcanzó su máximo de 10.900 millones de m³ al año optimizando compresores. El permiso vale hasta fines de marzo y el próximo Gobierno decidirá si lo extiende."
     },
     {
       "id": "3bac95f0ee",
@@ -164,9 +258,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-11T14:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Downey Jr. vuelve a Marvel como Doctor Doom en Vengadores: Doomsday, de los hermanos Russo, que se estrena en España el 17 de diciembre. Dice que la sorpresa es lo que mejor hace Marvel."
     },
     {
       "id": "1c319bf66f",
@@ -177,35 +271,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T09:30:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Pekín convocó a GM y otras automotrices de EE.UU. para rechazar una ley que restringiría vehículos y software chinos. Rand Paul frenó su trámite rápido en el Senado, y su aprobación es incierta."
-    },
-    {
-      "id": "5abf192f04",
-      "titulo": "En los 60, España plantó millones de eucaliptos y desató una plaga: ahora Asturias quiere plantar más",
-      "bajada": "En Asturias ya hay 56.969 hectáreas destinadas al eucalipto (casi el 6% de todo el territorio) y la Consejería de Medio Ambiente del principado ha tomado una decisión : plantar hasta un 40% más…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/60-espana-planto-millones-eucaliptos-desato-plaga-ahora-asturias-quiere-plantar",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T10:01:20-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Asturias tiene unas 57.000 hectáreas de eucalipto y su Plan Forestal prevé ampliarlas hasta 40% entre 2027 y 2041. Ecologistas critican el plan, que aún no tiene aprobación definitiva."
-    },
-    {
-      "id": "726403b465",
-      "titulo": "La psicología dice que las personas que hablan alto y a veces gritan no son agresivas, en realidad sienten las emociones con más fuerza que el resto",
-      "bajada": "A veces, en nuestras historias somos capaces de subir el volumen de la voz (que se aprecia fácilmente) cuando nos ilusionamos. También podemos subir el volumen de la voz en una discusión. Sin…",
-      "url": "https://www.genbeta.com/nuevo/psicologia-dice-que-personas-que-hablan-alto-a-veces-gritan-no-agresivas-realidad-sienten-emociones-fuerza-que-resto-1",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T10:01:20-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Según estudios citados, hablar fuerte no indica sentir emociones más intensas: el volumen cambia con la emoción evocada y sube por el efecto Lombard cuando hay ruido de fondo."
     },
     {
       "id": "715e946966",
@@ -216,22 +284,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T12:51:41-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Bachelet y Boric se reunieron con seis partidos opositores y pidieron unidad y evitar disputas públicas, además de cuestionar al gobierno de Kast."
-    },
-    {
-      "id": "2233dc4b13",
-      "titulo": "Nadie arregla una calzada romana en Badajoz, así que han pedido soluciones a la última responsable: Giorgia Meloni",
-      "bajada": "Mi padre es ese tipo de persona que cuando algo está mal, mueve cielo y tierra para ponerle remedio. Y hablo de pequeñas cosas como un coche aparcado obstaculizando un paso de cebra, una baldosa que…",
-      "url": "https://www.xataka.com/magnet/nadie-arregla-calzada-romana-badajoz-asi-que-han-pedido-soluciones-a-ultima-responsable-giorgia-meloni",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T09:45:24-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Vecinos de tres pueblos de Badajoz protestaron por el mal estado de la carretera sobre una calzada romana y escribieron a Meloni. Ninguna entidad asume su mantenimiento."
     },
     {
       "id": "933dde559b",
@@ -242,22 +297,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T08:53:22-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Jaan Tallinn, primer gran inversor de Anthropic, pide frenar el entrenamiento de modelos más potentes: dice que la presión del mercado pesa más que la seguridad de la IA."
-    },
-    {
-      "id": "6782a62201",
-      "titulo": "Cómo un pequeño papel de Bryan Cranston en 'Expediente X' se tradujo en una de las mejores series de la historia de la televisión",
-      "bajada": "El 15 de noviembre de 1998, la serie 'Expediente X' emitió el segundo episodio de su segunda temporada. Un capítulo titulado 'Drive' que, bajo la premisa del \"monstruo de la semana\" —esto es, una…",
-      "url": "https://www.espinof.com/actores-y-actrices/como-pequeno-papel-bryan-cranston-expediente-x-se-tradujo-mejores-series-historia-television",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T10:01:20-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "En 1998 Cranston tuvo un papel menor en el episodio 'Drive' de Expediente X, escrito por Vince Gilligan. Esa experiencia llevó a Gilligan a elegirlo años después para Breaking Bad."
     },
     {
       "id": "d39b3ba7ac",
@@ -268,35 +310,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T09:31:19-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Crossfire: That's No Moon mostró nuevo tráiler en The Game Awards. Es un juego para un jugador sobre una mercenaria que enfrenta a xenobots, con coberturas adaptativas, y sale en 2027."
     },
     {
-      "id": "7445055aa9",
-      "titulo": "Quién es el grupo británico que compró el Lincoln International Academy",
-      "bajada": "Inspired lo fundó en 2013 el empresario de origen libanés Nadim Nsouli.",
-      "url": "http://www.df.cl/df-mas/coffee-break/los-seaquist-venden-el-colegio-lincoln-international-academy-al-grupo",
-      "fuente": "Diario Financiero",
+      "id": "6782a62201",
+      "titulo": "Cómo un pequeño papel de Bryan Cranston en 'Expediente X' se tradujo en una de las mejores series de la historia de la televisión",
+      "bajada": "El 15 de noviembre de 1998, la serie 'Expediente X' emitió el segundo episodio de su segunda temporada. Un capítulo titulado 'Drive' que, bajo la premisa del \"monstruo de la semana\" —esto es, una…",
+      "url": "https://www.espinof.com/actores-y-actrices/como-pequeno-papel-bryan-cranston-expediente-x-se-tradujo-mejores-series-historia-television",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-12T10:55:46-03:00",
-      "puntaje": 54,
+      "categoria": "cine",
+      "publicado": "2026-12-12T10:01:20-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "892c263c9a",
-      "titulo": "Nitro 1x16: Especial The Game Awards",
-      "bajada": "El podcast Nitro de Eurogamer.es vuelve en su episodio dieciséis con toda la actualidad del mundo de los videojuegos y los análisis de los títulos más esperados. Leer más",
-      "url": "https://www.eurogamer.es/nitro-1x16-especial-the-game-awards",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T09:07:20-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "En 1998 Cranston tuvo un papel menor en el episodio 'Drive' de Expediente X, escrito por Vince Gilligan. Esa experiencia llevó a Gilligan a elegirlo años después para Breaking Bad."
     },
     {
       "id": "f913db232c",
@@ -307,7 +336,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T06:00:01-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Pese a la salida de Poduje y el ascenso de Arenas, los partidos oficialistas siguen presionando por un ajuste mayor del gabinete, que podría llegar en marzo."
     },
@@ -320,7 +349,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T06:00:01-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Las listas de Alessandri y Hube se disputan la directiva de la UDI antes del cierre de inscripciones, aunque aún no se descarta un acuerdo de consenso."
     },
@@ -333,7 +362,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El Premio Innovación PwC 2026 distinguió a ME Elecmetal por reutilizar revestimientos de molinos mineros y a Sudvet por un tratamiento biotecnológico para salmones."
     },
@@ -346,7 +375,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El proyecto MK4 propone bajar el quórum de dos tercios en empresas abiertas para que controladores vendan acciones. Críticos temen perjuicio a minoritarios."
     },
@@ -359,7 +388,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T08:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Janus Henderson prevé seis ejes para 2027: desglobalización, IA, mercados fuera de EE.UU., tasas altas, nuevos ingresos y menor concentración en los índices."
     },
@@ -372,7 +401,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-12T08:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "DeepMind creó dos modelos de IA que redirigen electricidad cuando una línea se satura, con equipos ya existentes. Por ahora solo se probaron en simulaciones."
     },
@@ -385,7 +414,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T08:04:03-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "BlackRock, State Street y Pictet prevén que en 2027 EE.UU. y emergentes superen a Europa, por la inversión en IA, mejores beneficios y un crecimiento económico del doble."
     },
@@ -398,9 +427,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T08:50:51-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "892c263c9a",
+      "titulo": "Nitro 1x16: Especial The Game Awards",
+      "bajada": "El podcast Nitro de Eurogamer.es vuelve en su episodio dieciséis con toda la actualidad del mundo de los videojuegos y los análisis de los títulos más esperados. Leer más",
+      "url": "https://www.eurogamer.es/nitro-1x16-especial-the-game-awards",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-12T09:07:20-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7445055aa9",
+      "titulo": "Quién es el grupo británico que compró el Lincoln International Academy",
+      "bajada": "Inspired lo fundó en 2013 el empresario de origen libanés Nadim Nsouli.",
+      "url": "http://www.df.cl/df-mas/coffee-break/los-seaquist-venden-el-colegio-lincoln-international-academy-al-grupo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-12T10:56:12-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Inspired Education, grupo británico con unos 130 colegios, compró el Lincoln International Academy, con más de 2.000 alumnos en Lo Barnechea y Colina. Directivos y profesores seguirán."
     },
     {
       "id": "944dc5e5d5",
@@ -411,7 +466,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T07:26:45-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -424,7 +479,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T08:01:19-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En 1944 Barry Fitzgerald fue nominado a mejor actor y mejor actor de reparto por el mismo papel. Desde entonces los estudios eligen en qué categoría compite cada uno."
     },
@@ -437,7 +492,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La Ethereum Foundation publicó el Ethereum Kernel, un mapa de siete funciones básicas de la red que requieren financiación neutral. No aporta fondos por sí mismo."
     },
@@ -450,7 +505,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T06:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "ICE Futures U.S. aceptará USDC como margen en sus futuros cripto desde el 21 de diciembre, con descuento de al menos 2 % y custodia supervisada."
     },
@@ -463,22 +518,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T06:15:26-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "GenDESIGN publicó imágenes inéditas del primer concepto de ICO, de 1998, pensado para la PlayStation original. Muestran una Yorda muy distinta a la final."
-    },
-    {
-      "id": "fb52393dd8",
-      "titulo": "¿Alguna vez los agentes de IA pagarán en Bitcoin? El caso de Brian Armstrong vs. los datos de Coinbase",
-      "bajada": "Brian Armstrong dice que la IA elegirá las criptomonedas como dinero. Los agentes de IA de Coinbase pagan en USDC, una stablecoin que le genera a Coinbase millones de dólares. El post ¿Alguna vez…",
-      "url": "https://es.beincrypto.com/armstrong-ai-criptomoneda-bots-de-coinbase-dolares/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-12T05:16:15-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "dddcf145c0",
@@ -489,7 +531,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T05:45:24-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Purple Ray Studio, con veteranos de The Witcher 2, abre una prueba gratis en Steam de Koshmar: The Last Reverie. El acceso se pide y se asigna al azar hasta el 23 de diciembre."
     },
@@ -502,35 +544,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T06:01:22-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "La quimera, de Alice Rohrwacher, está en Netflix y Filmin. Josh O'Connor es un arqueólogo británico que se une a saqueadores de tumbas etruscas en la Italia rural de los 80."
-    },
-    {
-      "id": "94e251329f",
-      "titulo": "Blanca Suárez, actriz: \"Creo que todos, absolutamente todos, tenemos una parte privada que no compartimos con prácticamente nadie, y luego está tu cara más amable, la pública\"",
-      "bajada": "Blanca Suárez y Nicolás Francella hablan de los secretos de ’En nombre de otro’ y el atractivo internacional que tiene el thriller español.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74661166/blanca-suarez-actriz-en-nombre-de-otro-pelicula-netflix-entrevista/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T06:10:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4ef9471775",
-      "titulo": "Spider-Man lloraría por los callejones de Nueva York si viese el fatality del nuevo personaje del juego de Invencible, Agent Spider",
-      "bajada": "La llegada de Agent Spider a Invincible VS, el juego de lucha desarrollado por Quarter Up, ha transformado a muchos fans de los cómics, series y películas en el meme de Rick Dalton (Leonardo…",
-      "url": "https://www.vidaextra.com/otros-generos/spider-man-lloraria-callejones-nueva-york-viese-fatality-nuevo-personaje-juego-invencible-agent-spider",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T05:01:22-03:00",
       "puntaje": 42,
       "destacada": false,
-      "resumen": "Agent Spider llega como luchador de pago (5,99 euros) a la Temporada 3 de Invincible VS. Su fatality recrea la muerte de Gwen de The Amazing Spider-Man 2 con efecto tipo Mortal Kombat."
+      "resumen": "La quimera, de Alice Rohrwacher, está en Netflix y Filmin. Josh O'Connor es un arqueólogo británico que se une a saqueadores de tumbas etruscas en la Italia rural de los 80."
     },
     {
       "id": "0f209bbbf5",
@@ -541,7 +557,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T17:07:22-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El canciller Pérez Mackenna se reunió con excancilleres y presidentes de partidos oficialistas por la relación con Argentina y reafirmó la soberanía chilena sobre el Estrecho de Magallanes."
     },
@@ -554,7 +570,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -567,7 +583,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -580,7 +596,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -593,20 +609,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "847add0529",
-      "titulo": "Caracas recupera acceso a financiamiento BID tras multimillonario pago",
-      "bajada": "El gobierno de Venezuela puso al día sus adeudos con la entidad tras una operación de 2.870 millones de dólares.",
-      "url": "https://www.dw.com/es/caracas-recupera-acceso-a-financiamiento-bid-tras-multimillonario-pago/a-80206337?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-11T23:41:00-03:00",
-      "puntaje": 38,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -619,22 +622,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-11T15:01:24-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": "Estudios de Colorado y el MIT indican que editar fotos con IA puede alterar los recuerdos, implantar falsos y aumentar la confianza en ellos."
-    },
-    {
-      "id": "912e71e5ea",
-      "titulo": "Nvidia tiene un problema con el contrabando de chips en China. Huang tiene una solución radical: no venderlos",
-      "bajada": "Nvidia se ha convertido en la principal proveedora de chips para entrenar y ejecutar la IA en los centros de datos. El problema es que, una vez vendidos, la empresa pierde todo el control sobre su…",
-      "url": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-11T11:30:00-03:00",
       "puntaje": 31,
       "destacada": false,
-      "resumen": "Huang propone que Nvidia alquile sus sistemas de IA en vez de venderlos, para seguir su rastro y frenar desvíos a China. Los clientes deberán identificar a los usuarios finales y aceptar inspecciones."
+      "resumen": "Estudios de Colorado y el MIT indican que editar fotos con IA puede alterar los recuerdos, implantar falsos y aumentar la confianza en ellos."
     }
   ]
 }
