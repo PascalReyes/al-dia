@@ -1,25 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-12T00:21:00-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-12T01:06:22-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "bbc1a4d94b",
-      "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
-      "bajada": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?",
-      "url": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "DW Español",
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-11T01:52:08-03:00",
-      "puntaje": 75,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "34ef171b0d",
       "titulo": "EE. UU.: al menos dos muertos deja un tiroteo en un centro islámico de Milwaukee",
@@ -32,9 +16,39 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-11T18:20:09-03:00",
-      "puntaje": 75,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "Un joven de 19 años mató a una persona e hirió a otra en un centro islámico de Milwaukee; murió tras el disparo de un transeúnte. Las autoridades lo tratan como ataque contra musulmanes."
+    },
+    {
+      "id": "ebb17a2948",
+      "titulo": "El Senado aprueba un financiamiento de corto plazo para evitar un cierre parcial del Gobierno de EE UU",
+      "bajada": "Los senadores dan luz verde al mismo plan aprobado hace unos días en la Cámara de Representantes",
+      "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T22:59:42-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "bbc1a4d94b",
+      "titulo": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
+      "bajada": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?",
+      "url": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T01:52:08-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "3a9fb771b8",
@@ -47,7 +61,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-11T15:29:57-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -62,34 +76,19 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-11T17:33:40-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "69ecd6b5d4",
-      "titulo": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
-      "bajada": "Según ‘The New York Times’, la cúpula castrista se niega a ceder el poder pese a la oferta de un exilio en Turquía, la misma que Washington hizo a Nicolás Maduro",
-      "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-11T11:41:39-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "847add0529",
-      "titulo": "Caracas recupera acceso a financiamiento BID tras multimillonario pago",
-      "bajada": "El gobierno de Venezuela puso al día sus adeudos con la entidad tras una operación de 2.870 millones de dólares.",
-      "url": "https://www.dw.com/es/caracas-recupera-acceso-a-financiamiento-bid-tras-multimillonario-pago/a-80206337?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
+      "id": "d45699e922",
+      "titulo": "Presunto ciberataque interrumpe seguros de salud en nueve estados de EE.UU.",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/presunto-ciberataque-interrumpe-seguros-de-salud-en-nueve-estados-de-eeuu-3963276",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-11T23:41:00-03:00",
+      "categoria": "acciones",
+      "publicado": "2026-12-12T00:44:00-03:00",
       "puntaje": 62,
       "destacada": true,
       "resumen": ""
@@ -103,7 +102,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T00:04:15-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -116,24 +115,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T17:07:22-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "El canciller Pérez Mackenna se reunió con excancilleres y presidentes de partidos oficialistas por la relación con Argentina y reafirmó la soberanía chilena sobre el Estrecho de Magallanes."
     },
     {
-      "id": "dd0829a339",
-      "titulo": "FNE inicia investigación sobre acuerdo para toma de control de productora Bizarro por parte de Live Nation",
-      "bajada": "El convenio fue anunciado el 9 de octubre momento en que las empresas indicaron que el objetivo es establecer una alianza que expanda la música latina en vivo en Chile, apoyando el crecimiento de…",
-      "url": "https://www.latercera.com/pulso/noticia/fne-inicia-investigacion-sobre-acuerdo-para-toma-de-control-de-productora-bizarro-por-parte-de-live-nation/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-11T18:53:42-03:00",
-      "puntaje": 58,
+      "id": "847add0529",
+      "titulo": "Caracas recupera acceso a financiamiento BID tras multimillonario pago",
+      "bajada": "El gobierno de Venezuela puso al día sus adeudos con la entidad tras una operación de 2.870 millones de dólares.",
+      "url": "https://www.dw.com/es/caracas-recupera-acceso-a-financiamiento-bid-tras-multimillonario-pago/a-80206337?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-11T23:41:00-03:00",
+      "puntaje": 59,
       "destacada": true,
-      "resumen": "La Fiscalía Nacional Económica investiga la compra mayoritaria de Bizarro Chile, productora del Festival de Viña, por parte de Live Nation. El acuerdo se anunció el 9 de octubre."
+      "resumen": ""
     },
     {
       "id": "a8e40534f3",
@@ -146,9 +143,24 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T14:47:48-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": true,
       "resumen": "Kast inauguró en Coquimbo el Observatorio Vera Rubin junto a una delegación estadounidense y proyectó que Chile reunirá la mayor parte de la capacidad astronómica mundial."
+    },
+    {
+      "id": "dd0829a339",
+      "titulo": "FNE inicia investigación sobre acuerdo para toma de control de productora Bizarro por parte de Live Nation",
+      "bajada": "El convenio fue anunciado el 9 de octubre momento en que las empresas indicaron que el objetivo es establecer una alianza que expanda la música latina en vivo en Chile, apoyando el crecimiento de…",
+      "url": "https://www.latercera.com/pulso/noticia/fne-inicia-investigacion-sobre-acuerdo-para-toma-de-control-de-productora-bizarro-por-parte-de-live-nation/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-11T18:53:42-03:00",
+      "puntaje": 56,
+      "destacada": true,
+      "resumen": "La Fiscalía Nacional Económica investiga la compra mayoritaria de Bizarro Chile, productora del Festival de Viña, por parte de Live Nation. El acuerdo se anunció el 9 de octubre."
     },
     {
       "id": "f56dcb2096",
@@ -159,8 +171,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T21:14:26-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": "El ministro Arrau rechazó disculparse con Tohá por sus dichos sobre la seguridad de los 80 y 90. Acusó un récord de homicidios con Boric y citó una baja de 17% este año."
     },
     {
@@ -172,7 +184,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-11T20:17:09-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1d24711afc",
+      "titulo": "Mercados: la semana en datos",
+      "bajada": "Una radiografía semanal de los mercados globales: índices, volatilidad y acciones que marcaron los últimos cinco días de operaciones.",
+      "url": "http://www.df.cl/senal-df/senales-financieras/mercados-la-semana-en-datos-0",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-11T20:41:15-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -185,50 +210,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T22:35:34-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El Gobierno de Milei propone usar criptomonedas como garantía de préstamos. Un artículo permitiría a un juez exigir las claves privadas al deudor moroso, lo que genera críticas en la comunidad."
-    },
-    {
-      "id": "1d24711afc",
-      "titulo": "Mercados: la semana en datos",
-      "bajada": "Una radiografía semanal de los mercados globales: índices, volatilidad y acciones que marcaron los últimos cinco días de operaciones.",
-      "url": "http://www.df.cl/senal-df/senales-financieras/mercados-la-semana-en-datos-0",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-11T20:41:15-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "813ce7cadc",
-      "titulo": "Brasil pone «en jaque» a exchanges que esperan autorización para operar",
-      "bajada": "La regulación podría cambiar el mapa de las criptomonedas en Brasil y dejar a los usuarios con menos alternativas para operar. La nota Brasil pone «en jaque» a exchanges que esperan autorización…",
-      "url": "https://www.criptonoticias.com/regulacion/brasil-pone-jaque-a-exchanges-esperan-autorizacion-operar/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-11T22:16:11-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El Banco Central de Brasil aclaró que 118 de 120 firmas cripto siguen sin licencia definitiva; si les rechazan la solicitud, deberán cesar operaciones en 30 días."
-    },
-    {
-      "id": "544c04934b",
-      "titulo": "Cónclave con Bachelet y Boric: oposición apuesta por postergar discusión sobre alianzas y PS evita hablar de caso Firmas",
-      "bajada": "Previo al inicio de la cita con los expresidentes, la líder socialista, Paulina Vodanovic, evitó referirse a la crisis actual de su tienda con sus socios del PPD.",
-      "url": "https://www.latercera.com/politica/noticia/conclave-con-bachelet-y-boric-oposicion-apuesta-por-postergar-discusion-sobre-alianzas-y-ps-evita-hablar-de-caso-firmas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-11T09:58:16-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "La oposición se reunió con Bachelet y Boric y acordó postergar la definición de alianzas electorales. La presidenta del PS evitó referirse al caso Firmas, que tensiona a su partido con el PPD."
     },
     {
       "id": "6abea28d07",
@@ -241,7 +225,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-11T16:39:38-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Netflix transmitirá en EE.UU. los Mundiales de 2030 y 2034 en un acuerdo estimado entre US$3.500 y 4.000 millones. Sus acciones subieron 4,1% en Nueva York."
     },
@@ -254,7 +238,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-11T20:17:23-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "CMPC aún evalúa Natureza, planta de celulosa de US$ 4.600 millones en Brasil, sin fecha de decisión. Su prioridad es bajar la deuda para mantener el grado de inversión."
     },
@@ -267,7 +251,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-11T20:21:26-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Darío Barros dejó la filial de Echeverría Izquierdo tras vender su 7,2% y lanza Barros & Co, firma de montaje industrial para mantención en minería y celulosa, apuntando al ciclo minero desde 2028."
     },
@@ -280,9 +264,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-11T21:24:09-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Las bolsas latinoamericanas cerraron mixtas: alzas leves en Argentina, Colombia y Chile no compensaron el alza de tasas de la Fed. El peso mexicano fue la divisa más volátil de la semana."
+    },
+    {
+      "id": "813ce7cadc",
+      "titulo": "Brasil pone «en jaque» a exchanges que esperan autorización para operar",
+      "bajada": "La regulación podría cambiar el mapa de las criptomonedas en Brasil y dejar a los usuarios con menos alternativas para operar. La nota Brasil pone «en jaque» a exchanges que esperan autorización…",
+      "url": "https://www.criptonoticias.com/regulacion/brasil-pone-jaque-a-exchanges-esperan-autorizacion-operar/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-11T22:16:11-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El Banco Central de Brasil aclaró que 118 de 120 firmas cripto siguen sin licencia definitiva; si les rechazan la solicitud, deberán cesar operaciones en 30 días."
     },
     {
       "id": "167a25327d",
@@ -293,7 +290,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-11T20:50:50-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -306,7 +303,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T21:39:46-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Un proyecto del gobierno de Milei permitiría emitir y negociar acciones y bonos directo en redes blockchain, sin depositarlos en Caja de Valores, y usar cripto como garantía."
     },
@@ -319,20 +316,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-11T13:47:39-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1ccd6a1383",
-      "titulo": "Valores para ganar con la subida de tipos",
-      "bajada": "La política más restrictiva de la Fed y el BCE allana el camino alcista para la banca y obliga a ser más selectivos con las tecnológicas. A priri representan la cara y la cruz de los grandes…",
-      "url": "https://www.expansion.com/inversion/2026/12/12/valores-ganar-subida-tipos.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-11T20:28:12-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -345,7 +329,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-11T19:16:29-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Según una encuesta de Marsh a 203 empresas, 96% dará algún beneficio de fin de año y 77% pagará aguinaldo en efectivo. El 75% acortará la jornada el 24 y 31 de diciembre."
     },
@@ -358,25 +342,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T20:53:13-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Según CertiK, las tarjetas cripto procesaron USD 1.080 millones en 30 días, 19% más que antes y un máximo. Nexo Card explicó casi todo el aumento, con 74% más de volumen."
-    },
-    {
-      "id": "cb44dedf8c",
-      "titulo": "Fromsoftware ha anunciado Armored Core: Prisoner's Vigil y saldrá en 2027",
-      "bajada": "Bandai Namco ha anunciado Armored Core: Prisoner's Vigil. Leer más",
-      "url": "https://www.eurogamer.es/fromsoftware-ha-anunciado-armored-core-prisoners-vigil-y-saldra-en-2027",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "3DJuegos",
-        "Vida Extra"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-11T00:28:40-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "25ce0b733f",
@@ -389,7 +357,20 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-11T02:20:17-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3d850e8deb",
+      "titulo": "“Condominio Iván Poduje”: tras votación, vecinos de Ñuble nombran conjunto habitacional en honor al exministro",
+      "bajada": "Un grupo de vecinos de Chillán Viejo sometió a votación el nombre del que será su condominio, y ganó la opción “Iván Poduje”. Se trata de un proyecto que estuvo paralizado por el hallazgo de restos…",
+      "url": "https://www.latercera.com/politica/noticia/condominio-ivan-poduje-tras-votacion-vecinos-de-nuble-nombran-conjunto-habitacional-en-honor-al-exministro/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-11T16:22:30-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -402,7 +383,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-11T20:18:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Según Chainalysis, más de USD 30.000 millones en bitcoin salieron de direcciones vulnerables a la computación cuántica en una semana, tras una alerta de la NSA del 2 de diciembre."
     },
@@ -417,7 +398,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-11T08:31:00-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -432,22 +413,24 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-11T08:45:21-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "En The Game Awards se anunciaron la segunda temporada de Secret Level, Resident Evil Fragments y Cyberpunk: Night City Stories, antologías animadas previstas para 2027."
     },
     {
-      "id": "7d9638fdb8",
-      "titulo": "Volkswagen sigue los pasos de Tesla y anuncia una iniciativa para diseñar sus propios chips",
-      "bajada": "Volkswagen quiere desarrollar chips propios para su próxima generación de coches. El grupo alemán anunció un plan para desarrollar una familia de semiconductores propios junto a socios tecnológicos…",
-      "url": "https://hipertextual.com/movilidad/volkswagen-chips-propios-coches-futuro/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-11T17:20:00-03:00",
-      "puntaje": 43,
+      "id": "aa56bdcf91",
+      "titulo": "Los directores de 'Vengadores: Doomsday' admiten que terminaron la película de Marvel \"hace semana y media o así\"",
+      "bajada": "Estamos en tiempo de descuento para el estreno de 'Vengadores Doomsday' , que llega a los cines el próximo 17 de diciembre en un doblete cinematográfico de grandes franquicias enfrentándose a 'Dune…",
+      "url": "https://www.espinof.com/directores-y-guionistas/directores-vengadores-doomsday-admiten-que-terminaron-pelicula-marvel-hace-semana-media-asi",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-11T11:01:23-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "Volkswagen desarrollará chips propios, de nombre Lambda 51°, con socios tecnológicos. Se diseñarán en Dresde, los fabricarán terceros y llegarían en la primera mitad de los 2030."
+      "resumen": "Los hermanos Russo terminaron de editar la cinta hace unos diez días, a poco de su estreno el 17 de diciembre, y piden no difundir spoilers."
     },
     {
       "id": "a2c234149c",
@@ -458,9 +441,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-11T18:50:51-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Netflix canceló la segunda temporada de La pareja perfecta, con Nicole Kidman, tras rechazar los guiones. La primera fue la segunda más vista del semestre, con 75 millones de visualizaciones."
+    },
+    {
+      "id": "7d9638fdb8",
+      "titulo": "Volkswagen sigue los pasos de Tesla y anuncia una iniciativa para diseñar sus propios chips",
+      "bajada": "Volkswagen quiere desarrollar chips propios para su próxima generación de coches. El grupo alemán anunció un plan para desarrollar una familia de semiconductores propios junto a socios tecnológicos…",
+      "url": "https://hipertextual.com/movilidad/volkswagen-chips-propios-coches-futuro/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-11T17:20:00-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": "Volkswagen desarrollará chips propios, de nombre Lambda 51°, con socios tecnológicos. Se diseñarán en Dresde, los fabricarán terceros y llegarían en la primera mitad de los 2030."
     },
     {
       "id": "a2fe4b202c",
@@ -473,7 +469,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-11T07:50:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -486,7 +482,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T16:15:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Una filtración indica que Motorola prepara unos auriculares con cámaras, quizá pensados para asistentes de IA, y que su anuncio podría ser inminente."
     },
@@ -499,22 +495,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T16:17:50-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Consejo y Parlamento de la UE acordaron crear el euro digital. Los pilotos comenzarían en la segunda mitad de 2027 y la emisión real, después de 2029, con aprobación formal pendiente."
     },
     {
-      "id": "0cfbf51341",
-      "titulo": "Andrew Garfield hizo tres audiciones para interpretar el mismo papel que Jesse Eisenberg logró sin apenas esfuerzo: \"Ayer hice una audición para un anuncio de chicles\"",
-      "bajada": "Andrew Garfield estuvo a punto de interpretar a Mark Zuckerberg en ' La red social ', la película de David Fincher que terminó convirtiéndose en uno de los títulos más emblemáticos de su carrera…",
-      "url": "https://www.espinof.com/actores-y-actrices/andrew-garfield-tuvo-que-presentarse-a-tres-audiciones-para-red-social-jesse-eisenberg-le-quito-papel-apenas-esfuerzo",
-      "fuente": "Espinof",
+      "id": "ac8c7abab5",
+      "titulo": "Salma Hayek: \"Antonio Banderas siempre ha estado ahí en los momentos duros. Mantener una amistad durante tanto tiempo en este negocio es un gran orgullo\"",
+      "bajada": "Salma Hayek, Antonio Banderas y Penélope Cruz son el tridente latino que arrasó Hollywood sin ningún miramiento a finales de los 90. Ahora, por suerte, todos siguen siendo amigos, porque... ¿Quién…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236826/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-11T17:31:21-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-11T18:00:00-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": "Garfield contó a Variety que, tras tres audiciones, no logró el papel de Zuckerberg y quedó como Eduardo Saverin en La red social. Eisenberg ni sabía que Garfield había postulado."
+      "resumen": "Salma Hayek recuerda que Antonio Banderas la apoyó cuando Hollywood la rechazaba, desde Desperado (1995), y valora esa amistad duradera en la industria."
     },
     {
       "id": "1a466ecf34",
@@ -525,7 +521,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-11T15:01:24-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Estudios de Colorado y el MIT indican que editar fotos con IA puede alterar los recuerdos, implantar falsos y aumentar la confianza en ellos."
     },
@@ -538,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T16:01:20-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Escocia aprobó el proyecto eólico flotante Ossian, en el mar del Norte: 265 aerogeneradores y hasta 3.600 MW, que lo podrían convertir en el mayor del mundo."
     },
@@ -551,37 +547,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-11T16:01:20-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Un estudio de 2011 de los geólogos Earle McBride y Dane Picard halló que cerca del 4% de los granos de arena de la playa Omaha son restos metálicos del desembarco."
-    },
-    {
-      "id": "4117ca356c",
-      "titulo": "Justin Timberlake rompe su silencio sobre las memorias de Britney Spears y su polémica ruptura: \"No sucedió así\"",
-      "bajada": "La historia de amor entre Justin Timberlake y Britney Spears sigue dando que hablar incluso más de dos décadas después de su ruptura . Ahora, el cantante ha decidido pronunciarse sobre algunas de…",
-      "url": "https://www.espinof.com/corazon/justin-timberlake-rompe-su-silencio-memorias-britney-spears-su-polemica-ruptura-no-sucedio-asi",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-11T17:01:22-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3b75fd4b8a",
-      "titulo": "Netherrealm anuncia Injustice 3, una nueva entrega de su saga de juegos de lucha de DC Comics",
-      "bajada": "Netherrealm ha anunciado Injustice 3. Leer más",
-      "url": "https://www.eurogamer.es/netherrealm-anuncia-injustice-3-una-nueva-entrega-de-su-saga-de-juegos-de-lucha-de-dc-comics",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-11T00:51:50-03:00",
       "puntaje": 39,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un estudio de 2011 de los geólogos Earle McBride y Dane Picard halló que cerca del 4% de los granos de arena de la playa Omaha son restos metálicos del desembarco."
     },
     {
       "id": "b85148f355",
@@ -592,7 +560,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-11T12:58:05-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -605,7 +573,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-11T13:30:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -618,22 +586,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-11T16:15:23-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Brotherwise Games anunció nuevos productos de rol del Cosmere para 2027 y después: manual en solitario, aventuras de Nacidos de la Bruma y suplementos de Elantris desde 2028."
     },
     {
-      "id": "4761752d3a",
-      "titulo": "Reforma tributaria en Venezuela: guía para entender los cambios clave y a quiénes afectan",
-      "bajada": "La Asamblea Nacional aprobó en primera discusión, el 9 de diciembre de 2026, cinco proyectos legislativos vinculados al plan económico Venezuela Renace.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/reforma-tributaria-en-venezuela-guia-para-entender-los-cambios-clave-y-a-quienes-afectan/",
-      "fuente": "Bloomberg Línea",
+      "id": "750780832b",
+      "titulo": "Si alguna vez has pensado que este shooter de mundo abierto es humo, pronto podrás comprobar que existe de verdad. CINDER CITY abrirá pronto sus puertas",
+      "bajada": "Una vez más, NC (antes conocida como NCSoft) ha aterrizado en un gran escenario para mostrar un vistazo en profundidad de CINDER CITY . El proyecto, consistente en un shooter táctico ambientado en…",
+      "url": "https://www.3djuegos.com/juegos/cinder-city/noticias/alguna-vez-has-pensado-que-este-shooter-mundo-abierto-humo-pronto-podras-comprobar-que-existe-verdad-cinder-city-abrira-pronto-sus-puertas",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-11T18:52:51-03:00",
-      "puntaje": 38,
+      "categoria": "gaming",
+      "publicado": "2026-12-11T15:31:23-03:00",
+      "puntaje": 37,
       "destacada": false,
-      "resumen": "La Asamblea Nacional aprobó en primera discusión cinco proyectos que reforman impuestos y crean una amnistía fiscal. Aún no son ley: faltan consulta pública y segunda discusión."
+      "resumen": ""
     },
     {
       "id": "912e71e5ea",
@@ -647,6 +615,32 @@
       "puntaje": 36,
       "destacada": false,
       "resumen": "Huang propone que Nvidia alquile sus sistemas de IA en vez de venderlos, para seguir su rastro y frenar desvíos a China. Los clientes deberán identificar a los usuarios finales y aceptar inspecciones."
+    },
+    {
+      "id": "791fca741b",
+      "titulo": "Edenor y Metrogas: una decisión de Milei concreta una operación de US$780 millones con YPF",
+      "bajada": "El Gobierno extendió hasta 2047 la licencia de la mayor distribuidora de gas de Argentina. Los empresarios Manzano, Vila y Filiberti están más cerca de ampliar sus negocios en los servicios públicos.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/edenor-y-metrogas-una-decision-de-milei-concreta-una-operacion-de-us780-millones-con-ypf/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-11T18:37:18-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": "El Gobierno argentino extendió hasta 2047 la licencia de Metrogas, paso clave para que Edenor compre a YPF su participación por US$780 millones. Queda condicionada a que renuncien a ciertos reclamos."
+    },
+    {
+      "id": "388627745e",
+      "titulo": "El RPG espacial de los dueños de Dungeons & Dragons por fin se puede jugar gratis, aunque esta demo no es lo único que se ha anunciado de Exodus",
+      "bajada": "Tras años de espera, por fin tenemos una oportunidad para entrar en el universo de ciencia ficción de Exodus . El RPG de ciencia ficción, desarrollado por Archetype Entertainment y amparado por…",
+      "url": "https://www.3djuegos.com/juegos/exodus-2027/noticias/rpg-espacial-duenos-dungeons-dragons-fin-se-puede-jugar-gratis-esta-demo-no-unico-que-se-ha-anunciado-exodus",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-11T14:01:22-03:00",
+      "puntaje": 35,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "853b29f483",
@@ -670,7 +664,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-11T14:00:00-03:00",
-      "puntaje": 29,
+      "puntaje": 28,
       "destacada": false,
       "resumen": "Black Forest Labs, creadora de los modelos FLUX, compró la suiza Mimic, con más de 60 personas, para crear una división de robótica industrial. El precio no se informó oficialmente."
     }
