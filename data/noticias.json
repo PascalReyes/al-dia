@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-12T16:21:09-03:00",
+  "actualizado": "2026-12-12T17:21:23-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,14 +17,30 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T03:25:00-03:00",
-      "puntaje": 90,
+      "puntaje": 86,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4c4f4142eb",
+      "titulo": "Empiezan los preparativos para el regreso de Puigdemont a España",
+      "bajada": "Carles Puigdemont volverá a España el 12 de diciembre, nueve años después de huir a Bélgica tras el referéndum del 1-O, y los preparativos ya están en marcha. Tras el aval europeo a la amnistía, el…",
+      "url": "https://www.france24.com/es/video/20261212-empiezan-los-preparativos-para-el-regreso-de-puigdemont-a-espa%C3%B1a",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-11T22:09:05-03:00",
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
     {
       "id": "d67e011138",
       "titulo": "Estados Unidos aleja la posibilidad de un acuerdo comercial con México y Canadá durante la cumbre del G-20",
-      "bajada": "La Casa Blanca deja en el aire el encuentro bilateral entre Trump y Sheibaum en la cumbre internacional de Doral (Miami)",
+      "bajada": "La Casa Blanca deja en el aire el encuentro bilateral entre Trump y Sheinbaum en la cumbre internacional de Doral (Miami)",
       "url": "https://elpais.com/internacional/2026-12-12/estados-unidos-aleja-la-posibilidad-de-un-acuerdo-comercial-con-mexico-y-canada-durante-la-cumbre-del-g-20.html",
       "fuente": "El País América",
       "otras_fuentes": [
@@ -32,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T13:59:45-03:00",
-      "puntaje": 74,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -47,7 +63,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T13:24:00-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -60,9 +76,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T16:08:00-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Diputados UDI piden la renuncia del director del INDH, Yerko Ljubetic, y anuncian indicaciones para reducir sus facultades en la reforma del Ejecutivo, que ya quita la facultad de querellarse."
     },
     {
       "id": "aca27717f7",
@@ -73,7 +89,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T16:03:33-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f5c5479650",
+      "titulo": "En 1966, un pozo de gas llevaba tres años ardiendo en Uzbekistán: la URSS lo apagó en 23 segundos con una bomba nuclear",
+      "bajada": "En 1966 las autoridades de la URSS se enfrentaban a un problema no apto para cardiacos, complejo incluso para los exigentes mandos soviéticos: uno de sus pozos de gas, el de Urta-Bulak, llevaba casi…",
+      "url": "https://www.xataka.com/magnet/1963-pozo-gas-llevaba-tres-anos-ardiendo-uzbekistan-urss-apago-23-segundos-bomba-nuclear",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T17:01:20-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -86,22 +115,50 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T15:14:58-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "El excanciller argentino Faurie pidió a Chile pronunciarse sobre el buque Danstar y las Malvinas. El canciller chileno dice que las naves no necesitan permiso para cruzar Magallanes."
     },
     {
-      "id": "7a38762fe3",
-      "titulo": "Miles de personas se manifiestan en Alemania contra la ultraderecha",
-      "bajada": "La mayor concentración tuvo lugar en Berlín, en la Puerta de Brandeburgo, donde se congregaron cerca de ocho mil manifestantes.",
-      "url": "https://www.dw.com/es/miles-de-personas-se-manifiestan-en-alemania-contra-la-ultraderecha/a-80210136?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "2f094ef443",
+      "titulo": "¿Sigue siendo rentable la minería de Bitcoin? El pago a los mineros acaba de alcanzar un mínimo histórico",
+      "bajada": "Los mineros de Bitcoin están ganando menos por su trabajo que en cualquier otro momento de la historia. Mientras tanto, Bitcoin sigue bajo gran presión cerca de 46.550 dólares debido a una…",
+      "url": "https://es.beincrypto.com/mineros-de-bitcoin-precio-hash-en-minimos-historicos/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-12T15:31:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
+      "categoria": "cripto",
+      "publicado": "2026-12-12T17:00:00-03:00",
+      "puntaje": 60,
+      "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "59fc538a68",
+      "titulo": "Resumen cripto del 12 de diciembre: jornada en verde, Solana +3 %",
+      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Solana lidera las subidas (+2,71%) y Bitcoin gana un 2,63% hasta 44.336 €.",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-12/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-12T17:00:17-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "011793686e",
+      "titulo": "El supervisor de VFX de 'Vengadores: Doomsday' explica por qué el CGI se ve cada vez peor en el cine: \"Tengo varias teorías al respecto\"",
+      "bajada": "Pasan los años y, lo que en un principio parecía el típico chascarrillo que crecía como una bola de nieve en discusiones eternas en redes sociales se ha terminado convirtiendo en una de las grandes…",
+      "url": "https://www.espinof.com/divulgacion/supervisor-vfx-vengadores-doomsday-explica-que-cgi-se-ve-cada-vez-peor-cine-tengo-varias-teorias-al-respecto",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-12T14:01:24-03:00",
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": "Jerome Chen, supervisor de VFX de Doomsday, culpa al auge del streaming, a artistas formados en videojuegos y a plazos ajustados del deterioro del CGI en el cine."
     },
     {
       "id": "d854fe7370",
@@ -112,9 +169,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Un estudio con diez hombres halló que ejercitarse a 0 °C hace usar más grasa como combustible, pero el frío reduce la fuerza en esfuerzos intensos y la sed, con riesgo de deshidratación."
     },
     {
       "id": "3a6d26b9a2",
@@ -125,59 +182,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T16:03:20-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "ac7ae17927",
-      "titulo": "VENTA EXTENDIDA CYBER MONDAY: 55% de descuento en InvestingPro",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/venta-extendida-cyber-monday-55-de-descuento-en-investingpro-3963392",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-12T15:21:07-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "78c2e35ac2",
-      "titulo": "La dificultad de Bitcoin cae más de 7% y borra el alza de noviembre",
-      "bajada": "El ajuste del 12 de diciembre deja la dificultad en 134,68 T, el nivel más bajo desde octubre, en medio de ingresos históricos mínimos. La nota La dificultad de Bitcoin cae más de 7% y borra el alza…",
-      "url": "https://www.criptonoticias.com/mineria/dificultad-bitcoin-cae-mas-7-borra-alza-noviembre/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-12T15:58:49-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "f3d83e0615",
-      "titulo": "Cinco detenidos en Venezuela por usar USDT para lavar dinero de extorsiones",
-      "bajada": "Un operativo policial derivó en el arresto de un grupo de delincuentes que se apoyaban en la stablecoin para intentar desviar los fondos. La nota Cinco detenidos en Venezuela por usar USDT para…",
-      "url": "https://www.criptonoticias.com/sucesos/cinco-detenidos-venezuela-usar-usdt-lavar-dinero-extorsiones/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-12T16:04:07-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El socialista Borja Sanjuan cita a un profesor que recibió ofertas de alquiler superiores a su sueldo y dice que revela un desequilibrio entre salarios y rentas que exige intervenir el mercado."
     },
     {
-      "id": "16205b2ba0",
-      "titulo": "Valve no ha terminado de mejorar Steam Deck/Machine: SteamOS se actualiza mientras prepara novedades aún mayores",
-      "bajada": "Valve sigue trabajando para que SteamOS sea una alternativa cada vez más competente a Windows 11 para jugar a videojuegos . Hace unas semanas os hablamos de las novedades que preparaba Valve para…",
-      "url": "https://www.3djuegos.com/pc/noticias/valve-no-ha-terminado-mejorar-steam-deck-machine-steamos-se-actualiza-prepara-novedades-mayores",
-      "fuente": "3DJuegos",
+      "id": "2aa5fd1b8f",
+      "titulo": "Muere Al Leong, el legendario chino al que siempre mataban en las mejores películas de acción de los 80 y 90",
+      "bajada": "El actor Al Leong ha fallecido a los 74 años de edad como consecuencia de complicaciones derivadas de un derrame cerebral que tuvo este pasado mes de octubre. Leong era conocido por muchos como el…",
+      "url": "https://www.espinof.com/actores-y-actrices/muere-al-leong-legendario-chino-al-que-siempre-mataban-mejores-peliculas-accion-80-90",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T16:14:35-03:00",
-      "puntaje": 60,
+      "categoria": "cine",
+      "publicado": "2026-12-12T16:45:21-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -190,9 +208,61 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T15:16:22-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "ac7ae17927",
+      "titulo": "VENTA EXTENDIDA CYBER MONDAY: 55% de descuento en InvestingPro",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/venta-extendida-cyber-monday-55-de-descuento-en-investingpro-3963392",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-12T15:21:07-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "78c2e35ac2",
+      "titulo": "La dificultad de Bitcoin cae más de 7% y borra el alza de noviembre",
+      "bajada": "El ajuste del 12 de diciembre deja la dificultad en 134,68 T, el nivel más bajo desde octubre, en medio de ingresos históricos mínimos. La nota La dificultad de Bitcoin cae más de 7% y borra el alza…",
+      "url": "https://www.criptonoticias.com/mineria/dificultad-bitcoin-cae-mas-7-borra-alza-noviembre/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-12T15:58:49-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "La dificultad de minería de Bitcoin bajó 7,18% a 134,68 T, quinto recorte mayor a 6% en 2026, con el hashprice cerca de mínimos históricos."
+    },
+    {
+      "id": "f3d83e0615",
+      "titulo": "Cinco detenidos en Venezuela por usar USDT para lavar dinero de extorsiones",
+      "bajada": "Un operativo policial derivó en el arresto de un grupo de delincuentes que se apoyaban en la stablecoin para intentar desviar los fondos. La nota Cinco detenidos en Venezuela por usar USDT para…",
+      "url": "https://www.criptonoticias.com/sucesos/cinco-detenidos-venezuela-usar-usdt-lavar-dinero-extorsiones/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-12T16:04:07-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Cinco personas fueron detenidas en Aragua por presunta extorsión y tráfico de municiones; dos habrían usado USDT para enviar dinero a cabecillas. El CICPC aún no emite comunicado oficial."
+    },
+    {
+      "id": "16205b2ba0",
+      "titulo": "Valve no ha terminado de mejorar Steam Deck/Machine: SteamOS se actualiza mientras prepara novedades aún mayores",
+      "bajada": "Valve sigue trabajando para que SteamOS sea una alternativa cada vez más competente a Windows 11 para jugar a videojuegos . Hace unas semanas os hablamos de las novedades que preparaba Valve para…",
+      "url": "https://www.3djuegos.com/pc/noticias/valve-no-ha-terminado-mejorar-steam-deck-machine-steamos-se-actualiza-prepara-novedades-mayores",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-12T16:14:35-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA."
     },
     {
       "id": "2248764eb6",
@@ -203,9 +273,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
     },
     {
       "id": "aa81d423fc",
@@ -216,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T12:57:02-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Argentina llamó a su embajador Faurie a Buenos Aires por tensiones en el Estrecho de Magallanes. El senador Moreira (UDI) pidió prudencia y priorizar la soberanía nacional."
     },
@@ -229,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T15:01:19-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "En 2027 no se sumará ningún pueblo a la red de Los Pueblos más Bonitos de España, por primera vez en 14 años: ninguno de los 18 aspirantes pasó la auditoría. La red sigue en 126 socios."
     },
@@ -242,35 +312,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T15:02:02-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "HM Hospitales reconoció una filtración de datos personales y clínicos de pacientes publicados en internet. Sabía del incidente una semana antes de informarlo; aún no se conoce el alcance."
-    },
-    {
-      "id": "cd4fc00065",
-      "titulo": "Gobierno de Milei removió a jefe de la Fuerza Aérea que llamó a \"mantener control\" argentino en el Estrecho",
-      "bajada": "El gobierno de Javier Milei destituyó al comandante en jefe de la Fuerza Aérea de Argentina, Gustavo Valverde, que en agosto desató controversia diplomática en nuestro país por llamar a \"mantener y…",
-      "url": "https://www.cooperativa.cl/noticias/mundo/argentina/javier-milei/gobierno-de-milei-removio-a-jefe-de-la-fuerza-aerea-que-llamo-a/2026-12-12/123440.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-12T12:34:40-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Milei destituyó al jefe de la Fuerza Aérea, Gustavo Valverde, quien había pedido presencia en el Estrecho de Magallanes. Lo reemplaza el brigadier Cappabianca."
-    },
-    {
-      "id": "827598165b",
-      "titulo": "Dakota Johnson, sobre Antonio Banderas: \"Quiso a mi madre, a mí y a mis hermanos con tanta fuerza que cambió nuestras vidas para siempre\"",
-      "bajada": "En 1996, durante el rodaje de Evita en Budapest, Dakota Johnson tuvo ocasión de conocer a Madonna y entregarle una cesta de Pascua. Había viajado hasta la capital húngara, donde trabajaba Antonio…",
-      "url": "https://www.genbeta.com/actualidad/dakota-johnson-antonio-banderas-quiso-a-mi-madre-a-mi-a-mis-hermanos-tanta-fuerza-que-cambio-nuestras-vidas-para-siempre",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T14:31:27-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Dakota Johnson destacó la influencia de su padrastro Antonio Banderas en su familia. Él la dirigió de niña en Locos en Alabama, su debut, y en 2019 ella le entregó un premio por Dolor y gloria."
     },
     {
       "id": "b52ce62e9b",
@@ -281,7 +325,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T12:56:20-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Vitacura, Las Condes y Lo Barnechea evalúan acciones judiciales conjuntas contra Anglo American por descargas de Los Bronces en el Mapocho. La SMA indica que los vertimientos ya cesaron."
     },
@@ -294,9 +338,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T14:36:08-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
+    },
+    {
+      "id": "ec66b5b914",
+      "titulo": "Es una de las mejores películas de ciencia ficción de la historia, pero tuvo que pagar a un escritor que no tenía nada que ver para poder existir",
+      "bajada": "Uno de los autores reconocidos ni siquiera participó en el libro original",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236328/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-12T15:00:00-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "fb60621a4d",
@@ -307,22 +364,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T14:06:25-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "011793686e",
-      "titulo": "El supervisor de VFX de 'Vengadores: Doomsday' explica por qué el CGI se ve cada vez peor en el cine: \"Tengo varias teorías al respecto\"",
-      "bajada": "Pasan los años y, lo que en un principio parecía el típico chascarrillo que crecía como una bola de nieve en discusiones eternas en redes sociales se ha terminado convirtiendo en una de las grandes…",
-      "url": "https://www.espinof.com/divulgacion/supervisor-vfx-vengadores-doomsday-explica-que-cgi-se-ve-cada-vez-peor-cine-tengo-varias-teorias-al-respecto",
-      "fuente": "Espinof",
+      "id": "be147d3e31",
+      "titulo": "Joel Edgerton responde a James Cameron por sus críticas a Netflix: \"Algunas personas solo tienen una oportunidad gracias al 'streaming\"",
+      "bajada": "El cineasta detrás de 'Avatar' dijo que la estrategia de la plataforma para los Oscar está \"podrida hasta la médula\" y que no deberían competir por los premios a no ser que mantengan un mes una…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236301/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-12T14:01:24-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-12T14:30:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Jerome Chen, supervisor de VFX de Doomsday, culpa al auge del streaming, a artistas formados en videojuegos y a plazos ajustados del deterioro del CGI en el cine."
+      "resumen": ""
     },
     {
       "id": "970fdd0cb3",
@@ -333,7 +390,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T11:04:59-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030."
     },
@@ -346,7 +403,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T11:53:30-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Great Place To Work distinguió a 60 de 386 instituciones financieras de Brasil; lideran Itaú, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo. La remuneración sigue siendo lo peor evaluado."
     },
@@ -359,22 +416,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T12:08:26-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Milstein Properties transfirió dos torres de lujo en Battery Park City a una filial de UBS, ligadas a un préstamo de US$357 millones. Refleja la presión de las tasas altas."
-    },
-    {
-      "id": "1338270363",
-      "titulo": "Eric Trump llama “manipulada” a la caída del 25% del petróleo desde las elecciones intermedias",
-      "bajada": "El crudo estadounidense cayó un 25% después de las elecciones de medio término. Eric Trump lo califica de manipulado, mientras que Bessent afirma que China reemplazó el petróleo iraní. El post Eric…",
-      "url": "https://es.beincrypto.com/eric-trump-caida-petroleo-bessent-iran/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-12T12:46:04-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "992416fbb5",
@@ -385,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T11:08:19-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Proveedores externos de aerolíneas europeas fueron vulnerados: LOT confirmó una brecha tras las de Ryanair, Jet2 y Wizz Air, que expusieron datos de más de 575.000 pasajeros."
     },
@@ -398,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T09:35:58-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El economista de Princeton Richard Rogerson dice que los datos aún no muestran una crisis laboral por la IA y propone más flexibilidad laboral, incentivos a innovar y el modelo danés."
     },
@@ -411,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T12:15:26-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La PSP Go salió en 2009 a 250 euros, sin lector UMD y solo digital. Varias tiendas se resistieron a venderla y Sony la descontinuó; la PS Vita de 2012 volvió al formato físico."
     },
@@ -424,35 +468,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T07:39:51-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Boric y Bachelet se reunieron más de cuatro horas en la CUT y pidieron a la oposición mejor diálogo interno y mayorías sociales. Boric respaldó sacar a Araya de la comisión."
-    },
-    {
-      "id": "42bd91cde1",
-      "titulo": "¿Tiene razón Tom Lee sobre las acciones tecnológicas en 2027? Dos fechas en enero lo pondrán a prueba",
-      "bajada": "Tom Lee respalda las acciones tecnológicas para 2027 mientras las empresas estadounidenses gastan solo $16 por trabajador en IA. Consulta su argumento y el riesgo de la Fed. El post ¿Tiene razón Tom…",
-      "url": "https://es.beincrypto.com/tom-lee-acciones-tecnologicas-2027-gasto-ia/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-12T11:23:13-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "335f5bca76",
-      "titulo": "Akira Toriyama se plagió a sí mismo en 'Dragon Ball', aunque el reciclaje le salió redondo: \"Pensé que nadie se acordaría\"",
-      "bajada": "Llegar a tiempo a las entregas semanales es una pesadilla habitual para los creadores de manga. La semana esta movidita, entre la escritura del guion, los borradores de las páginas, entintado…",
-      "url": "https://www.espinof.com/anime/akira-toriyama-se-plagio-a-dragon-ball-reciclaje-le-salio-redondo-pense-que-nadie-se-acordaria",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T12:01:24-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Akira Toriyama reutilizó en Namek el diseño del trono de Piccolo Daimaoh para el Gran Anciano. Lo hizo para ahorrar tiempo en las entregas semanales, convencido de que nadie lo notaría."
     },
     {
       "id": "1c319bf66f",
@@ -463,9 +481,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T09:30:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Pekín convocó a GM y otras automotrices de EE.UU. para rechazar una ley que restringiría vehículos y software chinos. Rand Paul frenó su trámite rápido en el Senado, y su aprobación es incierta."
+    },
+    {
+      "id": "cd4fc00065",
+      "titulo": "Gobierno de Milei removió a jefe de la Fuerza Aérea que llamó a \"mantener control\" argentino en el Estrecho",
+      "bajada": "El gobierno de Javier Milei destituyó al comandante en jefe de la Fuerza Aérea de Argentina, Gustavo Valverde, que en agosto desató controversia diplomática en nuestro país por llamar a \"mantener y…",
+      "url": "https://www.cooperativa.cl/noticias/mundo/argentina/javier-milei/gobierno-de-milei-removio-a-jefe-de-la-fuerza-aerea-que-llamo-a/2026-12-12/123440.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-12T12:34:40-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Milei destituyó al jefe de la Fuerza Aérea, Gustavo Valverde, quien había pedido presencia en el Estrecho de Magallanes. Lo reemplaza el brigadier Cappabianca."
     },
     {
       "id": "9c89504c90",
@@ -476,7 +507,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T13:30:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -489,7 +520,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El Premio Innovación PwC 2026 distinguió a ME Elecmetal por reutilizar revestimientos de molinos mineros y a Sudvet por un tratamiento biotecnológico para salmones."
     },
@@ -502,7 +533,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El proyecto MK4 propone bajar el quórum de dos tercios en empresas abiertas para que controladores vendan acciones. Críticos temen perjuicio a minoritarios."
     },
@@ -515,35 +546,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-12T08:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "DeepMind creó dos modelos de IA que redirigen electricidad cuando una línea se satura, con equipos ya existentes. Por ahora solo se probaron en simulaciones."
-    },
-    {
-      "id": "6782a62201",
-      "titulo": "Cómo un pequeño papel de Bryan Cranston en 'Expediente X' se tradujo en una de las mejores series de la historia de la televisión",
-      "bajada": "El 15 de noviembre de 1998, la serie 'Expediente X' emitió el segundo episodio de su segunda temporada. Un capítulo titulado 'Drive' que, bajo la premisa del \"monstruo de la semana\" —esto es, una…",
-      "url": "https://www.espinof.com/actores-y-actrices/como-pequeno-papel-bryan-cranston-expediente-x-se-tradujo-mejores-series-historia-television",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T10:01:20-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "892c263c9a",
-      "titulo": "Nitro 1x16: Especial The Game Awards",
-      "bajada": "El podcast Nitro de Eurogamer.es vuelve en su episodio dieciséis con toda la actualidad del mundo de los videojuegos y los análisis de los títulos más esperados. Leer más",
-      "url": "https://www.eurogamer.es/nitro-1x16-especial-the-game-awards",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T09:07:20-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "d39b3ba7ac",
@@ -554,20 +559,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T09:31:19-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Crossfire: That's No Moon mostró nuevo tráiler en The Game Awards. Es un juego para un jugador sobre una mercenaria que enfrenta a xenobots, con coberturas adaptativas, y sale en 2027."
     },
     {
-      "id": "9d4757eae1",
-      "titulo": "Solo hay un actor nominado 2 veces a los Óscar el mismo año y por el mismo papel. Cómo un dislate obligó a cambiar las normas de los premios para siempre",
-      "bajada": "Es relativamente normal que, a lo largo de los años, un actor reciba varias nominaciones a los Óscar gracias a un mismo papel. Por ejemplo, Sylvester Stallone lo consiguió en 1976 y 2015 por Rocky…",
-      "url": "https://www.espinof.com/premios-oscar/solo-hay-actor-nominado-2-veces-a-oscar-ano-papel-como-dislate-obligo-a-cambiar-normas-premios-para-siempre",
-      "fuente": "Espinof",
+      "id": "892c263c9a",
+      "titulo": "Nitro 1x16: Especial The Game Awards",
+      "bajada": "El podcast Nitro de Eurogamer.es vuelve en su episodio dieciséis con toda la actualidad del mundo de los videojuegos y los análisis de los títulos más esperados. Leer más",
+      "url": "https://www.eurogamer.es/nitro-1x16-especial-the-game-awards",
+      "fuente": "Eurogamer",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T08:01:19-03:00",
-      "puntaje": 38,
+      "categoria": "gaming",
+      "publicado": "2026-12-12T09:07:20-03:00",
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
@@ -580,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -593,7 +598,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -606,7 +611,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     }
