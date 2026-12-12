@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-12T17:21:23-03:00",
+  "actualizado": "2026-12-12T18:21:05-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,12 +12,12 @@
       "fuente": "DW Español",
       "otras_fuentes": [
         "France 24",
-        "El País América",
-        "BBC Mundo"
+        "BBC Mundo",
+        "El País América"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T03:25:00-03:00",
-      "puntaje": 86,
+      "puntaje": 87,
       "destacada": true,
       "resumen": ""
     },
@@ -33,9 +33,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-11T22:09:05-03:00",
-      "puntaje": 79,
+      "puntaje": 75,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Carles Puigdemont volvería a España tras casi diez años en Bélgica, luego de que el Supremo anulara su orden de arresto. El Parlamento catalán prepara una bienvenida solemne."
     },
     {
       "id": "d67e011138",
@@ -48,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T13:59:45-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -63,7 +63,46 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T13:24:00-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "319c64e3b1",
+      "titulo": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonación de multas",
+      "bajada": "La iniciativa establece un mecanismo excepcional de hasta un año para que extranjeros que ingresaron por pasos no habilitados o tienen su estadía vencida puedan abandonar Chile. También contempla…",
+      "url": "https://www.latercera.com/politica/noticia/gobierno-ingresa-proyecto-de-salida-voluntaria-para-migrantes-irregulares-contempla-condonacion-de-multas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-12T17:40:41-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6d57ca6fd2",
+      "titulo": "\"Desconectar CNews\": una nueva jornada de protestas en Francia se enfila contra un canal acusado de incitar al odio",
+      "bajada": "Asociaciones antirracistas, antifascistas y feministas se manifestarían el domingo en Marsella y el sábado por la tarde lo hicieron en París para exigir que se \"apague\" el canal de noticias 'CNews'…",
+      "url": "https://www.france24.com/es/francia/20261212-desconectar-cnews-una-nueva-jornada-de-protestas-en-francia-se-enfila-contra-un-canal-acusado-de-incitar-al-odio",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-12T17:50:14-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "efc2e4fbb9",
+      "titulo": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
+      "bajada": "Si eres de los que se le contagia muy fácil la risa ajena, probablemente no hubieras sobrevivido a lo que le sucedió a un pueblo de Tanganika el 30 de enero de 1962. Así lo cuentan dos médicos que…",
+      "url": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T18:01:20-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -76,33 +115,33 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T16:08:00-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "Diputados UDI piden la renuncia del director del INDH, Yerko Ljubetic, y anuncian indicaciones para reducir sus facultades en la reforma del Ejecutivo, que ya quita la facultad de querellarse."
     },
     {
-      "id": "aca27717f7",
-      "titulo": "Gene Savoy, el \"verdadero Indiana Jones\" que descubrió Vilcabamba, el refugio del último rey inca",
-      "bajada": "En 1911, un profesor estadounidense afirmó haber descubierto la antigua fortaleza de montaña del último rey inca. 53 años después, otro explorador demostró que estaba equivocado.",
-      "url": "https://www.bbc.com/mundo/articles/cly8k34d2vvo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "581e5b30e8",
+      "titulo": "De los depósitos a las inversiones: ¿Un cambio duradero en Europa?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/de-los-depositos-a-las-inversiones-un-cambio-duradero-en-europa-3963410",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-12T16:03:33-03:00",
-      "puntaje": 62,
-      "destacada": false,
+      "categoria": "acciones",
+      "publicado": "2026-12-12T17:21:31-03:00",
+      "puntaje": 60,
+      "destacada": true,
       "resumen": ""
     },
     {
-      "id": "f5c5479650",
-      "titulo": "En 1966, un pozo de gas llevaba tres años ardiendo en Uzbekistán: la URSS lo apagó en 23 segundos con una bomba nuclear",
-      "bajada": "En 1966 las autoridades de la URSS se enfrentaban a un problema no apto para cardiacos, complejo incluso para los exigentes mandos soviéticos: uno de sus pozos de gas, el de Urta-Bulak, llevaba casi…",
-      "url": "https://www.xataka.com/magnet/1963-pozo-gas-llevaba-tres-anos-ardiendo-uzbekistan-urss-apago-23-segundos-bomba-nuclear",
-      "fuente": "Xataka",
+      "id": "bddc6441b7",
+      "titulo": "PlayStation advierte de que los juegos de 200 millones de dólares ponen en peligro a la industria. Tiene dos soluciones para evitar su colapso",
+      "bajada": "Cada vez es más arriesgado desarrollar videojuegos AAA . Hace unos años conocimos que The Last of Us: Parte 2 y Horizon: Forbidden West costaron más de 200 millones de dólares cada uno , sin contar…",
+      "url": "https://www.3djuegos.com/ps5/noticias/playstation-advierte-que-juegos-200-millones-dolares-ponen-peligro-a-industria-tiene-dos-soluciones-para-evitar-su-colapso",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T17:01:20-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-12T17:36:31-03:00",
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
@@ -115,9 +154,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T15:14:58-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "El excanciller argentino Faurie pidió a Chile pronunciarse sobre el buque Danstar y las Malvinas. El canciller chileno dice que las naves no necesitan permiso para cruzar Magallanes."
+    },
+    {
+      "id": "f5c5479650",
+      "titulo": "En 1966, un pozo de gas llevaba tres años ardiendo en Uzbekistán: la URSS lo apagó en 23 segundos con una bomba nuclear",
+      "bajada": "En 1966 las autoridades de la URSS se enfrentaban a un problema no apto para cardiacos, complejo incluso para los exigentes mandos soviéticos: uno de sus pozos de gas, el de Urta-Bulak, llevaba casi…",
+      "url": "https://www.xataka.com/magnet/1963-pozo-gas-llevaba-tres-anos-ardiendo-uzbekistan-urss-apago-23-segundos-bomba-nuclear",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T17:01:20-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "En 1966 la URSS apagó en 23 segundos el pozo de gas de Urta-Bulak, en Uzbekistán, que ardía desde 1963, con una bomba nuclear de 30 kilotones detonada a 1.500 metros de profundidad."
     },
     {
       "id": "2f094ef443",
@@ -128,8 +180,8 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T17:00:00-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -141,9 +193,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T17:00:17-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Ocho de las diez mayores criptomonedas subieron en 24 horas. Bitcoin avanzó 2,63 % hasta unos 44.336 euros, Ethereum 1,67 % y Solana lideró con 2,71 %."
     },
     {
       "id": "011793686e",
@@ -156,8 +208,8 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-12T14:01:24-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": "Jerome Chen, supervisor de VFX de Doomsday, culpa al auge del streaming, a artistas formados en videojuegos y a plazos ajustados del deterioro del CGI en el cine."
     },
     {
@@ -169,7 +221,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un estudio con diez hombres halló que ejercitarse a 0 °C hace usar más grasa como combustible, pero el frío reduce la fuerza en esfuerzos intensos y la sed, con riesgo de deshidratación."
     },
@@ -182,22 +234,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T16:03:20-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El socialista Borja Sanjuan cita a un profesor que recibió ofertas de alquiler superiores a su sueldo y dice que revela un desequilibrio entre salarios y rentas que exige intervenir el mercado."
     },
     {
       "id": "2aa5fd1b8f",
-      "titulo": "Muere Al Leong, el legendario chino al que siempre mataban en las mejores películas de acción de los 80 y 90",
+      "titulo": "Muere el actor Al Leong, el legendario villano chino al que siempre mataban en las mejores películas de acción de los 80 y 90",
       "bajada": "El actor Al Leong ha fallecido a los 74 años de edad como consecuencia de complicaciones derivadas de un derrame cerebral que tuvo este pasado mes de octubre. Leong era conocido por muchos como el…",
       "url": "https://www.espinof.com/actores-y-actrices/muere-al-leong-legendario-chino-al-que-siempre-mataban-mejores-peliculas-accion-80-90",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-12T16:45:21-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-12T16:45:00-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Murió a los 74 años Al Leong, actor de reparto conocido por interpretar villanos en películas de acción como Duro de matar. Falleció por complicaciones de un ACV sufrido en octubre."
     },
     {
       "id": "beea60876b",
@@ -208,7 +260,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T15:16:22-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -221,9 +273,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T15:21:07-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Investing.com extendió su oferta de Cyber Monday: 55 % de descuento en la suscripción InvestingPro, que queda bajo 8,50 dólares al mes. Es contenido promocional."
     },
     {
       "id": "78c2e35ac2",
@@ -234,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T15:58:49-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La dificultad de minería de Bitcoin bajó 7,18% a 134,68 T, quinto recorte mayor a 6% en 2026, con el hashprice cerca de mínimos históricos."
     },
@@ -247,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T16:04:07-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Cinco personas fueron detenidas en Aragua por presunta extorsión y tráfico de municiones; dos habrían usado USDT para enviar dinero a cabecillas. El CICPC aún no emite comunicado oficial."
     },
@@ -260,22 +312,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T16:14:35-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA."
-    },
-    {
-      "id": "2248764eb6",
-      "titulo": "Paapa Essiedu se ha leído los diarios de Alan Rickman para preparar a su Severus Snape en 'Harry Potter': \"Es un icono, una leyenda\"",
-      "bajada": "Interpretar a un personaje tan emblemático como Severus Snape no es precisamente una tarea sencilla. Y menos aún cuando el recuerdo de quien le dio vida en el cine sigue tan presente entre los…",
-      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
     },
     {
       "id": "aa81d423fc",
@@ -286,7 +325,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T12:57:02-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Argentina llamó a su embajador Faurie a Buenos Aires por tensiones en el Estrecho de Magallanes. El senador Moreira (UDI) pidió prudencia y priorizar la soberanía nacional."
     },
@@ -299,22 +338,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T15:01:19-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "En 2027 no se sumará ningún pueblo a la red de Los Pueblos más Bonitos de España, por primera vez en 14 años: ninguno de los 18 aspirantes pasó la auditoría. La red sigue en 126 socios."
     },
     {
-      "id": "d06b6bc049",
-      "titulo": "HM Hospitales avisa de una filtración: DNI, teléfono y datos de la historia clínica de pacientes, expuestos en internet",
-      "bajada": "HM Hospitales, uno de los grandes grupos hospitalarios de la sanidad privada en España, ha reconocido que se han publicado en internet datos personales y médicos de sus pacientes. El grupo afirma…",
-      "url": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet",
-      "fuente": "Xataka",
+      "id": "2248764eb6",
+      "titulo": "Paapa Essiedu se ha leído los diarios de Alan Rickman para preparar a su Severus Snape en 'Harry Potter': \"Es un icono, una leyenda\"",
+      "bajada": "Interpretar a un personaje tan emblemático como Severus Snape no es precisamente una tarea sencilla. Y menos aún cuando el recuerdo de quien le dio vida en el cine sigue tan presente entre los…",
+      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T15:02:02-03:00",
-      "puntaje": 54,
+      "categoria": "cine",
+      "publicado": "2026-12-12T16:01:20-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "HM Hospitales reconoció una filtración de datos personales y clínicos de pacientes publicados en internet. Sabía del incidente una semana antes de informarlo; aún no se conoce el alcance."
+      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
     },
     {
       "id": "b52ce62e9b",
@@ -325,22 +364,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T12:56:20-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Vitacura, Las Condes y Lo Barnechea evalúan acciones judiciales conjuntas contra Anglo American por descargas de Los Bronces en el Mapocho. La SMA indica que los vertimientos ya cesaron."
-    },
-    {
-      "id": "af97e78166",
-      "titulo": "161 millones de reproducciones en solo 24 horas. Nunca antes una película de videojuegos había generado tanta expectación con su tráiler",
-      "bajada": "Pocos podían imaginar en 2019 que Sonic acabaría convirtiéndose en una de las franquicias cinematográficas de videojuegos más exitosas de la industria. Las críticas al diseño de Sonic en el tráiler…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T14:36:08-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
     },
     {
       "id": "ec66b5b914",
@@ -351,9 +377,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T15:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Ridley Scott tomó el título de Blade Runner tras negociar su uso con William S. Burroughs, que había trabajado en un proyecto homónimo. Burroughs también cobró por la película."
     },
     {
       "id": "fb60621a4d",
@@ -364,9 +390,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T14:06:25-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "af97e78166",
+      "titulo": "161 millones de reproducciones en solo 24 horas. Nunca antes una película de videojuegos había generado tanta expectación con su tráiler",
+      "bajada": "Pocos podían imaginar en 2019 que Sonic acabaría convirtiéndose en una de las franquicias cinematográficas de videojuegos más exitosas de la industria. Las críticas al diseño de Sonic en el tráiler…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-12T14:36:08-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
     },
     {
       "id": "be147d3e31",
@@ -377,9 +416,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T14:30:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Joel Edgerton respondió a James Cameron, que dijo que la estrategia de Netflix con los Oscar está podrida. Defiende que el streaming es la única opción de visibilidad para algunos."
     },
     {
       "id": "970fdd0cb3",
@@ -390,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T11:04:59-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030."
     },
@@ -403,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T11:53:30-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Great Place To Work distinguió a 60 de 386 instituciones financieras de Brasil; lideran Itaú, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo. La remuneración sigue siendo lo peor evaluado."
     },
@@ -416,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T12:08:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Milstein Properties transfirió dos torres de lujo en Battery Park City a una filial de UBS, ligadas a un préstamo de US$357 millones. Refleja la presión de las tasas altas."
     },
@@ -429,7 +468,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T11:08:19-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Proveedores externos de aerolíneas europeas fueron vulnerados: LOT confirmó una brecha tras las de Ryanair, Jet2 y Wizz Air, que expusieron datos de más de 575.000 pasajeros."
     },
@@ -442,7 +481,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T09:35:58-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El economista de Princeton Richard Rogerson dice que los datos aún no muestran una crisis laboral por la IA y propone más flexibilidad laboral, incentivos a innovar y el modelo danés."
     },
@@ -455,59 +494,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T12:15:26-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La PSP Go salió en 2009 a 250 euros, sin lector UMD y solo digital. Varias tiendas se resistieron a venderla y Sony la descontinuó; la PS Vita de 2012 volvió al formato físico."
     },
     {
-      "id": "1bfcd6d90b",
-      "titulo": "Las reservadas lecciones de Boric y Bachelet a la oposición en su mal momento",
-      "bajada": "Por más de cuatro horas se extendió en la CUT el cónclave que protagonizaron los expresidentes. En sus intervenciones de media hora, ambos aconsejaron en términos de discolaje -con mención explícita…",
-      "url": "https://www.latercera.com/politica/noticia/las-reservadas-lecciones-de-boric-y-bachelet-a-la-oposicion-en-su-mal-momento/",
+      "id": "f913db232c",
+      "titulo": "Ajuste mayor al gabinete no desaparece de la agenda de los partidos",
+      "bajada": "La salida de Iván Poduje y el ascenso de Gonzalo Arenas no aplacaron las expectativas de las colectividades oficialistas. Mientras marzo se instala como horizonte para un reordenamiento ministerial…",
+      "url": "https://www.latercera.com/politica/noticia/ajuste-mayor-al-gabinete-no-desaparece-de-la-agenda-de-los-partidos/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-12T07:39:51-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Boric y Bachelet se reunieron más de cuatro horas en la CUT y pidieron a la oposición mejor diálogo interno y mayorías sociales. Boric respaldó sacar a Araya de la comisión."
-    },
-    {
-      "id": "1c319bf66f",
-      "titulo": "China convoca a GM y otros fabricantes de autos de EE.UU. por ley de vehículos conectados",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/china-convoca-a-gm-y-otros-fabricantes-de-autos-de-eeuu-por-ley-de-vehiculos-conectados-3963353",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-12T09:30:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Pekín convocó a GM y otras automotrices de EE.UU. para rechazar una ley que restringiría vehículos y software chinos. Rand Paul frenó su trámite rápido en el Senado, y su aprobación es incierta."
-    },
-    {
-      "id": "cd4fc00065",
-      "titulo": "Gobierno de Milei removió a jefe de la Fuerza Aérea que llamó a \"mantener control\" argentino en el Estrecho",
-      "bajada": "El gobierno de Javier Milei destituyó al comandante en jefe de la Fuerza Aérea de Argentina, Gustavo Valverde, que en agosto desató controversia diplomática en nuestro país por llamar a \"mantener y…",
-      "url": "https://www.cooperativa.cl/noticias/mundo/argentina/javier-milei/gobierno-de-milei-removio-a-jefe-de-la-fuerza-aerea-que-llamo-a/2026-12-12/123440.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-12T12:34:40-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Milei destituyó al jefe de la Fuerza Aérea, Gustavo Valverde, quien había pedido presencia en el Estrecho de Magallanes. Lo reemplaza el brigadier Cappabianca."
-    },
-    {
-      "id": "9c89504c90",
-      "titulo": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
-      "bajada": "Marcas de moda, jugueteras, discográficas y plataformas de segunda mano recurren a sus productos históricos para conectar emocionalmente con los consumidores y elevar precios",
-      "url": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-12T13:30:00-03:00",
-      "puntaje": 42,
+      "publicado": "2026-12-12T06:00:01-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -520,7 +520,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El Premio Innovación PwC 2026 distinguió a ME Elecmetal por reutilizar revestimientos de molinos mineros y a Sudvet por un tratamiento biotecnológico para salmones."
     },
@@ -533,35 +533,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T07:00:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El proyecto MK4 propone bajar el quórum de dos tercios en empresas abiertas para que controladores vendan acciones. Críticos temen perjuicio a minoritarios."
     },
     {
-      "id": "02a3c9f35f",
-      "titulo": "Google DeepMind presenta dos modelos de IA que podrían desatascar la red eléctrica en milisegundos",
-      "bajada": "DeepMind presenta CANOS-PST y CANOS-Switch, dos modelos de IA que reducen la congestión de la red eléctrica en milisegundos. Solo en simulación. La noticia Google DeepMind presenta dos modelos de IA…",
-      "url": "https://wwwhatsnew.com/2026/12/12/deepmind-canos-ia-congestion-red-electrica/",
-      "fuente": "WWWhat's new",
+      "id": "9c89504c90",
+      "titulo": "La nostalgia se convierte en un filón económico para las empresas: por qué el pasado vuelve a vender",
+      "bajada": "Marcas de moda, jugueteras, discográficas y plataformas de segunda mano recurren a sus productos históricos para conectar emocionalmente con los consumidores y elevar precios",
+      "url": "https://elpais.com/economia/negocios/2026-12-12/la-nostalgia-se-convierte-en-un-filon-economico-para-las-empresas-por-que-el-pasado-vuelve-a-vender.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-12T08:00:00-03:00",
-      "puntaje": 40,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-12T13:30:00-03:00",
+      "puntaje": 39,
       "destacada": false,
-      "resumen": "DeepMind creó dos modelos de IA que redirigen electricidad cuando una línea se satura, con equipos ya existentes. Por ahora solo se probaron en simulaciones."
-    },
-    {
-      "id": "d39b3ba7ac",
-      "titulo": "El shooter con los gráficos más realistas de 2027 se inspira en Gears of War y tiene a una estrella de The Boys. Nuevo tráiler de Crossfire",
-      "bajada": "¿Qué pasa si juntamos a varios de los responsables de Uncharted , The Last of Us y Call of Duty para hacer un videojuego de acción militar con toques de ciencia ficción? La carta de presentación de…",
-      "url": "https://www.3djuegos.com/juegos/crossfire-thats-no-moon/noticias/shooter-graficos-realistas-2027-se-inspira-gears-of-war-tiene-a-estrella-the-boys-nuevo-trailer-crossfire",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T09:31:19-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Crossfire: That's No Moon mostró nuevo tráiler en The Game Awards. Es un juego para un jugador sobre una mercenaria que enfrenta a xenobots, con coberturas adaptativas, y sale en 2027."
+      "resumen": ""
     },
     {
       "id": "892c263c9a",
@@ -572,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T09:07:20-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -585,7 +572,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     },
@@ -598,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     },
@@ -611,9 +598,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T01:45:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "02a3c9f35f",
+      "titulo": "Google DeepMind presenta dos modelos de IA que podrían desatascar la red eléctrica en milisegundos",
+      "bajada": "DeepMind presenta CANOS-PST y CANOS-Switch, dos modelos de IA que reducen la congestión de la red eléctrica en milisegundos. Solo en simulación. La noticia Google DeepMind presenta dos modelos de IA…",
+      "url": "https://wwwhatsnew.com/2026/12/12/deepmind-canos-ia-congestion-red-electrica/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-12T08:00:00-03:00",
+      "puntaje": 29,
+      "destacada": false,
+      "resumen": "DeepMind creó dos modelos de IA que redirigen electricidad cuando una línea se satura, con equipos ya existentes. Por ahora solo se probaron en simulaciones."
     }
   ]
 }
