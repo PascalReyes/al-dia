@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-12T23:45:36-03:00",
+  "actualizado": "2026-12-13T00:21:16-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,7 +16,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T10:51:54-03:00",
-      "puntaje": 74,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "Puigdemont volvió a Barcelona tras nueve años de exilio, luego de que el Supremo ratificara la amnistía. Defendió el referéndum de 2017 y pidió retomar la vía independentista."
     },
@@ -33,7 +33,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T11:24:51-03:00",
-      "puntaje": 73,
+      "puntaje": 71,
       "destacada": true,
       "resumen": "Explosiones en una fábrica de explosivos cerca de Belgrado causaron un gran incendio y un sismo de magnitud 2,8. Hay víctimas fatales, unos 700 heridos y evacuaciones."
     },
@@ -48,22 +48,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T11:27:24-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Los hutíes culparon a Arabia Saudita por los bombardeos que mataron a decenas de personas en Yemen y advirtieron que responderán atacando territorio saudí."
     },
     {
-      "id": "4377310aa7",
-      "titulo": "Miles se manifiestan en Tel Aviv a favor y en contra de Eisenkot",
-      "bajada": "El derrotado Netanyahu instó a sus seguidores a \"hacer oír su voz\" contra el nuevo gobierno israelí. En los disturbios la policía detuvo a por lo menos cinco personas.",
-      "url": "https://www.dw.com/es/miles-se-manifiestan-en-tel-aviv-a-favor-y-en-contra-de-eisenkot/a-80210742?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
+      "id": "b00e27a8a4",
+      "titulo": "Estados Unidos vuelve a proyectar el fantasma de la intervención militar y la sombra de Maduro sobre Cuba",
+      "bajada": "A punto de cumplirse el aniversario de la captura del presidente venezolano, y antes del cambio en el control del Congreso, Washington arrecia la presión en busca del fin del castrismo",
+      "url": "https://elpais.com/us/2026-12-12/estados-unidos-vuelve-a-proyectar-el-fantasma-de-la-intervencion-militar-y-la-sombra-de-maduro-sobre-cuba.html",
+      "fuente": "El País América",
+      "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-12T21:17:00-03:00",
-      "puntaje": 67,
+      "publicado": "2026-12-12T06:30:00-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -78,8 +76,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T13:24:00-03:00",
-      "puntaje": 66,
+      "puntaje": 65,
       "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c88b7415cd",
+      "titulo": "5 desafíos urgentes de gobernanza que la IA debe resolver",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/5-desafios-urgentes-de-gobernanza-que-la-ia-debe-resolver-3963439",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-12T23:34:46-03:00",
+      "puntaje": 61,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -91,7 +102,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T22:00:26-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "Anglo American nombró a un vicepresidente para coordinar la emergencia por la contaminación del Mapocho, sumó asesores externos y construirá cuatro diques en Los Bronces."
     },
@@ -104,7 +115,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T22:04:00-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": true,
       "resumen": ""
     },
@@ -117,7 +128,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T21:56:57-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": true,
       "resumen": "Un ETF 2x sobre SK Hynix en Hong Kong subió más de 1.300% y luego cayó más de 80%. Corea del Sur suspendió nuevos productos apalancados y prohibió vender los existentes."
     },
@@ -130,7 +141,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T20:35:51-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": true,
       "resumen": ""
     },
@@ -143,22 +154,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T20:56:19-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": true,
       "resumen": "Deutsche Bank dice que el dólar podría caer más rápido que tras la burbuja puntocom si se deteriora la confianza en la IA. Hoy lo sostienen una Fed restrictiva y el gasto en IA."
-    },
-    {
-      "id": "5f517e1baa",
-      "titulo": "El desconocido holding sueco que acaba de asociarse a Raúl Bezanilla en Salomon",
-      "bajada": "En mayo compraron el 53,43% de Grylan, representante de marcas como Salomon y Wilson a las familias de Raúl Bezanilla, socio de Besalco, y Sebastián Ríos, CEO de Pucobre.",
-      "url": "http://www.df.cl/df-mas/por-dentro/el-desconocido-holding-sueco-que-acaba-de-asociarse-a-raul-bezanilla-en",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-12T22:26:29-03:00",
-      "puntaje": 51,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "319c64e3b1",
@@ -169,9 +167,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T17:40:41-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El Ejecutivo envió al Congreso un mecanismo excepcional para que migrantes irregulares salgan voluntariamente por pasos habilitados, con condonación de multas. Podría operar hasta un año."
+    },
+    {
+      "id": "5f517e1baa",
+      "titulo": "El desconocido holding sueco que acaba de asociarse a Raúl Bezanilla en Salomon",
+      "bajada": "En mayo compraron el 53,43% de Grylan, representante de marcas como Salomon y Wilson a las familias de Raúl Bezanilla, socio de Besalco, y Sebastián Ríos, CEO de Pucobre.",
+      "url": "http://www.df.cl/df-mas/por-dentro/el-desconocido-holding-sueco-que-acaba-de-asociarse-a-raul-bezanilla-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-12T22:26:29-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "El holding sueco JCE adquirió en mayo el 53,43% de Grylan, distribuidora de Salomon y Wilson, a las familias de Bezanilla y Ríos, y apunta a expandirla hasta 2031."
     },
     {
       "id": "c0a2f3f5dd",
@@ -182,20 +193,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T16:08:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Diputados UDI piden la renuncia del director del INDH, Yerko Ljubetic, y anuncian indicaciones para reducir sus facultades en la reforma del Ejecutivo, que ya quita la facultad de querellarse."
     },
     {
-      "id": "8ca02a2824",
-      "titulo": "Las acciones europeas podrían quedarse atrás frente a EE.UU. en 2027",
+      "id": "3614442ddf",
+      "titulo": "PepsiCo estudia sucesión de su director ejecutivo ante caída de ventas en EE.UU.",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-podrian-rezagarse-frente-a-eeuu-en-2027-3963339",
+      "url": "https://es.investing.com/news/stock-market-news/pepsico-estudia-sucesion-de-su-director-ejecutivo-ante-caida-de-ventas-en-eeuu-3963421",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-12T08:04:03-03:00",
-      "puntaje": 47,
+      "publicado": "2026-12-12T18:13:43-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -208,7 +219,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T19:30:40-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Observer Interactive y Radical Forge desarrollan Twin Peaks: The Game, con Mark Frost y Paramount. Llegará a PC, PS5, Xbox Series y Switch 2, sin fecha confirmada."
     },
@@ -221,7 +232,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T15:14:58-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El excanciller argentino Faurie pidió a Chile pronunciarse sobre el buque Danstar y las Malvinas. El canciller chileno dice que las naves no necesitan permiso para cruzar Magallanes."
     },
@@ -236,7 +247,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-12T14:01:24-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Jerome Chen, supervisor de VFX de Doomsday, culpa al auge del streaming, a artistas formados en videojuegos y a plazos ajustados del deterioro del CGI en el cine."
     },
@@ -249,7 +260,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T17:21:31-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un informe de ING indica que los inversionistas minoristas de la eurozona lograron cerca de 16% en 2026 y destinaron más a fondos y ETF que a depósitos, aunque siguen apegados a activos locales."
     },
@@ -262,7 +273,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T18:01:20-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "En 1962, 95 de 159 alumnas de un internado de Tanganica sufrieron ataques de risa incontrolable, que luego alcanzaron a unas mil personas. Nunca se halló causa; se atribuye a histeria colectiva."
     },
@@ -275,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T18:21:38-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Bitcoin sube 2,3% y roza los USD 47.700 tras tocar cerca de USD 45.000, e intenta cortar nueve semanas de pérdidas. Los ETF de bitcoin en EE. UU. sumaron salidas por USD 197 millones."
     },
@@ -288,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T12:57:02-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Argentina llamó a su embajador Faurie a Buenos Aires por tensiones en el Estrecho de Magallanes. El senador Moreira (UDI) pidió prudencia y priorizar la soberanía nacional."
     },
@@ -301,7 +312,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T17:01:20-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "En 1966 la URSS apagó en 23 segundos el pozo de gas de Urta-Bulak, en Uzbekistán, que ardía desde 1963, con una bomba nuclear de 30 kilotones detonada a 1.500 metros de profundidad."
     },
@@ -314,22 +325,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T17:36:31-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Un directivo de PlayStation Studios advirtió que los juegos de 200 millones de dólares son riesgosos. Propone títulos más pequeños y usar IA para abaratar el desarrollo."
-    },
-    {
-      "id": "beea60876b",
-      "titulo": "Cómo afectan unos tipos de interés más altos al inversor minorista",
-      "bajada": "Un escenario de tipos de interés más elevados por un tiempo más prolongado brinda una oportunidad de inversión en renta fija, con rentabilidades atractivas. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/12/afectan-tipos-interes-altos-inversor-minorista.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-12T15:16:22-03:00",
       "puntaje": 42,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un directivo de PlayStation Studios advirtió que los juegos de 200 millones de dólares son riesgosos. Propone títulos más pequeños y usar IA para abaratar el desarrollo."
     },
     {
       "id": "2f094ef443",
@@ -340,7 +338,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T17:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -353,7 +351,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T17:00:17-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Ocho de las diez mayores criptomonedas subieron en 24 horas. Bitcoin avanzó 2,63 % hasta unos 44.336 euros, Ethereum 1,67 % y Solana lideró con 2,71 %."
     },
@@ -366,74 +364,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T17:30:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El estudio no quiso asegurar la famosa carrera de Forrest Gump, que costaría unos dos millones de dólares, y Tom Hanks y Zemeckis la pagaron de su bolsillo."
-    },
-    {
-      "id": "d854fe7370",
-      "titulo": "Entrenar en invierno parece un atajo metabólico perfecto. Hasta que miras lo que pasa con tu fuerza y tu hidratación",
-      "bajada": "Salir a correr o caminar cuando el termómetro roza los ceros grados suele generar, por un lado, rechazo a someterse al frío de la calle y por otro cierto agrado de pensar que el frío es una especie…",
-      "url": "https://www.xataka.com/medicina-y-salud/entrenar-invierno-parece-atajo-metabolico-perfecto-que-miras-que-pasa-tu-fuerza-tu-hidratacion",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Un estudio con diez hombres halló que ejercitarse a 0 °C hace usar más grasa como combustible, pero el frío reduce la fuerza en esfuerzos intensos y la sed, con riesgo de deshidratación."
-    },
-    {
-      "id": "3a6d26b9a2",
-      "titulo": "Borja Sanjuan, economista: “Que una persona pueda ganar 1.500€ de alquilar una vivienda, es una sociedad económicamente fallida”",
-      "bajada": "El caso que cuenta Borja Sanjuán comienza con un compañero suyo, profesor universitario. Este se ha ido a Madrid y tenía un piso en la Avenida de Francia (Valencia). Decidió ponerlo en alquiler…",
-      "url": "https://www.genbeta.com/vivienda/borja-sanjuan-economista-que-persona-pueda-ganar-1-500eur-alquilar-vivienda-sociedad-economicamente-fallida",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T16:03:20-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "El socialista Borja Sanjuan cita a un profesor que recibió ofertas de alquiler superiores a su sueldo y dice que revela un desequilibrio entre salarios y rentas que exige intervenir el mercado."
-    },
-    {
-      "id": "f3d83e0615",
-      "titulo": "Cinco detenidos en Venezuela por usar USDT para lavar dinero de extorsiones",
-      "bajada": "Un operativo policial derivó en el arresto de un grupo de delincuentes que se apoyaban en la stablecoin para intentar desviar los fondos. La nota Cinco detenidos en Venezuela por usar USDT para…",
-      "url": "https://www.criptonoticias.com/sucesos/cinco-detenidos-venezuela-usar-usdt-lavar-dinero-extorsiones/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-12T16:04:07-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Cinco personas fueron detenidas en Aragua por presunta extorsión y tráfico de municiones; dos habrían usado USDT para enviar dinero a cabecillas. El CICPC aún no emite comunicado oficial."
-    },
-    {
-      "id": "b5cd0924f7",
-      "titulo": "Todo el mundo está de acuerdo en que es la película más difícil de entender, pero un usuario ha dado con la clave",
-      "bajada": "Si eres fan de las historias más complicadas y no has conseguido comprender 'Primer', Reddit tiene la solución",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236394/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T17:00:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Primer (2004), de Shane Carruth, hecha con 7.000 dólares, sigue entre las películas más difíciles de entender. Un usuario de Reddit sostiene que su confusión es intencional y trata de una amistad."
-    },
-    {
-      "id": "7576c49b6f",
-      "titulo": "Por primera vez desde hace 14 años, en el año que viene no se presentará ningún nuevo pueblo más bonito de España",
-      "bajada": "Desde 2011, cada fin de año nuevos pueblos optaban a ese divino derecho a colgar el cartel de “ uno de Los Pueblos más Bonitos de España ”. Ha sido así durante 14 años y ha sido un motor para el…",
-      "url": "https://www.xataka.com/magnet/primera-vez-hace-14-anos-ano-que-viene-no-se-presentara-ningun-nuevo-pueblo-bonito-espana",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T15:01:19-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "En 2027 no se sumará ningún pueblo a la red de Los Pueblos más Bonitos de España, por primera vez en 14 años: ninguno de los 18 aspirantes pasó la auditoría. La red sigue en 126 socios."
     },
     {
       "id": "78c2e35ac2",
@@ -449,43 +382,56 @@
       "resumen": "La dificultad de minería de Bitcoin bajó 7,18% a 134,68 T, quinto recorte mayor a 6% en 2026, con el hashprice cerca de mínimos históricos."
     },
     {
-      "id": "16205b2ba0",
-      "titulo": "Valve no ha terminado de mejorar Steam Deck/Machine: SteamOS se actualiza mientras prepara novedades aún mayores",
-      "bajada": "Valve sigue trabajando para que SteamOS sea una alternativa cada vez más competente a Windows 11 para jugar a videojuegos . Hace unas semanas os hablamos de las novedades que preparaba Valve para…",
-      "url": "https://www.3djuegos.com/pc/noticias/valve-no-ha-terminado-mejorar-steam-deck-machine-steamos-se-actualiza-prepara-novedades-mayores",
-      "fuente": "3DJuegos",
+      "id": "d854fe7370",
+      "titulo": "Entrenar en invierno parece un atajo metabólico perfecto. Hasta que miras lo que pasa con tu fuerza y tu hidratación",
+      "bajada": "Salir a correr o caminar cuando el termómetro roza los ceros grados suele generar, por un lado, rechazo a someterse al frío de la calle y por otro cierto agrado de pensar que el frío es una especie…",
+      "url": "https://www.xataka.com/medicina-y-salud/entrenar-invierno-parece-atajo-metabolico-perfecto-que-miras-que-pasa-tu-fuerza-tu-hidratacion",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T16:14:35-03:00",
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T16:01:20-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA."
+      "resumen": "Un estudio con diez hombres halló que ejercitarse a 0 °C hace usar más grasa como combustible, pero el frío reduce la fuerza en esfuerzos intensos y la sed, con riesgo de deshidratación."
     },
     {
-      "id": "2aa5fd1b8f",
-      "titulo": "Muere el actor Al Leong, el legendario villano chino al que siempre mataban en las mejores películas de acción de los 80 y 90",
-      "bajada": "El actor Al Leong ha fallecido a los 74 años de edad como consecuencia de complicaciones derivadas de un derrame cerebral que tuvo este pasado mes de octubre. Leong era conocido por muchos como el…",
-      "url": "https://www.espinof.com/actores-y-actrices/muere-al-leong-legendario-chino-al-que-siempre-mataban-mejores-peliculas-accion-80-90",
-      "fuente": "Espinof",
+      "id": "3a6d26b9a2",
+      "titulo": "Borja Sanjuan, economista: “Que una persona pueda ganar 1.500€ de alquilar una vivienda, es una sociedad económicamente fallida”",
+      "bajada": "El caso que cuenta Borja Sanjuán comienza con un compañero suyo, profesor universitario. Este se ha ido a Madrid y tenía un piso en la Avenida de Francia (Valencia). Decidió ponerlo en alquiler…",
+      "url": "https://www.genbeta.com/vivienda/borja-sanjuan-economista-que-persona-pueda-ganar-1-500eur-alquilar-vivienda-sociedad-economicamente-fallida",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T16:03:20-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "El socialista Borja Sanjuan cita a un profesor que recibió ofertas de alquiler superiores a su sueldo y dice que revela un desequilibrio entre salarios y rentas que exige intervenir el mercado."
+    },
+    {
+      "id": "f3d83e0615",
+      "titulo": "Cinco detenidos en Venezuela por usar USDT para lavar dinero de extorsiones",
+      "bajada": "Un operativo policial derivó en el arresto de un grupo de delincuentes que se apoyaban en la stablecoin para intentar desviar los fondos. La nota Cinco detenidos en Venezuela por usar USDT para…",
+      "url": "https://www.criptonoticias.com/sucesos/cinco-detenidos-venezuela-usar-usdt-lavar-dinero-extorsiones/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-12T16:04:07-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Cinco personas fueron detenidas en Aragua por presunta extorsión y tráfico de municiones; dos habrían usado USDT para enviar dinero a cabecillas. El CICPC aún no emite comunicado oficial."
+    },
+    {
+      "id": "b5cd0924f7",
+      "titulo": "Todo el mundo está de acuerdo en que es la película más difícil de entender, pero un usuario ha dado con la clave",
+      "bajada": "Si eres fan de las historias más complicadas y no has conseguido comprender 'Primer', Reddit tiene la solución",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236394/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-12T16:45:00-03:00",
+      "publicado": "2026-12-12T17:00:00-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Murió a los 74 años Al Leong, actor de reparto conocido por interpretar villanos en películas de acción como Duro de matar. Falleció por complicaciones de un ACV sufrido en octubre."
-    },
-    {
-      "id": "970fdd0cb3",
-      "titulo": "Nissan invertirá 1.300 millones de dólares en EE.UU. para fabricar nuevos SUV, camionetas e híbridos",
-      "bajada": "Según lo reportado por el fabricante japonés, la inversión se distribuirá entre los estados de Tennessee, ente sus plantas de Smyrna y Decherd; y Misisipi, en su planta de Canton. De esta forma…",
-      "url": "https://www.latercera.com/pulso/noticia/nissan-invertira-1300-millones-de-dolares-en-eeuu-para-fabricar-nuevos-suv-camionetas-e-hibridos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-12T11:04:59-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030."
+      "resumen": "Primer (2004), de Shane Carruth, hecha con 7.000 dólares, sigue entre las películas más difíciles de entender. Un usuario de Reddit sostiene que su confusión es intencional y trata de una amistad."
     },
     {
       "id": "d26bbe4f1d",
@@ -501,17 +447,56 @@
       "resumen": "El gerente de Las Salinas (Copec) dice que el borrador del plan regulador de Viña del Mar, sin vivienda en el terreno, haría inviable su proyecto de US$ 1.000 millones. Venderían desde fines de 2028."
     },
     {
-      "id": "2248764eb6",
-      "titulo": "Paapa Essiedu se ha leído los diarios de Alan Rickman para preparar a su Severus Snape en 'Harry Potter': \"Es un icono, una leyenda\"",
-      "bajada": "Interpretar a un personaje tan emblemático como Severus Snape no es precisamente una tarea sencilla. Y menos aún cuando el recuerdo de quien le dio vida en el cine sigue tan presente entre los…",
-      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
+      "id": "7576c49b6f",
+      "titulo": "Por primera vez desde hace 14 años, en el año que viene no se presentará ningún nuevo pueblo más bonito de España",
+      "bajada": "Desde 2011, cada fin de año nuevos pueblos optaban a ese divino derecho a colgar el cartel de “ uno de Los Pueblos más Bonitos de España ”. Ha sido así durante 14 años y ha sido un motor para el…",
+      "url": "https://www.xataka.com/magnet/primera-vez-hace-14-anos-ano-que-viene-no-se-presentara-ningun-nuevo-pueblo-bonito-espana",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T15:01:19-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "En 2027 no se sumará ningún pueblo a la red de Los Pueblos más Bonitos de España, por primera vez en 14 años: ninguno de los 18 aspirantes pasó la auditoría. La red sigue en 126 socios."
+    },
+    {
+      "id": "16205b2ba0",
+      "titulo": "Valve no ha terminado de mejorar Steam Deck/Machine: SteamOS se actualiza mientras prepara novedades aún mayores",
+      "bajada": "Valve sigue trabajando para que SteamOS sea una alternativa cada vez más competente a Windows 11 para jugar a videojuegos . Hace unas semanas os hablamos de las novedades que preparaba Valve para…",
+      "url": "https://www.3djuegos.com/pc/noticias/valve-no-ha-terminado-mejorar-steam-deck-machine-steamos-se-actualiza-prepara-novedades-mayores",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-12T16:14:35-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA."
+    },
+    {
+      "id": "2aa5fd1b8f",
+      "titulo": "Muere el actor Al Leong, el legendario villano chino al que siempre mataban en las mejores películas de acción de los 80 y 90",
+      "bajada": "El actor Al Leong ha fallecido a los 74 años de edad como consecuencia de complicaciones derivadas de un derrame cerebral que tuvo este pasado mes de octubre. Leong era conocido por muchos como el…",
+      "url": "https://www.espinof.com/actores-y-actrices/muere-al-leong-legendario-chino-al-que-siempre-mataban-mejores-peliculas-accion-80-90",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-12T16:01:20-03:00",
+      "publicado": "2026-12-12T16:45:00-03:00",
       "puntaje": 39,
       "destacada": false,
-      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
+      "resumen": "Murió a los 74 años Al Leong, actor de reparto conocido por interpretar villanos en películas de acción como Duro de matar. Falleció por complicaciones de un ACV sufrido en octubre."
+    },
+    {
+      "id": "970fdd0cb3",
+      "titulo": "Nissan invertirá 1.300 millones de dólares en EE.UU. para fabricar nuevos SUV, camionetas e híbridos",
+      "bajada": "Según lo reportado por el fabricante japonés, la inversión se distribuirá entre los estados de Tennessee, ente sus plantas de Smyrna y Decherd; y Misisipi, en su planta de Canton. De esta forma…",
+      "url": "https://www.latercera.com/pulso/noticia/nissan-invertira-1300-millones-de-dolares-en-eeuu-para-fabricar-nuevos-suv-camionetas-e-hibridos/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-12T11:04:59-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030."
     },
     {
       "id": "4e4abe9307",
@@ -527,17 +512,17 @@
       "resumen": "Great Place To Work distinguió a 60 de 386 instituciones financieras de Brasil; lideran Itaú, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo. La remuneración sigue siendo lo peor evaluado."
     },
     {
-      "id": "af97e78166",
-      "titulo": "161 millones de reproducciones en solo 24 horas. Nunca antes una película de videojuegos había generado tanta expectación con su tráiler",
-      "bajada": "Pocos podían imaginar en 2019 que Sonic acabaría convirtiéndose en una de las franquicias cinematográficas de videojuegos más exitosas de la industria. Las críticas al diseño de Sonic en el tráiler…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
-      "fuente": "3DJuegos",
+      "id": "2248764eb6",
+      "titulo": "Paapa Essiedu se ha leído los diarios de Alan Rickman para preparar a su Severus Snape en 'Harry Potter': \"Es un icono, una leyenda\"",
+      "bajada": "Interpretar a un personaje tan emblemático como Severus Snape no es precisamente una tarea sencilla. Y menos aún cuando el recuerdo de quien le dio vida en el cine sigue tan presente entre los…",
+      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T14:36:08-03:00",
+      "categoria": "cine",
+      "publicado": "2026-12-12T16:01:20-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
+      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
     },
     {
       "id": "f913db232c",
@@ -553,6 +538,19 @@
       "resumen": "Tras la salida de Poduje y el ascenso de Gonzalo Arenas a Segegob, los partidos oficialistas piden un ajuste mayor. Kast habría dicho que no habrá más cambios por ahora; se perfila marzo."
     },
     {
+      "id": "af97e78166",
+      "titulo": "161 millones de reproducciones en solo 24 horas. Nunca antes una película de videojuegos había generado tanta expectación con su tráiler",
+      "bajada": "Pocos podían imaginar en 2019 que Sonic acabaría convirtiéndose en una de las franquicias cinematográficas de videojuegos más exitosas de la industria. Las críticas al diseño de Sonic en el tráiler…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-12T14:36:08-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
+    },
+    {
       "id": "c3dcec99e3",
       "titulo": "Qué fue de PSP Go, la desgraciada historia de la única consola que las tiendas se negaron a vender",
       "bajada": "¿Hubiese funcionado hoy en día? Todo apunta a que tendría más posibilidades gracias a ejemplos como Xbox Game Pass , pero está claro que PSP Go fue demasiado adelantada a su tiempo . El viento…",
@@ -561,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T12:15:26-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "La PSP Go salió en 2009 a 250 euros, sin lector UMD y solo digital. Varias tiendas se resistieron a venderla y Sony la descontinuó; la PS Vita de 2012 volvió al formato físico."
     },
