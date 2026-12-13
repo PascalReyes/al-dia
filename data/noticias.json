@@ -1,37 +1,52 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-13T14:25:19-03:00",
+  "actualizado": "2026-12-13T15:21:28-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "37881c392e",
-      "titulo": "¿Qué sabemos de la explosión en una fábrica en Serbia, que causa varios muertos y más de 1.700 heridos?",
-      "bajada": "",
-      "url": "https://f24.my/CL9v",
-      "fuente": "France 24",
+      "id": "33b018dad8",
+      "titulo": "Aumentan a 13 los muertos en Serbia, que declara luto nacional",
+      "bajada": "Los equipos de rescate hallaron dos cuerpos en casas cercanas a la fábrica afectada por masivas explosiones el sábado. El presidente interino pidió evitar especulaciones sobre las causas de la…",
+      "url": "https://www.dw.com/es/aumentan-a-13-los-muertos-en-serbia-que-declara-luto-nacional/a-80211996?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
+        "El País América",
         "BBC Mundo",
-        "El País América"
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-12T14:37:27-03:00",
-      "puntaje": 74,
+      "publicado": "2026-12-13T07:40:00-03:00",
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "4377310aa7",
-      "titulo": "Miles se manifiestan en Tel Aviv a favor y en contra de Eisenkot",
-      "bajada": "El derrotado Netanyahu instó a sus seguidores a \"hacer oír su voz\" contra el nuevo gobierno israelí. En los disturbios la policía detuvo a por lo menos cinco personas.",
-      "url": "https://www.dw.com/es/miles-se-manifiestan-en-tel-aviv-a-favor-y-en-contra-de-eisenkot/a-80210742?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "2dfc638816",
+      "titulo": "Los Ecologistas formalizan su apoyo a Mélenchon y retiran a su candidata presidencial en Francia",
+      "bajada": "Los partidarios de Los Ecologistas votaron este domingo 13 de diciembre a favor de respaldar la candidatura del izquierdista Jean-Luc Mélenchon para las elecciones presidenciales del próximo año en…",
+      "url": "https://www.france24.com/es/francia/20261213-los-ecologistas-formalizan-su-apoyo-a-m%C3%A9lenchon-y-retiran-a-su-candidata-presidencial-en-francia",
+      "fuente": "France 24",
       "otras_fuentes": [
-        "France 24",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-13T13:18:28-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "aa06b51e2d",
+      "titulo": "Protestas a favor y en contra del nuevo Gobierno israelí de Gadi Eisenkot",
+      "bajada": "Israel terminó una jornada marcada por las divisiones, luego de que este 12 de diciembre cientos de personas salieran a las calles a manifestarse. Tras la llegada del nuevo Ejecutivo de Gadi…",
+      "url": "https://www.france24.com/es/video/20261213-protestas-a-favor-y-en-contra-del-nuevo-gobierno-israel%C3%AD-de-gadi-eisenkot",
+      "fuente": "France 24",
+      "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-12T21:17:00-03:00",
+      "publicado": "2026-12-12T21:30:40-03:00",
       "puntaje": 72,
       "destacada": true,
       "resumen": ""
@@ -47,9 +62,35 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T22:00:26-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Anglo American anunció medidas en Los Bronces por contaminación con manganeso en el Mapocho, que detuvo seis plantas sanitarias. La SMA investiga y tres municipios evalúan demandas."
+    },
+    {
+      "id": "ecefcfb1b4",
+      "titulo": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+      "bajada": "El mandatario cubano advierte a Washington de que Cuba no se rendirá ante una intervención militar, pero insiste en la vía del diálogo",
+      "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+      "fuente": "El País América",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-12T23:48:06-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "33e0824e0d",
+      "titulo": "Gobierno critica el sistema penal y Mirosevic lo acusa de promesas \"engañosas\" en seguridad",
+      "bajada": "A nueve meses de iniciada la Administración del Presidente José Antonio Kast, el debate en materia de seguridad está marcado por el cruce entre La Moneda y el senador Vlado Mirosevic (PL)…",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/gobierno-critica-el-sistema-penal-y-mirosevic-lo-acusa-de-promesas/2026-12-13/141928.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T14:19:28-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "c0aa3d444b",
@@ -62,7 +103,20 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T10:59:47-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3d36e6c4bb",
+      "titulo": "Voluntad para Chile busca constituirse como partido y acusa \"incoherencia\" de los gobiernos de izquierda",
+      "bajada": "En medio de la reorganización que la oposición lleva a cabo para hacer frente al Gobierno de José Antonio Kast, irrumpe un movimiento que estima próximamente constituirse de manera oficial como…",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/voluntad-para-chile-busca-constituirse-como-partido-y-acusa/2026-12-13/140718.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T14:07:18-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -75,9 +129,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T13:51:28-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El ministro Arrau acusa falta de voluntad en el Senado y espera tramitar la agenda ACOT en el último tramo del año; dice que ocho proyectos ya avanzaron y la mayoría es ley."
     },
     {
       "id": "8623420de0",
@@ -88,60 +142,34 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T14:07:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "946a07d7f3",
-      "titulo": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
-      "bajada": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos.",
-      "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-13T13:43:57-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "e52dd041ba",
-      "titulo": "De \"El gran debut\" a \"La bola negra\": las 26 mejores películas de 2026, según los críticos de la BBC",
-      "bajada": "Los críticos de cine de la BBC Caryn James y Nicholas Barber eligen lo más destacado del año en el ámbito cinematográfico: desde una comedia dramática con Julianne Moore que ha cautivado al público…",
-      "url": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-13T13:30:21-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "5e2ee361d0",
-      "titulo": "FMI advierte que retrasar el ajuste fiscal puede salir más caro que actuar ahora",
-      "bajada": "El organismo plantea que un ajuste oportuno podría reducir los costos de financiación y facilitar una política monetaria menos restrictiva.",
-      "url": "https://www.bloomberglinea.com/economia/fmi-advierte-que-retrasar-el-ajuste-fiscal-puede-salir-mas-caro-que-actuar-ahora/",
-      "fuente": "Bloomberg Línea",
+      "id": "5c904c52e9",
+      "titulo": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
+      "bajada": "Todos queremos tener nuestro cerebro entrenado y activo para evitar enfermedades neurodegenerativas, y hay algunas voces como la de la fisioterapeuta Stephi Burnell que apunta en 20minutos que…",
+      "url": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-13T14:00:00-03:00",
-      "puntaje": 63,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T15:01:21-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "d1cc133e5f",
-      "titulo": "Exministro de Hacienda Nicolás Grau critica rebajas tributarias de Kast y defiende políticas económicas de Bachelet",
-      "bajada": "El exministro de Hacienda Nicolás Grau criticó el rumbo económico del gobierno de José Antonio Kast por enfocarse solo en rebajar impuestos y recortar la inversión pública, llamando a aplicar…",
-      "url": "https://www.latercera.com/pulso/noticia/exministro-de-hacienda-nicolas-grau-critica-rebajas-tributarias-kast-y-defiende-politicas-economicas-de-bachelet/",
-      "fuente": "La Tercera",
+      "id": "8efce16654",
+      "titulo": "Inscriben una inteligencia artificial en Bitcoin para protegerla de la censura",
+      "bajada": "El modelo de lenguaje, denominado Brok, puede ejecutarse sin depender de los servidores de una empresa de inteligencia artificial. La nota Inscriben una inteligencia artificial en Bitcoin para…",
+      "url": "https://www.criptonoticias.com/tecnologia/inscriben-inteligencia-artificial-bitcoin-protegerla-censura/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T13:20:37-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "categoria": "cripto",
+      "publicado": "2026-12-13T15:18:11-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -153,8 +181,47 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T13:28:05-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "La ministra Rincón anunció que las cuentas de la luz bajarán 4,4% en promedio desde enero de 2027, con más rebajas en 2028. El subsidio eléctrico de 2027 cubrirá ambos semestres."
+    },
+    {
+      "id": "5e2ee361d0",
+      "titulo": "FMI advierte que retrasar el ajuste fiscal puede salir más caro que actuar ahora",
+      "bajada": "El organismo plantea que un ajuste oportuno podría reducir los costos de financiación y facilitar una política monetaria menos restrictiva.",
+      "url": "https://www.bloomberglinea.com/economia/fmi-advierte-que-retrasar-el-ajuste-fiscal-puede-salir-mas-caro-que-actuar-ahora/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-13T14:00:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Un blog del FMI firmado por Tenreyro y Valdés dice que postergar el ajuste fiscal sube intereses y riesgos. Propone recortes focalizados en un plan creíble de mediano plazo."
+    },
+    {
+      "id": "deb1a82062",
+      "titulo": "\"Chulos, prepotentes y sabelotodos\": si la pregunta es si existe 'madrileñofobia' en España ya tenemos la respuesta",
+      "bajada": "En agosto de 2024, los propietarios del Puerto Martina, un bar de Mera (A Coruña), decidieron cerrar entre los días 12 y 19. Antes de tomar aquella decisión habían advertido a través de Facebook de…",
+      "url": "https://www.genbeta.com/actualidad/chulos-prepotentes-sabelotodos-pregunta-existe-madrilenofobia-espana-tenemos-respuesta",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T14:31:18-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "92f8db973f",
+      "titulo": "Los mejores RPG de 2026. Estos son los 20 juegos de rol que no deberías dejar pasar",
+      "bajada": "Hay pocos géneros en nuestra industria que den tanto juego a la hora de hablar de sus posibilidades como los RPG . La libertad, en muchos casos, de dar forma a nuestro propio personaje, de hacer…",
+      "url": "https://www.3djuegos.com/ranking-tops/noticias/mejores-rpg-2026-estos-20-juegos-rol-que-no-deberias-dejar-pasar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T15:01:22-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -166,9 +233,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T12:23:59-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Karina Delfino (PS) planteó que el senador Juan Luis Castro deje la jefatura de bancada por el caso Firmas, en que es investigado por posible falsificación de instrumento público."
+    },
+    {
+      "id": "d1cc133e5f",
+      "titulo": "Exministro de Hacienda Nicolás Grau critica rebajas tributarias de Kast y defiende políticas económicas de Bachelet",
+      "bajada": "El exministro de Hacienda Nicolás Grau criticó el rumbo económico del gobierno de José Antonio Kast por enfocarse solo en rebajar impuestos y recortar la inversión pública, llamando a aplicar…",
+      "url": "https://www.latercera.com/pulso/noticia/exministro-de-hacienda-nicolas-grau-critica-rebajas-tributarias-kast-y-defiende-politicas-economicas-de-bachelet/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T13:20:37-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Grau acusa al gobierno de Kast de apostar solo por bajar impuestos y recortar inversión pública, y advierte que dejará más débil el fisco hacia 2030. Defiende un Estado activo."
     },
     {
       "id": "f6582adea9",
@@ -179,9 +259,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T14:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Microsoft prepararía temas dinámicos para Windows 11 que cambian colores y fondo según la hora. Aparecieron en la Microsoft Store y fueron retirados; no hay fecha oficial."
     },
     {
       "id": "8649786904",
@@ -192,35 +272,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T14:01:22-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Un estudio genético halló que una mujer de hace 23.000 años enterrada en Francia tenía ascendencia local, sur europea, siberiana y neandertal. Se desconoce cuándo llegó la siberiana."
+    },
+    {
+      "id": "6e44126a35",
+      "titulo": "El gran rival de Diablo 4 ya está gratis y ha hecho historia en Steam en su lanzamiento: Path of Exile 2 arrasa",
+      "bajada": "Han pasado dos años desde que Grinding Gear Games estrenó el acceso anticipado de Path of Exile 2 . Durante todo este tiempo, el estudio ha ido ampliando su ARPG con nuevas clases, actos de campaña…",
+      "url": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/gran-rival-diablo-4-esta-gratis-ha-hecho-historia-steam-su-lanzamiento-path-of-exile-2-arrasa",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T14:25:00-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "fe46a18310",
-      "titulo": "Evópoli celebra sus 14 años con aumento de militantes y la meta de duplicar alcaldías y senadores en próximas elecciones",
-      "bajada": "La colectividad conmemoró su aniversario tras superar un proceso de disolución y reportó un crecimiento del 13,4% en su militancia. La celebración contó con un mensaje del Presidente José Antonio…",
-      "url": "https://www.latercera.com/politica/noticia/evopoli-celebra-sus-14-anos-con-aumento-de-militantes-y-la-meta-de-duplicar-alcaldias-y-senadores-en-proximas-elecciones/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T11:42:48-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Evópoli cumple 14 años con 13,4% más de militantes y diez alcaldías. Su meta es duplicar alcaldes a 20, tener al menos cinco diputados, cuatro senadores y 20.000 militantes."
-    },
-    {
-      "id": "1dcc516036",
-      "titulo": "Yeomans acusa retroceso en derechos laborales y pide reactivar IFE por desempleo",
-      "bajada": "La presidenta del Frente Amplio cuestionó las medidas impulsadas por el Ejecutivo frente al desempleo y advirtió sobre eventuales retrocesos en derechos laborales. Además, sostuvo que su sector…",
-      "url": "https://www.latercera.com/politica/noticia/yeomans-acusa-retroceso-en-derechos-laborales-y-pide-reactivar-ife-por-desempleo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T11:47:10-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "La presidenta del Frente Amplio, Gael Yeomans, critica que el Gobierno proponga flexibilizar derechos laborales ante el desempleo y pide reactivar el IFE, con apoyo de Chile Vamos."
     },
     {
       "id": "357a6ecd17",
@@ -231,9 +298,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T12:35:55-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Xepelin, fintech chilena liderada por Sebastián Kreis, lanzó con Banco BICE una cuenta corriente digital para pymes y anunció un índice tipo Imacec para medir al sector."
+    },
+    {
+      "id": "7eac6bc800",
+      "titulo": "Rincón rebate a la industria automotriz y advierte que postergar nuevo estándar de eficiencia energética requeriría una ley",
+      "bajada": "La ministra de Energía reiteró la necesidad de revisar las reformas laborales que encarecen la contratación y destacó los esfuerzos del Gobierno para acelerar las inversiones en infraestructura…",
+      "url": "http://www.df.cl/empresas/industria/rincon-rebate-a-la-industria-automotriz-y-advierte-que-postergar-nuevo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T12:02:31-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "d59f547a08",
@@ -244,9 +324,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T13:31:21-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Chengfei, filial de la estatal AVIC, mostró dos drones kamikaze y dice que podrá fabricar hasta 100.000 al año con métodos automotrices. Es capacidad anunciada; faltan pruebas y pedidos."
     },
     {
       "id": "8f14bf03a2",
@@ -257,74 +337,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T14:01:22-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "09dbdd0be8",
-      "titulo": "La nueva apuesta por la industria farmacéutica que explora Karim Pichara en medio del cambio de estrategia de NotCo",
-      "bajada": "En el marco de la reorientación estratégica de NotCo hacia un negocio de IA para grandes empresas, uno de sus fundadores, Karim Pichara, dejará la… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/negocios/karim-pichara-notco-explora-negocio/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-12T20:35:51-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9608977891",
-      "titulo": "Ni siquiera el cerebro se pone de acuerdo sobre cuánto hay que dormir: sus proteínas piden 7,8 horas y la resonancia, 6,5",
-      "bajada": "Lo de dormir es un lío. Más vale que empecemos por aquí. Tras cientos de investigaciones , sabemos muchas cosas y muchas de ellas son (aparentemente) contradictorias. Por ejemplo: ya sabíamos que…",
-      "url": "https://www.xataka.com/medicina-y-salud/siquiera-cerebro-se-pone-acuerdo-cuanto-hay-que-dormir-sus-proteinas-piden-7-8-horas-resonancia-6-5",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T13:01:24-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Un estudio de Columbia en Nature (UK Biobank) halla menor envejecimiento cerebral con 7,8 h de sueño según proteínas en sangre y 6,5 h según resonancia. Dormir menos de 6 h o más de 8 eleva el riesgo."
-    },
-    {
-      "id": "67a2f62bd2",
-      "titulo": "Preocupación entre los científicos tras encontrar pruebas del verdadero impacto que tiene la minería bajo el mar",
-      "bajada": "Durante cinco años, un grupo de científicos del Museo de Historia Natural de Londres y otras instituciones dedicó más de 160 días a recoger muestras en el océano Pacífico, entre México y Hawái…",
-      "url": "https://www.genbeta.com/ciencia-1/preocupacion-cientificos-encontrar-pruebas-verdadero-impacto-que-tiene-mineria-mar",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T13:01:25-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Científicos de Londres hallaron que, tras una prueba minera de 2022 en el Pacífico, las huellas de la maquinaria tenían 37% menos animales y 32% menos especies. Preocupa su impacto."
-    },
-    {
-      "id": "c9b0d77f46",
-      "titulo": "Esta extensión para navegadores reclama automáticamente todos los juegos gratuitos de PC",
-      "bajada": "Siempre agradecemos tener a tiro de piedra los juegos gratuitos para PC , pero no nos engañemos: en muchas ocasiones nos da pereza abrir el launcher correspondiente y reclamar el título por la…",
-      "url": "https://www.vidaextra.com/pc/esta-extension-para-navegadores-reclama-automaticamente-todos-juegos-gratuitos-pc",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T13:22:43-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9ac2a46aca",
-      "titulo": "Ubicación de todos los Huevos de Gravioto en Silksong para completar el deseo \"Recogida de Huevos\"",
-      "bajada": "Nada más llegar a la Bahía de Telalejana en Hollow Knight Silksong , tendremos nuevos deseos (misiones secundarias) en el tablón de anuncios de la aldea. Una de las misiones consistirá en recoger…",
-      "url": "https://www.3djuegos.com/juegos/hollow-knight-silksong/guias-y-trucos/ubicacion-todos-huevos-gravioto-silksong-para-completar-deseo-recogida-huevos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T13:22:47-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Javier Gutiérrez defiende que se hagan más películas sobre la Guerra Civil, pese a quienes creen que ya hay demasiadas. Dice que le interesaría participar en una de esa época."
     },
     {
       "id": "e986865cd9",
@@ -335,9 +350,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T13:35:25-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Una encuesta de 3DJuegos con 674 votos dio a la conferencia de Geoff Keighley en los Game Awards un promedio de 6,99 sobre 10, con mediana de 8. Hubo notas muy bajas y debate en Discord."
     },
     {
       "id": "8765d8e27c",
@@ -348,22 +363,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T13:00:51-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Huntress reveló que la vulnerabilidad NemesIIS afectó al menos 3.395 servidores de Microsoft. Hackers rivales se eliminan entre sí para minar monero (XMR) con recursos ajenos."
     },
     {
-      "id": "46b5b5540f",
-      "titulo": "Matt Groening, la primera vez que jugó a The Simpsons: Hit & Run: \"Ni de broma ponemos esto en el juego\"",
-      "bajada": "Parecía un sueño imposible de cumplir, pero finalmente ha sucedido. The Simpsons: Hit & Run tendrá un remake por parte de Activision, permitiéndonos volver a explorar el mundo abierto lanzado en…",
-      "url": "https://www.vidaextra.com/conduccion/matt-groening-primera-vez-que-jugo-a-the-simpsons-hit-run-broma-ponemos-esto-juego",
+      "id": "c9b0d77f46",
+      "titulo": "Esta extensión para navegadores reclama automáticamente todos los juegos gratuitos de PC",
+      "bajada": "Siempre agradecemos tener a tiro de piedra los juegos gratuitos para PC , pero no nos engañemos: en muchas ocasiones nos da pereza abrir el launcher correspondiente y reclamar el título por la…",
+      "url": "https://www.vidaextra.com/pc/esta-extension-para-navegadores-reclama-automaticamente-todos-juegos-gratuitos-pc",
       "fuente": "Vida Extra",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-13T12:52:15-03:00",
-      "puntaje": 55,
+      "publicado": "2026-12-13T13:22:43-03:00",
+      "puntaje": 53,
       "destacada": false,
-      "resumen": "Según el productor John Melchior, Matt Groening pateó a Marge al probar la opción de andar a pie en The Simpsons: Hit & Run y dijo que no iría al juego. Fox lo aprobó igualmente."
+      "resumen": "Free Game Claimer, extensión para Chrome y Firefox, reclama sola juegos gratis en Steam, Epic, GOG, IndieGala y Prime Gaming usando tus sesiones abiertas, sin guardar contraseñas."
+    },
+    {
+      "id": "9ac2a46aca",
+      "titulo": "Ubicación de todos los Huevos de Gravioto en Silksong para completar el deseo \"Recogida de Huevos\"",
+      "bajada": "Nada más llegar a la Bahía de Telalejana en Hollow Knight Silksong , tendremos nuevos deseos (misiones secundarias) en el tablón de anuncios de la aldea. Una de las misiones consistirá en recoger…",
+      "url": "https://www.3djuegos.com/juegos/hollow-knight-silksong/guias-y-trucos/ubicacion-todos-huevos-gravioto-silksong-para-completar-deseo-recogida-huevos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T13:22:47-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Guía de Silksong: el deseo 'Recogida de Huevos' pide hallar seis huevos de gravioto en la Bahía de Telalejana. Ayuda llevar la herramienta Textante; la recompensa es un collar de rosarios."
     },
     {
       "id": "7e9ee21d31",
@@ -374,22 +402,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T12:29:28-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "39359c2de4",
-      "titulo": "Cómo los minijuegos de Final Fantasy VII ayudaron a convertirlo en un juego inolvidable",
-      "bajada": "Dudo que haya un juego que haya entendido mejor que Final Fantasy VII lo que significa abrazar los minijuegos como parte de la experiencia. Está claro que cualquier colección a lo Mario Party tiene…",
-      "url": "https://www.vidaextra.com/juegos-retro/como-minijuegos-final-fantasy-vii-ayudaron-a-convertirlo-juego-inolvidable-1",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T12:15:27-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Un artículo de VidaExtra sostiene que minijuegos como la moto, el submarino y el snowboard hicieron memorable a Final Fantasy VII, y lamenta que la saga no aprovechara después ese potencial."
     },
     {
       "id": "c56db15e26",
@@ -400,7 +415,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T11:37:11-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Más de 200 criptógrafos pidieron a OpenAI y Anthropic flexibilizar las restricciones de sus modelos de IA más avanzados para analizar vulnerabilidades criptográficas, bajo controles específicos."
     },
@@ -413,7 +428,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T12:01:23-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Enrique Espinosa, el niño del anuncio de Airtel de 1997, cobró 20.000 euros por tres spots y hoy es dueño de varias empresas, entre ellas una agencia de marketing digital."
     },
@@ -426,7 +441,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T10:54:23-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -439,22 +454,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T09:35:35-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "BofA prevé que las acciones suizas sigan superando a las europeas hasta 2027, por las dudas sobre el gasto en IA y el atractivo de sectores defensivos como consumo básico y farmacéutico."
-    },
-    {
-      "id": "c89dfb8ca7",
-      "titulo": "Informe mensual de transparencia de Zoomex: octubre de 2026",
-      "bajada": "Zoomex, una plataforma global de trading de criptomonedas enfocada en derivados, terminó octubre con varias actualizaciones de productos y campañas en sus mercados de predicción, campeonato de…",
-      "url": "https://es.beincrypto.com/informe-mensual-transparencia-zoomex-octubre-2026/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T02:11:20-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "964c5019c2",
@@ -465,7 +467,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-13T09:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La economía de Taiwán crecería hasta 13,28% en 2026, su mayor alza desde 1978, impulsada por la IA y exportaciones de unos US$938.640 millones. Depende de TSMC y de las tensiones EE. UU.-China."
     },
@@ -478,22 +480,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T10:01:25-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Repaso de 11 series de anime esperadas en 2027 con fechas y plataformas, como el remake de One Piece en Netflix (febrero) y Kagurabachi en Crunchyroll (abril)."
-    },
-    {
-      "id": "2f1daf3ad2",
-      "titulo": "Dónde invertir en 2027: SURA Investments apuesta por el S&P 500 y la deuda de América Latina",
-      "bajada": "El crecimiento de las utilidades corporativas en Estados Unidos, el auge de la inteligencia artificial y las altas tasas reales en América Latina sustentan la estrategia de inversión de SURA…",
-      "url": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T08:00:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500."
     },
     {
       "id": "5010691e49",
@@ -504,9 +493,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla."
+    },
+    {
+      "id": "2f1daf3ad2",
+      "titulo": "Dónde invertir en 2027: SURA Investments apuesta por el S&P 500 y la deuda de América Latina",
+      "bajada": "El crecimiento de las utilidades corporativas en Estados Unidos, el auge de la inteligencia artificial y las altas tasas reales en América Latina sustentan la estrategia de inversión de SURA…",
+      "url": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T08:00:00-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500."
     },
     {
       "id": "9ebf7a5aaa",
@@ -517,7 +519,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T06:00:02-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Bernstein rebajó Micron y BNP Paribas rebajó Tesla tras terminar las conversaciones con SpaceX. JPMorgan, Citi y Jefferies destacan a Meta, Amazon y Alphabet para 2027."
     },
@@ -530,7 +532,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T08:01:22-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "En una entrevista con Esquire, Michael Caine eligió Casablanca como su película favorita de todos los tiempos y recomendó otros clásicos, como El tercer hombre y Lawrence de Arabia."
     },
@@ -543,7 +545,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T02:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "La startup Monara, de dos mexicanos, hizo en Kalshi una cobertura de US$100.000 para ganaderos de Sonora ante una posible suspensión de importaciones de EE. UU. Ha levantado US$650.000."
     },
@@ -556,7 +558,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T06:01:22-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Los Teleñecos llegaron a España en 1978 con ese nombre, traducción literal de muñecos de televisión. Tras el reboot de 2011 y la unificación de títulos de Disney, pasaron a llamarse Los Muppets."
     },
@@ -569,20 +571,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "503aab0e1c",
-      "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-      "bajada": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
-      "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -608,6 +597,19 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T01:30:00-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "503aab0e1c",
+      "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+      "bajada": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
+      "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-13T01:30:01-03:00",
       "puntaje": 36,
       "destacada": false,
       "resumen": ""
