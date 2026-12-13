@@ -1,234 +1,143 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-13T08:21:01-03:00",
+  "actualizado": "2026-12-13T09:21:22-03:00",
   "resumenes": {
-    "02a3c9f35f": {
-      "resumen": "DeepMind creó dos modelos de IA que redirigen electricidad cuando una línea se satura, con equipos ya existentes. Por ahora solo se probaron en simulaciones.",
-      "url": "https://wwwhatsnew.com/2026/12/12/deepmind-canos-ia-congestion-red-electrica/",
-      "fecha": "2026-12-12T09:21:13-03:00"
-    },
-    "970fdd0cb3": {
-      "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030.",
-      "url": "https://www.latercera.com/pulso/noticia/nissan-invertira-1300-millones-de-dolares-en-eeuu-para-fabricar-nuevos-suv-camionetas-e-hibridos/",
-      "fecha": "2026-12-12T12:21:13-03:00"
-    },
-    "4e4abe9307": {
-      "resumen": "Great Place To Work distinguió a 60 de 386 instituciones financieras de Brasil; lideran Itaú, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo. La remuneración sigue siendo lo peor evaluado.",
-      "url": "https://www.bloomberglinea.com/negocios/de-itau-a-cielo-las-mejores-empresas-financieras-para-trabajar-en-brasil-segun-gptw/",
-      "fecha": "2026-12-12T13:21:11-03:00"
-    },
-    "c3dcec99e3": {
-      "resumen": "La PSP Go salió en 2009 a 250 euros, sin lector UMD y solo digital. Varias tiendas se resistieron a venderla y Sony la descontinuó; la PS Vita de 2012 volvió al formato físico.",
-      "url": "https://www.vidaextra.com/industria/que-fue-psp-go-desgraciada-historia-unica-consola-que-tiendas-se-negaron-a-vender-1",
-      "fecha": "2026-12-12T13:21:11-03:00"
-    },
-    "aa81d423fc": {
-      "resumen": "Argentina llamó a su embajador Faurie a Buenos Aires por tensiones en el Estrecho de Magallanes. El senador Moreira (UDI) pidió prudencia y priorizar la soberanía nacional.",
-      "url": "https://www.latercera.com/politica/noticia/moreira-pide-prudencia-tras-remocion-del-embajador-argentino-en-chile-y-llama-a-dar-prioridad-a-la-soberania-nacional/",
-      "fecha": "2026-12-12T14:20:58-03:00"
-    },
-    "011793686e": {
-      "resumen": "Jerome Chen, supervisor de VFX de Doomsday, culpa al auge del streaming, a artistas formados en videojuegos y a plazos ajustados del deterioro del CGI en el cine.",
-      "url": "https://www.espinof.com/divulgacion/supervisor-vfx-vengadores-doomsday-explica-que-cgi-se-ve-cada-vez-peor-cine-tengo-varias-teorias-al-respecto",
-      "fecha": "2026-12-12T15:20:00-03:00"
-    },
-    "b9bd0eb93e": {
-      "resumen": "El excanciller argentino Faurie pidió a Chile pronunciarse sobre el buque Danstar y las Malvinas. El canciller chileno dice que las naves no necesitan permiso para cruzar Magallanes.",
-      "url": "https://www.latercera.com/politica/noticia/faurie-considera-que-viaje-del-danstar-pone-en-cuestion-respaldo-de-chile-al-reclamo-argentino-por-las-malvinas/",
-      "fecha": "2026-12-12T16:20:00-03:00"
-    },
-    "7576c49b6f": {
-      "resumen": "En 2027 no se sumará ningún pueblo a la red de Los Pueblos más Bonitos de España, por primera vez en 14 años: ninguno de los 18 aspirantes pasó la auditoría. La red sigue en 126 socios.",
-      "url": "https://www.xataka.com/magnet/primera-vez-hace-14-anos-ano-que-viene-no-se-presentara-ningun-nuevo-pueblo-bonito-espana",
-      "fecha": "2026-12-12T16:20:00-03:00"
-    },
-    "af97e78166": {
-      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027.",
-      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
-      "fecha": "2026-12-12T16:20:00-03:00"
-    },
-    "c0a2f3f5dd": {
-      "resumen": "Diputados UDI piden la renuncia del director del INDH, Yerko Ljubetic, y anuncian indicaciones para reducir sus facultades en la reforma del Ejecutivo, que ya quita la facultad de querellarse.",
-      "url": "https://www.latercera.com/politica/noticia/diputados-udi-exigen-renuncia-del-director-del-indh-y-anuncian-indicaciones-para-reducir-facultades-del-organismo/",
-      "fecha": "2026-12-12T17:20:56-03:00"
-    },
-    "d854fe7370": {
-      "resumen": "Un estudio con diez hombres halló que ejercitarse a 0 °C hace usar más grasa como combustible, pero el frío reduce la fuerza en esfuerzos intensos y la sed, con riesgo de deshidratación.",
-      "url": "https://www.xataka.com/medicina-y-salud/entrenar-invierno-parece-atajo-metabolico-perfecto-que-miras-que-pasa-tu-fuerza-tu-hidratacion",
-      "fecha": "2026-12-12T17:20:56-03:00"
-    },
-    "3a6d26b9a2": {
-      "resumen": "El socialista Borja Sanjuan cita a un profesor que recibió ofertas de alquiler superiores a su sueldo y dice que revela un desequilibrio entre salarios y rentas que exige intervenir el mercado.",
-      "url": "https://www.genbeta.com/vivienda/borja-sanjuan-economista-que-persona-pueda-ganar-1-500eur-alquilar-vivienda-sociedad-economicamente-fallida",
-      "fecha": "2026-12-12T17:20:56-03:00"
-    },
-    "78c2e35ac2": {
-      "resumen": "La dificultad de minería de Bitcoin bajó 7,18% a 134,68 T, quinto recorte mayor a 6% en 2026, con el hashprice cerca de mínimos históricos.",
-      "url": "https://www.criptonoticias.com/mineria/dificultad-bitcoin-cae-mas-7-borra-alza-noviembre/",
-      "fecha": "2026-12-12T17:20:56-03:00"
-    },
-    "f3d83e0615": {
-      "resumen": "Cinco personas fueron detenidas en Aragua por presunta extorsión y tráfico de municiones; dos habrían usado USDT para enviar dinero a cabecillas. El CICPC aún no emite comunicado oficial.",
-      "url": "https://www.criptonoticias.com/sucesos/cinco-detenidos-venezuela-usar-usdt-lavar-dinero-extorsiones/",
-      "fecha": "2026-12-12T17:20:56-03:00"
-    },
     "16205b2ba0": {
       "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA.",
       "url": "https://www.3djuegos.com/pc/noticias/valve-no-ha-terminado-mejorar-steam-deck-machine-steamos-se-actualiza-prepara-novedades-mayores",
       "fecha": "2026-12-12T17:20:56-03:00"
-    },
-    "2248764eb6": {
-      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda.",
-      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
-      "fecha": "2026-12-12T17:20:56-03:00"
-    },
-    "f5c5479650": {
-      "resumen": "En 1966 la URSS apagó en 23 segundos el pozo de gas de Urta-Bulak, en Uzbekistán, que ardía desde 1963, con una bomba nuclear de 30 kilotones detonada a 1.500 metros de profundidad.",
-      "url": "https://www.xataka.com/magnet/1963-pozo-gas-llevaba-tres-anos-ardiendo-uzbekistan-urss-apago-23-segundos-bomba-nuclear",
-      "fecha": "2026-12-12T18:20:54-03:00"
-    },
-    "59fc538a68": {
-      "resumen": "Ocho de las diez mayores criptomonedas subieron en 24 horas. Bitcoin avanzó 2,63 % hasta unos 44.336 euros, Ethereum 1,67 % y Solana lideró con 2,71 %.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-12/",
-      "fecha": "2026-12-12T18:20:54-03:00"
-    },
-    "2aa5fd1b8f": {
-      "resumen": "Murió a los 74 años Al Leong, actor de reparto conocido por interpretar villanos en películas de acción como Duro de matar. Falleció por complicaciones de un ACV sufrido en octubre.",
-      "url": "https://www.espinof.com/actores-y-actrices/muere-al-leong-legendario-chino-al-que-siempre-mataban-mejores-peliculas-accion-80-90",
-      "fecha": "2026-12-12T18:20:54-03:00"
     },
     "319c64e3b1": {
       "resumen": "El Ejecutivo envió al Congreso un mecanismo excepcional para que migrantes irregulares salgan voluntariamente por pasos habilitados, con condonación de multas. Podría operar hasta un año.",
       "url": "https://www.latercera.com/politica/noticia/gobierno-ingresa-proyecto-de-salida-voluntaria-para-migrantes-irregulares-contempla-condonacion-de-multas/",
       "fecha": "2026-12-12T19:21:03-03:00"
     },
-    "efc2e4fbb9": {
-      "resumen": "En 1962, 95 de 159 alumnas de un internado de Tanganica sufrieron ataques de risa incontrolable, que luego alcanzaron a unas mil personas. Nunca se halló causa; se atribuye a histeria colectiva.",
-      "url": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
-      "fecha": "2026-12-12T19:21:03-03:00"
-    },
-    "581e5b30e8": {
-      "resumen": "Un informe de ING indica que los inversionistas minoristas de la eurozona lograron cerca de 16% en 2026 y destinaron más a fondos y ETF que a depósitos, aunque siguen apegados a activos locales.",
-      "url": "https://es.investing.com/news/stock-market-news/de-los-depositos-a-las-inversiones-un-cambio-duradero-en-europa-3963410",
-      "fecha": "2026-12-12T19:21:03-03:00"
-    },
-    "bddc6441b7": {
-      "resumen": "Un directivo de PlayStation Studios advirtió que los juegos de 200 millones de dólares son riesgosos. Propone títulos más pequeños y usar IA para abaratar el desarrollo.",
-      "url": "https://www.3djuegos.com/ps5/noticias/playstation-advierte-que-juegos-200-millones-dolares-ponen-peligro-a-industria-tiene-dos-soluciones-para-evitar-su-colapso",
-      "fecha": "2026-12-12T19:21:03-03:00"
-    },
-    "d3babc9850": {
-      "resumen": "Bitcoin sube 2,3% y roza los USD 47.700 tras tocar cerca de USD 45.000, e intenta cortar nueve semanas de pérdidas. Los ETF de bitcoin en EE. UU. sumaron salidas por USD 197 millones.",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-rebota-busca-romper-racha-bajista-mientras/",
-      "fecha": "2026-12-12T20:20:51-03:00"
-    },
-    "b5cd0924f7": {
-      "resumen": "Primer (2004), de Shane Carruth, hecha con 7.000 dólares, sigue entre las películas más difíciles de entender. Un usuario de Reddit sostiene que su confusión es intencional y trata de una amistad.",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236394/",
-      "fecha": "2026-12-12T20:20:51-03:00"
-    },
-    "f913db232c": {
-      "resumen": "Tras la salida de Poduje y el ascenso de Gonzalo Arenas a Segegob, los partidos oficialistas piden un ajuste mayor. Kast habría dicho que no habrá más cambios por ahora; se perfila marzo.",
-      "url": "https://www.latercera.com/politica/noticia/ajuste-mayor-al-gabinete-no-desaparece-de-la-agenda-de-los-partidos/",
-      "fecha": "2026-12-12T20:20:51-03:00"
-    },
-    "ed6d0be910": {
-      "resumen": "Observer Interactive y Radical Forge desarrollan Twin Peaks: The Game, con Mark Frost y Paramount. Llegará a PC, PS5, Xbox Series y Switch 2, sin fecha confirmada.",
-      "url": "https://www.3djuegos.com/juegos/twin-peaks-the-game/noticias/mejores-series-historia-tendra-videojuego-fue-buena-que-inspiro-a-alan-wake-a-muchos-otros-titulos-terror",
-      "fecha": "2026-12-12T21:21:00-03:00"
-    },
-    "ac3c6725e2": {
-      "resumen": "Deutsche Bank dice que el dólar podría caer más rápido que tras la burbuja puntocom si se deteriora la confianza en la IA. Hoy lo sostienen una Fed restrictiva y el gasto en IA.",
-      "url": "https://es.investing.com/news/stock-market-news/que-puede-ensenarnos-el-dolar-de-las-puntocom-sobre-el-dolar-de-la-ia-3963430",
-      "fecha": "2026-12-13T01:21:00-03:00"
-    },
-    "d26bbe4f1d": {
-      "resumen": "El gerente de Las Salinas (Copec) dice que el borrador del plan regulador de Viña del Mar, sin vivienda en el terreno, haría inviable su proyecto de US$ 1.000 millones. Venderían desde fines de 2028.",
-      "url": "http://www.df.cl/df-mas/por-dentro/maximo-ejecutivo-de-las-salinas-si-el-plan-regulador-queda-de-la-manera",
-      "fecha": "2026-12-13T01:21:00-03:00"
-    },
-    "a094617c91": {
-      "resumen": "Puigdemont volvió a Barcelona tras nueve años de exilio, luego de que el Supremo ratificara la amnistía. Defendió el referéndum de 2017 y pidió retomar la vía independentista.",
-      "url": "https://www.france24.com/es/europa/20261212-carles-puigdemont-regresa-a-catalu%C3%B1a-tras-nueve-a%C3%B1os-de-exilio-y-pide-relanzar-el-independentismo",
-      "fecha": "2026-12-12T23:20:45-03:00"
-    },
     "63412c6a43": {
       "resumen": "Explosiones en una fábrica de explosivos cerca de Belgrado causaron un gran incendio y un sismo de magnitud 2,8. Hay víctimas fatales, unos 700 heridos y evacuaciones.",
       "url": "https://www.france24.com/es/video/20261212-explosiones-en-f%C3%A1brica-de-serbia-provocan-un-incendio-y-un-temblor-de-magnitud-2-8",
       "fecha": "2026-12-12T23:20:45-03:00"
     },
-    "8bae1581f6": {
-      "resumen": "Anglo American nombró a un vicepresidente para coordinar la emergencia por la contaminación del Mapocho, sumó asesores externos y construirá cuatro diques en Los Bronces.",
-      "url": "https://www.latercera.com/pulso/noticia/anglo-american-incorpora-expertos-externos-y-refuerza-obras-para-coordinar-respuesta-a-la-contaminacion-del-rio-mapocho/",
-      "fecha": "2026-12-12T23:20:45-03:00"
+    "2f1daf3ad2": {
+      "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500.",
+      "url": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "bc0bf7aed3": {
-      "resumen": "Un ETF 2x sobre SK Hynix en Hong Kong subió más de 1.300% y luego cayó más de 80%. Corea del Sur suspendió nuevos productos apalancados y prohibió vender los existentes.",
-      "url": "https://es.investing.com/news/stock-market-news/el-colapso-del-etf-apalancado-de-sk-hynix-desata-medidas-regulatorias-en-asia-3963434",
-      "fecha": "2026-12-12T23:20:45-03:00"
+    "28f15e0f54": {
+      "resumen": "La inseguridad de Bellavista y el crédito más caro frenan el mercado inmobiliario: la demanda por comprar cayó 37% frente a 2024 y la de arrendar subió 52%.",
+      "url": "https://www.latercera.com/pulso/noticia/el-mercado-inmobiliario-tambien-resiente-el-deterioro-del-barrio-bellavista/",
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "affd7e30f9": {
-      "resumen": "El estudio no quiso asegurar la famosa carrera de Forrest Gump, que costaría unos dos millones de dólares, y Tom Hanks y Zemeckis la pagaron de su bolsillo.",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236854/",
-      "fecha": "2026-12-12T23:20:45-03:00"
+    "d963016eaa": {
+      "resumen": "El exdirector de Presupuestos Matías Acevedo advierte que los riesgos fiscales crecerán desde 2027 y que Hacienda no puede sumar otro proyecto deficitario sin financiamiento.",
+      "url": "https://www.latercera.com/pulso/noticia/matias-acevedo-a-hacienda-se-le-acabo-la-linea-de-credito-para-presentar-otro-proyecto-deficitario/",
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "21b2d2f19b": {
-      "resumen": "Los hutíes culparon a Arabia Saudita por los bombardeos que mataron a decenas de personas en Yemen y advirtieron que responderán atacando territorio saudí.",
-      "url": "https://www.france24.com/es/video/20261212-yemen-ataques-a%C3%A9reos-dejan-decenas-de-muertos-y-los-hut%C3%ADes-amenazan-a-arabia-saudita",
-      "fecha": "2026-12-13T00:20:58-03:00"
+    "8cc2bf6502": {
+      "resumen": "El SII prepara su plan 2027 sin un foco fiscalizador específico. En el primer semestre de 2027 publicará una nueva cifra de evasión, y en enero se hará el reavalúo de propiedades no agrícolas.",
+      "url": "https://www.latercera.com/pulso/noticia/director-del-sii-no-somos-una-entidad-en-que-pueda-decir-mire-yo-me-dedico-solo-a-este-tipo-de-contribuyentes-y-a-estos-otros-no-los-voy-a-tocar/",
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "5f517e1baa": {
-      "resumen": "El holding sueco JCE adquirió en mayo el 53,43% de Grylan, distribuidora de Salomon y Wilson, a las familias de Bezanilla y Ríos, y apunta a expandirla hasta 2031.",
-      "url": "http://www.df.cl/df-mas/por-dentro/el-desconocido-holding-sueco-que-acaba-de-asociarse-a-raul-bezanilla-en",
-      "fecha": "2026-12-13T00:20:58-03:00"
+    "420632c995": {
+      "resumen": "Una falla eléctrica en Los Bronces (Anglo American) derivó aguas con metales pesados al Mapocho y obligó a Aguas Andinas a detener seis plantas. La SMA y la Fiscalía Oriente investigan.",
+      "url": "https://www.latercera.com/pulso/noticia/las-incognitas-del-desastre-en-los-bronces-que-contamino-el-rio-mapocho/",
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "c88b7415cd": {
-      "resumen": "Deutsche Bank identifica cinco desafíos de gobernanza de la IA: seguridad de modelos, riesgos sistémicos, seguridad nacional, rechazo a centros de datos y control de sistemas autónomos.",
-      "url": "https://es.investing.com/news/stock-market-news/5-desafios-urgentes-de-gobernanza-que-la-ia-debe-resolver-3963439",
-      "fecha": "2026-12-13T08:21:01-03:00"
+    "cc15c39b4f": {
+      "resumen": "En EE. UU. la fibra de 10 Gbps está en operadores regionales y puede costar hasta 300 dólares al mes. En España, Digi la ofrece por unos 25 euros mensuales.",
+      "url": "https://www.xataka.com/telecomunicaciones/eeuu-alucinan-fibra-10-gbps-espana-puedes-tenerla-25-euros-al-mes-hace-anos",
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "3614442ddf": {
-      "resumen": "Según el WSJ, el directorio de PepsiCo evalúa reemplazos para Ramon Laguarta por el mal desempeño, sobre todo en Norteamérica, tras recortar su previsión de BPA para 2026.",
-      "url": "https://es.investing.com/news/stock-market-news/pepsico-estudia-sucesion-de-su-director-ejecutivo-ante-caida-de-ventas-en-eeuu-3963421",
-      "fecha": "2026-12-13T08:21:01-03:00"
+    "93c13dc466": {
+      "resumen": "Tras la salida de Poduje, los 23 ministros de Kast son evaluados rumbo a los 100 días, con 21% de aprobación en la CEP. El nuevo vocero Gonzalo Arenas reordena la comunicación del gobierno.",
+      "url": "https://www.latercera.com/politica/noticia/el-gabinete-de-kast-bajo-escrutinio/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "8063df15e2": {
+      "resumen": "La crisis de la oposición tras la derrota presidencial impulsa nuevos proyectos de izquierda, centro y centroizquierda, como \"Voluntad para Chile\", que buscan ocupar el espacio que ven vacío.",
+      "url": "https://www.latercera.com/politica/noticia/los-emprendimientos-que-buscan-capitalizar-la-crisis-opositora/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "ac9ca9cd6c": {
+      "resumen": "Krossbar, bares de Cervecería Kross (Concha y Toro), cumple 10 años con siete locales. Quiere duplicar sus sucursales al 2030 y crecer 12% en 2027.",
+      "url": "https://www.latercera.com/pulso/noticia/krossbar-cumple-10-anos-con-la-ambicion-de-duplicar-su-red-de-sucursales-al-2030/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "5010691e49": {
+      "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-pierde-expectativas-de-un-mayor-alivio-en-las-tasas-de-interes-para-2027/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "acbedd3f94": {
+      "resumen": "Renault presenta su centro de Lardy como núcleo del diseño de baterías. Elige tamaño y química según el uso de cada coche y busca reducir las emisiones de todo su ciclo de vida.",
+      "url": "https://www.xataka.com/movilidad/sandra-gomez-directora-producto-renault-clave-no-tamano-bateria-disenar-tamano-adecuado-para-cada-tipo-coche",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "67bf21f38e": {
+      "resumen": "Warrants, spin-off de Ready or Not, llegará en 2027 a PC, PS5 y Xbox Series. Es un thriller policial en primera persona, no lineal y de 8 a 10 horas, que premia resolver sin disparar.",
+      "url": "https://www.3djuegos.com/juegos/warrants-a-ready-or-not-story/noticias/uno-shooters-realistas-ultimos-anos-ha-vendido-18-millones-copias-ahora-su-universo-se-expande-juego-single-player",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "af13c44026": {
+      "resumen": "En una entrevista con Esquire, Michael Caine eligió Casablanca como su película favorita de todos los tiempos y recomendó otros clásicos, como El tercer hombre y Lawrence de Arabia.",
+      "url": "https://www.espinof.com/actores-y-actrices/michael-caine-eligio-este-clasicazo-humphrey-bogart-como-mejor-pelicula-historia-mi-favorita-todos-tiempos",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "90a496ff3d": {
+      "resumen": "El proyecto de código abierto iDroid permite ejecutar iOS 27 en Android sin root ni emulación. Aún es parcial: incluye pantalla de inicio, Ajustes y Safari, pero no la App Store.",
+      "url": "https://hipertextual.com/mobile/logran-ejecutar-ios-27-en-android-idroid/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "c51568a05a": {
+      "resumen": "La UE fijó reglas del euro digital: aceptación casi obligatoria en comercios, servicios básicos gratis y un tope por persona que definirá el BCE, con unos 3.000 euros en discusión.",
+      "url": "https://www.xataka.com/empresas-y-economia/europa-sabe-como-sera-euro-digital-ahora-falta-que-explique-querremos",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "deb3d3c0f7": {
+      "resumen": "Un comerciante de Nebraska enterró en 1975 un Chevrolet Vega nuevo en una bóveda. Desenterrado en 2025, un equipo reparó su motor y ya funciona.",
+      "url": "https://www.genbeta.com/internacional/enterraron-coche-nuevo-capsula-tiempo-1975-medio-siglo-despues-rescataron-han-conseguido-arrancarlo",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "718c64d656": {
+      "resumen": "Optimism aprobó el Upgrade 22: OP Mainnet y Unichain migran contratos el 14 de diciembre y el hard fork Lagoon, de interoperabilidad, llega el 11 de enero de 2027. Las pruebas ZK se aplazan.",
+      "url": "https://news.bit2me.com/upgrade-22-optimism-interop-unichain/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "9ebf7a5aaa": {
+      "resumen": "Bernstein rebajó Micron y BNP Paribas rebajó Tesla tras terminar las conversaciones con SpaceX. JPMorgan, Citi y Jefferies destacan a Meta, Amazon y Alphabet para 2027.",
+      "url": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "c7a6f430cf": {
+      "resumen": "El gobierno pedirá una nueva prórroga de 30 días del estado de excepción en la Macrozona Sur, la décima del año. Arrau descarta retirarlo pronto por temor a que repunte la violencia.",
+      "url": "https://www.latercera.com/politica/noticia/los-factores-que-impiden-que-kast-cumpla-la-promesa-de-bajar-el-estado-de-excepcion/",
+      "fecha": "2026-12-13T09:21:22-03:00"
+    },
+    "ffe6cdd895": {
+      "resumen": "Microsoft promete mejorar en 2027 el rendimiento de Windows 11 en PC actuales, tomando a Linux como referencia, y ya logró 9% más en las ROG Xbox Ally. Digital Foundry ve aún mucho por hacer.",
+      "url": "https://www.3djuegos.com/pc/noticias/tienes-pc-gaming-microsoft-quiere-darte-alegria-2027-clave-esta-windows-11",
+      "fecha": "2026-12-13T09:21:22-03:00"
     }
   },
   "sin_resumen": {
-    "d4beec4bd9": {
+    "2b75c7f298": {
       "intentos": 2,
-      "fecha": "2026-12-12T10:21:04-03:00"
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "cf1db3d69e": {
+    "5d4703ccbe": {
       "intentos": 2,
-      "fecha": "2026-12-12T10:21:04-03:00"
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "73609464aa": {
+    "d1748b34ea": {
       "intentos": 2,
-      "fecha": "2026-12-12T17:20:56-03:00"
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "2f094ef443": {
+    "20e0c74265": {
       "intentos": 2,
-      "fecha": "2026-12-12T18:20:54-03:00"
+      "fecha": "2026-12-13T09:21:22-03:00"
     },
-    "f913db232c": {
-      "intentos": 1,
-      "fecha": "2026-12-12T19:21:03-03:00"
-    },
-    "09dbdd0be8": {
+    "722ebff6ba": {
       "intentos": 2,
-      "fecha": "2026-12-12T20:20:51-03:00"
-    },
-    "da9ae3b15b": {
-      "intentos": 2,
-      "fecha": "2026-12-12T23:20:45-03:00"
-    },
-    "89a77fe5dc": {
-      "intentos": 2,
-      "fecha": "2026-12-13T00:20:58-03:00"
-    },
-    "b00e27a8a4": {
-      "intentos": 2,
-      "fecha": "2026-12-13T08:21:01-03:00"
+      "fecha": "2026-12-13T09:21:22-03:00"
     }
   }
 }
