@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-13T16:21:23-03:00",
+  "actualizado": "2026-12-13T17:21:15-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T07:40:00-03:00",
-      "puntaje": 89,
+      "puntaje": 85,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "93c13dc466",
+      "titulo": "El gabinete de Kast bajo escrutinio",
+      "bajada": "Tras la salida de Iván Poduje del gabinete y el ascenso de Gonzalo Arenas en la vocería de gobierno, comenzó a correr el plazo para una evaluación general del equipo ministerial. Todos los…",
+      "url": "https://www.latercera.com/politica/noticia/el-gabinete-de-kast-bajo-escrutinio/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T06:00:00-03:00",
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -32,22 +47,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T21:30:40-03:00",
-      "puntaje": 74,
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "256221dd36",
-      "titulo": "Putin intervendrá en el G20 a través de videoconferencia, según Trump",
-      "bajada": "Se espera que los líderes del G20 comiencen a llegar este domingo a Florida, para asistir a la cumbre organizada por Donald Trump en su campo de golf.",
-      "url": "https://www.dw.com/es/putin-intervendrá-en-el-g20-a-través-de-videoconferencia-según-trump/a-80211072?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "541b02b480",
+      "titulo": "Trump prepara el G20 en Miami con Xi Jinping como invitado destacado",
+      "bajada": "Miami refuerza su seguridad para recibir la cumbre del G20, que reunirá a líderes de las principales economías del mundo para debatir sobre comercio, aranceles e inteligencia artificial. El…",
+      "url": "https://www.france24.com/es/video/20261213-trump-prepara-el-g20-en-miami-con-xi-jinping-como-invitado-destacado",
+      "fuente": "France 24",
       "otras_fuentes": [
-        "France 24"
+        "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-13T03:18:00-03:00",
-      "puntaje": 73,
+      "publicado": "2026-12-13T16:03:18-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c0cc1d5b38",
+      "titulo": "Presidentes oficialistas fijan expectativas de cara al comité político de este lunes con foco en empleo y economía",
+      "bajada": "El presidente del Partido Republicano, Arturo Squella, la senadora y líder de RN, Andrea Balladares, y el timonel de la UDI, Guillermo Ramirez, evaluaron que la primera etapa del gobierno terminó…",
+      "url": "https://www.latercera.com/politica/noticia/presidentes-oficialistas-fijan-expectativas-de-cara-al-comite-politico-de-este-lunes-con-foco-en-empleo-y-economia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T17:11:04-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -62,21 +90,34 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T13:18:28-03:00",
-      "puntaje": 70,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "ed3fce386f",
-      "titulo": "En su primer gran acto, David Lisnard apela al \"viento de libertad\" en una \"Francia cansada\"",
-      "bajada": "El candidato ultraliberal a las elecciones presidenciales de 2027 celebró este 13 de diciembre su primer mitin multitudinario en Lyon, ante unos 15.000 seguidores, según los organizadores. El…",
-      "url": "https://www.france24.com/es/francia/20261213-david-lisnard-prueba-su-fuerza-como-tercera-posici%C3%B3n-con-su-primer-acto-masivo-en-francia",
-      "fuente": "France 24",
+      "id": "256221dd36",
+      "titulo": "Putin intervendrá en el G20 a través de videoconferencia, según Trump",
+      "bajada": "Se espera que los líderes del G20 comiencen a llegar este domingo a Florida, para asistir a la cumbre organizada por Donald Trump en su campo de golf.",
+      "url": "https://www.dw.com/es/putin-intervendrá-en-el-g20-a-través-de-videoconferencia-según-trump/a-80211072?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-13T11:35:08-03:00",
+      "publicado": "2026-12-13T03:18:00-03:00",
       "puntaje": 65,
       "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d3a9d1f6b1",
+      "titulo": "Comemos tanto pollo que lo hemos convertido en otro animal: el de hoy pesa hasta cinco veces más que el de los años 50",
+      "bajada": "Cuando los arqueólogos del futuro investiguen las primeras décadas del siglo XXI, encontrarán muchas cosas: montañas de plástico, millones de botellas de vidrio, toneladas métricas de cemento, capas…",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/comemos-pollo-que-hemos-convertido-otro-animal-hoy-pesa-cinco-veces-que-anos-50",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T17:01:24-03:00",
+      "puntaje": 61,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -90,7 +131,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T22:00:26-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "Anglo American anunció medidas en Los Bronces por contaminación con manganeso en el Mapocho, que detuvo seis plantas sanitarias. La SMA investiga y tres municipios evalúan demandas."
     },
@@ -105,59 +146,20 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T10:59:47-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "33e0824e0d",
-      "titulo": "Gobierno critica el sistema penal y Mirosevic lo acusa de promesas \"engañosas\" en seguridad",
-      "bajada": "A nueve meses de iniciada la Administración del Presidente José Antonio Kast, el debate en materia de seguridad está marcado por el cruce entre La Moneda y el senador Vlado Mirosevic (PL)…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/gobierno-critica-el-sistema-penal-y-mirosevic-lo-acusa-de-promesas/2026-12-13/141928.html",
-      "fuente": "Cooperativa",
+      "id": "f5586d2d0a",
+      "titulo": "Ya no tienes excusa para no reclamar los juegos gratis de Steam y Epic Games Store. Hay una herramienta que lo hace automáticamente por ti",
+      "bajada": "Si llevas unos cuantos años jugando en PC, es bastante probable que tengas decenas o incluso cientos de videojuegos en tu biblioteca de Epic Games Store que has conseguido gratis cada semana. Algo…",
+      "url": "https://www.3djuegos.com/pc/noticias/no-tienes-excusa-para-no-reclamar-juegos-gratis-steam-epic-games-store-hay-herramienta-que-hace-automaticamente-ti",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T14:19:28-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": "El Gobierno critica la \"puerta giratoria\" del sistema penal y mantiene el estado de excepción en la macrozona sur. Mirosevic responde que solo 5 de 30 proyectos de seguridad están aprobados."
-    },
-    {
-      "id": "e4850cb8dc",
-      "titulo": "La NASA necesita recrear las condiciones del espacio en la Tierra. Para ello tiene la mayor cámara de vacío del mundo",
-      "bajada": "Cuando enviamos una nave al espacio, esperamos que miles de componentes funcionen correctamente en un entorno muy distinto de aquel en el que fueron diseñados y fabricados. Algo tan cotidiano como…",
-      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/nasa-necesita-recrear-condiciones-espacio-tierra-para-ello-tiene-mayor-camara-vacio-mundo",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "067b13cc1a",
-      "titulo": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores",
-      "bajada": "El aerogenerador llevaba al menos tres años sin funcionar y las autoridades del distrito alemán de Aurich habían solicitado su retirada. La empresa propietaria de la instalación había contratado a…",
-      "url": "https://www.genbeta.com/actualidad/agricultor-derriba-molino-eolico-37-toneladas-instalado-sus-tierras-tirando-varios-tractores",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "7f2e80b458",
-      "titulo": "Mostro bate su récord de volumen mientras pide patrocinio para seguir en pie",
-      "bajada": "Los desarrolladores del protocolo de compraventa de bitcoin sin KYC buscan financiamiento para continuar su trabajo durante 2027. La nota Mostro bate su récord de volumen mientras pide patrocinio…",
-      "url": "https://www.criptonoticias.com/comunidad/mostro-bate-su-record-volumen-mientras-pide-patrocinio/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T16:21:15-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-13T17:02:00-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -170,9 +172,48 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T14:07:18-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Voluntad para Chile, impulsado por Mundaca, Campillai y Loncón, busca constituirse como partido; el Servel podría proclamarlo a fines de diciembre o inicios de 2027."
+    },
+    {
+      "id": "e4850cb8dc",
+      "titulo": "La NASA necesita recrear las condiciones del espacio en la Tierra. Para ello tiene la mayor cámara de vacío del mundo",
+      "bajada": "Cuando enviamos una nave al espacio, esperamos que miles de componentes funcionen correctamente en un entorno muy distinto de aquel en el que fueron diseñados y fabricados. Algo tan cotidiano como…",
+      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/nasa-necesita-recrear-condiciones-espacio-tierra-para-ello-tiene-mayor-camara-vacio-mundo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T16:01:22-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La NASA usa en Ohio la Space Power Facility, la mayor cámara de vacío del mundo, para simular el espacio. Allí probó los airbags de Mars Pathfinder y la nave Orion de Artemis."
+    },
+    {
+      "id": "067b13cc1a",
+      "titulo": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores",
+      "bajada": "El aerogenerador llevaba al menos tres años sin funcionar y las autoridades del distrito alemán de Aurich habían solicitado su retirada. La empresa propietaria de la instalación había contratado a…",
+      "url": "https://www.genbeta.com/actualidad/agricultor-derriba-molino-eolico-37-toneladas-instalado-sus-tierras-tirando-varios-tractores",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T16:01:22-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "En Krummhörn, Alemania, un agricultor derribó con tractores un aerogenerador de 37 toneladas parado hace años. Las autoridades lo vieron irregular y el caso llegó a tribunales."
+    },
+    {
+      "id": "fddf8a2611",
+      "titulo": "Mostro bate su récord de volumen mientras pide patrocinio para seguir en pie",
+      "bajada": "Los desarrolladores del protocolo de compraventa de bitcoin sin KYC buscan financiamiento para continuar su trabajo durante 2027. La nota Mostro bate su récord de volumen mientras pide patrocinio…",
+      "url": "https://www.criptonoticias.com/comunidad/mostro-bate-record-volumen-patrocinio/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-13T16:21:15-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9a01692c9c",
@@ -183,7 +224,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T13:51:28-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El ministro Arrau acusa falta de voluntad en el Senado y espera tramitar la agenda ACOT en el último tramo del año; dice que ocho proyectos ya avanzaron y la mayoría es ley."
     },
@@ -196,9 +237,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T15:50:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un minero cobró cerca de 23,2 BTC (unos US$1,1 millones) inmovilizados desde 2015 en salidas Taproot mal construidas, que permitían gastarlas sin firma."
     },
     {
       "id": "bb605269ad",
@@ -209,9 +250,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Nintendo desarrolló Project Iris, una Game Boy de tercera generación, pero la canceló en 2004 tras el anuncio de la PSP. En su lugar lanzó la Nintendo DS, que vendió 154 millones."
     },
     {
       "id": "b962da92e2",
@@ -222,9 +263,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T15:47:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Mundfish presentó el primer tráiler de The CUBE, un RPG de disparos multijugador ambientado en un cubo flotante que cambia sus biomas al rotar. Aún sin fecha; hay inscripciones para pruebas en PC."
     },
     {
       "id": "83eaadfa23",
@@ -235,9 +276,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La actriz de The Acolyte calificó de grotesco el racismo del fandom contra sus compañeros de reparto. Dice que las críticas a la serie son válidas, pero el acoso a actores no se tolera."
     },
     {
       "id": "5c904c52e9",
@@ -248,7 +289,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T15:01:21-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El artículo advierte que no hay pruebas generales de que mover los ojos mejore el cerebro: los ejercicios oculares solo tienen respaldo en usos médicos, como la rehabilitación vestibular."
     },
@@ -261,9 +302,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T15:18:11-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Dos desarrolladores inscribieron en Bitcoin, mediante Ordinals y en 65 partes, el modelo de lenguaje Brok, para que pueda ejecutarse sin depender de empresas ni gobiernos."
+    },
+    {
+      "id": "d1cc133e5f",
+      "titulo": "Exministro de Hacienda Nicolás Grau critica rebajas tributarias de Kast y defiende políticas económicas de Bachelet",
+      "bajada": "El exministro de Hacienda Nicolás Grau criticó el rumbo económico del gobierno de José Antonio Kast por enfocarse solo en rebajar impuestos y recortar la inversión pública, llamando a aplicar…",
+      "url": "https://www.latercera.com/pulso/noticia/exministro-de-hacienda-nicolas-grau-critica-rebajas-tributarias-kast-y-defiende-politicas-economicas-de-bachelet/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T13:20:37-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Grau acusa al gobierno de Kast de apostar solo por bajar impuestos y recortar inversión pública, y advierte que dejará más débil el fisco hacia 2030. Defiende un Estado activo."
     },
     {
       "id": "6753f6940d",
@@ -274,7 +328,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T13:28:05-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La ministra Rincón anunció que las cuentas de la luz bajarán 4,4% en promedio desde enero de 2027, con más rebajas en 2028. El subsidio eléctrico de 2027 cubrirá ambos semestres."
     },
@@ -287,22 +341,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T14:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un blog del FMI firmado por Tenreyro y Valdés dice que postergar el ajuste fiscal sube intereses y riesgos. Propone recortes focalizados en un plan creíble de mediano plazo."
-    },
-    {
-      "id": "92f8db973f",
-      "titulo": "Los mejores RPG de 2026. Estos son los 20 juegos de rol que no deberías dejar pasar",
-      "bajada": "Hay pocos géneros en nuestra industria que den tanto juego a la hora de hablar de sus posibilidades como los RPG . La libertad, en muchos casos, de dar forma a nuestro propio personaje, de hacer…",
-      "url": "https://www.3djuegos.com/ranking-tops/noticias/mejores-rpg-2026-estos-20-juegos-rol-que-no-deberias-dejar-pasar",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T15:01:22-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "3DJuegos reúne 20 juegos de rol de 2026, entre JRPG, RPG occidentales e indies, como Gothic Remake, Nioh 3 y Dragon Quest VII Reimagined."
     },
     {
       "id": "79a80b55a7",
@@ -313,35 +354,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T15:30:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0188f666f8",
-      "titulo": "Caso Firmas: Karina Delfino plantea que senador Castro “debiera dar un paso al costado” de la jefatura de comité",
-      "bajada": "La secretaria general del PS remarcó que la situación está siendo abordada por el propio comité, incluso señaló que en el cónclave de la oposición no se discutió sobre el tema.",
-      "url": "https://www.latercera.com/politica/noticia/caso-firmas-karina-delfino-plantea-que-senador-castro-debiera-dar-un-paso-al-costado-de-la-jefatura-de-comite/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T12:23:59-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Karina Delfino (PS) planteó que el senador Juan Luis Castro deje la jefatura de bancada por el caso Firmas, en que es investigado por posible falsificación de instrumento público."
-    },
-    {
-      "id": "d1cc133e5f",
-      "titulo": "Exministro de Hacienda Nicolás Grau critica rebajas tributarias de Kast y defiende políticas económicas de Bachelet",
-      "bajada": "El exministro de Hacienda Nicolás Grau criticó el rumbo económico del gobierno de José Antonio Kast por enfocarse solo en rebajar impuestos y recortar la inversión pública, llamando a aplicar…",
-      "url": "https://www.latercera.com/pulso/noticia/exministro-de-hacienda-nicolas-grau-critica-rebajas-tributarias-kast-y-defiende-politicas-economicas-de-bachelet/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T13:20:37-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Grau acusa al gobierno de Kast de apostar solo por bajar impuestos y recortar inversión pública, y advierte que dejará más débil el fisco hacia 2030. Defiende un Estado activo."
+      "resumen": "Hancock, con Will Smith y Charlize Theron, recaudó más de US$629 millones en 2008, pero quedó eclipsada por Iron Man y El Caballero Oscuro. La secuela y el universo propio nunca avanzaron."
     },
     {
       "id": "deb1a82062",
@@ -352,35 +367,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T14:31:18-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Una encuesta de Zity a unas 1.100 personas halló que el 70 % de los madrileños cree recibir trato distinto fuera de Madrid, aunque solo el 7,5 % lo vive a menudo."
     },
     {
-      "id": "f6582adea9",
-      "titulo": "Windows 11 por fin resolvería una de sus carencias de diseño más notorias",
-      "bajada": "Microsoft estaría preparando uno de los cambios de diseño más esperados por los usuarios de Windows 11. Nuevos indicios apuntan a que los de Redmond por fin resolverán una de las carencias más…",
-      "url": "https://hipertextual.com/software/windows-11-resolveria-carencias-diseno-mas-notorias/",
-      "fuente": "Hipertextual",
+      "id": "92f8db973f",
+      "titulo": "Los mejores RPG de 2026. Estos son los 20 juegos de rol que no deberías dejar pasar",
+      "bajada": "Hay pocos géneros en nuestra industria que den tanto juego a la hora de hablar de sus posibilidades como los RPG . La libertad, en muchos casos, de dar forma a nuestro propio personaje, de hacer…",
+      "url": "https://www.3djuegos.com/ranking-tops/noticias/mejores-rpg-2026-estos-20-juegos-rol-que-no-deberias-dejar-pasar",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T14:00:00-03:00",
-      "puntaje": 54,
+      "categoria": "gaming",
+      "publicado": "2026-12-13T15:01:22-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Microsoft prepararía temas dinámicos para Windows 11 que cambian colores y fondo según la hora. Aparecieron en la Microsoft Store y fueron retirados; no hay fecha oficial."
-    },
-    {
-      "id": "fcf7aa4ac2",
-      "titulo": "Mariano Fontecilla y la vida a los 102 años: \"Me quiero mantener el máximo posible\"",
-      "bajada": "Celebró su cumpleaños, el 28 de noviembre, con una reunión en su departamento. Es el único embajador emérito de Chile y el funcionario público más longevo del país. En esta conversación, recuerda su…",
-      "url": "http://www.df.cl/df-mas/personaje/mariano-fontecilla-y-la-vida-a-los-102-anos-me-quiero-mantener-el-maximo",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T15:56:33-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "3DJuegos reúne 20 juegos de rol de 2026, entre JRPG, RPG occidentales e indies, como Gothic Remake, Nioh 3 y Dragon Quest VII Reimagined."
     },
     {
       "id": "357a6ecd17",
@@ -391,9 +393,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T12:35:55-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Xepelin, fintech chilena liderada por Sebastián Kreis, lanzó con Banco BICE una cuenta corriente digital para pymes y anunció un índice tipo Imacec para medir al sector."
+    },
+    {
+      "id": "3f9e447498",
+      "titulo": "Quiénes están detrás de la empresa israelí que controla el controversial proyecto Sea Lion en las Malvinas",
+      "bajada": "Al frente de la compañía está Gideon Tadmor, un empresario clave de la industria energética de Israel, junto a una cúpula de directivos que quedó… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/negocios/malvinas-sea-lion-proyecto-petrolero/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T11:58:30-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6e44126a35",
@@ -404,22 +419,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T14:25:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Path of Exile 2 lanzó su versión 1.0 como free-to-play y llegó a 661.486 jugadores simultáneos en Steam. Suma dos actos finales, la clase Duelista y la liga Conquerors of Wraeclast."
-    },
-    {
-      "id": "e986865cd9",
-      "titulo": "Los Game Awards al fin han conseguido su objetivo. Los lectores le dan un notable (o más) a la última conferencia de Geoff Keighley",
-      "bajada": "Cuando terminaron los Game Awards 2026 , nuestra sensación fue que el evento, en cuanto a anuncios de videojuegos, había sido uno de los mejores eventos que habíamos visto en los últimos años. Es…",
-      "url": "https://www.3djuegos.com/pc/noticias/game-awards-al-fin-han-conseguido-su-objetivo-lectores-le-dan-notable-a-ultima-conferencia-geoff-keighley",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T13:35:25-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Una encuesta de 3DJuegos con 674 votos dio a la conferencia de Geoff Keighley en los Game Awards un promedio de 6,99 sobre 10, con mediana de 8. Hubo notas muy bajas y debate en Discord."
     },
     {
       "id": "8f14bf03a2",
@@ -430,7 +432,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T14:01:22-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Javier Gutiérrez defiende que se hagan más películas sobre la Guerra Civil, pese a quienes creen que ya hay demasiadas. Dice que le interesaría participar en una de esa época."
     },
@@ -443,7 +445,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T13:00:51-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Huntress reveló que la vulnerabilidad NemesIIS afectó al menos 3.395 servidores de Microsoft. Hackers rivales se eliminan entre sí para minar monero (XMR) con recursos ajenos."
     },
@@ -456,7 +458,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T12:29:28-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -469,7 +471,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T12:01:23-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Enrique Espinosa, el niño del anuncio de Airtel de 1997, cobró 20.000 euros por tres spots y hoy es dueño de varias empresas, entre ellas una agencia de marketing digital."
     },
@@ -482,7 +484,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T09:35:35-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "BofA prevé que las acciones suizas sigan superando a las europeas hasta 2027, por las dudas sobre el gasto en IA y el atractivo de sectores defensivos como consumo básico y farmacéutico."
     },
@@ -495,9 +497,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-13T09:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La economía de Taiwán crecería hasta 13,28% en 2026, su mayor alza desde 1978, impulsada por la IA y exportaciones de unos US$938.640 millones. Depende de TSMC y de las tensiones EE. UU.-China."
+    },
+    {
+      "id": "5010691e49",
+      "titulo": "Colombia pierde expectativas de un mayor alivio en las tasas de interés para 2027",
+      "bajada": "Los analistas elevaron del 10,25% al 11% sus expectativas sobre la tasa de interés para el cierre de 2027. El fenómeno de El Niño, la persistencia de la inflación y el incremento del salario mínimo…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-pierde-expectativas-de-un-mayor-alivio-en-las-tasas-de-interes-para-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-13T07:00:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla."
     },
     {
       "id": "2f1daf3ad2",
@@ -508,7 +523,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T08:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500."
     },
@@ -521,22 +536,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T10:01:25-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Repaso de 11 series de anime esperadas en 2027 con fechas y plataformas, como el remake de One Piece en Netflix (febrero) y Kagurabachi en Crunchyroll (abril)."
-    },
-    {
-      "id": "5010691e49",
-      "titulo": "Colombia pierde expectativas de un mayor alivio en las tasas de interés para 2027",
-      "bajada": "Los analistas elevaron del 10,25% al 11% sus expectativas sobre la tasa de interés para el cierre de 2027. El fenómeno de El Niño, la persistencia de la inflación y el incremento del salario mínimo…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-pierde-expectativas-de-un-mayor-alivio-en-las-tasas-de-interes-para-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla."
     },
     {
       "id": "9ebf7a5aaa",
@@ -547,7 +549,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T06:00:02-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Bernstein rebajó Micron y BNP Paribas rebajó Tesla tras terminar las conversaciones con SpaceX. JPMorgan, Citi y Jefferies destacan a Meta, Amazon y Alphabet para 2027."
     },
@@ -560,7 +562,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -573,7 +575,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -586,7 +588,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -599,7 +601,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     },
@@ -612,7 +614,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     }
