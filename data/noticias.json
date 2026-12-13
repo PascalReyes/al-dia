@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-13T10:21:37-03:00",
+  "actualizado": "2026-12-13T11:21:18-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,9 +17,64 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T11:24:51-03:00",
-      "puntaje": 89,
+      "puntaje": 85,
       "destacada": true,
       "resumen": "Explosiones en una fábrica de explosivos cerca de Belgrado causaron un gran incendio y un sismo de magnitud 2,8. Hay víctimas fatales, unos 700 heridos y evacuaciones."
+    },
+    {
+      "id": "4377310aa7",
+      "titulo": "Miles se manifiestan en Tel Aviv a favor y en contra de Eisenkot",
+      "bajada": "El derrotado Netanyahu instó a sus seguidores a \"hacer oír su voz\" contra el nuevo gobierno israelí. En los disturbios la policía detuvo a por lo menos cinco personas.",
+      "url": "https://www.dw.com/es/miles-se-manifiestan-en-tel-aviv-a-favor-y-en-contra-de-eisenkot/a-80210742?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24",
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-12T21:17:00-03:00",
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c0aa3d444b",
+      "titulo": "Criteria: 65% está en desacuerdo con decisión de Kast de sacar a Poduje (Lea aquí la encuesta)",
+      "bajada": "Por su parte, la aprobación del Presidente José Antonio Kast bajó 3 puntos porcentuales en una semana, llegando a 19%. La desaprobación, en tanto, subió… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/politica/criteria-65-desacuerdo-kast-salida-poduje/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T10:59:47-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6044a716a4",
+      "titulo": "Mirosevic responde a emplazamientos del Ejecutivo por retrasos en la agenda de seguridad: “El Presidente faltó a la verdad”",
+      "bajada": "El senador defendió el trabajo de la Comisión de Constitución y aseguró que ocho de los nueve proyectos tramitados cuentan con urgencia del Ejecutivo. Además, anunció que la iniciativa para ampliar…",
+      "url": "https://www.latercera.com/politica/noticia/mirosevic-responde-a-emplazamientos-del-ejecutivo-por-retrasos-en-la-agenda-de-seguridad-el-presidente-falto-a-la-verdad/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T11:01:21-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ffb949b40a",
+      "titulo": "Concha y Toro y VIK se coronan en los Óscar del turismo y afianzan el liderazgo internacional del enoturismo chileno",
+      "bajada": "En los World Travel Awards 2026, el país también fue distinguido por octava vez como el mejor destino de turismo de aventura del mundo, mientras que Explora obtuvo dos galardones en las categorías…",
+      "url": "http://www.df.cl/empresas/actualidad/concha-y-toro-y-vik-se-coronan-en-los-oscar-del-turismo-y-afianzan-el",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T10:55:17-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "c53d18d32e",
@@ -32,7 +87,59 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "af40fdcf0f",
+      "titulo": "En 2022 encontraron una roca rosa de casi un kilo. Ha resultado ser una cápsula del tiempo de Marte de 4.100 millones de años",
+      "bajada": "Para esta noticia debemos ir primero a 2022, pero ya os avanzo que este viaje va a ser mucho más largo. Aquel año, en unas salinas al norte de Malí, un grupo de cazadores de meteoritos de la zona se…",
+      "url": "https://www.xataka.com/espacio/2022-encontraron-roca-rosa-casi-kilo-ha-resultado-ser-capsula-tiempo-marte-4-100-millones-anos",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T11:01:22-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e9577ae344",
+      "titulo": "Jaca pide a Google Maps que deje de desviar el tráfico del Pirineo por Navasa: está colapsando el pueblo",
+      "bajada": "Lo que ves sobre estas líneas está en el idílico pueblo pirenaico de Navasa, de menos de 100 habitantes y perteneciente al municipio de Jaca. Y digo idílico porque muchas de sus casas son de piedra…",
+      "url": "https://www.xataka.com/aplicaciones/jaca-pide-a-google-maps-que-deje-desviar-trafico-pirineo-navasa-esta-colapsando-pueblo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T10:54:36-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0dd5bdf7b9",
+      "titulo": "Occidente quería liderar la transición energética. China ha terminado fabricándola",
+      "bajada": "China ha estado levantando un potentísimo parque de energía renovable en lo que llevamos de siglo. Sus desiertos se cubren de paneles , sus vientos mueven instalaciones eólicas gigantes y su…",
+      "url": "https://www.xataka.com/energia/occidente-queria-liderar-transicion-energetica-china-ha-terminado-fabricandola",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T10:31:20-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8469c13fc5",
+      "titulo": "Se prevé que las ventas de SpaceX casi se cuadrupliquen en 2027, por delante de Anthropic y Nvidia",
+      "bajada": "Wall Street prevé que las ventas de SpaceX aumenten un 270% en 2027, superando a Anthropic y Nvidia. Mira lo que cada acción ya descuenta en su precio. El post Se prevé que las ventas de SpaceX casi…",
+      "url": "https://es.beincrypto.com/spacex-anthropic-nvidia-crecimiento-ventas-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-13T10:54:23-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -45,8 +152,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T09:03:36-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -58,8 +165,8 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T02:11:20-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -71,8 +178,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T08:44:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -84,9 +191,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T09:35:35-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "BofA prevé que las acciones suizas sigan superando a las europeas hasta 2027, por las dudas sobre el gasto en IA y el atractivo de sectores defensivos como consumo básico y farmacéutico."
     },
     {
       "id": "2d191e070e",
@@ -97,9 +204,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T10:01:25-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Prueba del Mazda CX-6e, SUV eléctrico basado en el Changan Deepal S07: cómodo y tecnológico, pero poco dinámico para ser un Mazda. Parte de 46.200 euros."
     },
     {
       "id": "10ab26c628",
@@ -110,9 +217,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T10:01:25-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La experta Marta León relaciona la hinchazón abdominal con la microbiota intestinal. Según un consenso europeo, suele empeorar durante el día y mejorar por la noche."
     },
     {
       "id": "9d39ba73f9",
@@ -123,9 +230,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T10:05:02-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Agentes de IA coordinados por voluntarios revisan SHRINCS, propuesta de firmas postcuánticas para Bitcoin. Hay 249 hallazgos aceptados, ninguno grave hasta ahora."
     },
     {
       "id": "78097f1452",
@@ -136,35 +243,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T10:15:27-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "394ca89863",
-      "titulo": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
-      "bajada": "Un usuario de Reddit, ‘ Think286 ’, ha convertido una tarjeta gráfica GeForce GTX 970 de segunda mano en una GPU con 8 GB de VRAM. Y lo ha hecho con herramientas poco convencionales, pues además de…",
-      "url": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T09:31:19-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2b75c7f298",
-      "titulo": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
-      "bajada": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\".",
-      "url": "https://www.bbc.com/mundo/articles/c3qj51nw5k4jo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-13T08:04:09-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El remake de BioShock, de Certain Affinity y Lightkeeper, traerá zonas, enemigos y combate renovados, con asesoría de Ken Levine. Llegaría a comienzos de 2028."
     },
     {
       "id": "964c5019c2",
@@ -175,22 +256,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-13T09:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La economía de Taiwán crecería hasta 13,28% en 2026, su mayor alza desde 1978, impulsada por la IA y exportaciones de unos US$938.640 millones. Depende de TSMC y de las tensiones EE. UU.-China."
-    },
-    {
-      "id": "8b2a625c52",
-      "titulo": "Hallan en Madrid un poblado alano del siglo V: es el primero descubierto en la península ibérica",
-      "bajada": "Los alanos eran un grupo de pastores nómadas de origen étnico irano pero de diferentes procedencias. Entraron en Hispania en el año 409, junto con los vándalos y los suevos. Ahora, un estudio…",
-      "url": "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T09:15:31-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Un estudio sitúa en El Salmoral, en Parla (Madrid), un poblado alano de inicios del siglo V con cabañas, pozos y necrópolis: sería el primero de ese pueblo hallado en la península ibérica."
     },
     {
       "id": "29d4cba956",
@@ -201,9 +269,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T09:31:30-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Bitcoin ronda los USD 47.700 y podría cortar nueve semanas de caídas, igualando su peor racha de 2022, si cierra el domingo sobre USD 46.492."
     },
     {
       "id": "3c6aa38cb5",
@@ -214,9 +282,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T09:48:23-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "CD Projekt basa The Witcher 4 en las novelas de Sapkowski, que son canon como en sus juegos anteriores, a diferencia de la serie de Netflix. Llegará en 2028."
     },
     {
       "id": "fcc9201fe3",
@@ -227,48 +295,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T10:01:25-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2f1daf3ad2",
-      "titulo": "Dónde invertir en 2027: SURA Investments apuesta por el S&P 500 y la deuda de América Latina",
-      "bajada": "El crecimiento de las utilidades corporativas en Estados Unidos, el auge de la inteligencia artificial y las altas tasas reales en América Latina sustentan la estrategia de inversión de SURA…",
-      "url": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T08:00:00-03:00",
       "puntaje": 55,
       "destacada": false,
-      "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500."
-    },
-    {
-      "id": "3a923faeca",
-      "titulo": "Aurelio Rojas, cardiólogo: \"Quien consume chocolate negro más de una vez por semana tiene un 8% menos riesgo de infarto\"",
-      "bajada": "Comer chocolate está asociado en muchas ocasiones a tener una mala dieta, pero la realidad es que hay una excepción cuando, puesto que se ha visto que consumirlo más de una vez por semana se asocia…",
-      "url": "https://www.xataka.com/medicina-y-salud/aurelio-rojas-cardiologo-quien-consume-chocolate-negro-vez-semana-tiene-8-riesgo-infarto",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T08:31:20-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Una revisión de seis estudios con unos 336.000 participantes asocia comer chocolate más de una vez por semana con 8% menos riesgo coronario. Al ser observacional, no prueba que el chocolate proteja."
-    },
-    {
-      "id": "0215cd67d5",
-      "titulo": "El ETF spot de Bitcoin de BlackRock señala más dolor para los inversores estadounidenses que ya han bajado un 40%",
-      "bajada": "IBIT de BlackRock formó su segunda cruz de la muerte de la historia, mientras los holders estadounidenses acumulan cerca de un 40% de pérdidas y la Fed sigue subiendo las tasas. El post El ETF spot…",
-      "url": "https://es.beincrypto.com/cruce-de-la-muerte-etf-bitcoin-ibit-blackrock/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T08:48:14-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Repaso de 11 series de anime esperadas en 2027 con fechas y plataformas, como el remake de One Piece en Netflix (febrero) y Kagurabachi en Crunchyroll (abril)."
     },
     {
       "id": "93c13dc466",
@@ -279,7 +308,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Tras la salida de Poduje, los 23 ministros de Kast son evaluados rumbo a los 100 días, con 21% de aprobación en la CEP. El nuevo vocero Gonzalo Arenas reordena la comunicación del gobierno."
     },
@@ -292,7 +321,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La crisis de la oposición tras la derrota presidencial impulsa nuevos proyectos de izquierda, centro y centroizquierda, como \"Voluntad para Chile\", que buscan ocupar el espacio que ven vacío."
     },
@@ -305,7 +334,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El SII prepara su plan 2027 sin un foco fiscalizador específico. En el primer semestre de 2027 publicará una nueva cifra de evasión, y en enero se hará el reavalúo de propiedades no agrícolas."
     },
@@ -318,7 +347,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La inseguridad de Bellavista y el crédito más caro frenan el mercado inmobiliario: la demanda por comprar cayó 37% frente a 2024 y la de arrendar subió 52%."
     },
@@ -331,7 +360,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El exdirector de Presupuestos Matías Acevedo advierte que los riesgos fiscales crecerán desde 2027 y que Hacienda no puede sumar otro proyecto deficitario sin financiamiento."
     },
@@ -344,22 +373,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Una falla eléctrica en Los Bronces (Anglo American) derivó aguas con metales pesados al Mapocho y obligó a Aguas Andinas a detener seis plantas. La SMA y la Fiscalía Oriente investigan."
     },
     {
-      "id": "ac9ca9cd6c",
-      "titulo": "Krossbar cumple 10 años con la ambición de duplicar su red de sucursales al 2030",
-      "bajada": "La cadena de bares cambió su estructura de propiedad en el último año: Cervecerías Kross, filial de Concha y Toro, tomó el control en noviembre de 2025, al comprar su parte al brazo de inversiones…",
-      "url": "https://www.latercera.com/pulso/noticia/krossbar-cumple-10-anos-con-la-ambicion-de-duplicar-su-red-de-sucursales-al-2030/",
-      "fuente": "La Tercera",
+      "id": "2f1daf3ad2",
+      "titulo": "Dónde invertir en 2027: SURA Investments apuesta por el S&P 500 y la deuda de América Latina",
+      "bajada": "El crecimiento de las utilidades corporativas en Estados Unidos, el auge de la inteligencia artificial y las altas tasas reales en América Latina sustentan la estrategia de inversión de SURA…",
+      "url": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 54,
+      "categoria": "acciones",
+      "publicado": "2026-12-13T08:00:00-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Krossbar, bares de Cervecería Kross (Concha y Toro), cumple 10 años con siete locales. Quiere duplicar sus sucursales al 2030 y crecer 12% en 2027."
+      "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500."
+    },
+    {
+      "id": "0215cd67d5",
+      "titulo": "El ETF spot de Bitcoin de BlackRock señala más dolor para los inversores estadounidenses que ya han bajado un 40%",
+      "bajada": "IBIT de BlackRock formó su segunda cruz de la muerte de la historia, mientras los holders estadounidenses acumulan cerca de un 40% de pérdidas y la Fed sigue subiendo las tasas. El post El ETF spot…",
+      "url": "https://es.beincrypto.com/cruce-de-la-muerte-etf-bitcoin-ibit-blackrock/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-13T08:48:14-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "5010691e49",
@@ -370,37 +412,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla."
-    },
-    {
-      "id": "16205b2ba0",
-      "titulo": "Valve no ha terminado de mejorar Steam Deck/Machine: SteamOS se actualiza mientras prepara novedades aún mayores",
-      "bajada": "Valve sigue trabajando para que SteamOS sea una alternativa cada vez más competente a Windows 11 para jugar a videojuegos . Hace unas semanas os hablamos de las novedades que preparaba Valve para…",
-      "url": "https://www.3djuegos.com/pc/noticias/valve-no-ha-terminado-mejorar-steam-deck-machine-steamos-se-actualiza-prepara-novedades-mayores",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [
-        "Hipertextual"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T16:14:35-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA."
-    },
-    {
-      "id": "67bf21f38e",
-      "titulo": "Uno de los shooters más realistas de los últimos años ha vendido 18 millones de copias, y ahora su universo se expande con un juego single player",
-      "bajada": "Ready or Not se estrenó en acceso anticipado a finales de 2021, y desde entonces se ha convertido en uno de los grandes referentes de los shooters tácticos . Quizá no lo conocías, pero el FPS de…",
-      "url": "https://www.3djuegos.com/juegos/warrants-a-ready-or-not-story/noticias/uno-shooters-realistas-ultimos-anos-ha-vendido-18-millones-copias-ahora-su-universo-se-expande-juego-single-player",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T08:01:23-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Warrants, spin-off de Ready or Not, llegará en 2027 a PC, PS5 y Xbox Series. Es un thriller policial en primera persona, no lineal y de 8 a 10 horas, que premia resolver sin disparar."
     },
     {
       "id": "af13c44026",
@@ -411,9 +425,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T08:01:22-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "En una entrevista con Esquire, Michael Caine eligió Casablanca como su película favorita de todos los tiempos y recomendó otros clásicos, como El tercer hombre y Lawrence de Arabia."
+    },
+    {
+      "id": "67bf21f38e",
+      "titulo": "Uno de los shooters más realistas de los últimos años ha vendido 18 millones de copias, y ahora su universo se expande con un juego single player",
+      "bajada": "Ready or Not se estrenó en acceso anticipado a finales de 2021, y desde entonces se ha convertido en uno de los grandes referentes de los shooters tácticos . Quizá no lo conocías, pero el FPS de…",
+      "url": "https://www.3djuegos.com/juegos/warrants-a-ready-or-not-story/noticias/uno-shooters-realistas-ultimos-anos-ha-vendido-18-millones-copias-ahora-su-universo-se-expande-juego-single-player",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T08:01:23-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Warrants, spin-off de Ready or Not, llegará en 2027 a PC, PS5 y Xbox Series. Es un thriller policial en primera persona, no lineal y de 8 a 10 horas, que premia resolver sin disparar."
     },
     {
       "id": "c7a6f430cf",
@@ -424,7 +451,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T04:00:40-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El gobierno pedirá una nueva prórroga de 30 días del estado de excepción en la Macrozona Sur, la décima del año. Arrau descarta retirarlo pronto por temor a que repunte la violencia."
     },
@@ -437,22 +464,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T06:00:02-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Bernstein rebajó Micron y BNP Paribas rebajó Tesla tras terminar las conversaciones con SpaceX. JPMorgan, Citi y Jefferies destacan a Meta, Amazon y Alphabet para 2027."
-    },
-    {
-      "id": "718c64d656",
-      "titulo": "Upgrade 22 de Optimism, interop con Unichain y ZK aplazado",
-      "bajada": "🆕 El Upgrade 22 de Optimism sale adelante: OP Mainnet y Unichain migran el 14 de diciembre, Lagoon llega el 11 de enero y las pruebas ZK quedan sin fecha.",
-      "url": "https://news.bit2me.com/upgrade-22-optimism-interop-unichain/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Optimism aprobó el Upgrade 22: OP Mainnet y Unichain migran contratos el 14 de diciembre y el hard fork Lagoon, de interoperabilidad, llega el 11 de enero de 2027. Las pruebas ZK se aplazan."
     },
     {
       "id": "ffe6cdd895",
@@ -463,7 +477,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T06:31:24-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Microsoft promete mejorar en 2027 el rendimiento de Windows 11 en PC actuales, tomando a Linux como referencia, y ya logró 9% más en las ROG Xbox Ally. Digital Foundry ve aún mucho por hacer."
     },
@@ -476,7 +490,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T06:01:22-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Los Teleñecos llegaron a España en 1978 con ese nombre, traducción literal de muñecos de televisión. Tras el reboot de 2011 y la unificación de títulos de Disney, pasaron a llamarse Los Muppets."
     },
@@ -489,22 +503,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T06:10:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "e33ce5648f",
-      "titulo": "Oposición impulsa un IFE para desempleados en medio del debate por reajuste del sector público",
-      "bajada": "En medio de la discusión del proyecto de reajuste del sector público en la sala de la Cámara de Diputadas y Diputados, las bancadas de oposición buscan sacar adelante dos indicaciones para crear un…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/oposicion-impulsa-un-ife-para-desempleados-en-medio-del-debate-por/2026-12-13/004541.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T00:45:41-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Bancadas del Frente Amplio y el PC proponen un IFE de hasta $250 mil mensuales para desempleados. El Gobierno lo rechaza: por implicar gasto fiscal, la iniciativa sería exclusiva del Presidente."
     },
     {
       "id": "0787fcf28c",
@@ -515,7 +516,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T05:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "SensaCine recomienda revisar 'La guerra de los mundos' (2005) de Spielberg, que recaudó US$606 millones. Destaca tres escenas de horror y que solo está en arriendo, no en plataformas de suscripción."
     },
@@ -528,9 +529,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T02:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "La startup Monara, de dos mexicanos, hizo en Kalshi una cobertura de US$100.000 para ganaderos de Sonora ante una posible suspensión de importaciones de EE. UU. Ha levantado US$650.000."
+    },
+    {
+      "id": "bb6291be25",
+      "titulo": "Hace 32 años, Nintendo creyó que les estaban engañando. Como resultado, nació uno de los mejores plataformas de nuestra infancia",
+      "bajada": "Nació como el villano a batir en la primera aventura plataformera protagonizada por Mario y ha terminado convirtiéndose en una de las grandes estrellas de Nintendo. La historia de Donkey Kong es una…",
+      "url": "https://www.3djuegos.com/juegos/donkey-kong-country/noticias/hace-32-anos-nintendo-creyo-que-les-estaban-enganando-como-resultado-nacio-uno-mejores-plataformas-nuestra-infancia",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T04:15:26-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1e535bc7f9",
@@ -541,33 +555,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "503aab0e1c",
-      "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
-      "bajada": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
-      "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9cc4022014",
-      "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-      "bajada": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
-      "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -580,7 +568,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -593,22 +581,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "319c64e3b1",
-      "titulo": "Gobierno ingresa proyecto de salida voluntaria para migrantes irregulares: contempla condonación de multas",
-      "bajada": "La iniciativa establece un mecanismo excepcional de hasta un año para que extranjeros que ingresaron por pasos no habilitados o tienen su estadía vencida puedan abandonar Chile. También contempla…",
-      "url": "https://www.latercera.com/politica/noticia/gobierno-ingresa-proyecto-de-salida-voluntaria-para-migrantes-irregulares-contempla-condonacion-de-multas/",
-      "fuente": "La Tercera",
+      "id": "503aab0e1c",
+      "titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+      "bajada": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
+      "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-12T17:40:41-03:00",
-      "puntaje": 38,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-13T01:30:01-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": "El Ejecutivo envió al Congreso un mecanismo excepcional para que migrantes irregulares salgan voluntariamente por pasos habilitados, con condonación de multas. Podría operar hasta un año."
+      "resumen": ""
+    },
+    {
+      "id": "9cc4022014",
+      "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+      "bajada": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
+      "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-13T01:30:01-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     }
   ]
 }
