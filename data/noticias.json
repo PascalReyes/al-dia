@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-12T22:21:14-03:00",
+  "actualizado": "2026-12-12T23:21:08-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,9 +16,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T10:51:54-03:00",
-      "puntaje": 79,
+      "puntaje": 76,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Puigdemont volvió a Barcelona tras nueve años de exilio, luego de que el Supremo ratificara la amnistía. Defendió el referéndum de 2017 y pidió retomar la vía independentista."
     },
     {
       "id": "63412c6a43",
@@ -33,7 +33,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T11:24:51-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "Explosiones en una fábrica de explosivos cerca de Belgrado causaron un gran incendio y un sismo de magnitud 2,8. Hay víctimas fatales, unos 700 heridos y evacuaciones."
+    },
+    {
+      "id": "21b2d2f19b",
+      "titulo": "Yemen: ataques aéreos dejan decenas de muertos y los hutíes amenazan a Arabia Saudita",
+      "bajada": "Una nueva escalada de violencia en Yemen dejó decenas de muertos tras una serie de ataques aéreos que los hutíes atribuyeron a Arabia Saudita. Entre los objetivos alcanzados figura una gasolinera…",
+      "url": "https://www.france24.com/es/video/20261212-yemen-ataques-a%C3%A9reos-dejan-decenas-de-muertos-y-los-hut%C3%ADes-amenazan-a-arabia-saudita",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-12T11:27:24-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -48,7 +63,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T21:17:00-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -63,20 +78,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T13:24:00-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b38e9a93f1",
-      "titulo": "Los últimos días de la tauromaquia en Colombia: ¿qué viene con el fin del 'olé'?",
-      "bajada": "Una ley aprobada por el Congreso y ratificada por la Corte Constitucional estipula la prohibición total de las corridas de toros y actividades afines en Colombia para el 22 de julio de 2027. La…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261213-los-%C3%BAltimos-d%C3%ADas-de-la-tauromaquia-en-colombia-qu%C3%A9-viene-con-el-fin-del-ol%C3%A9",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-12T21:56:27-03:00",
-      "puntaje": 65,
+      "puntaje": 68,
       "destacada": false,
       "resumen": ""
     },
@@ -89,9 +91,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T22:00:26-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Anglo American nombró a un vicepresidente para coordinar la emergencia por la contaminación del Mapocho, sumó asesores externos y construirá cuatro diques en Los Bronces."
     },
     {
       "id": "da9ae3b15b",
@@ -102,7 +104,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T22:04:00-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -115,9 +117,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T21:56:57-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Un ETF 2x sobre SK Hynix en Hong Kong subió más de 1.300% y luego cayó más de 80%. Corea del Sur suspendió nuevos productos apalancados y prohibió vender los existentes."
     },
     {
       "id": "09dbdd0be8",
@@ -128,7 +130,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T20:35:51-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": true,
       "resumen": ""
     },
@@ -141,9 +143,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T20:56:19-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": true,
       "resumen": "Deutsche Bank dice que el dólar podría caer más rápido que tras la burbuja puntocom si se deteriora la confianza en la IA. Hoy lo sostienen una Fed restrictiva y el gasto en IA."
+    },
+    {
+      "id": "5f517e1baa",
+      "titulo": "El desconocido holding sueco que acaba de asociarse a Raúl Bezanilla en Salomon",
+      "bajada": "En mayo compraron el 53,43% de Grylan, representante de marcas como Salomon y Wilson a las familias de Raúl Bezanilla, socio de Besalco, y Sebastián Ríos, CEO de Pucobre.",
+      "url": "http://www.df.cl/df-mas/por-dentro/el-desconocido-holding-sueco-que-acaba-de-asociarse-a-raul-bezanilla-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-12T22:26:29-03:00",
+      "puntaje": 52,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "319c64e3b1",
@@ -154,22 +169,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T17:40:41-03:00",
-      "puntaje": 53,
-      "destacada": true,
+      "puntaje": 51,
+      "destacada": false,
       "resumen": "El Ejecutivo envió al Congreso un mecanismo excepcional para que migrantes irregulares salgan voluntariamente por pasos habilitados, con condonación de multas. Podría operar hasta un año."
     },
     {
-      "id": "ed6d0be910",
-      "titulo": "Una de las mejores series de la historia tendrá videojuego. Fue tan buena que inspiró a Alan Wake y a muchos otros títulos de terror",
-      "bajada": "Twin Peaks es una serie que ha tenido una influencia enorme en la industria de los videojuegos. La obra de David Lynch y Mark Frost ha servido de inspiración para títulos muy reconocibles: Alan…",
-      "url": "https://www.3djuegos.com/juegos/twin-peaks-the-game/noticias/mejores-series-historia-tendra-videojuego-fue-buena-que-inspiro-a-alan-wake-a-muchos-otros-titulos-terror",
-      "fuente": "3DJuegos",
+      "id": "8ca02a2824",
+      "titulo": "Las acciones europeas podrían quedarse atrás frente a EE.UU. en 2027",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-podrian-rezagarse-frente-a-eeuu-en-2027-3963339",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T19:30:40-03:00",
-      "puntaje": 51,
+      "categoria": "acciones",
+      "publicado": "2026-12-12T08:04:03-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "Observer Interactive y Radical Forge desarrollan Twin Peaks: The Game, con Mark Frost y Paramount. Llegará a PC, PS5, Xbox Series y Switch 2, sin fecha confirmada."
+      "resumen": ""
     },
     {
       "id": "c0a2f3f5dd",
@@ -180,22 +195,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T16:08:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Diputados UDI piden la renuncia del director del INDH, Yerko Ljubetic, y anuncian indicaciones para reducir sus facultades en la reforma del Ejecutivo, que ya quita la facultad de querellarse."
     },
     {
-      "id": "3614442ddf",
-      "titulo": "PepsiCo estudia sucesión de su director ejecutivo ante caída de ventas en EE.UU.",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/pepsico-estudia-sucesion-de-su-director-ejecutivo-ante-caida-de-ventas-en-eeuu-3963421",
-      "fuente": "Investing.com",
+      "id": "ed6d0be910",
+      "titulo": "Una de las mejores series de la historia tendrá videojuego. Fue tan buena que inspiró a Alan Wake y a muchos otros títulos de terror",
+      "bajada": "Twin Peaks es una serie que ha tenido una influencia enorme en la industria de los videojuegos. La obra de David Lynch y Mark Frost ha servido de inspiración para títulos muy reconocibles: Alan…",
+      "url": "https://www.3djuegos.com/juegos/twin-peaks-the-game/noticias/mejores-series-historia-tendra-videojuego-fue-buena-que-inspiro-a-alan-wake-a-muchos-otros-titulos-terror",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-12T18:13:43-03:00",
-      "puntaje": 50,
+      "categoria": "gaming",
+      "publicado": "2026-12-12T19:30:40-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "Según el Wall Street Journal, la junta de PepsiCo evalúa posibles reemplazos del CEO Ramon Laguarta por el mal desempeño financiero, la caída de la acción y las dificultades en Norteamérica."
+      "resumen": "Observer Interactive y Radical Forge desarrollan Twin Peaks: The Game, con Mark Frost y Paramount. Llegará a PC, PS5, Xbox Series y Switch 2, sin fecha confirmada."
     },
     {
       "id": "b9bd0eb93e",
@@ -206,7 +221,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-12T15:14:58-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El excanciller argentino Faurie pidió a Chile pronunciarse sobre el buque Danstar y las Malvinas. El canciller chileno dice que las naves no necesitan permiso para cruzar Magallanes."
     },
@@ -219,7 +234,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T17:21:31-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Un informe de ING indica que los inversionistas minoristas de la eurozona lograron cerca de 16% en 2026 y destinaron más a fondos y ETF que a depósitos, aunque siguen apegados a activos locales."
     },
@@ -232,7 +247,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T18:01:20-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En 1962, 95 de 159 alumnas de un internado de Tanganica sufrieron ataques de risa incontrolable, que luego alcanzaron a unas mil personas. Nunca se halló causa; se atribuye a histeria colectiva."
     },
@@ -245,7 +260,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T18:21:38-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Bitcoin sube 2,3% y roza los USD 47.700 tras tocar cerca de USD 45.000, e intenta cortar nueve semanas de pérdidas. Los ETF de bitcoin en EE. UU. sumaron salidas por USD 197 millones."
     },
@@ -260,9 +275,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-12T14:01:24-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Jerome Chen, supervisor de VFX de Doomsday, culpa al auge del streaming, a artistas formados en videojuegos y a plazos ajustados del deterioro del CGI en el cine."
+    },
+    {
+      "id": "aa81d423fc",
+      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
+      "bajada": "El vicepresidente del Senado indicó que “nuestra primera prioridad es siempre defender la soberanía nacional”, en el marco de una serie de cuestionamientos de Argentina a la soberanía chilena en el…",
+      "url": "https://www.latercera.com/politica/noticia/moreira-pide-prudencia-tras-remocion-del-embajador-argentino-en-chile-y-llama-a-dar-prioridad-a-la-soberania-nacional/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-12T12:57:02-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Argentina llamó a su embajador Faurie a Buenos Aires por tensiones en el Estrecho de Magallanes. El senador Moreira (UDI) pidió prudencia y priorizar la soberanía nacional."
     },
     {
       "id": "f5c5479650",
@@ -273,7 +301,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T17:01:20-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "En 1966 la URSS apagó en 23 segundos el pozo de gas de Urta-Bulak, en Uzbekistán, que ardía desde 1963, con una bomba nuclear de 30 kilotones detonada a 1.500 metros de profundidad."
     },
@@ -286,22 +314,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T17:36:31-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un directivo de PlayStation Studios advirtió que los juegos de 200 millones de dólares son riesgosos. Propone títulos más pequeños y usar IA para abaratar el desarrollo."
-    },
-    {
-      "id": "aa81d423fc",
-      "titulo": "Moreira pide “prudencia” tras remoción del embajador argentino en Chile y llama a dar “prioridad a la soberanía nacional”",
-      "bajada": "El vicepresidente del Senado indicó que “nuestra primera prioridad es siempre defender la soberanía nacional”, en el marco de una serie de cuestionamientos de Argentina a la soberanía chilena en el…",
-      "url": "https://www.latercera.com/politica/noticia/moreira-pide-prudencia-tras-remocion-del-embajador-argentino-en-chile-y-llama-a-dar-prioridad-a-la-soberania-nacional/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-12T12:57:02-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Argentina llamó a su embajador Faurie a Buenos Aires por tensiones en el Estrecho de Magallanes. El senador Moreira (UDI) pidió prudencia y priorizar la soberanía nacional."
     },
     {
       "id": "2f094ef443",
@@ -312,7 +327,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T17:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -325,7 +340,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T17:00:17-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Ocho de las diez mayores criptomonedas subieron en 24 horas. Bitcoin avanzó 2,63 % hasta unos 44.336 euros, Ethereum 1,67 % y Solana lideró con 2,71 %."
     },
@@ -338,9 +353,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T17:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El estudio no quiso asegurar la famosa carrera de Forrest Gump, que costaría unos dos millones de dólares, y Tom Hanks y Zemeckis la pagaron de su bolsillo."
     },
     {
       "id": "beea60876b",
@@ -351,7 +366,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-12T15:16:22-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -364,7 +379,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Un estudio con diez hombres halló que ejercitarse a 0 °C hace usar más grasa como combustible, pero el frío reduce la fuerza en esfuerzos intensos y la sed, con riesgo de deshidratación."
     },
@@ -377,7 +392,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-12T16:03:20-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El socialista Borja Sanjuan cita a un profesor que recibió ofertas de alquiler superiores a su sueldo y dice que revela un desequilibrio entre salarios y rentas que exige intervenir el mercado."
     },
@@ -390,7 +405,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T17:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Primer (2004), de Shane Carruth, hecha con 7.000 dólares, sigue entre las películas más difíciles de entender. Un usuario de Reddit sostiene que su confusión es intencional y trata de una amistad."
     },
@@ -403,7 +418,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T15:58:49-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "La dificultad de minería de Bitcoin bajó 7,18% a 134,68 T, quinto recorte mayor a 6% en 2026, con el hashprice cerca de mínimos históricos."
     },
@@ -416,7 +431,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-12T16:04:07-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Cinco personas fueron detenidas en Aragua por presunta extorsión y tráfico de municiones; dos habrían usado USDT para enviar dinero a cabecillas. El CICPC aún no emite comunicado oficial."
     },
@@ -429,7 +444,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T16:14:35-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Valve lanzó SteamOS 3.9.8 con mejoras de fluidez y correcciones de color HDR10 y de Remote Play. La versión 3.10, en pruebas hace semanas, traerá novedades para gráficas AMD y NVIDIA."
     },
@@ -442,35 +457,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-12T16:45:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Murió a los 74 años Al Leong, actor de reparto conocido por interpretar villanos en películas de acción como Duro de matar. Falleció por complicaciones de un ACV sufrido en octubre."
-    },
-    {
-      "id": "7576c49b6f",
-      "titulo": "Por primera vez desde hace 14 años, en el año que viene no se presentará ningún nuevo pueblo más bonito de España",
-      "bajada": "Desde 2011, cada fin de año nuevos pueblos optaban a ese divino derecho a colgar el cartel de “ uno de Los Pueblos más Bonitos de España ”. Ha sido así durante 14 años y ha sido un motor para el…",
-      "url": "https://www.xataka.com/magnet/primera-vez-hace-14-anos-ano-que-viene-no-se-presentara-ningun-nuevo-pueblo-bonito-espana",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-12T15:01:19-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "En 2027 no se sumará ningún pueblo a la red de Los Pueblos más Bonitos de España, por primera vez en 14 años: ninguno de los 18 aspirantes pasó la auditoría. La red sigue en 126 socios."
-    },
-    {
-      "id": "2248764eb6",
-      "titulo": "Paapa Essiedu se ha leído los diarios de Alan Rickman para preparar a su Severus Snape en 'Harry Potter': \"Es un icono, una leyenda\"",
-      "bajada": "Interpretar a un personaje tan emblemático como Severus Snape no es precisamente una tarea sencilla. Y menos aún cuando el recuerdo de quien le dio vida en el cine sigue tan presente entre los…",
-      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-12T16:01:20-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
     },
     {
       "id": "d26bbe4f1d",
@@ -481,9 +470,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T11:43:15-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El gerente de Las Salinas (Copec) dice que el borrador del plan regulador de Viña del Mar, sin vivienda en el terreno, haría inviable su proyecto de US$ 1.000 millones. Venderían desde fines de 2028."
+    },
+    {
+      "id": "827598165b",
+      "titulo": "Dakota Johnson, sobre Antonio Banderas: \"Quiso a mi madre, a mí y a mis hermanos con tanta fuerza que cambió nuestras vidas para siempre\"",
+      "bajada": "En 1996, durante el rodaje de Evita en Budapest, Dakota Johnson tuvo ocasión de conocer a Madonna y entregarle una cesta de Pascua. Había viajado hasta la capital húngara, donde trabajaba Antonio…",
+      "url": "https://www.genbeta.com/actualidad/dakota-johnson-antonio-banderas-quiso-a-mi-madre-a-mi-a-mis-hermanos-tanta-fuerza-que-cambio-nuestras-vidas-para-siempre",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-12T14:31:27-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2248764eb6",
+      "titulo": "Paapa Essiedu se ha leído los diarios de Alan Rickman para preparar a su Severus Snape en 'Harry Potter': \"Es un icono, una leyenda\"",
+      "bajada": "Interpretar a un personaje tan emblemático como Severus Snape no es precisamente una tarea sencilla. Y menos aún cuando el recuerdo de quien le dio vida en el cine sigue tan presente entre los…",
+      "url": "https://www.espinof.com/actores-y-actrices/paapa-essiedu-se-ha-leido-diarios-alan-rickman-para-preparar-a-su-severus-snape-harry-potter-icono-leyenda",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-12T16:01:20-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Paapa Essiedu, quien será Snape en la serie de HBO, lee los diarios de Alan Rickman para preparar el papel. Dijo a Deadline que Rickman es un icono y una leyenda."
     },
     {
       "id": "970fdd0cb3",
@@ -494,7 +509,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T11:04:59-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Nissan destinará unos 1.300 millones de dólares a sus plantas de Tennessee y Misisipi para producir nuevos SUV, camionetas e híbridos. Prevé unos 1.500 empleos hasta 2030."
     },
@@ -507,35 +522,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-12T11:53:30-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Great Place To Work distinguió a 60 de 386 instituciones financieras de Brasil; lideran Itaú, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo. La remuneración sigue siendo lo peor evaluado."
-    },
-    {
-      "id": "af97e78166",
-      "titulo": "161 millones de reproducciones en solo 24 horas. Nunca antes una película de videojuegos había generado tanta expectación con su tráiler",
-      "bajada": "Pocos podían imaginar en 2019 que Sonic acabaría convirtiéndose en una de las franquicias cinematográficas de videojuegos más exitosas de la industria. Las críticas al diseño de Sonic en el tráiler…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-12T14:36:08-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
-    },
-    {
-      "id": "7976cc1591",
-      "titulo": "Richard Rogerson y el efecto de la IA en el empleo: “Las cosas van a cambiar, pero el cambio es la constante del mercado laboral”",
-      "bajada": "El académico de la Universidad de Princeton y experto en temas laborales y el impacto de la IA, desdramatiza la repercusión actual de esta tecnología. Además, dice que las políticas públicas deben…",
-      "url": "https://www.latercera.com/pulso/noticia/richard-rogerson-y-el-efecto-de-la-ia-en-el-empleo-las-cosas-van-a-cambiar-pero-el-cambio-es-la-constante-del-mercado-laboral/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-12T09:35:58-03:00",
       "puntaje": 39,
       "destacada": false,
-      "resumen": "El economista de Princeton Richard Rogerson dice que los datos aún no muestran una crisis laboral por la IA y propone más flexibilidad laboral, incentivos a innovar y el modelo danés."
+      "resumen": "Great Place To Work distinguió a 60 de 386 instituciones financieras de Brasil; lideran Itaú, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo. La remuneración sigue siendo lo peor evaluado."
     },
     {
       "id": "f913db232c",
@@ -551,6 +540,19 @@
       "resumen": "Tras la salida de Poduje y el ascenso de Gonzalo Arenas a Segegob, los partidos oficialistas piden un ajuste mayor. Kast habría dicho que no habrá más cambios por ahora; se perfila marzo."
     },
     {
+      "id": "af97e78166",
+      "titulo": "161 millones de reproducciones en solo 24 horas. Nunca antes una película de videojuegos había generado tanta expectación con su tráiler",
+      "bajada": "Pocos podían imaginar en 2019 que Sonic acabaría convirtiéndose en una de las franquicias cinematográficas de videojuegos más exitosas de la industria. Las críticas al diseño de Sonic en el tráiler…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/161-millones-reproducciones-solo-24-horas-nunca-antes-pelicula-videojuegos-habia-generado-tanta-expectacion-su-trailer",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-12T14:36:08-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "El primer tráiler de Sonic 4 sumó 161 millones de reproducciones en 24 horas, según Variety, una marca para una película de videojuegos. La cinta llega a cines españoles el 19 de marzo de 2027."
+    },
+    {
       "id": "c3dcec99e3",
       "titulo": "Qué fue de PSP Go, la desgraciada historia de la única consola que las tiendas se negaron a vender",
       "bajada": "¿Hubiese funcionado hoy en día? Todo apunta a que tendría más posibilidades gracias a ejemplos como Xbox Game Pass , pero está claro que PSP Go fue demasiado adelantada a su tiempo . El viento…",
@@ -559,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-12T12:15:26-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "La PSP Go salió en 2009 a 250 euros, sin lector UMD y solo digital. Varias tiendas se resistieron a venderla y Sony la descontinuó; la PS Vita de 2012 volvió al formato físico."
     },
@@ -611,7 +613,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-12T08:00:00-03:00",
-      "puntaje": 25,
+      "puntaje": 24,
       "destacada": false,
       "resumen": "DeepMind creó dos modelos de IA que redirigen electricidad cuando una línea se satura, con equipos ya existentes. Por ahora solo se probaron en simulaciones."
     }
