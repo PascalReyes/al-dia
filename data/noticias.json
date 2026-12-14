@@ -1,26 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-13T21:21:28-03:00",
+  "actualizado": "2026-12-13T22:21:37-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "33b018dad8",
-      "titulo": "Aumentan a 13 los muertos en Serbia, que declara luto nacional",
-      "bajada": "Los equipos de rescate hallaron dos cuerpos en casas cercanas a la fábrica afectada por masivas explosiones el sábado. El presidente interino pidió evitar especulaciones sobre las causas de la…",
-      "url": "https://www.dw.com/es/aumentan-a-13-los-muertos-en-serbia-que-declara-luto-nacional/a-80211996?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América",
-        "France 24",
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-13T07:40:00-03:00",
-      "puntaje": 87,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "93c13dc466",
       "titulo": "El gabinete de Kast bajo escrutinio",
@@ -33,7 +16,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T06:00:00-03:00",
-      "puntaje": 83,
+      "puntaje": 79,
       "destacada": true,
       "resumen": "Con 23 ministros bajo evaluación tras la salida de Poduje, el gobierno busca revertir su caída en la CEP (21%) con Arenas como vocero y un esquema que evita disputas públicas."
     },
@@ -45,39 +28,58 @@
       "fuente": "France 24",
       "otras_fuentes": [
         "El País América",
+        "DW Español",
         "Diario Financiero"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T16:03:18-03:00",
-      "puntaje": 71,
+      "puntaje": 78,
       "destacada": true,
       "resumen": "La cumbre del G20 en Miami contará con Xi Jinping como invitado. Trump confirmó que Putin participará de forma virtual y descartó invitar a Zelenski."
     },
     {
-      "id": "aa06b51e2d",
-      "titulo": "Protestas a favor y en contra del nuevo Gobierno israelí de Gadi Eisenkot",
-      "bajada": "Israel terminó una jornada marcada por las divisiones, luego de que este 12 de diciembre cientos de personas salieran a las calles a manifestarse. Tras la llegada del nuevo Ejecutivo de Gadi…",
-      "url": "https://www.france24.com/es/video/20261213-protestas-a-favor-y-en-contra-del-nuevo-gobierno-israel%C3%AD-de-gadi-eisenkot",
-      "fuente": "France 24",
+      "id": "33b018dad8",
+      "titulo": "Aumentan a 13 los muertos en Serbia, que declara luto nacional",
+      "bajada": "Los equipos de rescate hallaron dos cuerpos en casas cercanas a la fábrica afectada por masivas explosiones el sábado. El presidente interino pidió evitar especulaciones sobre las causas de la…",
+      "url": "https://www.dw.com/es/aumentan-a-13-los-muertos-en-serbia-que-declara-luto-nacional/a-80211996?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "Diario Financiero"
+        "France 24",
+        "BBC Mundo"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-12T21:30:40-03:00",
-      "puntaje": 68,
+      "publicado": "2026-12-13T07:40:00-03:00",
+      "puntaje": 75,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "172b7dc17c",
-      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
-      "bajada": "Ante la creciente inquietud del oficialismo por las cifras de desocupación, flanco que ya generó tensiones entre Hacienda y el gremialismo, el legislador de RN propuso dos nuevas medidas, entre…",
-      "url": "https://www.latercera.com/politica/noticia/diputado-schalper-rn-irrumpe-con-propuesta-alternativa-proempleo-tras-malentendido-entre-la-udi-y-quiroz/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T21:00:00-03:00",
-      "puntaje": 67,
+      "id": "bb87963b77",
+      "titulo": "Trump recibirá al nuevo primer ministro israelí, Eisenkot, en Mar-a-Lago este mes",
+      "bajada": "Según medios estadounidenses, la reunión tendrá lugar la semana del 21 de diciembre",
+      "url": "https://elpais.com/us/2026-12-13/trump-recibira-al-nuevo-primer-ministro-israeli-eisenkot-en-mar-a-lago-este-mes.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-13T19:37:25-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8623420de0",
+      "titulo": "Israel reabrirá embajada en Irlanda y regresará embajadora a España",
+      "bajada": "El nuevo gobierno israelí busca reparar las relaciones diplomáticas dañadas durante los último años de gestión de Netanyahu.",
+      "url": "https://www.dw.com/es/israel-reabrirá-embajada-en-irlanda-y-regresará-embajadora-a-españa/a-80213574?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-13T14:07:00-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -92,24 +94,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T15:56:13-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "puntaje": 63,
+      "destacada": false,
       "resumen": "León XIV nombró siete nuevos cardenales, entre ellos los arzobispos de París y Nueva York. Es su primera designación; el consistorio será el 22 de febrero."
     },
     {
-      "id": "256221dd36",
-      "titulo": "Putin intervendrá en el G20 a través de videoconferencia, según Trump",
-      "bajada": "Se espera que los líderes del G20 comiencen a llegar este domingo a Florida, para asistir a la cumbre organizada por Donald Trump en su campo de golf.",
-      "url": "https://www.dw.com/es/putin-intervendrá-en-el-g20-a-través-de-videoconferencia-según-trump/a-80211072?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-13T03:18:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
+      "id": "172b7dc17c",
+      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
+      "bajada": "Ante la creciente inquietud del oficialismo por las cifras de desocupación, flanco que ya generó tensiones entre Hacienda y el gremialismo, el legislador de RN propuso dos nuevas medidas, entre…",
+      "url": "https://www.latercera.com/politica/noticia/diputado-schalper-rn-irrumpe-con-propuesta-alternativa-proempleo-tras-malentendido-entre-la-udi-y-quiroz/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T21:00:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": "Schalper (RN) propone un contrato con subsidio reforzado y más FOGAPE, mientras Quiroz descarta por ahora nuevas medidas proempleo y el Gobierno pide esperar los resultados del plan Chile Despega."
+    },
+    {
+      "id": "d988e6dc27",
+      "titulo": "BP vende su negocio en el Mar del Norte a Serica Energy por hasta 3.600 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3600-millones-de-dolares-3963539",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T20:43:36-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": "BP vende su negocio del Mar del Norte a Serica por hasta US$3.600 millones: US$2.450 millones al cierre y el resto contingente. Incluye cuatro activos y unos 80.000 barriles diarios; cierra en 2027."
     },
     {
       "id": "8ac9a11d5a",
@@ -120,8 +133,47 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T20:40:27-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "18de42956e",
+      "titulo": "Microsoft alerta de una interrupción en sus servicios de Azure",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/microsoft-alerta-de-una-interrupcion-en-sus-servicios-de-azure-3963543",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T21:20:53-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c5e1f1b3da",
+      "titulo": "Anthropic espera hoy una avalancha de recomendaciones de la banca de inversión",
+      "bajada": "Anthropic puede recibir hoy una avalancha de nuevas coberturas sobre sus acciones porque acaba el periodo de veto para que los bancos de inversión que trabajaron en su salida a Bolsa pueda lanzar…",
+      "url": "https://www.expansion.com/mercados/2026/12/14/anthropic-espera-hoy-avalancha-recomendaciones-banca-inversion.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T21:21:00-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "89515f6191",
+      "titulo": "Suiza emerge también como refugio en Bolsa frente a la IA",
+      "bajada": "El franco suizo es uno de los activos refugio por excelencia. Pero más allá del mercado de divisas, las previsiones de los analistas para 2027 incluyen entre sus preferencias a la Bolsa de Zurich…",
+      "url": "https://www.expansion.com/mercados/2026/12/14/suiza-emerge-tambien-refugio-bolsa-frente-ia.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T21:25:35-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -133,48 +185,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T20:36:02-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d988e6dc27",
-      "titulo": "BP vende su negocio en el Mar del Norte a Serica Energy por hasta 3.600 millones de dólares",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3600-millones-de-dolares-3963539",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T20:43:36-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c2d73759c9",
-      "titulo": "BlackRock pide al nuevo Gobierno mantener la cuenta de inversión",
-      "bajada": "La mayor gestora del mundo valora la creación de este vehículo, aunque cuestiona alguno de sus límites, como el sesgo hacia Europa, y Reclama más incentivos para llevar el ahorro a inversión. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/14/blackrock-pide-nuevo-gobierno-mantener-cuenta-inversion.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T20:19:27-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c6f68dd3dc",
-      "titulo": "Wall Street anticipa un dólar más fuerte en 2027 por el auge de la IA y las alzas de tasas de la Fed",
-      "bajada": "JPMorgan, Deutsche Bank y Morgan Stanley prevén que la fortaleza de la moneda estadounidense se prolongue, respaldada por los mayores rendimientos y la entrada de capitales extranjeros.",
-      "url": "https://www.bloomberglinea.com/mercados/wall-street-anticipa-un-dolar-mas-fuerte-en-2027-por-el-auge-de-la-ia-y-las-alzas-de-tasas-de-la-fed/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T20:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "JPMorgan, Deutsche Bank y Morgan Stanley prevén un dólar más fuerte hasta 2027, por el capital que atrae la IA y las alzas de tasas de la Fed ante la inflación energética."
+      "resumen": "Woolworths mantiene suspendidas sus compras en línea sin fecha de reapertura tras el ciberataque de diciembre, que ya afectó ventas por unos US$117 millones. Sus acciones cayeron cerca de 3%."
     },
     {
       "id": "9c54bda4c2",
@@ -187,7 +200,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-13T06:10:00-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -200,7 +213,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T10:54:23-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -213,22 +226,24 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T17:11:04-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Squella, Balladares y Ramírez valoran avances del primer año de Kast y piden priorizar empleo y economía en la segunda etapa, antes del comité político ampliado del lunes."
     },
     {
-      "id": "38ca4fc860",
-      "titulo": "UBS prevé que el crecimiento de beneficios impulsará las bolsas europeas en 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/ubs-preve-que-el-crecimiento-de-beneficios-impulsara-las-bolsas-europeas-en-2027-3963525",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T18:52:59-03:00",
-      "puntaje": 55,
+      "id": "420632c995",
+      "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+      "bajada": "Autoridades ponen en duda la preparación de Los Bronces, yacimiento controlado y operado por Anglo American, ante los intensos deshielos que se esperaban. La primera descarga de aguas contaminadas…",
+      "url": "https://www.latercera.com/pulso/noticia/las-incognitas-del-desastre-en-los-bronces-que-contamino-el-rio-mapocho/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T07:00:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "UBS proyecta que las utilidades por acción europeas crezcan 13% en 2027, sobre el 8-9% del consenso, y fija en 750 puntos su meta para el índice STOXX 600."
+      "resumen": ""
     },
     {
       "id": "477865c60c",
@@ -239,24 +254,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T19:19:44-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La nueva versión de Discord, reescrita en Rust sin Electron, usó 57 MB de RAM en una prueba, frente a 607 MB. Está en acceso anticipado para Nitro y será gratuita en 2027."
     },
     {
-      "id": "8bae1581f6",
-      "titulo": "Anglo American incorpora expertos externos y refuerza obras para coordinar respuesta a la contaminación del río Mapocho",
-      "bajada": "La compañía designó a un vicepresidente para coordinar las labores y anunció la construcción de cuatro diques en el área San Francisco. Las medidas se implementarán mientras continúa el monitoreo…",
-      "url": "https://www.latercera.com/pulso/noticia/anglo-american-incorpora-expertos-externos-y-refuerza-obras-para-coordinar-respuesta-a-la-contaminacion-del-rio-mapocho/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-12T22:00:26-03:00",
-      "puntaje": 52,
+      "id": "d0ee38678b",
+      "titulo": "Cathie Wood sigue vendiendo Nvidia mientras la acción devuelve su rally del 31% impulsado por Huang",
+      "bajada": "ARK de Cathie Wood vendió $6.9M más en Nvidia mientras la acción devolvía su rally del 31%. Su venta de noviembre superó el valor de hoy por $16M. El post Cathie Wood sigue vendiendo Nvidia mientras…",
+      "url": "https://es.beincrypto.com/cathie-wood-ark-venta-nvidia-ida-y-vuelta/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-13T18:29:15-03:00",
+      "puntaje": 49,
       "destacada": false,
-      "resumen": "Anglo American anunció medidas en Los Bronces por contaminación con manganeso en el Mapocho, que detuvo seis plantas sanitarias. La SMA investiga y tres municipios evalúan demandas."
+      "resumen": ""
     },
     {
       "id": "ec0042e7ba",
@@ -267,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T18:32:25-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -280,22 +293,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T18:01:19-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Un manual de 1944 de la OSS, precursora de la CIA, proponía sabotear economías enemigas con ineficiencias simples, como alargar reuniones. Hoy sirve de lección sobre malas prácticas en empresas."
     },
     {
-      "id": "d0ee38678b",
-      "titulo": "Cathie Wood sigue vendiendo Nvidia mientras la acción devuelve su rally del 31% impulsado por Huang",
-      "bajada": "ARK de Cathie Wood vendió $6.9M más en Nvidia mientras la acción devolvía su rally del 31%. Su venta de noviembre superó el valor de hoy por $16M. El post Cathie Wood sigue vendiendo Nvidia mientras…",
-      "url": "https://es.beincrypto.com/cathie-wood-ark-venta-nvidia-ida-y-vuelta/",
-      "fuente": "BeInCrypto",
+      "id": "7810b9caa7",
+      "titulo": "Menos renuncias, más despidos y búsquedas más largas: el nuevo rostro del desempleo en el país",
+      "bajada": "Un estudio de Horizontal puso en perspectiva las cifras del momento que enfrenta el mercado laboral versus los signos previos a la pandemia.",
+      "url": "http://www.df.cl/economia-y-politica/laboral-personas/menos-renuncias-mas-despidos-y-busquedas-mas-largas-el-nuevo-rostro-del",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T18:29:15-03:00",
-      "puntaje": 51,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T15:54:07-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un estudio de Horizontal con datos del INE muestra que los despidos pesan más y las renuncias menos entre los desocupados que en 2019, y que buscar trabajo toma más: 7,4 meses en hombres."
     },
     {
       "id": "11ef63c406",
@@ -306,7 +319,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T17:55:51-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -319,20 +332,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T18:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7810b9caa7",
-      "titulo": "Menos renuncias, más despidos y búsquedas más largas: el nuevo rostro del desempleo en el país",
-      "bajada": "Un estudio de Horizontal puso en perspectiva las cifras del momento que enfrenta el mercado laboral versus los signos previos a la pandemia.",
-      "url": "http://www.df.cl/economia-y-politica/laboral-personas/menos-renuncias-mas-despidos-y-busquedas-mas-largas-el-nuevo-rostro-del",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T15:54:07-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -345,7 +345,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T13:51:28-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El ministro Arrau acusa falta de voluntad en el Senado y espera tramitar la agenda ACOT en el último tramo del año; dice que ocho proyectos ya avanzaron y la mayoría es ley."
     },
@@ -358,22 +358,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T17:01:24-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La selección artificial hizo que el pollo de engorde actual sea una subespecie distinta de la de 1950. Se sacrifican unos 83.000 millones de animales al año y la EFSA advierte por su bienestar."
-    },
-    {
-      "id": "f5586d2d0a",
-      "titulo": "Ya no tienes excusa para no reclamar los juegos gratis de Steam y Epic Games Store. Hay una herramienta que lo hace automáticamente por ti",
-      "bajada": "Si llevas unos cuantos años jugando en PC, es bastante probable que tengas decenas o incluso cientos de videojuegos en tu biblioteca de Epic Games Store que has conseguido gratis cada semana. Algo…",
-      "url": "https://www.3djuegos.com/pc/noticias/no-tienes-excusa-para-no-reclamar-juegos-gratis-steam-epic-games-store-hay-herramienta-que-hace-automaticamente-ti",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T17:02:00-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Free Game Claimer, extensión creada por un desarrollador independiente, reclama solos los juegos gratis de Steam, Epic, GOG y otras tiendas, siempre que el navegador esté abierto."
     },
     {
       "id": "834422e3b5",
@@ -384,9 +371,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T17:30:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El guion original era un drama oscuro sobre drogas y prostitución, con final trágico. Disney lo transformó en comedia romántica con Garry Marshall y Julia Roberts."
+    },
+    {
+      "id": "0188f666f8",
+      "titulo": "Caso Firmas: Karina Delfino plantea que senador Castro “debiera dar un paso al costado” de la jefatura de comité",
+      "bajada": "La secretaria general del PS remarcó que la situación está siendo abordada por el propio comité, incluso señaló que en el cónclave de la oposición no se discutió sobre el tema.",
+      "url": "https://www.latercera.com/politica/noticia/caso-firmas-karina-delfino-plantea-que-senador-castro-debiera-dar-un-paso-al-costado-de-la-jefatura-de-comite/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T12:23:59-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "e4850cb8dc",
@@ -397,7 +397,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La NASA usa en Ohio la Space Power Facility, la mayor cámara de vacío del mundo, para simular el espacio. Allí probó los airbags de Mars Pathfinder y la nave Orion de Artemis."
     },
@@ -410,22 +410,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "En Krummhörn, Alemania, un agricultor derribó con tractores un aerogenerador de 37 toneladas parado hace años. Las autoridades lo vieron irregular y el caso llegó a tribunales."
     },
     {
-      "id": "1dcc516036",
-      "titulo": "Yeomans acusa retroceso en derechos laborales y pide reactivar IFE por desempleo",
-      "bajada": "La presidenta del Frente Amplio cuestionó las medidas impulsadas por el Ejecutivo frente al desempleo y advirtió sobre eventuales retrocesos en derechos laborales. Además, sostuvo que su sector…",
-      "url": "https://www.latercera.com/politica/noticia/yeomans-acusa-retroceso-en-derechos-laborales-y-pide-reactivar-ife-por-desempleo/",
-      "fuente": "La Tercera",
+      "id": "f5586d2d0a",
+      "titulo": "Ya no tienes excusa para no reclamar los juegos gratis de Steam y Epic Games Store. Hay una herramienta que lo hace automáticamente por ti",
+      "bajada": "Si llevas unos cuantos años jugando en PC, es bastante probable que tengas decenas o incluso cientos de videojuegos en tu biblioteca de Epic Games Store que has conseguido gratis cada semana. Algo…",
+      "url": "https://www.3djuegos.com/pc/noticias/no-tienes-excusa-para-no-reclamar-juegos-gratis-steam-epic-games-store-hay-herramienta-que-hace-automaticamente-ti",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T11:47:10-03:00",
-      "puntaje": 45,
+      "categoria": "gaming",
+      "publicado": "2026-12-13T17:02:00-03:00",
+      "puntaje": 44,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Free Game Claimer, extensión creada por un desarrollador independiente, reclama solos los juegos gratis de Steam, Epic, GOG y otras tiendas, siempre que el navegador esté abierto."
     },
     {
       "id": "d1cc133e5f",
@@ -436,7 +436,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T13:20:37-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Grau acusa al gobierno de Kast de apostar solo por bajar impuestos y recortar inversión pública, y advierte que dejará más débil el fisco hacia 2030. Defiende un Estado activo."
     },
@@ -449,7 +449,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T13:28:05-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La ministra Rincón anunció que las cuentas de la luz bajarán 4,4% en promedio desde enero de 2027, con más rebajas en 2028. El subsidio eléctrico de 2027 cubrirá ambos semestres."
     },
@@ -462,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T14:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Un blog del FMI firmado por Tenreyro y Valdés dice que postergar el ajuste fiscal sube intereses y riesgos. Propone recortes focalizados en un plan creíble de mediano plazo."
     },
@@ -475,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T15:01:21-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El artículo advierte que no hay pruebas generales de que mover los ojos mejore el cerebro: los ejercicios oculares solo tienen respaldo en usos médicos, como la rehabilitación vestibular."
     },
@@ -488,7 +488,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T15:47:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Mundfish presentó el primer tráiler de The CUBE, un RPG de disparos multijugador ambientado en un cubo flotante que cambia sus biomas al rotar. Aún sin fecha; hay inscripciones para pruebas en PC."
     },
@@ -501,7 +501,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T16:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -514,7 +514,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Nintendo desarrolló Project Iris, una Game Boy de tercera generación, pero la canceló en 2004 tras el anuncio de la PSP. En su lugar lanzó la Nintendo DS, que vendió 154 millones."
     },
@@ -527,7 +527,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La actriz de The Acolyte calificó de grotesco el racismo del fandom contra sus compañeros de reparto. Dice que las críticas a la serie son válidas, pero el acoso a actores no se tolera."
     },
@@ -540,7 +540,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T15:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "'Hancock' (2008) recaudó más de 629 millones de dólares, pero Iron Man y Batman la opacaron. Se planeó una secuela en 2009, que nunca avanzó."
     },
@@ -553,7 +553,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T14:01:22-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Javier Gutiérrez defiende que se hagan más películas sobre la Guerra Civil, pese a quienes creen que ya hay demasiadas. Dice que le interesaría participar en una de esa época."
     },
@@ -566,7 +566,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-13T09:00:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "La economía de Taiwán crecería hasta 13,28% en 2026, su mayor alza desde 1978, impulsada por la IA y exportaciones de unos US$938.640 millones. Depende de TSMC y de las tensiones EE. UU.-China."
     },
@@ -579,9 +579,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla."
+    },
+    {
+      "id": "052570b494",
+      "titulo": "Startup que construyó su producto en Caracas lleva a Kalshi una nueva forma de cubrir riesgos del comercio en Latam",
+      "bajada": "La empresa, fundada por dos mexicanos y respaldada por Casa212, levantó US$650.000 y prepara su expansión regional.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/startup-que-construyo-su-producto-en-caracas-lleva-a-kalshi-una-nueva-forma-de-cubrir-riesgos-del-comercio-en-latam/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-13T02:00:00-03:00",
+      "puntaje": 33,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1e535bc7f9",
@@ -592,7 +605,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:00-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": ""
     },
@@ -605,20 +618,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 33,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9cc4022014",
-      "titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
-      "bajada": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
-      "url": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-13T01:30:01-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": ""
     }
