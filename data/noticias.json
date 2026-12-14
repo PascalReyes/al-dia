@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-13T20:21:16-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-13T21:21:28-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -17,9 +17,25 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T07:40:00-03:00",
-      "puntaje": 84,
+      "puntaje": 87,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "93c13dc466",
+      "titulo": "El gabinete de Kast bajo escrutinio",
+      "bajada": "Tras la salida de Iván Poduje del gabinete y el ascenso de Gonzalo Arenas en la vocería de gobierno, comenzó a correr el plazo para una evaluación general del equipo ministerial. Todos los…",
+      "url": "https://www.latercera.com/politica/noticia/el-gabinete-de-kast-bajo-escrutinio/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa",
+        "Ex-Ante"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T06:00:00-03:00",
+      "puntaje": 83,
+      "destacada": true,
+      "resumen": "Con 23 ministros bajo evaluación tras la salida de Poduje, el gobierno busca revertir su caída en la CEP (21%) con Arenas como vocero y un esquema que evita disputas públicas."
     },
     {
       "id": "541b02b480",
@@ -29,12 +45,11 @@
       "fuente": "France 24",
       "otras_fuentes": [
         "El País América",
-        "DW Español",
         "Diario Financiero"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T16:03:18-03:00",
-      "puntaje": 82,
+      "puntaje": 71,
       "destacada": true,
       "resumen": "La cumbre del G20 en Miami contará con Xi Jinping como invitado. Trump confirmó que Putin participará de forma virtual y descartó invitar a Zelenski."
     },
@@ -49,7 +64,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-12T21:30:40-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "172b7dc17c",
+      "titulo": "Diputado Schalper (RN) irrumpe con propuesta alternativa proempleo tras “malentendido” entre la UDI y Quiroz",
+      "bajada": "Ante la creciente inquietud del oficialismo por las cifras de desocupación, flanco que ya generó tensiones entre Hacienda y el gremialismo, el legislador de RN propuso dos nuevas medidas, entre…",
+      "url": "https://www.latercera.com/politica/noticia/diputado-schalper-rn-irrumpe-con-propuesta-alternativa-proempleo-tras-malentendido-entre-la-udi-y-quiroz/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-13T21:00:00-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -64,7 +92,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T15:56:13-03:00",
-      "puntaje": 70,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "León XIV nombró siete nuevos cardenales, entre ellos los arzobispos de París y Nueva York. Es su primera designación; el consistorio será el 22 de febrero."
     },
@@ -79,24 +107,61 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-13T03:18:00-03:00",
-      "puntaje": 68,
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "93c13dc466",
-      "titulo": "El gabinete de Kast bajo escrutinio",
-      "bajada": "Tras la salida de Iván Poduje del gabinete y el ascenso de Gonzalo Arenas en la vocería de gobierno, comenzó a correr el plazo para una evaluación general del equipo ministerial. Todos los…",
-      "url": "https://www.latercera.com/politica/noticia/el-gabinete-de-kast-bajo-escrutinio/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T06:00:00-03:00",
+      "id": "8ac9a11d5a",
+      "titulo": "Dónde se concentran los supermercados en Santiago y qué cadenas dominan el negocio",
+      "bajada": "Un catastro elaborado por la consultora inmobiliaria Colliers identificó 329 supermercados ligados a grandes cadenas y más de 1,25 millones de metros cuadrados construidos en… Lee la nota completa…",
+      "url": "https://www.ex-ante.cl/negocios/ranking-cadenas-supermercados-santiago/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T20:40:27-03:00",
       "puntaje": 63,
       "destacada": true,
-      "resumen": "Con 23 ministros bajo evaluación tras la salida de Poduje, el gobierno busca revertir su caída en la CEP (21%) con Arenas como vocero y un esquema que evita disputas públicas."
+      "resumen": ""
+    },
+    {
+      "id": "fa0370c83d",
+      "titulo": "Woolworths mantiene cerradas sus compras online tras un ciberataque",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/woolworths-mantiene-cerradas-sus-compras-online-tras-un-ciberataque-3963536",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T20:36:02-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d988e6dc27",
+      "titulo": "BP vende su negocio en el Mar del Norte a Serica Energy por hasta 3.600 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/bp-vende-su-negocio-en-el-mar-del-norte-a-serica-energy-por-hasta-3600-millones-de-dolares-3963539",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T20:43:36-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c2d73759c9",
+      "titulo": "BlackRock pide al nuevo Gobierno mantener la cuenta de inversión",
+      "bajada": "La mayor gestora del mundo valora la creación de este vehículo, aunque cuestiona alguno de sus límites, como el sesgo hacia Europa, y Reclama más incentivos para llevar el ahorro a inversión. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/14/blackrock-pide-nuevo-gobierno-mantener-cuenta-inversion.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-13T20:19:27-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "c6f68dd3dc",
@@ -107,9 +172,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-13T20:00:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "JPMorgan, Deutsche Bank y Morgan Stanley prevén un dólar más fuerte hasta 2027, por el capital que atrae la IA y las alzas de tasas de la Fed ante la inflación energética."
     },
     {
       "id": "9c54bda4c2",
@@ -122,22 +187,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-13T06:10:00-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "38ca4fc860",
-      "titulo": "UBS prevé que el crecimiento de beneficios impulsará las bolsas europeas en 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/ubs-preve-que-el-crecimiento-de-beneficios-impulsara-las-bolsas-europeas-en-2027-3963525",
-      "fuente": "Investing.com",
+      "id": "8469c13fc5",
+      "titulo": "Se prevé que las ventas de SpaceX casi se cuadrupliquen en 2027, por delante de Anthropic y Nvidia",
+      "bajada": "Wall Street prevé que las ventas de SpaceX aumenten un 270% en 2027, superando a Anthropic y Nvidia. Mira lo que cada acción ya descuenta en su precio. El post Se prevé que las ventas de SpaceX casi…",
+      "url": "https://es.beincrypto.com/spacex-anthropic-nvidia-crecimiento-ventas-2027/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T18:52:59-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": "UBS proyecta que las utilidades por acción europeas crezcan 13% en 2027, sobre el 8-9% del consenso, y fija en 750 puntos su meta para el índice STOXX 600."
+      "categoria": "cripto",
+      "publicado": "2026-12-13T10:54:23-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c0cc1d5b38",
@@ -148,22 +213,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T17:11:04-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": "Squella, Balladares y Ramírez valoran avances del primer año de Kast y piden priorizar empleo y economía en la segunda etapa, antes del comité político ampliado del lunes."
     },
     {
-      "id": "3f9e447498",
-      "titulo": "Quiénes están detrás de la empresa israelí que controla el controversial proyecto Sea Lion en las Malvinas",
-      "bajada": "Al frente de la compañía está Gideon Tadmor, un empresario clave de la industria energética de Israel, junto a una cúpula de directivos que quedó… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/negocios/malvinas-sea-lion-proyecto-petrolero/",
-      "fuente": "Ex-Ante",
+      "id": "38ca4fc860",
+      "titulo": "UBS prevé que el crecimiento de beneficios impulsará las bolsas europeas en 2027",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/ubs-preve-que-el-crecimiento-de-beneficios-impulsara-las-bolsas-europeas-en-2027-3963525",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T17:58:30-03:00",
-      "puntaje": 57,
-      "destacada": true,
-      "resumen": ""
+      "categoria": "acciones",
+      "publicado": "2026-12-13T18:52:59-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "UBS proyecta que las utilidades por acción europeas crezcan 13% en 2027, sobre el 8-9% del consenso, y fija en 750 puntos su meta para el índice STOXX 600."
     },
     {
       "id": "477865c60c",
@@ -174,35 +239,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T19:19:44-03:00",
-      "puntaje": 57,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La nueva versión de Discord, reescrita en Rust sin Electron, usó 57 MB de RAM en una prueba, frente a 607 MB. Está en acceso anticipado para Nitro y será gratuita en 2027."
-    },
-    {
-      "id": "8ac9a11d5a",
-      "titulo": "Dónde se concentran los supermercados en Santiago y qué cadenas dominan el negocio",
-      "bajada": "Un catastro elaborado por la consultora inmobiliaria Colliers identificó 329 supermercados ligados a grandes cadenas y más de 1,25 millones de metros cuadrados construidos en… Lee la nota completa…",
-      "url": "https://www.ex-ante.cl/negocios/ranking-cadenas-supermercados-santiago/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T17:30:27-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ec0042e7ba",
-      "titulo": "Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta una postura firme como Michael Saylor",
-      "bajada": "Vitalik Buterin dice que un ataque de IA a Ethereum acabaría con el 90% de su riqueza. Él y Saylor aún se niegan a vender. El post Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta…",
-      "url": "https://es.beincrypto.com/vitalik-saylor-apocalipsis-ia-no-se-vendera/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T18:32:25-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "8bae1581f6",
@@ -215,22 +254,20 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-12T22:00:26-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Anglo American anunció medidas en Los Bronces por contaminación con manganeso en el Mapocho, que detuvo seis plantas sanitarias. La SMA investiga y tres municipios evalúan demandas."
     },
     {
-      "id": "c0aa3d444b",
-      "titulo": "Criteria: 65% está en desacuerdo con decisión de Kast de sacar a Poduje (Lea aquí la encuesta)",
-      "bajada": "Por su parte, la aprobación del Presidente José Antonio Kast bajó 3 puntos porcentuales en una semana, llegando a 19%. La desaprobación, en tanto, subió… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/criteria-65-desacuerdo-kast-salida-poduje/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-13T10:59:47-03:00",
-      "puntaje": 54,
+      "id": "ec0042e7ba",
+      "titulo": "Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta una postura firme como Michael Saylor",
+      "bajada": "Vitalik Buterin dice que un ataque de IA a Ethereum acabaría con el 90% de su riqueza. Él y Saylor aún se niegan a vender. El post Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta…",
+      "url": "https://es.beincrypto.com/vitalik-saylor-apocalipsis-ia-no-se-vendera/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-13T18:32:25-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -243,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T18:01:19-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un manual de 1944 de la OSS, precursora de la CIA, proponía sabotear economías enemigas con ineficiencias simples, como alargar reuniones. Hoy sirve de lección sobre malas prácticas en empresas."
     },
@@ -256,7 +293,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T18:29:15-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -269,7 +306,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T17:55:51-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -282,33 +319,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-13T18:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "d3a9d1f6b1",
-      "titulo": "Comemos tanto pollo que lo hemos convertido en otro animal: el de hoy pesa hasta cinco veces más que el de los años 50",
-      "bajada": "Cuando los arqueólogos del futuro investiguen las primeras décadas del siglo XXI, encontrarán muchas cosas: montañas de plástico, millones de botellas de vidrio, toneladas métricas de cemento, capas…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/comemos-pollo-que-hemos-convertido-otro-animal-hoy-pesa-cinco-veces-que-anos-50",
-      "fuente": "Xataka",
+      "id": "7810b9caa7",
+      "titulo": "Menos renuncias, más despidos y búsquedas más largas: el nuevo rostro del desempleo en el país",
+      "bajada": "Un estudio de Horizontal puso en perspectiva las cifras del momento que enfrenta el mercado laboral versus los signos previos a la pandemia.",
+      "url": "http://www.df.cl/economia-y-politica/laboral-personas/menos-renuncias-mas-despidos-y-busquedas-mas-largas-el-nuevo-rostro-del",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-13T17:01:24-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "La selección artificial hizo que el pollo de engorde actual sea una subespecie distinta de la de 1950. Se sacrifican unos 83.000 millones de animales al año y la EFSA advierte por su bienestar."
-    },
-    {
-      "id": "1500c19b94",
-      "titulo": "Las acciones de SpaceX enfrentan el principal riesgo de IPO mientras llega el primer propulsor Starship de Elon Musk a Florida",
-      "bajada": "El primer propulsor Starship de Florida de SpaceX llegó al Centro Espacial Kennedy. Mira por qué su presentación de IPO clasifica a Starship como su principal riesgo. El post Las acciones de SpaceX…",
-      "url": "https://es.beincrypto.com/spacex-starship-impulsor-florida-riesgo-opv/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-13T17:30:48-03:00",
-      "puntaje": 51,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T15:54:07-03:00",
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -321,22 +345,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-13T13:51:28-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El ministro Arrau acusa falta de voluntad en el Senado y espera tramitar la agenda ACOT en el último tramo del año; dice que ocho proyectos ya avanzaron y la mayoría es ley."
     },
     {
-      "id": "834422e3b5",
-      "titulo": "'Pretty Woman' iba a llamarse '3000' y no era una comedia romántica: así convirtió Disney un drama sobre drogas en un clásico eterno",
-      "bajada": "El clásico de Julia Roberts estuvo a punto de no ser la película que todos conocemos, pero por suerte Disney no quiso seguir con el plan original",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236915/",
-      "fuente": "SensaCine",
+      "id": "d3a9d1f6b1",
+      "titulo": "Comemos tanto pollo que lo hemos convertido en otro animal: el de hoy pesa hasta cinco veces más que el de los años 50",
+      "bajada": "Cuando los arqueólogos del futuro investiguen las primeras décadas del siglo XXI, encontrarán muchas cosas: montañas de plástico, millones de botellas de vidrio, toneladas métricas de cemento, capas…",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/comemos-pollo-que-hemos-convertido-otro-animal-hoy-pesa-cinco-veces-que-anos-50",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-13T17:30:00-03:00",
-      "puntaje": 50,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-13T17:01:24-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La selección artificial hizo que el pollo de engorde actual sea una subespecie distinta de la de 1950. Se sacrifican unos 83.000 millones de animales al año y la EFSA advierte por su bienestar."
     },
     {
       "id": "f5586d2d0a",
@@ -347,9 +371,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T17:02:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Free Game Claimer, extensión creada por un desarrollador independiente, reclama solos los juegos gratis de Steam, Epic, GOG y otras tiendas, siempre que el navegador esté abierto."
+    },
+    {
+      "id": "834422e3b5",
+      "titulo": "'Pretty Woman' iba a llamarse '3000' y no era una comedia romántica: así convirtió Disney un drama sobre drogas en un clásico eterno",
+      "bajada": "El clásico de Julia Roberts estuvo a punto de no ser la película que todos conocemos, pero por suerte Disney no quiso seguir con el plan original",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236915/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-13T17:30:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "El guion original era un drama oscuro sobre drogas y prostitución, con final trágico. Disney lo transformó en comedia romántica con Garry Marshall y Julia Roberts."
     },
     {
       "id": "e4850cb8dc",
@@ -360,7 +397,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La NASA usa en Ohio la Space Power Facility, la mayor cámara de vacío del mundo, para simular el espacio. Allí probó los airbags de Mars Pathfinder y la nave Orion de Artemis."
     },
@@ -373,61 +410,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En Krummhörn, Alemania, un agricultor derribó con tractores un aerogenerador de 37 toneladas parado hace años. Las autoridades lo vieron irregular y el caso llegó a tribunales."
     },
     {
-      "id": "0188f666f8",
-      "titulo": "Caso Firmas: Karina Delfino plantea que senador Castro “debiera dar un paso al costado” de la jefatura de comité",
-      "bajada": "La secretaria general del PS remarcó que la situación está siendo abordada por el propio comité, incluso señaló que en el cónclave de la oposición no se discutió sobre el tema.",
-      "url": "https://www.latercera.com/politica/noticia/caso-firmas-karina-delfino-plantea-que-senador-castro-debiera-dar-un-paso-al-costado-de-la-jefatura-de-comite/",
+      "id": "1dcc516036",
+      "titulo": "Yeomans acusa retroceso en derechos laborales y pide reactivar IFE por desempleo",
+      "bajada": "La presidenta del Frente Amplio cuestionó las medidas impulsadas por el Ejecutivo frente al desempleo y advirtió sobre eventuales retrocesos en derechos laborales. Además, sostuvo que su sector…",
+      "url": "https://www.latercera.com/politica/noticia/yeomans-acusa-retroceso-en-derechos-laborales-y-pide-reactivar-ife-por-desempleo/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-13T12:23:59-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "La secretaria general del PS dijo que la decisión sobre el senador Castro corresponde al comité. La Fiscalía investiga posible falsificación de instrumento público en el Presupuesto 2027."
-    },
-    {
-      "id": "6753f6940d",
-      "titulo": "Rincón aborda reducción tarifaria del 4,4% en cuentas de la luz para enero de 2027 y proyecta situación para 2028",
-      "bajada": "Sobre las altas cifras de desempleo, la ministra de Energía indicó que es “injusto” culpar meramente a la cartera del Trabajo. “Ponerle las fichas a que se genere me parece un poco injusto porque el…",
-      "url": "https://www.latercera.com/pulso/noticia/rincon-aborda-reduccion-tarifaria-del-44-en-cuentas-de-la-luz-para-enero-de-2027-y-proyecta-situacion-para-2028/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-13T13:28:05-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "La ministra Rincón anunció que las cuentas de la luz bajarán 4,4% en promedio desde enero de 2027, con más rebajas en 2028. El subsidio eléctrico de 2027 cubrirá ambos semestres."
-    },
-    {
-      "id": "bf3df98862",
-      "titulo": "Si en Let's Go elegiste a Pikachu o a Eevee, ahora los dos decoran ratón, teclado, cascos y alfombrilla",
-      "bajada": "Pokémon cumple 30 años este año y Razer lo está celebrando con varias ediciones especiales de sus periféricos, como las de Charizard, Gengar o la pareja formada por Espeon y Umbreon. La nueva…",
-      "url": "https://www.eurogamer.es/si-en-lets-go-elegiste-a-pikachu-o-a-eevee-ahora-los-dos-decoran-raton-teclado-cascos-y-alfombrilla",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T16:00:00-03:00",
-      "puntaje": 47,
+      "publicado": "2026-12-13T11:47:10-03:00",
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "bb605269ad",
-      "titulo": "Iba a existir una tercera generación de Game Boy, pero Nintendo la sacrificó para ganar a Sony",
-      "bajada": "A día de hoy, resulta difícil imaginar la historia de las consolas portátiles de Nintendo sin la llegada de la doble pantalla o los controles táctiles de Nintendo DS. Sin embargo, a principios de…",
-      "url": "https://www.vidaextra.com/hardware/iba-a-existir-tercera-generacion-game-boy-nintendo-sacrifico-para-ganar-a-sony",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Nintendo desarrolló Project Iris, una Game Boy de tercera generación, pero la canceló en 2004 tras el anuncio de la PSP. En su lugar lanzó la Nintendo DS, que vendió 154 millones."
     },
     {
       "id": "d1cc133e5f",
@@ -438,9 +436,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-13T13:20:37-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Grau acusa al gobierno de Kast de apostar solo por bajar impuestos y recortar inversión pública, y advierte que dejará más débil el fisco hacia 2030. Defiende un Estado activo."
+    },
+    {
+      "id": "6753f6940d",
+      "titulo": "Rincón aborda reducción tarifaria del 4,4% en cuentas de la luz para enero de 2027 y proyecta situación para 2028",
+      "bajada": "Sobre las altas cifras de desempleo, la ministra de Energía indicó que es “injusto” culpar meramente a la cartera del Trabajo. “Ponerle las fichas a que se genere me parece un poco injusto porque el…",
+      "url": "https://www.latercera.com/pulso/noticia/rincon-aborda-reduccion-tarifaria-del-44-en-cuentas-de-la-luz-para-enero-de-2027-y-proyecta-situacion-para-2028/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-13T13:28:05-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "La ministra Rincón anunció que las cuentas de la luz bajarán 4,4% en promedio desde enero de 2027, con más rebajas en 2028. El subsidio eléctrico de 2027 cubrirá ambos semestres."
     },
     {
       "id": "5e2ee361d0",
@@ -451,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T14:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un blog del FMI firmado por Tenreyro y Valdés dice que postergar el ajuste fiscal sube intereses y riesgos. Propone recortes focalizados en un plan creíble de mediano plazo."
     },
@@ -464,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-13T15:01:21-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El artículo advierte que no hay pruebas generales de que mover los ojos mejore el cerebro: los ejercicios oculares solo tienen respaldo en usos médicos, como la rehabilitación vestibular."
     },
@@ -477,9 +488,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-13T15:47:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Mundfish presentó el primer tráiler de The CUBE, un RPG de disparos multijugador ambientado en un cubo flotante que cambia sus biomas al rotar. Aún sin fecha; hay inscripciones para pruebas en PC."
+    },
+    {
+      "id": "bf3df98862",
+      "titulo": "Si en Let's Go elegiste a Pikachu o a Eevee, ahora los dos decoran ratón, teclado, cascos y alfombrilla",
+      "bajada": "Pokémon cumple 30 años este año y Razer lo está celebrando con varias ediciones especiales de sus periféricos, como las de Charizard, Gengar o la pareja formada por Espeon y Umbreon. La nueva…",
+      "url": "https://www.eurogamer.es/si-en-lets-go-elegiste-a-pikachu-o-a-eevee-ahora-los-dos-decoran-raton-teclado-cascos-y-alfombrilla",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T16:00:00-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bb605269ad",
+      "titulo": "Iba a existir una tercera generación de Game Boy, pero Nintendo la sacrificó para ganar a Sony",
+      "bajada": "A día de hoy, resulta difícil imaginar la historia de las consolas portátiles de Nintendo sin la llegada de la doble pantalla o los controles táctiles de Nintendo DS. Sin embargo, a principios de…",
+      "url": "https://www.vidaextra.com/hardware/iba-a-existir-tercera-generacion-game-boy-nintendo-sacrifico-para-ganar-a-sony",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-13T16:01:22-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Nintendo desarrolló Project Iris, una Game Boy de tercera generación, pero la canceló en 2004 tras el anuncio de la PSP. En su lugar lanzó la Nintendo DS, que vendió 154 millones."
     },
     {
       "id": "83eaadfa23",
@@ -490,7 +527,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T16:01:22-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La actriz de The Acolyte calificó de grotesco el racismo del fandom contra sus compañeros de reparto. Dice que las críticas a la serie son válidas, pero el acoso a actores no se tolera."
     },
@@ -503,9 +540,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T15:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "'Hancock' (2008) recaudó más de 629 millones de dólares, pero Iron Man y Batman la opacaron. Se planeó una secuela en 2009, que nunca avanzó."
     },
     {
       "id": "8f14bf03a2",
@@ -516,22 +553,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-13T14:01:22-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Javier Gutiérrez defiende que se hagan más películas sobre la Guerra Civil, pese a quienes creen que ya hay demasiadas. Dice que le interesaría participar en una de esa época."
-    },
-    {
-      "id": "fb8442f402",
-      "titulo": "BofA recomienda comprar este mercado ante las dudas sobre el gasto en IA",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/bofa-recomienda-comprar-este-mercado-ante-las-dudas-sobre-el-gasto-en-ia-3963486",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T09:35:35-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "BofA prevé que las acciones suizas sigan superando a las europeas hasta 2027, por las dudas sobre el gasto en IA y el atractivo de sectores defensivos como consumo básico y farmacéutico."
     },
     {
       "id": "964c5019c2",
@@ -542,7 +566,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-13T09:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "La economía de Taiwán crecería hasta 13,28% en 2026, su mayor alza desde 1978, impulsada por la IA y exportaciones de unos US$938.640 millones. Depende de TSMC y de las tensiones EE. UU.-China."
     },
@@ -555,35 +579,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-13T07:00:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Según ANIF, los analistas subieron a 11% su proyección de tasa a fines de 2027 por presiones inflacionarias. Con la tasa actual en 12,25%, el Banco de la República podría mantenerla o subirla."
-    },
-    {
-      "id": "2f1daf3ad2",
-      "titulo": "Dónde invertir en 2027: SURA Investments apuesta por el S&P 500 y la deuda de América Latina",
-      "bajada": "El crecimiento de las utilidades corporativas en Estados Unidos, el auge de la inteligencia artificial y las altas tasas reales en América Latina sustentan la estrategia de inversión de SURA…",
-      "url": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T08:00:00-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "SURA Investments apuesta por acciones de EE. UU. ligadas a IA y por deuda latinoamericana en dólares, con rendimientos cercanos a 7,7%, para 2027. Espera retornos de dos dígitos del S&P 500."
-    },
-    {
-      "id": "9ebf7a5aaa",
-      "titulo": "5 grandes movimientos de analistas en IA: Micron y Tesla rebajados, mejores valores para 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-micron-y-tesla-rebajados-mejores-valores-para-2027-3963466",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-13T06:00:02-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "Bernstein rebajó Micron y BNP Paribas rebajó Tesla tras terminar las conversaciones con SpaceX. JPMorgan, Citi y Jefferies destacan a Meta, Amazon y Alphabet para 2027."
     },
     {
       "id": "1e535bc7f9",
