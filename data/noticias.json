@@ -1,26 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-14T23:21:24-03:00",
+  "actualizado": "2026-12-15T00:21:06-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "8004bfd934",
-      "titulo": "Cumbre del G-20: cómo Trump convirtió a Miami en el centro de la política mundial",
-      "bajada": "Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.",
-      "url": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24",
-        "DW Español",
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-14T11:13:25-03:00",
-      "puntaje": 90,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "80b8dd047d",
       "titulo": "Informe desde Bogotá: la escalada de violencia pone a prueba la estrategia de De la Espriella",
@@ -29,29 +12,14 @@
       "fuente": "France 24",
       "otras_fuentes": [
         "El País América",
-        "Bloomberg Línea"
+        "Bloomberg Línea",
+        "BBC Mundo"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-14T20:02:25-03:00",
-      "puntaje": 79,
+      "puntaje": 90,
       "destacada": true,
       "resumen": "Colombia vive una escalada de violencia, con ataques a militares, más masacres y denuncias de amenazas al presidente De la Espriella, lo que pone a prueba su estrategia de mano dura."
-    },
-    {
-      "id": "2d4bd57e14",
-      "titulo": "Delcy Rodríguez anuncia indultos para más de 1.000 detenidos en Venezuela y comienzan las excarcelaciones",
-      "bajada": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció el lunes 14 de diciembre un indulto presidencial para más de 1.000 personas que, según dijo, habían sido procesadas o condenadas por…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "BBC Mundo",
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-14T20:29:10-03:00",
-      "puntaje": 78,
-      "destacada": true,
-      "resumen": "Delcy Rodríguez firmó un decreto de indulto para más de 1.000 procesados o condenados por hechos políticos; más de 300 estaban presos. Las excarcelaciones partieron, aunque Foro Penal aún verifica."
     },
     {
       "id": "bc80b0adcf",
@@ -66,8 +34,71 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-14T10:11:05-03:00",
-      "puntaje": 77,
+      "puntaje": 88,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8004bfd934",
+      "titulo": "Cumbre del G-20: cómo Trump convirtió a Miami en el centro de la política mundial",
+      "bajada": "Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.",
+      "url": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24",
+        "DW Español",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-14T11:13:25-03:00",
+      "puntaje": 86,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8650eeeef7",
+      "titulo": "Caso Firmas: se reactiva presión sobre Castro y comité convoca a reunión para esta semana",
+      "bajada": "Este martes se reunirán primero los senadores socialistas y, posteriormente, lo harán con sus aliados del PPD y el PL. El legislador por O’Higgins se ha resistido a renunciar, pese a las presiones…",
+      "url": "https://www.latercera.com/politica/noticia/caso-firmas-se-reactiva-presion-sobre-castro-y-comite-convoca-a-reunion-para-esta-semana/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-14T06:00:01-03:00",
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": "Los senadores socialistas se reúnen este martes, y luego con PPD y PL, para definir la situación de Juan Luis Castro tras retirar sin autorización permisos a Espinoza y Órdenes."
+    },
+    {
+      "id": "2d4bd57e14",
+      "titulo": "Delcy Rodríguez anuncia indultos para más de 1.000 detenidos en Venezuela y comienzan las excarcelaciones",
+      "bajada": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció el lunes 14 de diciembre un indulto presidencial para más de 1.000 personas que, según dijo, habían sido procesadas o condenadas por…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-14T20:29:10-03:00",
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": "Delcy Rodríguez firmó un decreto de indulto para más de 1.000 procesados o condenados por hechos políticos; más de 300 estaban presos. Las excarcelaciones partieron, aunque Foro Penal aún verifica."
+    },
+    {
+      "id": "6bff6b8437",
+      "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+      "bajada": "Se cree que decenas de personas quedaron atrapadas tras el derrumbe de edificios y viviendas provocado por el terremoto en Gansu.",
+      "url": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-14T07:42:52-03:00",
+      "puntaje": 72,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -82,25 +113,24 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-14T17:01:07-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Warren Buffett, fallecido a los 96 años, dejó US$ 100 millones a su viuda, US$ 20 millones a cada hijo y US$ 3 millones a su asistente. No dejó legado a su sucesor en Berkshire, Greg Abel."
     },
     {
-      "id": "614d050062",
-      "titulo": "Las 12 apuestas de inversión de Citi para Navidad que incluyen a dos monedas de América Latina",
-      "bajada": "El banco estadounidense incluye a dos divisas de América Latina en su tradicional selección de inversiones para Navidad, marcada por los riesgos tecnológicos y geopolíticos.",
-      "url": "https://www.bloomberglinea.com/mercados/las-12-apuestas-de-inversion-de-citi-para-navidad-que-incluyen-a-dos-monedas-de-america-latina/",
-      "fuente": "Bloomberg Línea",
+      "id": "b030f5ab4b",
+      "titulo": "Marcar en vez de congelar: la alternativa para proteger los BTC vulnerables a la cuántica",
+      "bajada": "La idea podría cambiar las reglas del mercado: no todos los bitcoin tendrían las mismas condiciones para ser aceptados. La nota Marcar en vez de congelar: la alternativa para proteger los BTC…",
+      "url": "https://www.criptonoticias.com/tecnologia/marcar-vez-congelar-alternativa-proteger-btc-vulnerables-cuantica/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [
-        "BeInCrypto",
-        "Investing.com"
+        "BeInCrypto"
       ],
-      "categoria": "acciones",
-      "publicado": "2026-12-14T10:53:20-03:00",
-      "puntaje": 69,
+      "categoria": "cripto",
+      "publicado": "2026-12-14T20:17:26-03:00",
+      "puntaje": 68,
       "destacada": true,
-      "resumen": "Citi advierte de una posible burbuja de IA en EE.UU. y sugiere cubrirse con opciones de tasas y dólar fuerte; mantiene posiciones en peso colombiano y real brasileño."
+      "resumen": "Un desarrollador propone marcar, en vez de congelar, los BTC vulnerables a la computación cuántica. Seguirían siendo gastables, pero exchanges podrían rechazarlos o cobrarlos distinto."
     },
     {
       "id": "55494a4d48",
@@ -114,9 +144,38 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T12:51:47-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Kast reúne en Viña del Mar a líderes oficialistas para fijar la agenda 2027 y enfrentar el alto desempleo y el bajo crecimiento. Su aprobación ronda el 21%-22% según sondeos recientes."
+    },
+    {
+      "id": "614d050062",
+      "titulo": "Las 12 apuestas de inversión de Citi para Navidad que incluyen a dos monedas de América Latina",
+      "bajada": "El banco estadounidense incluye a dos divisas de América Latina en su tradicional selección de inversiones para Navidad, marcada por los riesgos tecnológicos y geopolíticos.",
+      "url": "https://www.bloomberglinea.com/mercados/las-12-apuestas-de-inversion-de-citi-para-navidad-que-incluyen-a-dos-monedas-de-america-latina/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "BeInCrypto",
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-14T10:53:20-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "Citi advierte de una posible burbuja de IA en EE.UU. y sugiere cubrirse con opciones de tasas y dólar fuerte; mantiene posiciones en peso colombiano y real brasileño."
+    },
+    {
+      "id": "6912a0a988",
+      "titulo": "Fracaso total de comisión por caso Cerimedo: se rechazan las tres propuestas de conclusiones",
+      "bajada": "La instancia, cuyo mandato expiró el pasado 11 de diciembre, tampoco logró un acuerdo para realizar una nueva sesión. El documento presentado por su presidente, el republicano José Carlos Meza, no…",
+      "url": "https://www.latercera.com/politica/noticia/fracaso-total-de-comision-por-caso-cerimedo-se-rechazan-las-tres-propuestas-de-conclusiones/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-14T23:49:34-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "7d604fcc8e",
@@ -129,8 +188,8 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T20:49:15-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "Kast reconoció el descontento ciudadano con su gestión, citó una aprobación de 22% en Cadem y fijó el empleo como prioridad de todos los ministerios, con medidas anunciadas para la próxima semana."
     },
     {
@@ -144,8 +203,8 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-14T21:29:09-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "La Cámara aprobó con 138 votos el reajuste del sector público (2,3% en diciembre y en septiembre de 2027) y lo envió al Senado, con un IFE para desempleados que Hacienda buscará revertir."
     },
     {
@@ -159,37 +218,48 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-14T10:30:53-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "puntaje": 63,
+      "destacada": false,
       "resumen": "El Congreso busca despachar esta semana la reforma MK4 y el reajuste fiscal. El Senado recibirá además el último IPoM de Rossana Costa, quien deja el Banco Central a inicios de febrero."
     },
     {
-      "id": "a65a019309",
-      "titulo": "El primer ministro francés supera cuatro mociones de censura sobre el proyecto de presupuesto",
-      "bajada": "Las cuatro mociones de censura presentadas por la izquierda sobre los capítulos de \"ingresos\" de los presupuestos de la Seguridad Social y del Estado fueron rechazadas el lunes al no contar con el…",
-      "url": "https://www.france24.com/es/francia/20261214-el-primer-ministro-franc%C3%A9s-supera-cuatro-mociones-de-censura-sobre-el-proyecto-de-presupuesto",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-14T12:57:03-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": "La Asamblea rechazó cuatro mociones de censura de la izquierda. Lecornu usó otra vez el 49.3 para aprobar sin votación la parte de gastos de los presupuestos 2027."
-    },
-    {
-      "id": "8650eeeef7",
-      "titulo": "Caso Firmas: se reactiva presión sobre Castro y comité convoca a reunión para esta semana",
-      "bajada": "Este martes se reunirán primero los senadores socialistas y, posteriormente, lo harán con sus aliados del PPD y el PL. El legislador por O’Higgins se ha resistido a renunciar, pese a las presiones…",
-      "url": "https://www.latercera.com/politica/noticia/caso-firmas-se-reactiva-presion-sobre-castro-y-comite-convoca-a-reunion-para-esta-semana/",
-      "fuente": "La Tercera",
+      "id": "f88cae8a36",
+      "titulo": "¿Habrías vendido con +189%? Nuestra IA lo hizo. Últimos 3 días al 55% dto.",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/habrias-vendido-con-189-nuestra-ia-lo-hizo-ultimos-3-dias-al-55-dto-3965013",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-14T06:00:01-03:00",
+      "categoria": "acciones",
+      "publicado": "2026-12-15T00:07:32-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": "Los senadores socialistas se reúnen este martes, y luego con PPD y PL, para definir la situación de Juan Luis Castro tras retirar sin autorización permisos a Espinoza y Órdenes."
+      "resumen": ""
+    },
+    {
+      "id": "2bcc123819",
+      "titulo": "Las bolsas asiáticas caen arrastradas por los fabricantes de chips",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-arrastradas-por-los-fabricantes-de-chips-3964994",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T00:01:48-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d11a0d2ac1",
+      "titulo": "Japón retrasa la modernización de destructores Aegis por presupuesto",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/japon-retrasa-la-modernizacion-de-destructores-aegis-por-presupuesto-93CH-3964974",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-14T23:42:31-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "a97436540b",
@@ -202,9 +272,48 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-14T17:35:58-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "AquaChile, filial de Agrosuper, compraría Salmones Blumar por hasta US$540 millones. Falta la aprobación de la junta de accionistas de Blumar del 28 de diciembre y de libre competencia."
+    },
+    {
+      "id": "31e08039bb",
+      "titulo": "Quedan menos de 3 días: encuentra tus acciones ganadoras de 2027",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/quedan-menos-de-3-dias-encuentra-tus-acciones-ganadoras-de-2027-3964973",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-14T23:31:52-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ed7fc59417",
+      "titulo": "Arthur Hayes pone fecha de caducidad en marzo de 2027 a su rally de Santa en el mercado cripto",
+      "bajada": "La predicción de rally navideño de Arthur Hayes depende de una fuga de efectivo del techo de deuda de Estados Unidos que él espera que ayude al cripto hasta marzo. El post Arthur Hayes pone fecha de…",
+      "url": "https://es.beincrypto.com/arthur-hayes-rally-de-navidad-marzo-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-14T23:30:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "43010694d9",
+      "titulo": "¿Por qué el banco central de Australia vendió casi la mitad de su oro y quién lo está comprando?",
+      "bajada": "El banco central de Australia vendió 36 toneladas de oro para reducir el riesgo de su portafolio. Descubre por qué y qué países siguen comprando. El post ¿Por qué el banco central de Australia…",
+      "url": "https://es.beincrypto.com/por-que-banco-central-australia-vendio-oro/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-14T23:37:28-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "959f583bd8",
@@ -217,35 +326,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-14T06:17:24-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "El periodista Tom Warren fue suspendido un día en Xbox Network tras compartir un logro de GTA VI con lenguaje obsceno. Microsoft admitió suspensiones erróneas y las está levantando."
-    },
-    {
-      "id": "8f29d9dfab",
-      "titulo": "Kast reconoce derrumbe de expectativas ciudadanas, realiza autocrítica y busca instalar agenda en medio de caída en encuestas",
-      "bajada": "En Cerro Castillo, el Mandatario reunió a los dirigentes del sector y a su equipo ministerial. La cita estuvo cruzada por las inquietudes sobre el rumbo de la administración y la necesidad de…",
-      "url": "https://www.latercera.com/politica/noticia/kast-reconoce-derrumbe-de-expectativas-ciudadanas-realiza-autocritica-y-busca-instalar-agenda-en-medio-de-caida-en-encuestas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-14T21:14:59-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Kast reunió al oficialismo en Cerro Castillo, admitió errores y mala evaluación en encuestas y anunció medidas contra el desempleo. El Congreso aprobó un IFE laboral que La Moneda rechaza."
-    },
-    {
-      "id": "e13e087b47",
-      "titulo": "Kaspa apunta a un hard fork PQAI en enero mientras el mercado cripto corre para volverse seguro contra la computación cuántica",
-      "bajada": "Los desarrolladores de Kaspa planean realizar un hard fork a finales de enero de 2027 para proteger la red contra ataques cuánticos. Esta actualización, llamada PQAI, agregará firmas basadas en hash…",
-      "url": "https://es.beincrypto.com/kaspa-pqai-bifurcacion-dura-resistente-cuantica/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-14T22:54:47-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "5500e9bb7a",
@@ -258,22 +341,22 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-14T15:42:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "iLovePDF confirmó un acceso no autorizado el 3 de diciembre que pudo exponer nombres y correos. Dice que no se tocaron documentos, claves ni pagos, y avisó a la AEPD."
     },
     {
-      "id": "0bea888fd8",
-      "titulo": "¿Por qué cae hoy la acción de Erasca?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-erasca-93CH-3964911",
-      "fuente": "Investing.com",
+      "id": "e13e087b47",
+      "titulo": "Kaspa apunta a un hard fork PQAI en enero mientras el mercado cripto corre para volverse seguro contra la computación cuántica",
+      "bajada": "Los desarrolladores de Kaspa planean realizar un hard fork a finales de enero de 2027 para proteger la red contra ataques cuánticos. Esta actualización, llamada PQAI, agregará firmas basadas en hash…",
+      "url": "https://es.beincrypto.com/kaspa-pqai-bifurcacion-dura-resistente-cuantica/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-14T19:00:23-03:00",
-      "puntaje": 59,
+      "categoria": "cripto",
+      "publicado": "2026-12-14T22:54:47-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "Erasca cayó cerca de 3,3% tras anunciar una colocación de acciones por US$ 300 millones; los inversionistas temen dilución. Piper Sandler mantiene precio objetivo de US$ 22."
+      "resumen": ""
     },
     {
       "id": "43f5e521df",
@@ -286,7 +369,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-14T07:57:55-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Amodei dijo en 60 Minutes que Anthropic no retiene modelos por inseguros y rechazó la cifra de más de 10% de riesgo de extinción de un investigador. Un informe describe el modelo interno Model 7."
     },
@@ -299,48 +382,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T20:19:07-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El senador Iván Flores criticó al Gobierno porque el decreto que activa la ley de fentanilo no se publicó en el plazo, vencido el 23 de noviembre. La norma aún no puede aplicarse."
     },
     {
-      "id": "f0dadbb30d",
-      "titulo": "Cuáles son los 9 valores refugio de Wall Street ante el caos de la IA",
-      "bajada": "Las empresas \"aburridas\" cotizan a múltiplos históricos. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/15/son-9-valores-refugio-wall-street-caos-ia.html",
-      "fuente": "Expansión",
+      "id": "984db99693",
+      "titulo": "David Bravo y crisis del empleo: “Lo que esperamos del gobierno es que muestre una ruta con todas las medidas”",
+      "bajada": "En el programa de streaming de La Tercera, el presidente de la Mesa de Reactivación Laboral y director del Centro de Encuestas y Estudios Longitudinales de la UC abordó la alta tasa de desocupación…",
+      "url": "https://www.latercera.com/pulso/noticia/david-bravo-y-crisis-del-empleo-lo-que-esperamos-del-gobierno-es-que-muestre-una-ruta-con-todas-las-medidas/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-14T21:52:43-03:00",
-      "puntaje": 58,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-14T20:39:20-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "75df628f5a",
-      "titulo": "Los seis únicos valores del Ibex con más consejos de venta que de compra",
-      "bajada": "El optimismo predominante entre las firmas de inversión, plasmado también en sus perspectivas para 2027, cuenta con un puñado de excepciones significativas entre los integrantes del Ibex 35. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/15/seis-unicos-valores-ibex-consejos-venta-compra.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-14T21:53:09-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a0f2174def",
-      "titulo": "JPMorgan alaba a BBVA, CaixaBank y Bankinter y descarta a Sabadell",
-      "bajada": "Más de un año después de la opa hostil, el banco de inversión persiste en sus argumentos a favor de BBVA y contra Sabadell. El gigante de Wall Street sitúa a Santander en territorio neutral. Leer",
-      "url": "https://www.expansion.com/empresas/banca/2026/12/15/jpmorgan-alaba-bbva-caixabank-bankinter-descarta-sabadell.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-14T21:53:26-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "David Bravo, de la Mesa de Reactivación Laboral, ve la desocupación cercana a 10% como emergencia y pide al gobierno mostrar una ruta con todas las medidas, varias aún sin concretarse."
     },
     {
       "id": "c65e2300f0",
@@ -351,7 +408,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-14T20:53:20-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El diésel en el Golfo de EE.UU. suma siete semanas de baja y llegó a su menor precio desde junio. Un economista ve posible una baja menor en Chile antes de Navidad y más probable en enero."
     },
@@ -364,35 +421,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-14T21:41:28-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Skydive permite a ChatGPT controlar apps del Mac por voz o texto, más rápido que herramientas previas. Solo para suscriptores Pro y Business Premium; no está en la UE ni en Windows."
-    },
-    {
-      "id": "984db99693",
-      "titulo": "David Bravo y crisis del empleo: “Lo que esperamos del gobierno es que muestre una ruta con todas las medidas”",
-      "bajada": "En el programa de streaming de La Tercera, el presidente de la Mesa de Reactivación Laboral y director del Centro de Encuestas y Estudios Longitudinales de la UC abordó la alta tasa de desocupación…",
-      "url": "https://www.latercera.com/pulso/noticia/david-bravo-y-crisis-del-empleo-lo-que-esperamos-del-gobierno-es-que-muestre-una-ruta-con-todas-las-medidas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-14T20:39:20-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "David Bravo, de la Mesa de Reactivación Laboral, ve la desocupación cercana a 10% como emergencia y pide al gobierno mostrar una ruta con todas las medidas, varias aún sin concretarse."
-    },
-    {
-      "id": "f49f8db8a3",
-      "titulo": "Trump sella pactos comerciales en un G20 marcado por sus diferencias con Xi y las tensiones por Ucrania",
-      "bajada": "El republicano anunció acuerdos con Vietnam e India y defendió los aranceles frente al llamado de Beijing a preservar el libre comercio. Putin justificó la ofensiva rusa y los líderes europeos…",
-      "url": "http://www.df.cl/internacional/politica/trump-reune-a-lideres-mundiales-en-el-sur-de-florida-para-la-cumbre-del-g20",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-14T20:08:36-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "En el G20 de Miami, Trump cerró acuerdos comerciales con Vietnam e India (arancel provisional de 17%). Xi defendió el libre comercio y líderes europeos pidieron a Putin terminar la guerra."
     },
     {
       "id": "b122cc5e14",
@@ -406,9 +437,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-14T11:59:40-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "f49f8db8a3",
+      "titulo": "Trump sella pactos comerciales en un G20 marcado por sus diferencias con Xi y las tensiones por Ucrania",
+      "bajada": "El republicano anunció acuerdos con Vietnam e India y defendió los aranceles frente al llamado de Beijing a preservar el libre comercio. Putin justificó la ofensiva rusa y los líderes europeos…",
+      "url": "http://www.df.cl/internacional/politica/trump-reune-a-lideres-mundiales-en-el-sur-de-florida-para-la-cumbre-del-g20",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-14T20:08:36-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "En el G20 de Miami, Trump cerró acuerdos comerciales con Vietnam e India (arancel provisional de 17%). Xi defendió el libre comercio y líderes europeos pidieron a Putin terminar la guerra."
     },
     {
       "id": "b39c1d3287",
@@ -419,7 +463,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-14T20:26:46-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "OpenAI presentó Skydive, función de ChatGPT para macOS que opera las apps del equipo mientras se conversa. Reduce una tarea de unos 11 a 2 minutos, según la empresa; excluye a usuarios Pro del EEE."
     },
@@ -432,35 +476,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-14T20:40:03-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "157c68c2ac",
-      "titulo": "EE. UU. pone en marcha un cambio que puede transformar el mercado de stablecoins",
-      "bajada": "El cambio podría alcanzar a América Latina, donde las stablecoins tienen un papel creciente en las operaciones entre países. La nota EE. UU. pone en marcha un cambio que puede transformar el mercado…",
-      "url": "https://www.criptonoticias.com/regulacion/ee-uu-pone-marcha-cambio-mercado-stablecoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-14T20:47:12-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "La OCC de EE.UU. abrió el proceso de autorización para emisores de stablecoins de pago bajo la ley GENIUS, que rige desde el 18 de enero de 2027. Hay unas cinco semanas para presentar solicitudes."
-    },
-    {
-      "id": "b030f5ab4b",
-      "titulo": "Marcar en vez de congelar: la alternativa para proteger los BTC vulnerables a la cuántica",
-      "bajada": "La idea podría cambiar las reglas del mercado: no todos los bitcoin tendrían las mismas condiciones para ser aceptados. La nota Marcar en vez de congelar: la alternativa para proteger los BTC…",
-      "url": "https://www.criptonoticias.com/tecnologia/marcar-vez-congelar-alternativa-proteger-btc-vulnerables-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-14T20:17:26-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Un desarrollador propone marcar, en vez de congelar, los BTC vulnerables a la computación cuántica. Seguirían siendo gastables, pero exchanges podrían rechazarlos o cobrarlos distinto."
     },
     {
       "id": "73db85912f",
@@ -471,22 +489,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-14T20:35:12-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Robert Pattinson, futuro James Bond con Villeneuve, lamentó en Esquire que el cine haya perdido el heroísmo viril de películas como El último samurái y cree difícil hallar guiones así."
-    },
-    {
-      "id": "ec4cbf54c9",
-      "titulo": "El hashrate de Bitcoin rompe un récord y acumula 133 días de caída",
-      "bajada": "El deterioro de la rentabilidad obliga a apagar equipos y empuja a algunos mineros a buscar negocios en la inteligencia artificial. La nota El hashrate de Bitcoin rompe un récord y acumula 133 días…",
-      "url": "https://www.criptonoticias.com/mineria/hashrate-bitcoin-rompe-record-acumula-133-dias-caida/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-14T19:37:41-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "El hashrate promedio de 30 días de Bitcoin lleva 133 días bajo el nivel del año previo. Los mineros ganan unos US$0,50 por dólar de costo y algunos apagan equipos o pasan a IA."
     },
     {
       "id": "8d01ee2d76",
@@ -497,22 +502,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-14T18:04:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "ae029a317b",
-      "titulo": "El plano imposible de 'El exorcista': así logró este clásico del terror ejecutar un brillante movimiento de cámara años antes de inventarse la steadicam",
-      "bajada": "Hoy en día, con cámaras más pequeñas que una caja de zapatos grabando planos aéreos sin compresión y con resoluciones 8K acopladas a pequeñas aeronaves pilotadas por control remoto estando a la…",
-      "url": "https://www.espinof.com/cine-clasico/plano-imposible-exorcista-asi-logro-este-clasico-terror-ejecutar-brillante-movimiento-camara-anos-antes-inventarse-steadicam",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-14T19:48:49-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "En 'El exorcista' el equipo de Owen Roizman filmó el recorrido hacia la pieza de Regan con un sistema de rieles y una cámara en columpio, tres años antes de que existiera el Steadicam."
     },
     {
       "id": "792ef504eb",
@@ -525,7 +517,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-14T12:31:54-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La OPEP, con fuentes secundarias, estimó que Venezuela produjo 1,148 millones de barriles diarios en noviembre, mientras PDVSA reportó 1,247 millones: una brecha de 99.000 barriles."
     },
@@ -540,7 +532,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-14T14:19:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Warner lanzó el primer tráiler de El Señor de los Anillos: La caza de Gollum, dirigida por Andy Serkis y producida por Peter Jackson. Se estrena en cines el 17 de diciembre de 2027."
     },
@@ -553,7 +545,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-14T17:38:53-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -566,22 +558,37 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-14T18:30:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El ataque ocurrió a fines de noviembre y se comunicó el 14 de diciembre. Afectó compras online con datos digitados a mano; Bizum y datáfonos quedaron fuera. Otras fuentes hablan de hasta 3 millones."
     },
     {
-      "id": "ef09f767af",
-      "titulo": "Jenna Ortega: \"En Navidad vemos una película juntos. Vimos 'El planeta de los simios', uno de los regalos de mi hermano, así que no estábamos muy entusiasmadas\"",
-      "bajada": "No aclara si es el clásico protagonizado por Charlton Heston o el remake tardío de Tim Burton. Porque, sinceramente, se puede entender mucho mejor la apatía ante una película que hacía otra",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237189/",
-      "fuente": "SensaCine",
+      "id": "ae029a317b",
+      "titulo": "El plano imposible de 'El exorcista': así logró este clásico del terror ejecutar un brillante movimiento de cámara años antes de inventarse la steadicam",
+      "bajada": "Hoy en día, con cámaras más pequeñas que una caja de zapatos grabando planos aéreos sin compresión y con resoluciones 8K acopladas a pequeñas aeronaves pilotadas por control remoto estando a la…",
+      "url": "https://www.espinof.com/cine-clasico/plano-imposible-exorcista-asi-logro-este-clasico-terror-ejecutar-brillante-movimiento-camara-anos-antes-inventarse-steadicam",
+      "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-14T19:00:00-03:00",
-      "puntaje": 46,
+      "publicado": "2026-12-14T19:48:49-03:00",
+      "puntaje": 45,
       "destacada": false,
-      "resumen": "En una entrevista de 2017, Jenna Ortega contó que su familia ve una película en Navidad; el año anterior fue El planeta de los simios, regalo de su hermano que poco las entusiasmó."
+      "resumen": "En 'El exorcista' el equipo de Owen Roizman filmó el recorrido hacia la pieza de Regan con un sistema de rieles y una cámara en columpio, tres años antes de que existiera el Steadicam."
+    },
+    {
+      "id": "3e0e867dc7",
+      "titulo": "Así llegamos a 'Vengadores: Doomsday': todo lo que ha pasado en el universo antes del estreno de la película",
+      "bajada": "El Universo Cinematográfico de Marvel afronta una encrucijada repleta de realidades paralelas, disputas internas y un villano dispuesto a reunir a los seres más poderosos del multiverso",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000236988/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "Fotogramas"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-14T05:15:00-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "f062386935",
@@ -592,22 +599,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-14T17:31:21-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Tras el apagón de 2025, la operación reforzada de Red Eléctrica costó 783 millones de euros. Un nuevo marco permitirá que plantas solares ayuden a controlar la tensión de la red desde enero de 2027."
     },
     {
-      "id": "e6553c47b2",
-      "titulo": "Inde Navarrette sobre 'La bola negra': “Me hizo pensar que tenía que volver a verla, porque había muchísimas cosas que se me habían escapado”",
-      "bajada": "La aclamada actriz de 'Obsession' se posiciona como una de las favoritas para ser nominada a mejor actriz en los Oscar 2027",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237133/",
-      "fuente": "SensaCine",
+      "id": "1128afeb5d",
+      "titulo": "Así ha cambiado en 20 años la pequeña Sophie de 'The Holiday': Reaparece para contar anécdotas del rodaje",
+      "bajada": "Dos décadas después de convertirse en uno de los rostros infantiles de una de las comedias románticas navideñas más queridas , Miffy Englefield ha vuelto a hablar de su paso por 'The Holiday' . La…",
+      "url": "https://www.espinof.com/actores-y-actrices/asi-ha-cambiado-20-anos-pequena-sophie-the-holiday-reaparece-para-contar-anecdotas-rodaje",
+      "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-14T18:30:00-03:00",
-      "puntaje": 45,
+      "publicado": "2026-12-14T18:31:19-03:00",
+      "puntaje": 43,
       "destacada": false,
-      "resumen": "Inde Navarrette, protagonista de Obsession, suena para los Oscar 2027 como mejor actriz. En una entrevista cuenta que La bola negra la hizo querer verla de nuevo."
+      "resumen": ""
+    },
+    {
+      "id": "69cb5952f7",
+      "titulo": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
+      "bajada": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo…",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-14T15:56:34-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "Google presentó Gemini Agent, un asistente autónomo que gestiona tareas en segundo plano con datos de Gmail, Calendario y Drive. Disponible en EE. UU., Canadá, Australia y Corea del Sur."
     },
     {
       "id": "7de49fa4d9",
@@ -618,7 +638,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-14T16:10:20-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Michael Jordan y Yann LeCun acusan a Altman y Amodei de hipocresía: piden frenar la IA mientras lanzan modelos más potentes. LeCun lo considera puro marketing."
     },
@@ -631,35 +651,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-14T17:45:19-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Desde el 6 de enero de 2027 Nintendo endurecerá las reglas de la eShop contra juegos basura: prohíbe imitaciones, asset flips y juegos con muchos errores, con posibles sanciones y baneos."
-    },
-    {
-      "id": "69cb5952f7",
-      "titulo": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
-      "bajada": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo…",
-      "url": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-14T15:56:34-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Google presentó Gemini Agent, un asistente autónomo que gestiona tareas en segundo plano con datos de Gmail, Calendario y Drive. Disponible en EE. UU., Canadá, Australia y Corea del Sur."
-    },
-    {
-      "id": "b75e5652fa",
-      "titulo": "Hay gente obsesionándose en redes con un cubo de plástico de 19 litros: \"Olvídate de la singularidad, tenemos cubo nuevo\"",
-      "bajada": "2026 es el año de los modelos de IA , del Iphone 18 Pro Max , la criptografía post-cuántica y en el que al fin hemos visto a SpaceX recuperar una nave Starship en lo que la compañía ha calificado…",
-      "url": "https://www.xataka.com/magnet/hay-gente-obsesionandose-redes-cubo-plastico-19-litros-olvidate-singularidad-tenemos-cubo-nuevo",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-14T16:31:18-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "El MultiPail, un balde de 19 litros de la firma Edge Concepts, se hizo viral tras un video promocional de 54 segundos en Bluesky. Los usuarios lo convirtieron en meme por el tono exagerado del aviso."
     },
     {
       "id": "95368cd8a0",
@@ -670,22 +664,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-14T07:01:26-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El productor Naoto Oyama contó que las primeras pruebas de Pragmata fueron tan malas que el control de calidad de Capcom pidió devolver el tiempo invertido. El equipo corrigió por qué no divertía."
     },
     {
-      "id": "86c3e7aa0b",
-      "titulo": "China se está quedando con el vídeo con IA. Y ni el enfado de Hollywood lo ha podido frenar",
-      "bajada": "En Magnific, la antigua Freepik, 93 de cada 100 vídeos hechos con IA salen ya de un modelo asiático. Hace un año eran 87. Lo cuenta en su informe sobre Hollywood e IA , que compara los datos de…",
-      "url": "https://www.xataka.com/robotica-e-ia/china-se-esta-quedando-video-ia-enfado-hollywood-ha-podido-frenar",
+      "id": "b75e5652fa",
+      "titulo": "Hay gente obsesionándose en redes con un cubo de plástico de 19 litros: \"Olvídate de la singularidad, tenemos cubo nuevo\"",
+      "bajada": "2026 es el año de los modelos de IA , del Iphone 18 Pro Max , la criptografía post-cuántica y en el que al fin hemos visto a SpaceX recuperar una nave Starship en lo que la compañía ha calificado…",
+      "url": "https://www.xataka.com/magnet/hay-gente-obsesionandose-redes-cubo-plastico-19-litros-olvidate-singularidad-tenemos-cubo-nuevo",
       "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-14T15:01:19-03:00",
-      "puntaje": 42,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-14T16:31:18-03:00",
+      "puntaje": 41,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El MultiPail, un balde de 19 litros de la firma Edge Concepts, se hizo viral tras un video promocional de 54 segundos en Bluesky. Los usuarios lo convirtieron en meme por el tono exagerado del aviso."
     },
     {
       "id": "816bd94769",
@@ -696,9 +690,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-14T17:01:21-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Según el diario Ideal, Marvel grabará en Almería parte de Vengadores: Secret Wars, secuela de Doomsday, que llegaría en diciembre de 2027. Kevin Feige confirmó que ya está en rodaje."
+    },
+    {
+      "id": "f4b350ec82",
+      "titulo": "El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
+      "bajada": "Dario Amodei, uno de los personajes más influyentes en el desarrollo de la inteligencia artificial, admitió que no entiende del todo esa tecnología. El director ejecutivo de Anthropic afirmó que ni…",
+      "url": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-14T14:45:37-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     }
   ]
 }
