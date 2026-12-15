@@ -1,9 +1,42 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-15T14:21:18-03:00",
+  "actualizado": "2026-12-15T15:21:42-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "308161760a",
+      "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+      "bajada": "La plataforma, propiedad de las propias entidades financieras, descarta que haya afectado a los pagos en comercios físicos o a las operaciones con Bizum",
+      "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "El País América",
+        "Xataka"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-14T17:38:53-03:00",
+      "puntaje": 87,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2aab9b3f95",
+      "titulo": "De la Espriella anunció recorte presupuestal y rompimiento de relaciones con Cuba y Nicaragua",
+      "bajada": "El mandatario firmó un decreto para reducir el gasto público en COP$3,2 billones, con lo que el ajuste acumulado alcanza los COP$17,06 billones.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/de-la-espriella-anuncio-recorte-presupuestal-y-rompimiento-de-relaciones-con-cuba-y-nicaragua/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "France 24",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-14T22:28:32-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "53bc2491fb",
       "titulo": "Avanza el reajuste del sector público: la Cámara despacha al Senado el proyecto y aprueba un nuevo IFE para desempleados",
@@ -16,7 +49,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T21:29:09-03:00",
-      "puntaje": 81,
+      "puntaje": 78,
       "destacada": true,
       "resumen": "La Cámara aprobó el reajuste del sector público (2,3% en dic. 2026 y sep. 2027) y lo envió al Senado, con un ingreso de emergencia para cesantes que Hacienda busca revertir."
     },
@@ -33,9 +66,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-14T20:29:10-03:00",
-      "puntaje": 79,
+      "puntaje": 77,
       "destacada": true,
       "resumen": "Delcy Rodríguez anunció indultos a más de mil detenidos y ya hay excarcelaciones, como la del abogado Perkins Rocha. El Foro Penal registra 319 presos políticos."
+    },
+    {
+      "id": "af4e25ce9a",
+      "titulo": "En medio de tensión por buque Danstar: Milei designa a Jorge O´Reilly como el nuevo embajador de Argentina en Chile",
+      "bajada": "O’Reilly, empresario amigo del mandatario argentino Javier Milei, no cuenta con experiencia diplomática.",
+      "url": "https://www.latercera.com/politica/noticia/en-medio-de-tension-por-buque-danstar-milei-designa-a-jorge-oreilly-como-el-nuevo-embajador-de-argentina-en-chile/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-15T08:34:01-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "3b148df3ed",
@@ -49,7 +97,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T05:21:00-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3bb16edc86",
+      "titulo": "Indra prepara la batalla del espacio europeo frente a Elon Musk para dar telefonía por satélite",
+      "bajada": "Hispasat negocia con la Comisión Europea y teje alianzas industriales para disputar a Starlink el mercado de la telefonía satelital directa al móvil, en un proyecto estratégico que movilizará una…",
+      "url": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-15T01:15:00-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -64,37 +127,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T08:58:04-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "27843bca86",
-      "titulo": "Latam prevé repetir ganancias por US$ 1.500 millones en 2026, pese a alza de costos e ingresos: “2027 es un año difícil para pronosticar”",
-      "bajada": "Durante su Investor Day, la compañía estimó un impacto en los costos de US$2.000 millones a raíz del alza de los precios del jet fuel. Este seguirá siendo un factor de incertidumbre para el 2027…",
-      "url": "https://www.latercera.com/pulso/noticia/latam-preve-repetir-ganancias-por-us-1500-millones-en-2026-pese-a-alza-de-costos-e-ingresos-2027-es-un-ano-dificil-para-pronosticar/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Bloomberg Línea"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-14T17:00:57-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "5534813f2b",
-      "titulo": "Grupo de Política Monetaria recomienda que la tasa de interés siga en 4,5%",
-      "bajada": "En la antesala de la última reunión de política monetaria del año del Banco Central , el Grupo de Política Monetaria (GPM) entregó su recomendación sobre la tasa de interés: que se mantenga en 4,5%…",
-      "url": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/grupo-de-politica-monetaria-recomienda-que-la-tasa-de-interes-siga-en/2026-12-14/144507.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-14T14:45:07-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -110,39 +143,39 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-14T16:39:06-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2cc502acb8",
-      "titulo": "En directo: Trump expresa a los líderes del G20 su \"rechazo total\" a la supervisión global de la IA",
-      "bajada": "En sus declaraciones de apertura de la última jornada de la cumbre de líderes del G20 en Doral, el presidente estadounidense Donald Trump aseguró que rechaza \"totalmente\" una vigilancia \"globalista\"…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261215-en-directo-la-inteligencia-artificial-y-el-comercio-dominar%C3%A1n-la-%C3%BAltima-jornada-del-g20",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-15T05:05:22-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "5303679ea0",
-      "titulo": "Senador Araya cuestiona a Boric: \"Esperaba una reflexión de mayor profundidad\"",
-      "bajada": "El senador PPD Pedro Araya cuestionó al expresidente Gabriel Boric por respaldar su remoción como cabeza de la Comisión de Constitución del Senado , medida impulsada por dirigentes de la oposición…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/senador-araya-cuestiona-a-boric-esperaba-una-reflexion-de-mayor/2026-12-15/110719.html",
-      "fuente": "Cooperativa",
+      "id": "27843bca86",
+      "titulo": "Latam prevé repetir ganancias por US$ 1.500 millones en 2026, pese a alza de costos e ingresos: “2027 es un año difícil para pronosticar”",
+      "bajada": "Durante su Investor Day, la compañía estimó un impacto en los costos de US$2.000 millones a raíz del alza de los precios del jet fuel. Este seguirá siendo un factor de incertidumbre para el 2027…",
+      "url": "https://www.latercera.com/pulso/noticia/latam-preve-repetir-ganancias-por-us-1500-millones-en-2026-pese-a-alza-de-costos-e-ingresos-2027-es-un-ano-dificil-para-pronosticar/",
+      "fuente": "La Tercera",
       "otras_fuentes": [
-        "La Tercera"
+        "Bloomberg Línea"
       ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T11:07:19-03:00",
-      "puntaje": 72,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-14T17:00:57-03:00",
+      "puntaje": 69,
       "destacada": true,
-      "resumen": "El senador Pedro Araya (PPD) cuestionó a Boric por respaldar su salida de la presidencia de la Comisión de Constitución, y le reprochó doble estándar en acuerdos con la derecha."
+      "resumen": "Latam proyecta para 2026 utilidades estables, cerca de US$ 1.500 millones, con ingresos de US$ 17.600 millones pese al alza del combustible. Para 2027 no entregó proyección."
+    },
+    {
+      "id": "d2b2251526",
+      "titulo": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
+      "bajada": "Ayer, lunes 14 de diciembre, ocurrieron tres cosas aparentemente no relacionadas: Apple amplió las capacidades de Siri AI en iOS 27.3 . Claude anunció que su app para iOS permite crear widgets…",
+      "url": "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "WWWhat's new"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-15T07:45:00-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": "Con Siri AI en iOS 27.3 y la función Skydive de OpenAI para controlar el Mac por voz, el autor plantea que el Mac sigue siendo de Apple, pero cada vez más terceros deciden qué puede hacer el usuario."
     },
     {
       "id": "0403e68cb3",
@@ -156,40 +189,50 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-15T04:45:00-03:00",
-      "puntaje": 71,
-      "destacada": true,
+      "puntaje": 67,
+      "destacada": false,
       "resumen": "¡Qué bello es vivir! (1946) recibió cinco nominaciones al Oscar sin ganar y fracasó en cine. Se hizo clásico navideño cuando su copyright no se renovó en 1974 y la TV la repitió."
     },
     {
-      "id": "d2b2251526",
-      "titulo": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
-      "bajada": "Ayer, lunes 14 de diciembre, ocurrieron tres cosas aparentemente no relacionadas: Apple amplió las capacidades de Siri AI en iOS 27.3 . Claude anunció que su app para iOS permite crear widgets…",
-      "url": "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "WWWhat's new"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-15T07:45:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": "Con Siri AI en iOS 27.3 y la función Skydive de OpenAI para controlar el Mac por voz, el autor plantea que el Mac sigue siendo de Apple, pero cada vez más terceros deciden qué puede hacer el usuario."
+      "id": "7af291b378",
+      "titulo": "En medio de la OPA: Molymet vuelve al mercado de bonos y coloca más de US$ 200 millones",
+      "bajada": "Los recursos obtenidos serán destinados al refinanciamiento de pasivos de corto plazo, en línea con los planes de la compañía de extender el plazo promedio de su deuda y mejorar su perfil de…",
+      "url": "http://www.df.cl/mercados/renta-fija/en-medio-de-la-opa-molymet-vuelve-al-mercado-de-bonos-y-coloca-mas-de-us",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T15:20:22-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
     },
     {
-      "id": "eb2db3d5d1",
-      "titulo": "Primer tráiler en español de la nueva película de El Señor de los Anillos. Un chute de nostalgia que mira a la trilogía original",
-      "bajada": "El próximo viernes se cumplen 25 años del estreno de El Señor de los Anillos: La Comunidad del Anillo , la película con la que Peter Jackson cambió para siempre nuestra forma de entender la fantasía…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/primer-trailer-espanol-nueva-pelicula-senor-anillos-chute-nostalgia-que-mira-a-trilogia-original",
+      "id": "99266f8da7",
+      "titulo": "\"Si perteneces a una minoría o eres mujer, tienen las motosierras preparadas\". El actor del exclusivo de PS5, Saros, habla de la toxicidad de los jugadores",
+      "bajada": "Si bien todos sabemos que Manni L. Perez ganó el premio a la Mejor Interpretación por su papel como Lucía en GTA 6 , la crème de la crème de los actores de videojuegos se dejó caer por Los Ángeles…",
+      "url": "https://www.3djuegos.com/juegos/saros/noticias/perteneces-a-minoria-eres-mujer-tienen-motosierras-preparadas-actor-exclusivo-ps5-saros-habla-toxicidad-jugadores",
       "fuente": "3DJuegos",
       "otras_fuentes": [
-        "SensaCine",
-        "Espinof"
+        "Vida Extra"
       ],
-      "categoria": "cine",
-      "publicado": "2026-12-14T15:21:00-03:00",
-      "puntaje": 68,
+      "categoria": "gaming",
+      "publicado": "2026-12-15T10:15:59-03:00",
+      "puntaje": 65,
       "destacada": false,
-      "resumen": "Salió el primer tráiler en español de 'La caza de Gollum', dirigida por Andy Serkis, con Jamie Dornan como Aragorn. Se estrena el 17 de diciembre de 2027."
+      "resumen": ""
+    },
+    {
+      "id": "518bad2a03",
+      "titulo": "MOP abre precalificación internacional por US$ 430 millones para construir Nueva La Punilla, segundo mayor embalse de Chile después de La Paloma",
+      "bajada": "Con una capacidad de 565 millones de metros cúbicos, permitirá garantizar la seguridad hídrica a cerca de 65 mil hectáreas y beneficiará directamente a más de 5 mil agricultores. La obra, sin…",
+      "url": "http://www.df.cl/regiones/nuble/mop-abre-precalificacion-internacional-por-us-430-millones-para-construir",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T15:16:56-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9836d92129",
@@ -202,7 +245,72 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-15T05:22:05-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": "El remake de KOTOR de Saber Interactive dejó de lado las reglas de D&D, pero mantendrá combate táctico en grupo, en tiempo real y con pausa. Darán más detalles del sistema más adelante."
+    },
+    {
+      "id": "30a5ccdee8",
+      "titulo": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
+      "bajada": "La decisión final corresponderá siempre a un ser humano y no podrá adoptarla un algoritmo, según la Directiva de Trabajos de Calidad",
+      "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-15T15:14:36-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c35dc602d2",
+      "titulo": "Hacienda incluye en reajuste del sector público indicación para ampliar los sectores que puedan acogerse a la invariabilidad tributaria",
+      "bajada": "De acuerdo al gobierno ahora también podrán acogerse a este régimen tributario los proyectos de inversión en áreas como la silvoagropecuaria, acuícolas, inmobiliarios, de hotelería o turismo.",
+      "url": "https://www.latercera.com/pulso/noticia/hacienda-incluye-en-reajuste-del-sector-publico-indicacion-para-ampliar-los-sectores-que-puedan-acogerse-a-la-invariabilidad-tributaria/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T14:21:15-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2ca0a880de",
+      "titulo": "MXN, ARS, COP, CLP: ¿Que mueve los mercados de América Latina hoy 15 de diciembre?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-15-de-diciembre-3966349",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T14:58:09-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9be2ff2bc6",
+      "titulo": "¿Cuánto podría subir la Bolsa Mexicana en 2027? Descubre cómo batir al mercado",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/cuanto-podria-subir-la-bolsa-mexicana-en-2027-descubre-como-batir-al-mercado-3966350",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T14:58:09-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "757a1da864",
+      "titulo": "La nueva función de Claude convierte la IA en widgets para tu móvil",
+      "bajada": "Claude ahora puede crear widgets personalizados para la pantalla de inicio de tu iPhone o Android a partir de instrucciones en lenguaje natural. Anthropic lanzó una nueva función con la que los…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-crea-widgets-iphone-android-ia/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-15T15:01:00-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -215,9 +323,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T01:39:04-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Castro dejó la jefatura del comité senatorial del Socialismo Democrático por el 'caso Firmas'. Dirigentes respaldan la salida y piden reconstruir confianzas; Gastón Saavedra suena como reemplazo."
     },
     {
       "id": "17306d0aa4",
@@ -228,9 +336,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T13:30:00-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Squella, Balladares y Macaya piden a Kast adelantar a enero el cambio de gabinete previsto para marzo. UDI y Evópoli lo rechazan y dicen que la decisión es del Presidente."
     },
     {
       "id": "c968ef877a",
@@ -241,35 +349,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T13:32:45-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5d48785d9c",
-      "titulo": "Chile se sitúa entre los países de la OCDE con menor uso laboral de la inteligencia artificial pese a su extendida adopción",
-      "bajada": "El país ocupa el puesto 29 de 36 en materia de uso en el trabajo de IA, según la Encuesta Económica Mundial sobre IA del organismo multilateral, la cual también arroja que dos tercios de los adultos…",
-      "url": "http://www.df.cl/economia-y-politica/laboral-personas/chile-se-situa-entre-los-paises-de-la-ocde-con-menor-uso-laboral-de-la",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T13:48:04-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ed16f8f38f",
-      "titulo": "Casaideas desembarca en Iquique con nuevo local en Mallplaza y pone la mira en Arica y Calama para acercarse a las 50 tiendas en Chile",
-      "bajada": "Con una inversión superior a US$ 500 mil y una superficie de 850 m², la cadena inaugurará este jueves su tienda número 46 en Chile. La firma, que ha concentrado buena parte de sus aperturas de los…",
-      "url": "http://www.df.cl/regiones/tarapaca/empresas/casaideas-desembarca-en-iquique-y-pone-la-mira-en-arica-y-calama-para",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T13:55:02-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": "Casaideas abrirá el 17 de diciembre su tienda 46 en Mallplaza Iquique, con inversión sobre US$ 500 mil. Evalúa Arica y Calama y planea tres locales más en 2027."
+      "resumen": "La Cámara declaró admisibles nuevos IFE de la oposición con votos de díscolos de UDI y RN. Hacienda, con Quiroz a la cabeza, buscará revertirlos antes de que el reajuste vuelva a la Cámara el lunes."
     },
     {
       "id": "866134e6b9",
@@ -280,7 +362,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-14T18:26:48-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -295,33 +377,20 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T08:38:15-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "Nvidia suspendió los envíos a clientes chinos de varios chips de IA que cumplen los controles de exportación de EEUU, en medio del escrutinio en Washington sobre sus operaciones."
     },
     {
-      "id": "5c7962aae7",
-      "titulo": "Oracle se dispara un 10% en Bolsa por el crecimiento de su negocio en la nube",
-      "bajada": "La facturación del negocio en la nube sumó 14.328 millones de dólares en el trimestre, un 80% por encima del dato del ejercicio pasado. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/15/oracle-dispara-10-bolsa-crecimiento-negocio-nube.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T14:14:14-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a17add0aba",
-      "titulo": "Las acciones de Sweetgreen suben tras integración con el AI Muse de Meta",
+      "id": "5521aa7248",
+      "titulo": "Imperial Brands rechaza la oferta de compra de Altria y Japan Tobacco",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-sweetgreen-suben-tras-integracion-con-el-ai-muse-de-meta-3966291",
+      "url": "https://es.investing.com/news/stock-market-news/imperial-brands-rechaza-la-oferta-de-compra-de-altria-y-japan-tobacco-3966342",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-15T13:32:54-03:00",
-      "puntaje": 62,
+      "publicado": "2026-12-15T14:27:29-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -334,59 +403,46 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-15T13:45:36-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "NeoVolta cayó cerca de 15% tras anunciar una oferta directa de unos 8,9 millones de acciones con warrants a US$ 1,69 por acción. El cierre sería hacia el 16 de diciembre."
     },
     {
-      "id": "305c7de23f",
-      "titulo": "El Ibex pierde los 18.900 puntos en una jornada de dudas sobre el sector bancario",
-      "bajada": "El petróleo ‘brent’ corrige más de un 2% y cotiza en su nivel más bajo desde agosto",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
+      "id": "5c7962aae7",
+      "titulo": "Oracle se dispara un 10% en Bolsa por el crecimiento de su negocio en la nube",
+      "bajada": "La facturación del negocio en la nube sumó 14.328 millones de dólares en el trimestre, un 80% por encima del dato del ejercicio pasado. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/15/oracle-dispara-10-bolsa-crecimiento-negocio-nube.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-15T13:47:35-03:00",
-      "puntaje": 61,
+      "publicado": "2026-12-15T14:14:14-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "dfea0da60a",
-      "titulo": "iOS 27.3 trae un Face ID descafeinado al iPhone Duo: cómodo para desbloquear, inútil para pagar",
-      "bajada": "Los usuarios del iPhone tienen una nueva actualización en su teléfono: iOS 27.3. Es una versión no precisamente menor, ya que tiene un peso de unos 20 GB. Viene con notables cambios, como la nueva…",
-      "url": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-15T14:01:57-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8afd13b004",
-      "titulo": "Juan José Ebenezer, mecánico: \"Lo que nosotros los técnicos te aconsejamos\" es cambiar la correa de distribución cada 100.000 kilómetros o cada 5 años",
-      "bajada": "La correa de distribución es una de las piezas de tu coche que conviene tener revisada y cambiada, porque si se rompe con el motor en marcha puedes terminar teniendo una avería grave del motor…",
-      "url": "https://www.genbeta.com/truco/juan-jose-ebenezer-mecanico-que-nosotros-tecnicos-te-aconsejamos-cambiar-correa-distribucion-cada-100-000-kilometros-cada-5-anos",
+      "id": "bb5c2214de",
+      "titulo": "Martín Berasategui, chef, sobre cómo cocer cigalas en Nochebuena: \"Pon agua fría con hielo y la misma proporción de sal; así cortas la cocción\"",
+      "bajada": "Si en Nochebuena tenemos previsto servir una fuente de cigalas para toda la familia, Martín Berasategui aconseja preparar dos recipientes. En uno coceremos el marisco y en el otro lo enfriaremos…",
+      "url": "https://www.genbeta.com/actualidad/martin-berasategui-chef-como-cocer-cigalas-nochebuena-pon-agua-fria-hielo-proporcion-sal-asi-cortas-coccion",
       "fuente": "Genbeta",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-15T14:01:58-03:00",
-      "puntaje": 61,
+      "publicado": "2026-12-15T14:31:57-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "e3405bc360",
-      "titulo": "Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
-      "bajada": "Un nuevo NVIDIA Shield TV estaría en camino. Un repositorio de YouTube en GitHub ha revelado la existencia de un dispositivo impulsado por Android 16 que sería el sucesor del reproductor multimedia…",
-      "url": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
-      "fuente": "Hipertextual",
+      "id": "be33767eea",
+      "titulo": "El director de 'Top Gun' se la jugó con la escena más icónica de la película. Tanto, que casi le despiden después de rodarla: \"Los del estudio estaban furiosos\"",
+      "bajada": "Pocas películas representan tan bien el espíritu de los años 80 como ' Top Gun '. El largometraje protagonizado por Tom Cruise tiene todos los ingredientes de cualquier icono de aquella época…",
+      "url": "https://www.espinof.com/directores-y-guionistas/director-top-gun-se-jugo-escena-iconica-pelicula-que-casi-le-despiden-despues-rodarla-estudio-estaban-furiosos",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-15T14:03:48-03:00",
-      "puntaje": 61,
+      "categoria": "cine",
+      "publicado": "2026-12-15T15:15:56-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -399,61 +455,85 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T14:13:32-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Según Meteored, el sábado 19 llega a España una borrasca con lluvia intensa, viento y frío polar. El domingo la nieve bajaría a unos 1.000 m, aunque con menos acumulación que lo previsto antes."
+    },
+    {
+      "id": "cd632d4638",
+      "titulo": "Proton VPN recurre a la justicia los bloqueos de LaLiga y el juez le responde que los acate aunque \"puedan contener errores\"",
+      "bajada": "El pulso entre LaLiga y Proton VPN ha entrado en una nueva fase después de que, el pasado 9 de diciembre, un juzgado de Córdoba dictara una providencia en la que exige a Proton que cumpla ya la…",
+      "url": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-15T14:22:21-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "f4b350ec82",
-      "titulo": "El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
-      "bajada": "Dario Amodei, uno de los personajes más influyentes en el desarrollo de la inteligencia artificial, admitió que no entiende del todo esa tecnología. El director ejecutivo de Anthropic afirmó que ni…",
-      "url": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [
-        "Genbeta"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-14T14:45:37-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Dario Amodei, CEO de Anthropic, reconoció en una entrevista que nadie comprende del todo cómo operan los modelos avanzados y estimó bajo 10% el riesgo de extinción humana."
-    },
-    {
-      "id": "7c3cf10f75",
-      "titulo": "Canadá bloquea la venta de un proyecto de litio argentino a China por US$175 millones",
-      "bajada": "La canadiense Lithium Chile deberá buscar alternativas para su proyecto en Salta. La minera planeaba utilizar parte de los fondos de la operación para cancelar una deuda de US$13 millones con una…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/canada-bloquea-la-venta-de-un-proyecto-de-litio-argentino-a-china-por-us175-millones/",
-      "fuente": "Bloomberg Línea",
+      "id": "db81fdd993",
+      "titulo": "Bitcoin y el mito de las monedas perdidas: lo que revela la amenaza cuántica",
+      "bajada": "Monedas inmóviles desde 2009 vuelven a moverse tras la alerta de la NSA y cuestionan las estimaciones sobre monedas perdidas. La nota Bitcoin y el mito de las monedas perdidas: lo que revela la…",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-mito-monedas-perdidas-lo-revela-amenaza-cuantica/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-15T12:52:40-03:00",
-      "puntaje": 59,
+      "categoria": "cripto",
+      "publicado": "2026-12-15T14:30:00-03:00",
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "Canadá rechazó por seguridad nacional que Lithium Chile venda a una firma china el proyecto Arizaro, en Salta, por US$175 millones. La minera deberá buscar otras opciones para pagar su deuda."
+      "resumen": ""
     },
     {
-      "id": "7c3734b045",
-      "titulo": "Jefferies recorta su meta del S&P 500 para 2027 y ve una oportunidad en las Siete Magníficas",
-      "bajada": "La firma anticipa un inicio de 2027 marcado por la volatilidad, pero identifica una oportunidad en las grandes tecnológicas ante sus menores valoraciones y las perspectivas de ganancias para 2028.",
-      "url": "https://www.bloomberglinea.com/mercados/jefferies-recorta-su-meta-del-sp-500-para-2027-y-ve-una-oportunidad-en-las-siete-magnificas/",
-      "fuente": "Bloomberg Línea",
+      "id": "5add81d686",
+      "titulo": "Más de 30 años después, Resident Evil contará la historia de su zombi más emblemático en una serie de animación con los creadores de Jujutsu Kaisen",
+      "bajada": "Una de las escenas más icónicas de la historia de los videojuegos es sin duda aquella, allá por 1996, en la que el primer zombi de Resident Evil se giraba hacia nosotros. ¿Quién nos iba a decir que…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/30-anos-despues-resident-evil-contara-historia-su-zombi-emblematico-serie-animacion-creadores-jujutsu-kaisen",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T13:03:14-03:00",
-      "puntaje": 59,
+      "categoria": "gaming",
+      "publicado": "2026-12-15T14:45:55-03:00",
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "Jefferies bajó su meta del S&P 500 para 2027 de 9.000 a 8.200 puntos. Prevé volatilidad inicial, pero ve oportunidad en las Siete Magníficas por sus valoraciones en mínimos desde 2016."
+      "resumen": ""
     },
     {
-      "id": "83d70b30c6",
-      "titulo": "No confiaba en 'Las crónicas de Narnia' de Netflix, pero el tráiler de 'El sobrino del mago' me ha convencido de que Greta Gerwig prepara una película llena de magia",
-      "bajada": "Cada plataforma de streaming quiere hacerse con su épica franquicia de fantasía juvenil. Si HBO tiene a Harry Potter y Disney+ se ha quedado con Percy Jackson, Netflix no se ha querido dormir en los…",
-      "url": "https://www.espinof.com/trailers/no-confiaba-cronicas-narnia-netflix-trailer-sobrino-mago-me-ha-convencido-que-greta-gerwig-prepara-pelicula-llena-magia",
+      "id": "dfea0da60a",
+      "titulo": "iOS 27.3 trae un Face ID descafeinado al iPhone Duo: cómodo para desbloquear, inútil para pagar",
+      "bajada": "Los usuarios del iPhone tienen una nueva actualización en su teléfono: iOS 27.3. Es una versión no precisamente menor, ya que tiene un peso de unos 20 GB. Viene con notables cambios, como la nueva…",
+      "url": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-15T14:01:57-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "iOS 27.3 suma desbloqueo facial al iPhone Duo, que ya tenía lector de huellas. No sirve para pagos, descargas de apps ni contraseñas, que siguen exigiendo Touch ID o código."
+    },
+    {
+      "id": "8afd13b004",
+      "titulo": "Juan José Ebenezer, mecánico: \"Lo que nosotros los técnicos te aconsejamos\" es cambiar la correa de distribución cada 100.000 kilómetros o cada 5 años",
+      "bajada": "La correa de distribución es una de las piezas de tu coche que conviene tener revisada y cambiada, porque si se rompe con el motor en marcha puedes terminar teniendo una avería grave del motor…",
+      "url": "https://www.genbeta.com/truco/juan-jose-ebenezer-mecanico-que-nosotros-tecnicos-te-aconsejamos-cambiar-correa-distribucion-cada-100-000-kilometros-cada-5-anos",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-15T14:01:58-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Un mecánico recomienda cambiar la correa de distribución cada 100.000 km o cinco años, aunque algunos fabricantes aceptan hasta 200.000 km. En motores PureTech, entre 50.000 y 60.000 km."
+    },
+    {
+      "id": "f073daf76e",
+      "titulo": "El capítulo nunca visto de 'La que se avecina' cuyo final conectaba con 'Aquí no hay quien viva'. Era \"brutal\", pero fue borrado por error",
+      "bajada": "En varias ocasiones, ' La que se avecina' ha estado próxima a su final y luego se ha anunciado su continuación. En una de esas fases de duda sobre el futuro, los creadores de la popular serie…",
+      "url": "https://www.espinof.com/series-de-ficcion/capitulo-nunca-visto-que-se-avecina-cuyo-final-conectaba-aqui-no-hay-quien-viva-era-brutal-fue-borrado-error",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-15T14:05:25-03:00",
-      "puntaje": 59,
+      "publicado": "2026-12-15T14:45:55-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -468,7 +548,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-14T21:41:28-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Skydive permite a ChatGPT controlar apps del Mac por voz o texto, más rápido que herramientas previas. Solo para suscriptores Pro y Business Premium; no está en la UE ni en Windows."
     },
@@ -481,48 +561,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-15T10:53:29-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "0ed3501cce",
-      "titulo": "Phemex celebra su séptimo aniversario con preparativos de seguridad post-cuántica",
-      "bajada": "Phemex, un exchange de criptomonedas enfocado en el usuario, está avanzando en sus preparativos para la seguridad post-cuántica al celebrar su séptimo aniversario bajo el tema “Intelligence For…",
-      "url": "https://es.beincrypto.com/phemex-septimo-aniversario-seguridad-poscuantica/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T13:30:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "24dc3c6109",
-      "titulo": "El truco de Arnold Schwarzenegger (79) para estar en forma: \"Todos necesitamos levantar más peso, en relación con nuestra propia fuerza, al menos una o dos veces por semana\"",
-      "bajada": "Arnold Schwarzenegger llegó a pasar cinco horas diarias en el gimnasio durante su etapa como culturista. Ahora, según contó en una entrevista a Business Insider en octubre de 2025 , dedica…",
-      "url": "https://www.genbeta.com/actualidad/truco-arnold-schwarzenegger-79-para-estar-forma-todos-necesitamos-levantar-peso-relacion-nuestra-propia-fuerza-al-dos-veces-semana",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-15T13:02:01-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Schwarzenegger, a los 79, entrena cerca de hora y media al día y recomienda levantar cargas altas una o dos veces por semana, apoyándose en un estudio que aún requiere más evidencia."
-    },
-    {
-      "id": "a807724c2f",
-      "titulo": "Pedro Pascal, sobre la separación de su madre en su infancia: \"He estado en terapia la mayor parte de mi vida. Sientes que avanzas, pero también sufres retrocesos\"",
-      "bajada": "Pedro Pascal es uno de los actores más populares de Hollywood, pero detrás de su éxito profesional hay una historia personal marcada por el exilio, las separaciones familiares y una pérdida que…",
-      "url": "https://www.espinof.com/actores-y-actrices/pedro-pascal-separacion-su-madre-su-infancia-he-estado-terapia-mayor-parte-mi-vida-sientes-que-avanzas-tambien-sufres-retrocesos",
+      "id": "83d70b30c6",
+      "titulo": "No confiaba en 'Las crónicas de Narnia' de Netflix, pero el tráiler de 'El sobrino del mago' me ha convencido de que Greta Gerwig prepara una película llena de magia",
+      "bajada": "Cada plataforma de streaming quiere hacerse con su épica franquicia de fantasía juvenil. Si HBO tiene a Harry Potter y Disney+ se ha quedado con Percy Jackson, Netflix no se ha querido dormir en los…",
+      "url": "https://www.espinof.com/trailers/no-confiaba-cronicas-narnia-netflix-trailer-sobrino-mago-me-ha-convencido-que-greta-gerwig-prepara-pelicula-llena-magia",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-15T13:31:58-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-15T14:05:25-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Netflix lanza 'El sobrino del mago', primera película de Narnia dirigida por Greta Gerwig, con Daniel Craig y Meryl Streep. Llegará a cines el 12 de febrero antes de pasar a Netflix."
     },
     {
       "id": "69cb5952f7",
@@ -535,9 +589,22 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-14T15:56:34-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Google presentó Gemini Agent, un asistente autónomo que gestiona tareas en segundo plano con datos de Gmail, Calendario y Drive. Disponible en EE. UU., Canadá, Australia y Corea del Sur."
+    },
+    {
+      "id": "0ed3501cce",
+      "titulo": "Phemex celebra su séptimo aniversario con preparativos de seguridad post-cuántica",
+      "bajada": "Phemex, un exchange de criptomonedas enfocado en el usuario, está avanzando en sus preparativos para la seguridad post-cuántica al celebrar su séptimo aniversario bajo el tema “Intelligence For…",
+      "url": "https://es.beincrypto.com/phemex-septimo-aniversario-seguridad-poscuantica/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-15T13:30:00-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "aac45f7d7d",
@@ -548,20 +615,46 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-15T10:00:21-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Vitalik Buterin propone subir la seguridad criptográfica de Ethereum de 128 a 160 bits frente a posibles ataques con IA. Implica un sobrecosto de 25% a 50% que, según él, se puede absorber."
     },
     {
-      "id": "0a4aa0537f",
-      "titulo": "Las acciones de Goldman Sachs se acercan a una zona histórica de compra, o a otra caída similar a la de 2018",
-      "bajada": "Goldman Sachs y Morgan Stanley están cerca de la caída del 30% que puso fin a su venta masiva de 2022. Mira lo que ocurrió después y el rebote de 2018. El post Las acciones de Goldman Sachs se…",
-      "url": "https://es.beincrypto.com/goldman-morgan-stanley-caida-30-porciento/",
+      "id": "77b8d58b6f",
+      "titulo": "Hace 21 años interpretó su primer papel en una serie de superhéroes, hoy es una de las mayores estrellas del cine de acción: ¿Lo reconociste?",
+      "bajada": "Con James Gunn abandonando el liderazgo de DC Studios y con un futuro bastante incierto para estos personajes de cómic en el cine, el futuro inmediato de Aquaman no tiene demasiada buena pinta. Sin…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/hace-21-anos-interpreto-su-primer-papel-serie-superheroes-hoy-mayores-estrellas-cine-accion-reconociste",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-15T13:15:59-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Alan Ritchson, hoy conocido por 'Reacher', fue Aquaman en seis episodios de 'Smallville'. El artículo especula con su salto al cine como el personaje, pese a la incertidumbre en DC Studios."
+    },
+    {
+      "id": "a807724c2f",
+      "titulo": "Pedro Pascal, sobre la separación de su madre en su infancia: \"He estado en terapia la mayor parte de mi vida. Sientes que avanzas, pero también sufres retrocesos\"",
+      "bajada": "Pedro Pascal es uno de los actores más populares de Hollywood, pero detrás de su éxito profesional hay una historia personal marcada por el exilio, las separaciones familiares y una pérdida que…",
+      "url": "https://www.espinof.com/actores-y-actrices/pedro-pascal-separacion-su-madre-su-infancia-he-estado-terapia-mayor-parte-mi-vida-sientes-que-avanzas-tambien-sufres-retrocesos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-15T13:31:58-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "En una entrevista con The New York Times, Pedro Pascal habló de su infancia marcada por el exilio de su familia tras Pinochet y de la terapia que ha seguido buena parte de su vida."
+    },
+    {
+      "id": "a69376b83f",
+      "titulo": "Zoomex lanza campaña de airdrop de BTC con 2 BTC en premios",
+      "bajada": "Zoomex, una plataforma global de trading de criptomonedas enfocada en el trading de derivados, ha abierto una nueva campaña de airdrop de BTC con un total de premios de 2 BTC. Esta campaña se…",
+      "url": "https://es.beincrypto.com/zoomex-lanza-airdrop-btc/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-15T12:49:17-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-15T12:45:00-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -574,105 +667,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T13:03:57-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "77b8d58b6f",
-      "titulo": "Hace 21 años interpretó su primer papel en una serie de superhéroes, hoy es una de las mayores estrellas del cine de acción: ¿Lo reconociste?",
-      "bajada": "Con James Gunn abandonando el liderazgo de DC Studios y con un futuro bastante incierto para estos personajes de cómic en el cine, el futuro inmediato de Aquaman no tiene demasiada buena pinta. Sin…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/hace-21-anos-interpreto-su-primer-papel-serie-superheroes-hoy-mayores-estrellas-cine-accion-reconociste",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-15T13:15:59-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Alan Ritchson, hoy conocido por 'Reacher', fue Aquaman en seis episodios de 'Smallville'. El artículo especula con su salto al cine como el personaje, pese a la incertidumbre en DC Studios."
-    },
-    {
-      "id": "a69376b83f",
-      "titulo": "Zoomex lanza campaña de airdrop de BTC con 2 BTC en premios",
-      "bajada": "Zoomex, una plataforma global de trading de criptomonedas enfocada en el trading de derivados, ha abierto una nueva campaña de airdrop de BTC con un total de premios de 2 BTC. Esta campaña se…",
-      "url": "https://es.beincrypto.com/zoomex-lanza-airdrop-btc/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T12:45:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "35009f3e46",
-      "titulo": "Ya puedes ir haciendo hueco si quieres jugar a Final Fantasy VII Revelation porque ocupará 250 GB: aquí tienes todos sus requisitos",
-      "bajada": "Con el 2027 prácticamente a la vuelta de la esquina, ya va siendo hora de poner el foco de atención en los lanzamientos más destacados que se producirán a lo largo del año que viene. Uno de los más…",
-      "url": "https://www.vidaextra.com/rpg/puedes-ir-haciendo-hueco-quieres-jugar-a-final-fantasy-vii-revelation-porque-ocupara-250-gb-aqui-tienes-todos-sus-requisitos",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-15T12:30:04-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "308161760a",
-      "titulo": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
-      "bajada": "La plataforma, propiedad de las propias entidades financieras, descarta que haya afectado a los pagos en comercios físicos o a las operaciones con Bizum",
-      "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
-      "fuente": "El País",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "El País América"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-14T17:38:53-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "abce53123f",
-      "titulo": "Lista completa de nominaciones a los Premios Goya 2027. 'La bola negra', 'El ser querido' y Pedro Almodóvar entre lo mejor del cine español",
-      "bajada": "Otro año más se celebra el cine español mediante los Premios Goya . La Academia de Cine patria acaba de revelar las nominaciones para la que será su edición número 41, que se producirá el próximo 6…",
-      "url": "https://www.espinof.com/premios-goya/lista-completa-nominaciones-a-premios-goya-2027-bola-negra-ser-querido-ruega-nosotras-mejor-cine-espanol",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "Fotogramas"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-15T07:12:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "La Academia de Cine anunció las nominaciones a los Goya 2027: 'La bola negra' lidera con 20. La gala será el 6 de febrero en Pamplona, presentada por Carmen Machi."
-    },
-    {
-      "id": "b315a472a8",
-      "titulo": "Nintendo confirma la fecha del primer Direct de 2027. Lo protagoniza un juego de San Sebastián de los Reyes y será la segunda semana del año",
-      "bajada": "Aunque todavía no ha terminado el que ha sido un año brillante en cuanto a lanzamientos de videojuegos, las grandes compañías ya están pensando en el próximo curso. En este sentido, Nintendo nos…",
-      "url": "https://www.3djuegos.com/juegos/metroid-ravenous/noticias/nintendo-confirma-fecha-primer-direct-2027-protagoniza-juego-san-sebastian-reyes-sera-segunda-semana-ano",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-15T12:22:03-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a20549b35f",
-      "titulo": "La deuda pública baja al 100,3% del PIB en el tercer trimestre, casi tres puntos menos que hace un año",
-      "bajada": "El nivel total de pasivo de las Administraciones alcanza los 1,76 billones de euros en septiembre tras crecer un 3,4% en variación anual",
-      "url": "https://elpais.com/economia/2026-12-15/la-deuda-publica-baja-al-1003-del-pib-en-el-tercer-trimestre-casi-tres-puntos-menos-que-hace-un-ano.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-15T10:26:33-03:00",
       "puntaje": 52,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Yenni Ann, actriz de la estilista Lucía en GTA 6, se quejó en X de que los jugadores le dan guantazos para robarle las gafas. Su publicación se viralizó y más jugadores lo repiten."
     },
     {
       "id": "b7508c8a64",
@@ -683,7 +680,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T13:21:45-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -696,7 +693,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-15T06:00:00-03:00",
-      "puntaje": 32,
+      "puntaje": 30,
       "destacada": false,
       "resumen": ""
     }
