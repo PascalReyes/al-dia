@@ -1,25 +1,42 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-15T18:21:30-03:00",
+  "actualizado": "2026-12-15T19:21:59-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "2d4bd57e14",
-      "titulo": "Delcy Rodríguez anuncia indultos para más de 1.000 detenidos en Venezuela y comienzan las excarcelaciones",
-      "bajada": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció el lunes 14 de diciembre un indulto presidencial para más de 1.000 personas que, según dijo, habían sido procesadas o condenadas por…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
-      "fuente": "France 24",
+      "id": "37dd0036f2",
+      "titulo": "Dólar cierra con una fuerte caída por especulaciones sobre alzas de tasas del Banco Central justo antes de su anuncio de política",
+      "bajada": "Los operadores de swaps están divididos sobre la probabilidad de que anuncie una subida de 25 puntos sobre la tasa clave, versus la opción base de seguir manteniéndola. Y de no ocurrir ahora, dan…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9ewbg",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [
-        "BBC Mundo",
+        "La Tercera",
+        "Cooperativa",
+        "Investing.com"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T16:21:43-03:00",
+      "puntaje": 87,
+      "destacada": true,
+      "resumen": "El dólar bajó $12,6 a $1.019,5 mientras el mercado daba cerca de 50% de opciones a un alza de 25 pb de la tasa del Banco Central, que se anunciaba esa tarde."
+    },
+    {
+      "id": "e587374ae4",
+      "titulo": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+      "bajada": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
+      "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
         "Bloomberg Línea",
-        "El País"
+        "El País",
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-14T20:29:10-03:00",
-      "puntaje": 83,
+      "publicado": "2026-12-15T01:52:15-03:00",
+      "puntaje": 86,
       "destacada": true,
-      "resumen": "Delcy Rodríguez anunció indultos a más de mil detenidos y ya hay excarcelaciones, como la del abogado Perkins Rocha. El Foro Penal registra 319 presos políticos."
+      "resumen": ""
     },
     {
       "id": "a4e22fef5c",
@@ -33,23 +50,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T21:46:16-03:00",
-      "puntaje": 83,
+      "puntaje": 84,
       "destacada": true,
       "resumen": "La Cámara aprobó un IFE de $250 mil por tres meses para cesantes y otro de $200 mil por seis meses para cesantes de larga duración. Hacienda hizo reserva de constitucionalidad; Kast anunciará medidas."
     },
     {
-      "id": "37dd0036f2",
-      "titulo": "Dólar cierra con una fuerte caída por especulaciones sobre alzas de tasas del Banco Central justo antes de su anuncio de política",
-      "bajada": "Los operadores de swaps están divididos sobre la probabilidad de que anuncie una subida de 25 puntos sobre la tasa clave, versus la opción base de seguir manteniéndola. Y de no ocurrir ahora, dan…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9ewbg",
-      "fuente": "Diario Financiero",
+      "id": "d312f02606",
+      "titulo": "Brasil, México y Canadá formarán un grupo para impulsar el comercio y luchar contra la delincuencia y el narcotráfico",
+      "bajada": "El nuevo grupo responde a los intentos de Donald Trump de aumentar la influencia de Estados Unidos en América Latina",
+      "url": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "La Tercera",
-        "Cooperativa"
+        "Diario Financiero"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T16:21:43-03:00",
-      "puntaje": 82,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-15T12:15:23-03:00",
+      "puntaje": 74,
       "destacada": true,
       "resumen": ""
     },
@@ -65,9 +81,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T08:38:15-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Nvidia avisó a clientes chinos que suspende envíos de chips como el L20 y el RTX Pro 6000D, pese a cumplir las normas de EE.UU., en medio del escrutinio en Washington por posible desvío a China."
     },
     {
       "id": "3b148df3ed",
@@ -81,7 +97,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T05:21:00-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -97,8 +113,38 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T11:41:15-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4a56fbfea3",
+      "titulo": "Segundo Tribunal Ambiental deja sin efecto el decreto que creó el Parque Nacional Desierto Florido en 2023",
+      "bajada": "La solicitud de invalidación había sido presentada por Sonami por los proyectos mineros que se verían afectados por la medida, según dijo el gremio minero.",
+      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambiental-deja-sin-efecto-el-decreto-que-crea-el-parque-nacional-desierto-florido/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T11:02:19-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2aab9b3f95",
+      "titulo": "De la Espriella anunció recorte presupuestal y rompimiento de relaciones con Cuba y Nicaragua",
+      "bajada": "El mandatario firmó un decreto para reducir el gasto público en COP$3,2 billones, con lo que el ajuste acumulado alcanza los COP$17,06 billones.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/de-la-espriella-anuncio-recorte-presupuestal-y-rompimiento-de-relaciones-con-cuba-y-nicaragua/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-14T22:28:32-03:00",
+      "puntaje": 70,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -112,38 +158,23 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T08:34:01-03:00",
-      "puntaje": 74,
+      "puntaje": 70,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Milei nombró al empresario Jorge O'Reilly, sin experiencia diplomática, en lugar de Jorge Faurie, tras la polémica por el viaje del carguero Danstar a las Malvinas."
     },
     {
-      "id": "a0669b1d77",
-      "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
-      "bajada": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida.",
-      "url": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "4725275e91",
+      "titulo": "Inflación en Argentina cede en noviembre y marca la suba mensual más baja del 2026",
+      "bajada": "El Indec reveló este martes que el Índice de Precios al Consumidor (IPC) se desaceleró en el anteúltimo mes del año desde el 2,2% que había marcado en octubre.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/inflacion-en-argentina-cede-en-noviembre-y-marca-la-suba-mensual-mas-baja-del-2026/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [
         "El País América"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-14T19:15:43-03:00",
-      "puntaje": 72,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-15T16:00:53-03:00",
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "0cf917cc9a",
-      "titulo": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
-      "bajada": "Raoni se convirtió en un ícono dentro y fuera de Brasil de la lucha de las comunidades indígenas por su territorio.",
-      "url": "https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-14T19:08:49-03:00",
-      "puntaje": 71,
-      "destacada": false,
       "resumen": ""
     },
     {
@@ -158,8 +189,8 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-15T04:45:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
+      "puntaje": 67,
+      "destacada": false,
       "resumen": "¡Qué bello es vivir! (1946) recibió cinco nominaciones al Oscar sin ganar y fracasó en cine. Se hizo clásico navideño cuando su copyright no se renovó en 1974 y la TV la repitió."
     },
     {
@@ -173,8 +204,8 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T20:24:39-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "Mirosevic convocó a la Comisión de Constitución a sesión extraordinaria el 24 de diciembre y citará a los ministros Alvarado y Arrau por la reforma migratoria del Ejecutivo."
     },
     {
@@ -188,7 +219,46 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-15T06:00:00-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": "Muse es el agente de IA de Meta que aparece en WhatsApp como un peluche. Se puede desactivar desde su configuración, pero el icono no se puede quitar de la app."
+    },
+    {
+      "id": "3953e3f45c",
+      "titulo": "Starlink solicita autorización a la Subtel para instalar más de 180 antenas en Chile",
+      "bajada": "Actualmente cuenta con 10 estaciones terrenas satelitales en Chile. En agosto del año pasado presentó una solicitud para contruir 6. Ahora, otras 11.",
+      "url": "https://www.latercera.com/pulso/noticia/starlink-solicita-autorizacion-a-la-subtel-para-instalar-mas-de-180-antenas-en-chile/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T18:41:55-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "87523246b6",
+      "titulo": "Dólar se desploma y queda ad portas de perder los $1.000 tras alza de tasas del BC",
+      "bajada": "El Emisor señaló que “la inflación ha seguido aumentando en los últimos meses, impulsada principalmente por sus componentes volátiles”.",
+      "url": "https://www.latercera.com/pulso/noticia/dolar-se-desploma-y-queda-ad-portas-de-perder-los-1000-tras-alza-de-tasas-del-bc/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T18:44:51-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "50f3d71823",
+      "titulo": "American Express cae un 2,8% por la debilidad en los valores financieros",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/american-express-cae-un-28-por-la-debilidad-en-los-valores-financieros-3966391",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T16:39:31-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -201,20 +271,61 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T18:08:20-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Juzgado de Garantía de Coronel ordenó arresto domiciliario total para el alcalde Boris Chamorro y su exdirector jurídico por fraude al fisco, por la condonación de $1.300 millones a Llacolén."
+    },
+    {
+      "id": "16a813cd69",
+      "titulo": "IPSA cierra a la baja previo a la decisión del Banco Central, que sorprendió con una subida de tasas de interés",
+      "bajada": "La expectativa general era de una nueva mantención, aunque la posibilidad de un ajuste se había estado discutiendo seriamente, especialmente ad portas del comunicado. En Wall Street, los índices…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-yb2de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T18:37:38-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "cc22b3f15a",
-      "titulo": "Trump y Xi se abren a discutir la seguridad de la inteligencia artificial en un G20 donde Europa aboga por una regulación global",
-      "bajada": "El primer ministro británico, Andy Burnham, asumió este martes la presidencia del foro con la aspiración de alcanzar un acuerdo internacional sobre seguridad de la IA en 2027.",
-      "url": "http://www.df.cl/internacional/economia/trump-y-xi-se-abren-a-discutir-la-seguridad-de-la-inteligencia-artificial",
-      "fuente": "Diario Financiero",
+      "id": "6dba30372a",
+      "titulo": "La nueva IA de Google no solo crea canciones: también las corrige y remezcla",
+      "bajada": "Google ha lanzado Lyria 4, su nuevo modelo de generación musical que puede crear canciones desde cero con ayuda de la IA. La versión más reciente está diseñada para actuar como un colaborador…",
+      "url": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+      "fuente": "Hipertextual",
       "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-15T18:48:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "aef21ba8fe",
+      "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+      "bajada": "Si hemos seguido de cerca los avances de la robótica en los últimos años , probablemente hayamos visto alguna demostración que nos haya hecho pensar que estas máquinas están cada vez más cerca de…",
+      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-15T19:01:59-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3bb16edc86",
+      "titulo": "Indra prepara la batalla del espacio europeo frente a Elon Musk para dar telefonía por satélite",
+      "bajada": "Hispasat negocia con la Comisión Europea y teje alianzas industriales para disputar a Starlink el mercado de la telefonía satelital directa al móvil, en un proyecto estratégico que movilizará una…",
+      "url": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-15T18:15:29-03:00",
-      "puntaje": 64,
+      "publicado": "2026-12-15T01:15:00-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -227,22 +338,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T15:27:38-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8f4146ce33",
-      "titulo": "Venezuela y el riesgo de priorizar la economía antes que la democracia",
-      "bajada": "La estrategia de Washington prioriza la recuperación económica sobre las elecciones en Venezuela. Economistas y politólogos advierten de que aplazar la democracia podría frustrar la propia transición.",
-      "url": "https://www.dw.com/es/venezuela-y-el-riesgo-de-priorizar-la-economía-antes-que-la-democracia/a-80234607?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-15T18:05:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El mínimo en Colombia subirá a COP$1.927.746 en 2027 tras un acuerdo tripartito, el primero en tres años. El auxilio de transporte sube 18,13% y el total llegará a COP$2.222.000."
     },
     {
       "id": "38e6a0041a",
@@ -253,20 +351,46 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T18:07:00-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "92d1dbac86",
-      "titulo": "Iberdrola supera a NextEra y se corona como la eléctrica de mayor valor en Bolsa del mundo",
-      "bajada": "La compañía, apoyada en un modelo de negocio centrado en las redes reguladas, la generación eléctrica y una estrategia de crecimiento a largo plazo, se revaloriza un 26% en lo que va de año. Leer",
-      "url": "https://www.expansion.com/empresas/energia/2026/12/15/iberdrola-supera-nextera-corona-electrica-mayor-valor-bolsa-mundo.html",
-      "fuente": "Expansión",
+      "id": "469f0225a5",
+      "titulo": "Iberdrola arrebata a NextEra el trono mundial de las eléctricas en Bolsa",
+      "bajada": "El grupo que preside Ignacio Galán vale en el mercado unos 156.000 millones de euros y saca ventaja a su histórico rival estadounidense",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/iberdrola-arrebata-a-nextera-el-trono-mundial-de-las-electricas-en-bolsa.html",
+      "fuente": "Cinco Días",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-15T18:17:50-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-15T18:22:00-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f5b2dd5a56",
+      "titulo": "Klarna pagará 16 millones de dólares para resolver un caso de la FTC",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/klarna-pagara-16-millones-de-dolares-para-resolver-un-caso-de-la-ftc-3966502",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T18:26:45-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "21d81ebced",
+      "titulo": "Nvidia pierde 2,9 billones en valor de mercado con sus acciones cayendo un 50% desde máximos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/nvidia-pierde-29-billones-en-valor-de-mercado-con-sus-acciones-cayendo-un-50-desde-maximos-3966503",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T18:27:03-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -281,7 +405,7 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-15T04:00:27-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Un fallo en las firmas del SDK de Ledger afectó a siete apps adicionales y podría exponer claves privadas si se reutilizan firmas. La frase de recuperación de los dispositivos no está comprometida."
     },
@@ -296,22 +420,9 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T11:02:04-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "El CEO de Anthropic, nombrado Persona del Año por TIME, dice que alivia el estrés hablando con su caballo Calypso, alimentando a sus cuatro gallinas y nadando a diario, aunque duerme poco."
-    },
-    {
-      "id": "14e3e77338",
-      "titulo": "Acciones de Caesarstone se desploman un 61% ante posible quiebra",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/acciones-de-caesarstone-se-desploman-un-61-ante-posible-quiebra-3966434",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T18:01:36-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "5d4ac6675f",
@@ -322,62 +433,46 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-15T18:02:00-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según el analista Ming-Chi Kuo, el primer dispositivo de OpenAI sería un altavoz inteligente sin pantalla, con producción masiva desde el segundo trimestre de 2027 y 6 a 7 millones de unidades."
     },
     {
-      "id": "596a55c7a7",
-      "titulo": "S&P 500 extiende su caída y el Dow Jones y el Nasdaq borran todas las ganancias de 2026",
-      "bajada": "Los resultados de Oracle no bastaron para sostener el repunte de Wall Street, mientras JPMorgan y Jefferies recortaron su objetivo para el S&P 500 en 2027.",
-      "url": "https://www.bloomberglinea.com/mercados/sp-500-avanza-con-el-impulso-de-oracle-aunque-inflacion-refuerza-apuestas-por-alzas-de-tasas/",
-      "fuente": "Bloomberg Línea",
+      "id": "bba2e52593",
+      "titulo": "La Sorny, tras ganar 'Drag Race España 6': \"Las travestis tenemos un micrófono maravilloso para reivindicar, unir al colectivo y luchar\"",
+      "bajada": "Tenemos nueva reina. La Sorny acaba de hacer historia al convertirse en la ganadora de la sexta temporada de 'Drag Race España', un triunfo que supone mucho más que llevarse la corona a casa. Su…",
+      "url": "https://www.espinof.com/entrevistas/sorny-ganar-drag-race-espana-6-travestis-tenemos-microfono-maravilloso-para-reivindicar-unir-al-colectivo-luchar",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T18:04:01-03:00",
-      "puntaje": 62,
+      "categoria": "cine",
+      "publicado": "2026-12-15T19:15:39-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "aa1991d7f0",
-      "titulo": "Ciberataque a la principal plataforma de pagos electrónicos de España afecta a medio millón de tarjetas bancarias",
-      "bajada": "La inteligencia artificial ha impulsado un aumento de los ciberataques contra empresas y bancos de todo el mundo, al tiempo que los piratas informáticos se centran cada vez más en los datos…",
-      "url": "http://www.df.cl/mercados/banca-fintech/ciberataque-a-la-principal-plataforma-de-pagos-electronicos-de-espana",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "El País América",
-        "Xataka"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T08:16:06-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "958e1e9305",
-      "titulo": "Microsoft Copilot alcanza 80 millones de usuarios semanales, más del doble que hace un año",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/microsoft-copilot-alcanza-80-millones-de-usuarios-semanales-mas-del-doble-que-hace-un-ano-3966416",
-      "fuente": "Investing.com",
+      "id": "593777d7e1",
+      "titulo": "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street",
+      "bajada": "El Dow Jones Industrial Average se volvió negativo en 2026 el martes, borrando toda su ganancia del año. El índice de blue chips cotizaba entre 47.700 a 48.000. Este cambio impulsó el sentimiento…",
+      "url": "https://es.beincrypto.com/dow-jones-se-vuelve-negativo-2026/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T17:43:22-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2026-12-15T18:23:38-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8dd24ecc43",
-      "titulo": "Opciones de divisas: niveles clave de vencimiento para EUR, JPY, AUD y más",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/opciones-de-divisas-niveles-clave-de-vencimiento-para-eur-jpy-aud-y-mas-93CH-3966417",
-      "fuente": "Investing.com",
+      "id": "c62b6a242b",
+      "titulo": "Bank of America prevé una mayor venta de chips y destaca 5 acciones para la recuperación en 2027",
+      "bajada": "Bank of America prevé que las acciones de chips caigan entre un 10% y un 15% más antes de tocar fondo en 2027. Mira las 5 acciones que eligió para la recuperación. El post Bank of America prevé una…",
+      "url": "https://es.beincrypto.com/principales-acciones-de-bofa-para-la-recuperacion-de-2027/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T17:46:15-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2026-12-15T18:30:00-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -390,35 +485,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-14T23:49:34-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "La comisión investigadora del caso Cerimedo rechazó sus tres propuestas de conclusiones y no acordó otra sesión, tras expirar su mandato el 11 de diciembre."
-    },
-    {
-      "id": "e167bd82ed",
-      "titulo": "Kast llama a “pedir por los enfermos, por aquellos que buscan trabajo y los que están solos” y se alista para gira exprés por Antofagasta",
-      "bajada": "Su petición se hizo en el marco de la ceremonia de bendición del pesebre al frontis de La Moneda.",
-      "url": "https://www.latercera.com/politica/noticia/kast-llama-a-pedir-por-los-enfermos-por-aquellos-que-buscan-trabajo-y-los-que-estan-solos-y-se-alista-para-gira-expres-por-antofagasta/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T16:03:03-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "En la bendición del pesebre en La Moneda, Kast pidió rezar por enfermos, cesantes y personas solas. Luego viaja a Antofagasta en una gira breve."
-    },
-    {
-      "id": "2aed21f579",
-      "titulo": "Mujeres que Inspiran 2026: Banco de Chile impulsa a 30 líderes con financiamiento y mentorías",
-      "bajada": "En su sexta edición, el premio Mujeres que Inspiran 2026 de Banco de Chile distinguió a 30 líderes de todo el país que impulsan proyectos orientados a ampliar oportunidades educativas . Cada una de…",
-      "url": "https://www.cooperativa.cl/noticias/economia/pymes/mujeres-que-inspiran-2026-banco-de-chile-impulsa-a-30-lideres-con/2026-12-15/164540.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T16:45:40-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Banco de Chile premió a 30 líderes por proyectos educativos en la sexta edición de Mujeres que Inspiran. Cada ganadora recibió $3 millones y seis meses de mentoría con la Universidad de Chile."
     },
     {
       "id": "d2b2251526",
@@ -431,22 +500,22 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-15T07:45:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Con Siri AI en iOS 27.3 y la función Skydive de OpenAI para controlar el Mac por voz, el autor plantea que el Mac sigue siendo de Apple, pero cada vez más terceros deciden qué puede hacer el usuario."
     },
     {
-      "id": "f3cfa5f090",
-      "titulo": "Asociación de Marcas de Lujo espera que la industria crezca hasta un 5% en 2027",
-      "bajada": "Desde el gremio señalaron que en medio del inestable paranorama económico, \"el mercado chileno destaca por un comprador discreto que privilegia la exclusividad silenciosa y las experiencias por…",
-      "url": "https://www.latercera.com/pulso/noticia/asociacion-de-marcas-de-lujo-esperan-que-la-industria-crezca-entre-hasta-un-5-en-2027/",
+      "id": "e167bd82ed",
+      "titulo": "Kast llama a “pedir por los enfermos, por aquellos que buscan trabajo y los que están solos” y se alista para gira exprés por Antofagasta",
+      "bajada": "Su petición se hizo en el marco de la ceremonia de bendición del pesebre al frontis de La Moneda.",
+      "url": "https://www.latercera.com/politica/noticia/kast-llama-a-pedir-por-los-enfermos-por-aquellos-que-buscan-trabajo-y-los-que-estan-solos-y-se-alista-para-gira-expres-por-antofagasta/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T16:30:20-03:00",
-      "puntaje": 59,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-15T16:03:03-03:00",
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "AML Chile estima que el sector de lujo llegará a unos US$ 1.500 millones en 2026 y crecerá entre 3,5% y 5% en 2027, impulsado por turismo de naturaleza, cruceros, enoturismo y moda."
+      "resumen": "En la bendición del pesebre en La Moneda, Kast pidió rezar por enfermos, cesantes y personas solas. Luego viaja a Antofagasta en una gira breve."
     },
     {
       "id": "ca17b9a07b",
@@ -457,9 +526,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T17:32:00-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El regulador español CNMC lanzó una app gratuita y sin publicidad que compara más de 300 ofertas de luz y gas escaneando el QR de la factura, para saber si se podría pagar menos."
     },
     {
       "id": "5a4336c977",
@@ -470,9 +539,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-15T17:36:15-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Peter Rizun presentó un prototipo de wallet para Bitcoin con firmas SHRINCS, basadas en hashes y resistentes a ataques cuánticos. Cabría en un chip de unos USD 5 y ya funciona en una red experimental."
     },
     {
       "id": "2d5f452fcb",
@@ -483,9 +552,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T17:45:58-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "007 First Light, nominado a GOTY, se puede jugar gratis con Amazon Prime vía Amazon Luna en la nube. Además, Epic Games regalará un juego diario durante 15 días."
     },
     {
       "id": "de83378027",
@@ -496,7 +565,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T17:01:53-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Emasesa, empresa de aguas de Sevilla, envió un correo con 787 direcciones visibles para todos. La firma lo atribuye a un error puntual y FACUA Sevilla denunció el caso ante la agencia de datos."
     },
@@ -509,22 +578,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-15T17:13:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Solana prepara su red para la era poscuántica, pero eso aún no aumenta la demanda por SOL. Cotiza cerca de US$ 55, cae 3% en 24 horas y su interés abierto en futuros bajó 9,1% en tres días."
-    },
-    {
-      "id": "9be7de92cb",
-      "titulo": "5 criptomonedas ya blindaron sus wallets frente a la amenaza cuántica",
-      "bajada": "Un informe de Grayscale revela qué wallets ofrecen protección postcuántica, mientras el sector acelera cambios ante hallazgos matemáticos. La nota 5 criptomonedas ya blindaron sus wallets frente a…",
-      "url": "https://www.criptonoticias.com/tecnologia/5-criptomonedas-blindaron-wallets-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T17:16:40-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "99266f8da7",
@@ -537,7 +593,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-15T10:15:59-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Rahul Kohli, actor de Saros, dice en un podcast que la comunidad gamer se volvió un campo de batalla, sobre todo hacia mujeres y minorías, y que evalúa dejar los videojuegos."
     },
@@ -550,22 +606,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-15T16:10:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Bandas criminales roban chips, GPU y servidores de IA, a menudo haciéndose pasar por transportistas, para revenderlos en China y otros mercados."
-    },
-    {
-      "id": "1fd7799155",
-      "titulo": "Los gestores de fondos ignoran los temores de burbuja de IA y apuestan por las acciones, según una encuesta de BofA",
-      "bajada": "Los gestores de fondos globales se mantuvieron alcistas en diciembre, aumentando sus apuestas en acciones y esperando un aterrizaje suave. Sin embargo, el miedo a una burbuja de IA encabezó la lista…",
-      "url": "https://es.beincrypto.com/encuesta-administradores-fondos-bofa-temores-burbuja-ia/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T16:48:54-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "352a63d9ca",
@@ -576,7 +619,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T17:01:53-03:00",
-      "puntaje": 56,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un juzgado español ordenó a Proton bloquear las webs que pida LaLiga, y la empresa apelará. Dice que LaLiga envió 217.080 enlaces 14 minutos antes de un partido, algunos de hospitales."
     },
@@ -589,7 +632,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T16:01:59-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un británico se hizo pasar por estudiante durante 12 años, aunque terminó sus estudios en 2013, para evitar el impuesto municipal. Fue detenido y condenado."
     },
@@ -602,35 +645,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T16:16:03-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Las rebajas de invierno de GOG traen más de 9.000 juegos de PC con descuento; unos 600 cuestan menos de 2 euros. La oferta dura cerca de tres semanas."
-    },
-    {
-      "id": "757a1da864",
-      "titulo": "La nueva función de Claude convierte la IA en widgets para tu móvil",
-      "bajada": "Claude ahora puede crear widgets personalizados para la pantalla de inicio de tu iPhone o Android a partir de instrucciones en lenguaje natural. Anthropic lanzó una nueva función con la que los…",
-      "url": "https://hipertextual.com/inteligencia-artificial/claude-crea-widgets-iphone-android-ia/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-15T15:01:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Claude permite crear widgets personalizados para iPhone y Android con texto. En beta; exige iOS 26.4 o Android 12 y plan Pro, Max o Ultra; los que se actualizan en segundo plano gastan cuota de uso."
-    },
-    {
-      "id": "3f53ed887f",
-      "titulo": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
-      "bajada": "Si algo caracteriza a la Unión Europea es que no suele darse prisa al tomar decisiones. Todo lo contrario: Bruselas es aficionada a los tiempos pausados y la burocracia, a menudo a costa de…",
-      "url": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-15T15:31:56-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El BCE eligió seis aves con paisajes fluviales para los nuevos billetes de euro, que circularían hacia 2030. Poner animales en monedas es tradición de milenios."
     },
     {
       "id": "3bd519fa07",
@@ -641,7 +658,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T15:31:56-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Red Lemon Studios hizo para Dreamcast una demo de Los Simpson donde se jugaba como cucaracha en la casa. Fox no compró el juego y la demo quedó olvidada hasta que se halló en 2020."
     },
@@ -654,7 +671,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-15T16:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Greta Gerwig dirige 'Narnia: El sobrino del mago', precuela de la saga que se estrena el 12 de febrero con Daniel Craig y Carey Mulligan."
     },
@@ -667,7 +684,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-15T15:15:56-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Según los montajistas, Tony Scott dedicó un día entero a rodar la escena de voleibol de Top Gun, que en el guion era un párrafo, y la producción amenazó con despedirlo. Hoy es de las más recordadas."
     },
@@ -680,24 +697,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-15T14:45:55-03:00",
-      "puntaje": 48,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Un final autoparódico de La que se avecina que conectaba con Aquí no hay quien viva se perdió por error en postproducción y no puede regrabarse por la salud de José Luis Gil."
-    },
-    {
-      "id": "abce53123f",
-      "titulo": "Lista completa de nominaciones a los Premios Goya 2027. 'La bola negra', 'El ser querido' y Pedro Almodóvar entre lo mejor del cine español",
-      "bajada": "Otro año más se celebra el cine español mediante los Premios Goya . La Academia de Cine patria acaba de revelar las nominaciones para la que será su edición número 41, que se producirá el próximo 6…",
-      "url": "https://www.espinof.com/premios-goya/lista-completa-nominaciones-a-premios-goya-2027-bola-negra-ser-querido-ruega-nosotras-mejor-cine-espanol",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "Fotogramas"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-15T07:12:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     }
   ]
 }
