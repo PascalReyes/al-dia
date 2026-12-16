@@ -1,9 +1,26 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-15T23:21:32-03:00",
+  "actualizado": "2026-12-16T00:21:05-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "e79a5fd05a",
+      "titulo": "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
+      "bajada": "La medida supone un giro en la estrategia comercial de la compañía, en medio del creciente escrutinio en Washington sobre sus operaciones y el presunto desvío de semiconductores avanzados al mercado…",
+      "url": "http://www.df.cl/internacional/multinacionales/nvidia-suspende-envios-a-china-de-chips-de-ia-que-cumplen-con-las-normas-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Xataka",
+        "DW Español",
+        "Investing.com"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-15T08:38:15-03:00",
+      "puntaje": 85,
+      "destacada": true,
+      "resumen": "Nvidia avisó a clientes chinos que suspende envíos de chips como el L20 y el RTX Pro 6000D, pese a cumplir las normas de EE.UU., en medio del escrutinio en Washington por posible desvío a China."
+    },
     {
       "id": "37dd0036f2",
       "titulo": "Dólar cierra con una fuerte caída por especulaciones sobre alzas de tasas del Banco Central justo antes de su anuncio de política",
@@ -16,9 +33,24 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T16:21:43-03:00",
-      "puntaje": 77,
+      "puntaje": 74,
       "destacada": true,
       "resumen": "El dólar bajó $12,6 a $1.019,5 mientras el mercado daba cerca de 50% de opciones a un alza de 25 pb de la tasa del Banco Central, que se anunciaba esa tarde."
+    },
+    {
+      "id": "2de112ee2f",
+      "titulo": "Cuba indulta a 709 presos en medio de las presiones de Estados Unidos",
+      "bajada": "El Gobierno de la isla anuncia la medida de gracia sin aclarar si entre los beneficiados se incluyen los prisioneros políticos",
+      "url": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-15T22:00:00-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "4d676b6458",
@@ -32,7 +64,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T08:04:20-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -48,37 +80,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T18:59:00-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2de112ee2f",
-      "titulo": "Cuba indulta a 709 presos en medio de las presiones de Estados Unidos",
-      "bajada": "El Gobierno de la isla anuncia la medida de gracia sin aclarar si entre los beneficiados se incluyen los prisioneros políticos",
-      "url": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-15T22:00:00-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "32805146fb",
-      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
-      "bajada": "La presentación de Skydive , la nueva herramienta de OpenAI para controlar el ordenador mediante la voz, ha dado bastante de qué hablar. Es una de esas demostraciones que te dejan con la boca…",
-      "url": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-15T09:09:00-03:00",
-      "puntaje": 70,
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -93,7 +95,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T09:45:13-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Lautaro Carmona (PC) dice que las medidas de Kast no resuelven el desempleo y defiende el IFE para cesantes, que Hacienda cuestiona por constitucionalidad."
     },
@@ -108,24 +110,52 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T00:30:19-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Diputados aprobaron un IFE para cesantes con 6 meses o más sin empleo. Hacienda presentó reserva de constitucionalidad; republicanos advierten que retrasaría el reajuste público."
     },
     {
-      "id": "34d0087873",
-      "titulo": "Paulina Núñez valora renuncia de Castro a jefatura de comité PS, PPD y PL por caso Firmas: “Permite recomponer las confianzas”",
-      "bajada": "La presidenta del Senado afirmó que el parlamentario socialista “no era el interlocutor ideal” debido a la investigación penal en su contra y defendió la continuidad del acuerdo de gobernabilidad…",
-      "url": "https://www.latercera.com/politica/noticia/paulina-nunez-valora-renuncia-de-castro-a-jefatura-de-comite-ps-ppd-y-pl-por-caso-firmas-permite-recomponer-las-confianzas/",
+      "id": "32805146fb",
+      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
+      "bajada": "La presentación de Skydive , la nueva herramienta de OpenAI para controlar el ordenador mediante la voz, ha dado bastante de qué hablar. Es una de esas demostraciones que te dejan con la boca…",
+      "url": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-15T09:09:00-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "OpenAI presentó Skydive, que controla el computador por voz. Solo está en planes desde 100 dólares al mes y únicamente en macOS; los modelos locales son alternativa, pero exigen mucha memoria."
+    },
+    {
+      "id": "7c2e287031",
+      "titulo": "Crimen transnacional: el caballo de Troya sobre el que galopa la guerra híbrida en América Latina",
+      "bajada": "No tiene que dispararse una sola bala. O tal vez sí, como las que acabaron con las vidas de Miguel Uribe Turbay en Colombia y Fernando Villavicencio en Ecuador. El concepto de hostilidad ha…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261216-crimen-transnacional-el-caballo-de-troya-sobre-el-que-galopa-la-guerra-h%C3%ADbrida-en-am%C3%A9rica-latina",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T00:14:13-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0ee28c56c9",
+      "titulo": "Dirigentes del Socialismo Democrático respaldan salida de Castro de la jefatura del comité y llama a reconstruir confianzas",
+      "bajada": "El vicepresidente de la coalición, Ricardo Celis, destacó la necesidad de fortalecer el diálogo entre sus integrantes, mientras que la secretaria general del PS, Karina Delfino, vinculó la decisión…",
+      "url": "https://www.latercera.com/politica/noticia/dirigentes-del-socialismo-democratico-respaldan-salida-de-castro-de-la-jefatura-del-comite-y-llama-a-reconstruir-confianzas/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "politica_chile",
-      "publicado": "2026-12-15T00:03:12-03:00",
-      "puntaje": 68,
+      "publicado": "2026-12-15T01:39:04-03:00",
+      "puntaje": 65,
       "destacada": true,
-      "resumen": "Paulina Núñez valoró que Juan Luis Castro dejara la jefatura del comité PS-PPD-PL por el caso Firmas y pidió cumplir el pacto de gobernabilidad."
+      "resumen": ""
     },
     {
       "id": "bf619a5fae",
@@ -139,8 +169,8 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T10:59:42-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "Militares están entre los primeros liberados por el indulto de Delcy Rodríguez. Foro Penal verificó 141 excarcelaciones y Rodríguez admitió fallas judiciales."
     },
     {
@@ -154,8 +184,8 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T20:11:58-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "En un lanzamiento en el CEP, Jean Paul Luksic dio a conocer una tesis inédita de su padre sobre liberalismo y recordó que en casa se hablaba de negocios, no de política."
     },
     {
@@ -169,7 +199,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T12:01:31-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "Canadá y Brasil negociarán un tratado bilateral de libre comercio por la lentitud del Mercosur, según anunció Mark Carney durante el G20 en EE. UU."
     },
@@ -184,20 +214,35 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T13:31:08-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "La comisión aprobó en general el reajuste del sector público. El ministro Quiroz pidió rechazar el IFE para cesantes, que calificó de inconstitucional; se votará en particular."
     },
     {
-      "id": "da3b4125a3",
-      "titulo": "G20: Trump y Sheinbaum no logran acuerdo comercial en una cumbre marcada por polémicas",
-      "bajada": "La cumbre del G20 en Florida arranca sin el esperado encuentro entre Donald Trump y Claudia Sheinbaum para alcanzar un acuerdo comercial. Mientras la presidenta mexicana destaca la importancia de la…",
-      "url": "https://www.france24.com/es/video/20261215-g20-trump-y-sheinbaum-no-logran-acuerdo-comercial-en-una-cumbre-marcada-por-pol%C3%A9micas",
-      "fuente": "France 24",
+      "id": "fc5f8bda3c",
+      "titulo": "Los guiños que busca Milei para alejar al riesgo país de los 1.000 puntos antes de las fiestas",
+      "bajada": "La reunión de Luis Caputo con Scott Bessent, una posible señal del FMI y los datos de inflación y actividad legislativa conforman una semana clave para el Gobierno en su intento por recuperar la…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/los-guinos-que-busca-milei-para-alejar-al-riesgo-pais-de-los-1000-puntos-antes-de-las-fiestas/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-15T02:17:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Milei busca bajar el riesgo país de los 1.000 puntos esta semana, con reunión Caputo-Bessent, revisión del FMI y votaciones clave en el Congreso."
+    },
+    {
+      "id": "a15e657e4b",
+      "titulo": "¿Por qué cae hoy la acción de National Healthcare Properties?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-national-healthcare-properties-93CH-3966561",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-15T17:08:52-03:00",
-      "puntaje": 66,
+      "categoria": "acciones",
+      "publicado": "2026-12-15T19:17:18-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -210,25 +255,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T10:20:50-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El diputado Álvaro Carter pidió a Cancillería una postura más dura con Argentina por el Estrecho de Magallanes y Campos de Hielo Sur, y rechazó la neutralidad sobre Malvinas que propuso Riquelme."
     },
     {
-      "id": "e79a5fd05a",
-      "titulo": "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
-      "bajada": "La medida supone un giro en la estrategia comercial de la compañía, en medio del creciente escrutinio en Washington sobre sus operaciones y el presunto desvío de semiconductores avanzados al mercado…",
-      "url": "http://www.df.cl/internacional/multinacionales/nvidia-suspende-envios-a-china-de-chips-de-ia-que-cumplen-con-las-normas-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "Xataka",
-        "DW Español"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-15T08:38:15-03:00",
-      "puntaje": 63,
+      "id": "5beb67ad8e",
+      "titulo": "Las acciones de Allstate caen un 2% tras revelar ciberataques con IA",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-allstate-caen-un-2-tras-revelar-ciberataques-con-ia-3966572",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T19:29:10-03:00",
+      "puntaje": 59,
       "destacada": false,
-      "resumen": "Nvidia avisó a clientes chinos que suspende envíos de chips como el L20 y el RTX Pro 6000D, pese a cumplir las normas de EE.UU., en medio del escrutinio en Washington por posible desvío a China."
+      "resumen": ""
     },
     {
       "id": "14073117d9",
@@ -239,9 +281,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T21:41:54-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "El informe de la comisión sobre el 18-O, que criticaba al gobierno de Piñera y buscaba restringir al INDH, fue rechazado: 23 a favor, 32 en contra y 28 abstenciones."
+    },
+    {
+      "id": "4392e749de",
+      "titulo": "El retorno de la ballena con un long de Bitcoin de 68 millones de dólares, a pesar de pérdidas de 34 millones de dólares",
+      "bajada": "Un trader que tiene alrededor de 34 millones de dólares en pérdidas está apostando fuerte por Bitcoin otra vez. Este trader, conocido como AguilaTrades, tiene una posición larga de 68 millones de…",
+      "url": "https://es.beincrypto.com/riesgo-liquidacion-ballena-bitcoin-40x-long/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-15T23:45:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "f27a7e2d7f",
@@ -254,7 +309,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-15T10:26:49-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -267,61 +322,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-15T22:45:14-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "bcc1499f42",
-      "titulo": "Las acciones de National Healthcare Properties caen tras oferta de acciones",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-national-healthcare-properties-caen-tras-oferta-de-acciones-3966543",
-      "fuente": "Investing.com",
+      "id": "ff2fbf67aa",
+      "titulo": "Stakers de Ethereum enfrentan una espera de salida de 26 días y la solución no llegará a tiempo",
+      "bajada": "Las salidas más rápidas de staking de Ethereum probablemente llegarán demasiado tarde para los 1,44 millones de ETH que ahora están en la cola. Los desarrolladores empezaron a hacer pruebas de la…",
+      "url": "https://es.beincrypto.com/cola-de-salida-de-staking-de-ethereum-eip-8061/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T18:58:29-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Las acciones de National HealthCare cayeron 5,2% fuera de horario tras anunciar una oferta de 13 millones de acciones ordinarias."
-    },
-    {
-      "id": "6484cad86f",
-      "titulo": "Multiplica se convierte en el primer proyecto de AFP en obtener autorización provisoria, tras la reforma previsional",
-      "bajada": "La Superintendencia de Pensiones entregó a AFP Multiplica S.A. el certificado provisional de autorización de existencia, el primer hito concreto de cara a la nueva subasta de afiliados que tendrá…",
-      "url": "https://www.latercera.com/pulso/noticia/multiplica-se-convierte-en-el-primer-proyecto-de-afp-en-obtener-autorizacion-provisoria-tras-la-reforma-previsional/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T21:12:58-03:00",
+      "categoria": "cripto",
+      "publicado": "2026-12-15T23:26:49-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": "AFP Multiplica recibió el certificado provisional de existencia, primera tras la reforma previsional. Puede participar en la licitación de afiliados de agosto de 2027; Fintual aún espera el suyo."
+      "resumen": ""
     },
     {
-      "id": "d770ff5db4",
-      "titulo": "El director ejecutivo de Nvidia admitió más aventuras extramaritales ante el Congreso",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-director-ejecutivo-de-nvidia-admitio-mas-aventuras-extramaritales-ante-el-congreso-3966619",
-      "fuente": "Investing.com",
+      "id": "4b81c7ca8c",
+      "titulo": "Los bonos del Tesoro superan a las acciones mientras la relación del S&P 500 alcanza su nivel más bajo desde junio",
+      "bajada": "Los bonos del Tesoro están superando a las acciones mientras el S&P 500 cae. Descubre qué está impulsando este cambio y qué podría revertirlo. El post Los bonos del Tesoro superan a las acciones…",
+      "url": "https://es.beincrypto.com/bonos-superan-acciones-ratio-sp-500/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T21:50:10-03:00",
-      "puntaje": 58,
+      "categoria": "cripto",
+      "publicado": "2026-12-15T23:00:00-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "Según el NYT, Jensen Huang admitió ante el Congreso más aventuras extramaritales que las ya reveladas, lo que plantea dudas sobre un posible chantaje."
-    },
-    {
-      "id": "fc5f8bda3c",
-      "titulo": "Los guiños que busca Milei para alejar al riesgo país de los 1.000 puntos antes de las fiestas",
-      "bajada": "La reunión de Luis Caputo con Scott Bessent, una posible señal del FMI y los datos de inflación y actividad legislativa conforman una semana clave para el Gobierno en su intento por recuperar la…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/los-guinos-que-busca-milei-para-alejar-al-riesgo-pais-de-los-1000-puntos-antes-de-las-fiestas/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-15T02:17:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Milei busca bajar el riesgo país de los 1.000 puntos esta semana, con reunión Caputo-Bessent, revisión del FMI y votaciones clave en el Congreso."
+      "resumen": ""
     },
     {
       "id": "0403e68cb3",
@@ -335,20 +364,61 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-15T04:45:00-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "¡Qué bello es vivir! (1946) recibió cinco nominaciones al Oscar sin ganar y fracasó en cine. Se hizo clásico navideño cuando su copyright no se renovó en 1974 y la TV la repitió."
     },
     {
-      "id": "68c5337970",
-      "titulo": "Los accionistas de MicroStrategy están pagando 3.7 mil millones de dólares para solucionar una venta de acciones fallida",
-      "bajada": "MicroStrategy admite que sobrerrepresentó STRC. Ahora, los accionistas comunes financian una recompra de $3.7 mil millones mientras la compra de Bitcoin se reduce. El post Los accionistas de…",
-      "url": "https://es.beincrypto.com/accionistas-de-microstrategy-pagan-recompra-de-strc/",
+      "id": "e475fd5f60",
+      "titulo": "7 años después de Endgame, Marvel se estrella contra el villano más previsible del cine. Crítica de Vengadores: Doomsday",
+      "bajada": "¡Ya está aquí, ya llegó! Vengadores: Doomsday (Avengers: Doomsday) es la peli evento del año y la pieza que los marvelitas llevamos esperando desde Vengadores: Endgame (Avengers: Endgame, 2019)…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/7-anos-despues-endgame-marvel-se-estrella-villano-previsible-cine-critica-vengadores-doomsday",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [
+        "Espinof"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-15T20:01:57-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "La crítica de 3DJuegos ve en Vengadores: Doomsday una decepción: buenas ideas, pero demasiados personajes y atajos narrativos. Rescata a Robert Downey Jr. como Doom y el fanservice."
+    },
+    {
+      "id": "6484cad86f",
+      "titulo": "Multiplica se convierte en el primer proyecto de AFP en obtener autorización provisoria, tras la reforma previsional",
+      "bajada": "La Superintendencia de Pensiones entregó a AFP Multiplica S.A. el certificado provisional de autorización de existencia, el primer hito concreto de cara a la nueva subasta de afiliados que tendrá…",
+      "url": "https://www.latercera.com/pulso/noticia/multiplica-se-convierte-en-el-primer-proyecto-de-afp-en-obtener-autorizacion-provisoria-tras-la-reforma-previsional/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T21:12:58-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "AFP Multiplica recibió el certificado provisional de existencia, primera tras la reforma previsional. Puede participar en la licitación de afiliados de agosto de 2027; Fintual aún espera el suyo."
+    },
+    {
+      "id": "d770ff5db4",
+      "titulo": "El director ejecutivo de Nvidia admitió más aventuras extramaritales ante el Congreso",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/el-director-ejecutivo-de-nvidia-admitio-mas-aventuras-extramaritales-ante-el-congreso-3966619",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T21:50:10-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Según el NYT, Jensen Huang admitió ante el Congreso más aventuras extramaritales que las ya reveladas, lo que plantea dudas sobre un posible chantaje."
+    },
+    {
+      "id": "8a6ec26a5a",
+      "titulo": "El trade del ETF de Bitcoin finalmente se deshace y ahora 250 millones de dólares esperan en 40.000 dólares",
+      "bajada": "El apalancamiento en futuros de Bitcoin ha vuelto a niveles previos al ETF mientras los holders registran pérdidas récord y hay $250M en órdenes de compra cerca de los $40,000. El post El trade del…",
+      "url": "https://es.beincrypto.com/apalancamiento-de-bitcoin-vuelve-a-niveles-previos-a-etf/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-15T13:35:15-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-15T15:10:04-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -363,35 +433,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T16:16:46-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e475fd5f60",
-      "titulo": "7 años después de Endgame, Marvel se estrella contra el villano más previsible del cine. Crítica de Vengadores: Doomsday",
-      "bajada": "¡Ya está aquí, ya llegó! Vengadores: Doomsday (Avengers: Doomsday) es la peli evento del año y la pieza que los marvelitas llevamos esperando desde Vengadores: Endgame (Avengers: Endgame, 2019)…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/7-anos-despues-endgame-marvel-se-estrella-villano-previsible-cine-critica-vengadores-doomsday",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [
-        "Espinof"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-15T20:01:57-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "La crítica de 3DJuegos ve en Vengadores: Doomsday una decepción: buenas ideas, pero demasiados personajes y atajos narrativos. Rescata a Robert Downey Jr. como Doom y el fanservice."
-    },
-    {
-      "id": "4a9eb51b12",
-      "titulo": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
-      "bajada": "El presidente de Estados Unidos se abre a pactar salvaguardas para la IA con China, vaticina un cambio de régimen en Cuba en los próximos dos años y carga contra Zelenski por no convocar elecciones…",
-      "url": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-15T21:29:50-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -404,7 +446,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-15T22:04:41-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Circle fijó el 31 de marzo de 2027 como meta para proteger sus claves más sensibles de la computación cuántica y migrar todo el USDC a claves resistentes."
     },
@@ -419,7 +461,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-15T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Muse es el agente de IA de Meta que aparece en WhatsApp como un peluche. Se puede desactivar desde su configuración, pero el icono no se puede quitar de la app."
     },
@@ -432,7 +474,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T20:16:18-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Citi Research prevé que Colombia necesitará más ajustes fiscales aunque se apruebe la ley tributaria: el cambio del Congreso reduce el efecto a 2030 y la deuda superaría el límite fiscal."
     },
@@ -445,35 +487,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T21:30:28-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Según Insider Gaming y Gamefile, Ubisoft prepara una Director's Cut de Watch Dogs Legion con contenido nuevo, quizá para la primera mitad de 2027."
-    },
-    {
-      "id": "5958def1dc",
-      "titulo": "Una IA ayuda a resolver un enigma de 35 años sobre tecnología que usa Bitcoin",
-      "bajada": "El trabajo explica por qué el azar puede ser mucho más que una herramienta matemática: también ayuda a proteger sistemas informáticos. La nota Una IA ayuda a resolver un enigma de 35 años sobre…",
-      "url": "https://www.criptonoticias.com/tecnologia/ia-ayuda-a-resolver-enigma-tecnologia-bitcoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T20:54:09-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Con ayuda de IA, investigadores de ETH Zurich y Google resolvieron un problema abierto desde 1991 sobre tablas hash. Respalda el uso de claves aleatorias en Bitcoin Core, sin revelar fallas."
-    },
-    {
-      "id": "da7d20a27b",
-      "titulo": "Bitcoin sufre una fuga de capital que no se veía desde 2022",
-      "bajada": "Glassnode revela cómo reaccionaron los tenedores de bitcoin ante el desplome y por qué los inversionistas no protagonizaron la retirada. La nota Bitcoin sufre una fuga de capital que no se veía…",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-sufre-fuga-capital-no-se-veia-glassnode/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T21:09:16-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Bitcoin cayó cerca de 27% en tres días y rompió su precio realizado, entre temores por la IA. Glassnode registra pérdidas realizadas por US$16.400 millones en una semana, sin venta masiva de holders."
     },
     {
       "id": "857d95a466",
@@ -484,22 +500,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T15:27:38-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El mínimo en Colombia subirá a COP$1.927.746 en 2027 tras un acuerdo tripartito, el primero en tres años. El auxilio de transporte sube 18,13% y el total llegará a COP$2.222.000."
-    },
-    {
-      "id": "389fa5b2cc",
-      "titulo": "Un mod hecho con Claude ha retratado a Bethesda, que lleva más de 600 días sin resolver los grandes problemas de rendimiento de Oblivion Remastered",
-      "bajada": "Cuando Bethesda lanzó por sorpresa The Elder Scrolls IV: Oblivion Remastered en abril de 2025, era comprensible que muchos jugadores le dieran tiempo a la desarrolladora para resolver los problemas…",
-      "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-iv-oblivion-remastered/noticias/mod-hecho-claude-ha-retratado-a-bethesda-que-lleva-600-dias-resolver-grandes-problemas-oblivion-remastered",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-15T20:33:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Un modder, con ayuda de Claude, lanzó un parche gratuito para Oblivion Remastered. Digital Foundry mide más fps y menos tirones, pero sube el uso de VRAM y hay parpadeo de nubes en algunas NVIDIA."
     },
     {
       "id": "b02408e221",
@@ -512,9 +515,22 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T11:02:04-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El CEO de Anthropic, nombrado Persona del Año por TIME, dice que alivia el estrés hablando con su caballo Calypso, alimentando a sus cuatro gallinas y nadando a diario, aunque duerme poco."
+    },
+    {
+      "id": "389fa5b2cc",
+      "titulo": "Un mod hecho con Claude ha retratado a Bethesda, que lleva más de 600 días sin resolver los grandes problemas de rendimiento de Oblivion Remastered",
+      "bajada": "Cuando Bethesda lanzó por sorpresa The Elder Scrolls IV: Oblivion Remastered en abril de 2025, era comprensible que muchos jugadores le dieran tiempo a la desarrolladora para resolver los problemas…",
+      "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-iv-oblivion-remastered/noticias/mod-hecho-claude-ha-retratado-a-bethesda-que-lleva-600-dias-resolver-grandes-problemas-oblivion-remastered",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-15T20:33:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Un modder, con ayuda de Claude, lanzó un parche gratuito para Oblivion Remastered. Digital Foundry mide más fps y menos tirones, pero sube el uso de VRAM y hay parpadeo de nubes en algunas NVIDIA."
     },
     {
       "id": "6dba30372a",
@@ -525,22 +541,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-15T18:48:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Lyria 4 genera canciones completas desde texto, permite editar secciones, usar material propio, cambiar de género o traducir. Está en la app de Gemini, la API y YouTube, con marca SynthID."
-    },
-    {
-      "id": "6007933c89",
-      "titulo": "Caída del 24% en las acciones de Microsoft impulsa un caso alcista para 2027 mientras JPMorgan considera exagerados los temores sobre IA",
-      "bajada": "JPMorgan añadió la acción de Microsoft a su lista de enfoque tras una caída del 24%, diciendo que los temores sobre el impacto de OpenAI en Azure están exagerados. El post Caída del 24% en las…",
-      "url": "https://es.beincrypto.com/jpmorgan-microsoft-lista-focalizada-de-acciones-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-15T19:30:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "aef21ba8fe",
@@ -551,35 +554,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T19:01:59-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En la prueba RoboDeploy-0 de Midcentury, el mejor modelo logró 48% de éxito con robots físicos en tareas industriales. 11 de 12 modelos de robótica no completaron ningún ejercicio."
-    },
-    {
-      "id": "5d4ac6675f",
-      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
-      "bajada": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que…",
-      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-15T18:02:00-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Según el analista Ming-Chi Kuo, el primer dispositivo de OpenAI sería un altavoz inteligente sin pantalla, con producción masiva desde el segundo trimestre de 2027 y 6 a 7 millones de unidades."
-    },
-    {
-      "id": "bba2e52593",
-      "titulo": "La Sorny, tras ganar 'Drag Race España 6': \"Las travestis tenemos un micrófono maravilloso para reivindicar, unir al colectivo y luchar\"",
-      "bajada": "Tenemos nueva reina. La Sorny acaba de hacer historia al convertirse en la ganadora de la sexta temporada de 'Drag Race España', un triunfo que supone mucho más que llevarse la corona a casa. Su…",
-      "url": "https://www.espinof.com/entrevistas/sorny-ganar-drag-race-espana-6-travestis-tenemos-microfono-maravilloso-para-reivindicar-unir-al-colectivo-luchar",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-15T19:15:39-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "La ganadora de Drag Race España 6 dice que la experiencia marcó un antes y un después en su vida y destaca el vínculo con sus compañeras y el rol del colectivo travesti como voz de reivindicación."
     },
     {
       "id": "99266f8da7",
@@ -592,9 +569,35 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-15T10:15:59-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Rahul Kohli, actor de Saros, dice en un podcast que la comunidad gamer se volvió un campo de batalla, sobre todo hacia mujeres y minorías, y que evalúa dejar los videojuegos."
+    },
+    {
+      "id": "5d4ac6675f",
+      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
+      "bajada": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que…",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-15T18:02:00-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "Según el analista Ming-Chi Kuo, el primer dispositivo de OpenAI sería un altavoz inteligente sin pantalla, con producción masiva desde el segundo trimestre de 2027 y 6 a 7 millones de unidades."
+    },
+    {
+      "id": "bba2e52593",
+      "titulo": "La Sorny, tras ganar 'Drag Race España 6': \"Las travestis tenemos un micrófono maravilloso para reivindicar, unir al colectivo y luchar\"",
+      "bajada": "Tenemos nueva reina. La Sorny acaba de hacer historia al convertirse en la ganadora de la sexta temporada de 'Drag Race España', un triunfo que supone mucho más que llevarse la corona a casa. Su…",
+      "url": "https://www.espinof.com/entrevistas/sorny-ganar-drag-race-espana-6-travestis-tenemos-microfono-maravilloso-para-reivindicar-unir-al-colectivo-luchar",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-15T19:15:39-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "La ganadora de Drag Race España 6 dice que la experiencia marcó un antes y un después en su vida y destaca el vínculo con sus compañeras y el rol del colectivo travesti como voz de reivindicación."
     },
     {
       "id": "ca17b9a07b",
@@ -605,7 +608,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T17:32:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El regulador español CNMC lanzó una app gratuita y sin publicidad que compara más de 300 ofertas de luz y gas escaneando el QR de la factura, para saber si se podría pagar menos."
     },
@@ -618,7 +621,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-15T16:10:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Bandas criminales roban chips, GPU y servidores de IA, a menudo haciéndose pasar por transportistas, para revenderlos en China y otros mercados."
     },
@@ -631,7 +634,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T17:01:53-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Emasesa, empresa de aguas de Sevilla, envió un correo con 787 direcciones visibles para todos. La firma lo atribuye a un error puntual y FACUA Sevilla denunció el caso ante la agencia de datos."
     },
@@ -644,7 +647,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-15T17:45:58-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "007 First Light, nominado a GOTY, se puede jugar gratis con Amazon Prime vía Amazon Luna en la nube. Además, Epic Games regalará un juego diario durante 15 días."
     },
@@ -657,7 +660,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-15T16:01:59-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Un británico se hizo pasar por estudiante durante 12 años, aunque terminó sus estudios en 2013, para evitar el impuesto municipal. Fue detenido y condenado."
     },
@@ -672,7 +675,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-15T07:12:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "La Academia anunció las nominaciones a los Goya 2027, que se entregan el 6 de febrero en Pamplona con Carmen Machi. La bola negra lidera con 20, seguida de El ser querido y Tres adioses."
     },
@@ -685,20 +688,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-15T16:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La precuela de Narnia dirigida por Greta Gerwig se estrena en febrero de 2027, con Daniel Craig, Carey Mulligan y Emma Mackey. Meryl Streep será la voz de Aslan y Sony lanzó un nuevo avance."
     },
     {
-      "id": "f073daf76e",
-      "titulo": "El capítulo nunca visto de 'La que se avecina' cuyo final conectaba con 'Aquí no hay quien viva'. Era \"brutal\", pero fue borrado por error",
-      "bajada": "En varias ocasiones, ' La que se avecina' ha estado próxima a su final y luego se ha anunciado su continuación. En una de esas fases de duda sobre el futuro, los creadores de la popular serie…",
-      "url": "https://www.espinof.com/series-de-ficcion/capitulo-nunca-visto-que-se-avecina-cuyo-final-conectaba-aqui-no-hay-quien-viva-era-brutal-fue-borrado-error",
+      "id": "be33767eea",
+      "titulo": "El director de 'Top Gun' se la jugó con la escena más icónica de la película. Tanto, que casi le despiden después de rodarla: \"Los del estudio estaban furiosos\"",
+      "bajada": "Pocas películas representan tan bien el espíritu de los años 80 como ' Top Gun '. El largometraje protagonizado por Tom Cruise tiene todos los ingredientes de cualquier icono de aquella época…",
+      "url": "https://www.espinof.com/directores-y-guionistas/director-top-gun-se-jugo-escena-iconica-pelicula-que-casi-le-despiden-despues-rodarla-estudio-estaban-furiosos",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-15T14:45:55-03:00",
-      "puntaje": 38,
+      "publicado": "2026-12-15T15:15:56-03:00",
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     }
