@@ -1,39 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T15:21:35-03:00",
+  "actualizado": "2026-12-16T16:21:31-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "acb7e70e22",
-      "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
-      "bajada": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
-      "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-15T18:08:35-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d71a88005a",
-      "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-      "bajada": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio…",
-      "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T00:08:45-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "8f06bff7b6",
       "titulo": "El gobierno nomina al economista y exministro Juan Andrés Fontaine para suceder en el Banco Central a Rosanna Costa",
@@ -41,13 +11,14 @@
       "url": "https://www.latercera.com/pulso/noticia/el-gobierno-nomina-al-economista-y-exministro-juan-andres-fontaine-para-suceder-en-el-banco-central-a-rosanna-costa/",
       "fuente": "La Tercera",
       "otras_fuentes": [
+        "Cooperativa",
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T14:31:12-03:00",
-      "puntaje": 73,
+      "puntaje": 81,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Gobierno nominó al economista y exministro Juan Andrés Fontaine, de 72 años, para reemplazar a Rosanna Costa, que deja el Banco Central el 3 de febrero. Falta el acuerdo del Senado."
     },
     {
       "id": "da4ce50c9b",
@@ -61,9 +32,100 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T18:08:08-03:00",
-      "puntaje": 72,
+      "puntaje": 80,
       "destacada": true,
       "resumen": "El Banco Central subió la tasa a 4,75% con una división en el Consejo: Naudon votó por 50 pb. La inflación anual llegó a 4,8% y la meta de 3% se alcanzaría a mediados de 2028."
+    },
+    {
+      "id": "1edcdfcebf",
+      "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "bajada": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
+      "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "Genbeta",
+        "Investing.com"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-15T20:15:48-03:00",
+      "puntaje": 79,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b38676cc5c",
+      "titulo": "En Corea del Sur, empresas utilizan la IA para \"resucitar\" a los muertos",
+      "bajada": "Una nueva industria comienza a abrirse paso en Corea del Sur: el acompañamiento del duelo mediante inteligencia artificial. A través de esta tecnología, es posible recrear digitalmente a personas…",
+      "url": "https://www.france24.com/es/programas/en-foco/20261216-en-corea-del-sur-empresas-utilizan-la-ia-para-resucitar-a-los-muertos",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "Hipertextual"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T15:03:48-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "89de779b23",
+      "titulo": "India abre un “capítulo dorado” con la Unión Europea en medio de su ascenso como nuevo polo comercial mundial",
+      "bajada": "El tratado que se firmó este miércoles en Bruselas se suma a los avances alcanzados en estos días con EEUU y Canadá y a los pactos que entraron en vigor este año con Reino Unido, Nueva Zelanda y…",
+      "url": "http://www.df.cl/internacional/economia/india-firma-historico-acuerdo-con-la-ue-y-corona-su-ascenso-como-nuevo-polo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T13:58:56-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "India y la Unión Europea firmaron en Bruselas un tratado de libre comercio, el mayor entre ambas, tras acuerdos recientes de India con EE.UU. y Canadá."
+    },
+    {
+      "id": "540bd9e571",
+      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
+      "bajada": "La iniciativa aumenta las penas para delitos como homicidio, violación, secuestro y robo con violencia, fortaleciendo a su vez las herramientas de persecución penal.",
+      "url": "https://www.latercera.com/politica/noticia/congreso-despacha-a-ley-proyecto-de-responsabilidad-penal-adolescente/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T14:42:52-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "El Congreso despachó a ley la reforma a la Responsabilidad Penal Adolescente, con 111 votos a favor. Aumenta las penas máximas para homicidio, violación y secuestro."
+    },
+    {
+      "id": "acb7e70e22",
+      "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
+      "bajada": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
+      "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-15T18:08:35-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "015c110337",
+      "titulo": "En directo: Macron respalda a Zelenski y afirma que Ucrania, y no Rusia, busca la paz",
+      "bajada": "El presidente francés, Emmanuel Macron, respaldó este miércoles a su homólogo ucraniano, Volodímir Zelenski, y sostuvo que Kiev es la parte que busca poner fin a la guerra, en una aparente respuesta…",
+      "url": "https://www.france24.com/es/europa/20261216-en-directo-el-primer-interceptor-antibal%C3%ADstico-ucraniano-europeo-ser%C3%A1-probado-a-principios-de-2027-seg%C3%BAn-macron",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T10:17:43-03:00",
+      "puntaje": 72,
+      "destacada": false,
+      "resumen": "Macron respaldó a Zelenski en París y dijo que Ucrania, no Rusia, busca la paz. Rusia y Ucrania canjearon 502 prisioneros cada una."
     },
     {
       "id": "0b5c5634ac",
@@ -77,24 +139,39 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T09:10:09-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": "El Banco Central proyecta que el PIB caerá 0,5% en 2026 y recorta el crecimiento de 2027 a 1,75%-2,75%. Sube la tasa a 4,75% y posterga la meta de inflación de 3% hasta mediados de 2028."
     },
     {
-      "id": "89de779b23",
-      "titulo": "India abre un “capítulo dorado” con la Unión Europea en medio de su ascenso como nuevo polo comercial mundial",
-      "bajada": "El tratado que se firmó este miércoles en Bruselas se suma a los avances alcanzados en estos días con EEUU y Canadá y a los pactos que entraron en vigor este año con Reino Unido, Nueva Zelanda y…",
-      "url": "http://www.df.cl/internacional/economia/india-firma-historico-acuerdo-con-la-ue-y-corona-su-ascenso-como-nuevo-polo",
+      "id": "13e38b7b86",
+      "titulo": "Directorio de noruega Statkraft aprueba inversión en el norte de Chile de su mayor desarrollo solar con baterías de su cartera mundial",
+      "bajada": "El proyecto Pauna, en María Elena, Región de Antofagasta, contempla una inversión de US$ 300 millones. El inicio de su construcción está programado para el segundo semestre de 2027.",
+      "url": "http://www.df.cl/empresas/energia/directorio-de-noruega-statkraft-aprueba-inversion-en-el-norte-de-chile-de",
       "fuente": "Diario Financiero",
       "otras_fuentes": [
-        "France 24"
+        "La Tercera"
       ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T13:58:56-03:00",
-      "puntaje": 72,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T09:53:24-03:00",
+      "puntaje": 70,
       "destacada": true,
-      "resumen": "India y la Unión Europea firmaron en Bruselas un tratado de libre comercio, el mayor entre ambas, tras acuerdos recientes de India con EE.UU. y Canadá."
+      "resumen": ""
+    },
+    {
+      "id": "3e6d0dda5f",
+      "titulo": "Ciberataque a Redsys en España: cómo saber si tu tarjeta está afectada, cómo protegerte y qué hacer para reclamar",
+      "bajada": "Si aprovechaste el Black Friday o el Cyber Monday para comprar algo por internet usando tu tarjeta, es posible que sus datos se hayan filtrado. Redsys, la empresa a la que los grandes bancos…",
+      "url": "https://www.genbeta.com/actualidad/ciberataque-a-redsys-espana-como-saber-tu-tarjeta-esta-afectada-como-protegerte-que-hacer-para-reclamar",
+      "fuente": "Genbeta",
+      "otras_fuentes": [
+        "Xataka"
+      ],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T12:01:56-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "e475fd5f60",
@@ -108,39 +185,48 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-15T20:01:57-03:00",
-      "puntaje": 70,
-      "destacada": true,
+      "puntaje": 67,
+      "destacada": false,
       "resumen": "Crítica de Vengadores: Doomsday: entretenida pero desordenada, con demasiados personajes y pocas explicaciones; solo Robert Downey Jr. como Doom destaca de verdad."
     },
     {
-      "id": "6d1c5f0e5e",
-      "titulo": "Elecciones UDI: Alessandri y Longueira inscriben lista para conseguir la directiva",
-      "bajada": "La dupla llegó hasta la sede de la colectividad a las 19 horas de este martes, acompañada por la militancia que los respalda y los demás dirigentes incluidos en la nómina.",
-      "url": "https://www.latercera.com/politica/noticia/elecciones-udi-alessandri-y-longueira-inscriben-lista-para-conseguir-la-directiva/",
+      "id": "c563de2b8c",
+      "titulo": "La nueva molestia del Partido Socialista con Osvaldo Andrade",
+      "bajada": "El exministro volvió a ser foco de críticas en la mesa del PS, que abordó la investigación por asociación criminal al sindicato que asesoró el otrora timonel. En su defensa, planteó que él dejó de…",
+      "url": "https://www.latercera.com/politica/noticia/la-nueva-molestia-del-partido-socialista-con-osvaldo-andrade/",
       "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
+      "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-15T21:10:28-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": "Alessandri y Longueira inscribieron su lista para dirigir la UDI en la elección del 16 de enero de 2027. Fracasó la unidad con la lista de Hube y Sanhueza, que se inscribirá el miércoles."
+      "publicado": "2026-12-15T20:42:27-03:00",
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": ""
     },
     {
-      "id": "cff2507148",
-      "titulo": "El Ejército israelí atacó \"por error\" un puesto de la ONU en Siria: hay al menos dos muertos y varios heridos",
-      "bajada": "El Ejército israelí informó este miércoles que un proyectil de artillería disparado por las tropas que ocupan la \"zona de seguridad\" del sur de Siria impactó \"accidentalmente\" una instalación de la…",
-      "url": "https://www.france24.com/es/medio-oriente/20261216-el-ej%C3%A9rcito-israel%C3%AD-atac%C3%B3-por-error-un-puesto-de-la-onu-en-el-sur-de-siria-se-reportan-al-menos-dos-muertos-y-varios-heridos",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T12:13:33-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": "Israel reconoció que un proyectil de artillería alcanzó por error una instalación de la ONU en el sur de Siria y abrió una investigación. Hay al menos dos muertos y varios heridos."
+      "id": "49e17f2e7d",
+      "titulo": "Diputada Jéldrez (REP): “Nuestras bases se convencerán de una coalición cuando en los partidos no haya espacio para desalinearse”",
+      "bajada": "La militante republicana lamenta los episodios de desorden en las filas del oficialismo, como la aprobación del IFE. En lugar de apuntar contra Chile Vamos -como han hecho otros diputados-, ella…",
+      "url": "https://www.latercera.com/politica/noticia/diputada-jeldrez-rep-nuestras-bases-se-convenceran-de-una-coalicion-cuando-en-los-partidos-no-haya-espacio-para-desalinearse/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T16:00:00-03:00",
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "95e4cbce76",
+      "titulo": "Los US$15 millones de dólares a TVN en el proyecto de reajuste que desataron la furia de la derecha",
+      "bajada": "Un grupo de senadores de la bancada de RN ya tomó la decisión de rechazar los fondos del canal estatal. La decisión del Ministerio de Hacienda se suma a una lista de desencuentros que ha tenido el…",
+      "url": "https://www.latercera.com/politica/noticia/los-us15-millones-de-dolares-a-tvn-en-el-proyecto-de-reajuste-que-desataron-la-furia-de-la-derecha/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T16:01:50-03:00",
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9810c31e22",
@@ -154,85 +240,59 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:01:00-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "015c110337",
-      "titulo": "En directo: Macron respalda a Zelenski y afirma que Ucrania, y no Rusia, busca la paz",
-      "bajada": "El presidente francés, Emmanuel Macron, respaldó este miércoles a su homólogo ucraniano, Volodímir Zelenski, y sostuvo que Kiev es la parte que busca poner fin a la guerra, en una aparente respuesta…",
-      "url": "https://www.france24.com/es/europa/20261216-en-directo-el-primer-interceptor-antibal%C3%ADstico-ucraniano-europeo-ser%C3%A1-probado-a-principios-de-2027-seg%C3%BAn-macron",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T10:17:43-03:00",
-      "puntaje": 66,
-      "destacada": false,
-      "resumen": "Macron respaldó a Zelenski en París y dijo que Ucrania, no Rusia, busca la paz. Rusia y Ucrania canjearon 502 prisioneros cada una."
-    },
-    {
-      "id": "8bb9ae841f",
-      "titulo": "Fernando del Pozo: 'La guerra híbrida ha existido siempre, pero con la tecnología ha evolucionado'",
-      "bajada": "Hoy, las confrontaciones entre países van mucho más allá del frente de combate. Los ciberataques, la desinformación, los drones, las presiones económicas y la inteligencia artificial son…",
-      "url": "https://www.france24.com/es/video/20261216-fernando-del-pozo-la-guerra-h%C3%ADbrida-ha-existido-siempre-pero-con-la-tecnolog%C3%ADa-ha-evolucionado",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T15:15:49-03:00",
-      "puntaje": 66,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "14073117d9",
-      "titulo": "Cámara rechaza informe de comisión investigadora por 18-O que acusaba “excesivos incumplimientos” del gobierno de Piñera y restringía al INDH",
-      "bajada": "El texto impulsado desde el Partido Nacional Libertario (PNL) fue desestimado por 23 votos a favor, 32 en contra y 28 abstenciones.",
-      "url": "https://www.latercera.com/politica/noticia/camara-rechaza-informe-de-comision-investigadora-por-18-o-que-acusaba-excesivos-incumplimientos-del-gobierno-de-pinera-y-restringia-al-indh/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T21:41:54-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": "La Cámara rechazó el informe sobre el 18-O que criticaba al gobierno de Piñera y restringía al INDH: 23 votos a favor, 32 en contra y 28 abstenciones."
-    },
-    {
-      "id": "540bd9e571",
-      "titulo": "Congreso despacha a ley proyecto de Responsabilidad Penal Adolescente",
-      "bajada": "La iniciativa aumenta las penas para delitos como homicidio, violación, secuestro y robo con violencia, fortaleciendo a su vez las herramientas de persecución penal.",
-      "url": "https://www.latercera.com/politica/noticia/congreso-despacha-a-ley-proyecto-de-responsabilidad-penal-adolescente/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T14:42:52-03:00",
       "puntaje": 65,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "2c6b88f739",
-      "titulo": "Grupo argentino FlexenGlobal, que proyecta data center en Puchuncaví, ingresa consulta de pertinencia al SEA",
-      "bajada": "A través de este trámite administrativo, el titular de un proyecto puede saber si una obra puede avanzar solo a través de permisos sectoriales o si es necesario su ingreso al Sistema de Evaluación…",
-      "url": "http://www.df.cl/regiones/valparaiso/empresas/firma-ligada-a-flexenglobal-consulta-al-sea-para-levantar-data-center-de",
+      "id": "d33235189d",
+      "titulo": "Grupo Errázuriz invertirá UF 250 mil para recuperar emblemático edificio abandonado en el centro de Concepción con proyecto habitacional",
+      "bajada": "La torre de 14 pisos, que fue adquirida por Renta Nacional Compañía de Seguros de Vida a Caja Los Andes, está desocupada desde el estallido social de 2019, cuando fue foco de dos incendios. La…",
+      "url": "http://www.df.cl/regiones/biobio/empresas/grupo-errazuriz-invertira-uf-250-mil-para-recuperar-edificio-abandonado-de",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-16T15:15:27-03:00",
+      "publicado": "2026-12-16T16:14:20-03:00",
       "puntaje": 65,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "b12cd8b58e",
-      "titulo": "Las diferencias con Hacienda, la crisis del empleo y los reparos políticos que tienen al ministro Rau al borde de salir del gabinete",
-      "bajada": "Las versiones sobre la partida del economista comenzaron a circular durante los primeros meses de gobierno y fueron ganando fuerza a medida que se deterioraron los indicadores del mercado laboral…",
-      "url": "http://www.df.cl/economia-y-politica/laboral-personas/las-diferencias-con-hacienda-la-crisis-del-empleo-y-los-reparos-politicos",
+      "id": "ac3a2d7d7b",
+      "titulo": "Dólar cierra a la baja en Chile gracias al ajuste monetario del Banco Central y resiste las fuertes compras globales",
+      "bajada": "Las tasas swap nominales subieron con fuerza, pero, si bien el peso chileno se benefició de este mayor retorno de interés, el dollar index escalaba 0,8% hasta alcanzar un nuevo máximo desde marzo de…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-8fnmb",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T15:15:42-03:00",
-      "puntaje": 65,
+      "categoria": "acciones",
+      "publicado": "2026-12-16T16:12:26-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d09654339d",
+      "titulo": "Brett Icahn dimite de la empresa de su padre con 1.400 millones en deuda por vencer",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/brett-icahn-dimite-de-la-empresa-de-su-padre-con-1400-millones-en-deuda-por-vencer-3967959",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T15:54:33-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1535b41fbc",
+      "titulo": "La ONU identifica diez formas en que la IA pone en riesgo a los niños, de la explotación sexual a la dependencia emocional",
+      "bajada": "Un panel científico de la ONU identifica diez riesgos de la IA para los niños, de la explotación sexual a la dependencia emocional, y pide actuar ya. La noticia La ONU identifica diez formas en que…",
+      "url": "https://wwwhatsnew.com/2026/12/16/onu-diez-riesgos-inteligencia-artificial-ninos/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T16:00:00-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -248,7 +308,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:00:00-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": "Pearl Abyss mostró un nuevo gameplay de DokeV, mundo abierto de criaturas ambientado en una ciudad costera coreana. Es su prioridad tras Crimson Desert; saldría en el segundo semestre de 2028."
     },
@@ -263,7 +323,46 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-16T13:49:35-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "600162503c",
+      "titulo": "Las acciones de Agomab Therapeutics suben un 11% tras la cobertura de Guggenheim",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-agomab-therapeutics-suben-un-11-tras-la-cobertura-de-guggenheim-3967930",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T15:04:19-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "845a9d7dd3",
+      "titulo": "S&P rebaja la calificación de Icahn Enterprises por pérdidas en su cartera",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/sp-rebaja-la-calificacion-de-icahn-enterprises-por-perdidas-en-su-cartera-3967957",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T15:46:58-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8da3b688ac",
+      "titulo": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
+      "bajada": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona…",
+      "url": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T16:01:56-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -278,9 +377,9 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-16T07:37:04-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El dólar sube 0,5% y llega a su mayor nivel desde marzo de 2025 por expectativas de más alzas de tasas de la Fed. Goldman eleva a 20% la probabilidad de recesión en EE. UU."
     },
     {
       "id": "dca90f46ae",
@@ -291,7 +390,46 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T15:07:08-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "YPF inauguró en Luján de Cuyo, Mendoza, dos plantas tras invertir US$646 millones. Producen gasoil de ultra bajo azufre, incluido diésel para la minería de altura."
+    },
+    {
+      "id": "b0f9ba44eb",
+      "titulo": "Reino Unido investiga stablecoins y la libra digital",
+      "bajada": "🆕 El Parlamento británico analiza el impacto de las stablecoins, la libra digital y la tokenización ante el nuevo marco regulatorio previsto para 2027.",
+      "url": "https://news.bit2me.com/reino-unido-investigacion-stablecoins-libra-digital/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T16:00:32-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2b575a4470",
+      "titulo": "Bitso cerrará cuentas si reciben o envían criptomonedas vinculadas a MEXC",
+      "bajada": "El exchange advirtió que la medida aplica a transferencias directas e indirectas para cumplir con una orden del Departamento del Tesoro de EE. UU. La nota Bitso cerrará cuentas si reciben o envían…",
+      "url": "https://www.criptonoticias.com/regulacion/bitso-cerrara-cuentas-criptomonedas-vinculadas-mexc/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T16:03:28-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d40e01707e",
+      "titulo": "Solo vas a poder ver Vengadores: Doomsday entera en España en una de estas 250 salas",
+      "bajada": "Si vais a ver Vengadores: Doomsday (Avengers: Doomsday) a partir de este jueves 17 de diciembre , mirad bien la entrada antes de pagar. Disney ha confirmado a IGN que la escena poscréditos solo se…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/solo-vas-a-poder-ver-vengadores-doomsday-entera-espana-estas-250-salas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T16:16:01-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -304,46 +442,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T20:55:15-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0138b43ae8",
-      "titulo": "Permisos, pareos y firmas: el viaje a Tanzania que expone el desorden administrativo en el Senado",
-      "bajada": "Cuatro senadores viajaron en octubre a África en una misma misión oficial, pero utilizaron tres criterios distintos respecto de los permisos constitucionales. El caso de… Lee la nota completa en…",
-      "url": "https://www.ex-ante.cl/politica/permisos-pareos-tanzania-desorden-senado/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T13:36:14-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "19b907d67c",
-      "titulo": "L’Oréal y EssilorLuxottica compran una participación del 12% en Giorgio Armani",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/loreal-y-essilorluxottica-compran-una-participacion-del-12-en-giorgio-armani-3967926",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T14:55:36-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0e37de6ab9",
-      "titulo": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
-      "bajada": "Google ha presentado Gemini Titanium, una IA especializada en ciberseguridad defensiva que puede proteger sistemas frente a un ataque. El nuevo modelo está diseñado para detectar fallos, analizar…",
-      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T15:05:00-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -358,7 +457,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T21:20:00-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -374,7 +473,46 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T07:28:00-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0e37de6ab9",
+      "titulo": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
+      "bajada": "Google ha presentado Gemini Titanium, una IA especializada en ciberseguridad defensiva que puede proteger sistemas frente a un ataque. El nuevo modelo está diseñado para detectar fallos, analizar…",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T15:05:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Google presentó Gemini Titanium, una IA de ciberseguridad que halló más de 100 vulnerabilidades zero-day. Solo estará disponible para organizaciones del programa Fairwind."
+    },
+    {
+      "id": "e59dd3e8bf",
+      "titulo": "Desde Brasil proponen un método para poner a prueba al Bitcoin postcuántico",
+      "bajada": "El centro de investigación Vinteum advierte que incluso una criptografía resistente a las computadoras cuánticas podría fallar en la práctica. La nota Desde Brasil proponen un método para poner a…",
+      "url": "https://www.criptonoticias.com/tecnologia/brasil-metodo-prueba-bitcoin-postcuantico/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T15:43:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4f9965e99e",
+      "titulo": "Ya es oficial. Netflix anuncia la fecha de estreno de la versión extendida de una de sus mejores películas: ganó 3 Óscar",
+      "bajada": "Netflix por fin ha anunciado la fecha de estreno de una de las mejores películas de la plataforma en 2025. Será el 1 de enero de 2027 cuando se lance la versión extendida de 'Frankenstein' , el…",
+      "url": "https://www.espinof.com/netflix/oficial-netflix-anuncia-fecha-estreno-version-extendida-sus-mejores-peliculas-gano-3-oscar",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-16T16:01:56-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -387,9 +525,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El testamento de Warren Buffett, fallecido con 157.800 millones de dólares, deja 20 millones a cada hijo, 100 millones a su esposa y 100.000 a empleados de Berkshire."
     },
     {
       "id": "80c5c36b90",
@@ -400,59 +538,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T15:21:04-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La UIF de Argentina analizó 1.288 reportes de operaciones sospechosas con cripto (2024-2025) y los presentó en una mesa técnica con Binance, Nexo y Ripio."
     },
     {
-      "id": "7443cbff2b",
-      "titulo": "MicroStrategy mueve 1.18 mil millones de dólares en Bitcoin mientras su pérdida supera el valor de la empresa. ¿Está vendiendo?",
-      "bajada": "Una estrategia mueve Bitcoin por valor de $1.18 mil millones sin que se divulgue ninguna venta, mientras su pérdida contable de $26 mil millones supera su capitalización de mercado. El post…",
-      "url": "https://es.beincrypto.com/movimientos-estrategia-bitcoin-perdida-26-mil-millones/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T11:37:37-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "462794f531",
-      "titulo": "OpenAI estudia una OPI en primavera tras el exitoso debut de Anthropic",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/openai-estudia-una-opi-en-primavera-tras-el-exitoso-debut-de-anthropic-3967908",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T14:05:19-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "002a777d6a",
-      "titulo": "Mario Sandoval, chef: «En Navidad no hace falta comerse un bogavante, nosotros tomamos la sopita al cuarto de hora con receta de mi madre y soy feliz. De pequeño, siempre me ponía dos raciones»",
-      "bajada": "En casa de los Sandoval había una sopera de porcelana de La Cartuja que la madre de Mario sacaba durante las fiestas navideñas. Dentro servía una sopa de marisco con fideos y jamón. El pequeño de…",
-      "url": "https://www.genbeta.com/actualidad/mario-sandoval-chef-navidad-no-hace-falta-comerse-bogavante-nosotros-tomamos-sopita-al-cuarto-hora-receta-mi-madre-soy-feliz-pequeno-siempre-me-ponia-dos-raciones",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T14:31:56-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "43ef086aac",
-      "titulo": "Nintendo actualiza las normas de la eShop y podría ser la mejor decisión que ha tomado en muchos años",
-      "bajada": "Con el paso de los años no para de aumentar considerablemente la cantidad de videojuegos que se publican en las tiendas digitales, algo que se queda lejos de resultar una buena noticia si nos…",
-      "url": "https://www.vidaextra.com/nintendo-switch/nintendo-actualiza-normas-eshop-podria-ser-mejor-decision-que-ha-tomado-muchos-anos",
-      "fuente": "Vida Extra",
+      "id": "83b7d3f0bd",
+      "titulo": "\"Aprendí más en 4 horas de película que en tres años de escuela\". Para Denis Villeneuve, esta obra maestra es \"una lección extraordinaria de cine\"",
+      "bajada": "Denis Villeneuve es uno de los grandes referentes del cine de ciencia ficción gracias a películas como La llegada , Blade Runner 2049 o Dune , pero antes, fue un estudiante de cine que, como…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/aprendi-4-horas-pelicula-que-tres-anos-escuela-para-denis-villeneuve-esta-obra-maestra-leccion-extraordinaria-cine",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-16T15:01:57-03:00",
-      "puntaje": 59,
+      "publicado": "2026-12-16T15:30:04-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -467,74 +566,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-15T16:38:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4b6b2b2f52",
-      "titulo": "El castigo a la banca deja al Ibex al borde de los 18.600 puntos",
-      "bajada": "El selectivo español cae un 1,26% y acumula una corrección del 8,4% desde máximos",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T13:44:54-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d2505762f1",
-      "titulo": "Goldman restablece cobertura de Fox con compra y Skydance en neutral",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/goldman-restablece-cobertura-de-fox-con-compra-y-skydance-en-neutral-3967890",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T13:47:53-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Goldman Sachs retomó la cobertura de Fox con recomendación de compra (objetivo 89 dólares) y la de Skydance con neutral (7,50 dólares), tras la compra de Roku por Fox."
-    },
-    {
-      "id": "680ee355f1",
-      "titulo": "Valencia pone a prueba un aerotaxi sin piloto para rescatar heridos",
-      "bajada": "Un aerotaxi eléctrico autónomo ha participado por primera vez en España en un simulacro de emergencias, según la Universidad Politécnica de Valencia (UPV). Ocurrió el 3 de diciembre en el polígono…",
-      "url": "https://www.xataka.com/movilidad/valencia-pone-a-prueba-aerotaxi-piloto-para-rescatar-heridos",
-      "fuente": "Xataka",
+      "id": "002a777d6a",
+      "titulo": "Mario Sandoval, chef: «En Navidad no hace falta comerse un bogavante, nosotros tomamos la sopita al cuarto de hora con receta de mi madre y soy feliz. De pequeño, siempre me ponía dos raciones»",
+      "bajada": "En casa de los Sandoval había una sopera de porcelana de La Cartuja que la madre de Mario sacaba durante las fiestas navideñas. Dentro servía una sopa de marisco con fideos y jamón. El pequeño de…",
+      "url": "https://www.genbeta.com/actualidad/mario-sandoval-chef-navidad-no-hace-falta-comerse-bogavante-nosotros-tomamos-sopita-al-cuarto-hora-receta-mi-madre-soy-feliz-pequeno-siempre-me-ponia-dos-raciones",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-16T14:18:38-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-16T14:31:56-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": "En Llíria (Valencia), la UPV simuló un incendio y usó un aerotaxi eléctrico autónomo para trasladar a un herido, dentro del proyecto ALAIRE."
-    },
-    {
-      "id": "e01e1eddf7",
-      "titulo": "Cae el precio de bitcoin por un hallazgo que provoca más miedo que peligro real",
-      "bajada": "Una investigación reaviva los temores sobre la seguridad de Bitcoin, aunque sus resultados están lejos de ser una amenaza. La nota Cae el precio de bitcoin por un hallazgo que provoca más miedo que…",
-      "url": "https://www.criptonoticias.com/mercados/cae-precio-bitcoin-hallazgo-miedo-peligro-real/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T14:24:38-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "569ac9a97a",
-      "titulo": "La predicción de un analista después de GTA VI: \"Creo que el gasto en videojuegos 'premium' aumentará el año que viene\"",
-      "bajada": "El lanzamiento de GTA VI ha cumplido con creces las expectativas. El juego no solo triunfado entre la crítica, sino que también ha sido un éxito de ventas capaz incluso de impulsar el mercado de…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/prediccion-analista-despues-gta-vi-creo-que-gasto-videojuegos-premium-aumentara-ano-que-viene",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T14:45:58-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Mario Sandoval, chef de Coque (dos estrellas Michelin), recuerda la sopa de marisco de su madre. Ella cocinaba con antelación para pasar tiempo con la familia en Navidad."
     },
     {
       "id": "986159161f",
@@ -545,9 +592,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
     },
     {
       "id": "68fbec9901",
@@ -558,22 +605,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T13:52:11-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Se filtraron diseño, especificaciones y precio del Motorola Razr Flex 27: costaría 1.799 euros en España y se presentaría el 6 de enero en el CES 2027."
-    },
-    {
-      "id": "0f3fd26f87",
-      "titulo": "La UE amplía la presión sobre las redes cripto que ayudan a Rusia",
-      "bajada": "La propuesta de sanciones abre un nuevo frente de cumplimiento: seguir las rutas financieras también cuando pasan por plataformas de terceros países. La nota La UE amplía la presión sobre las redes…",
-      "url": "https://www.criptonoticias.com/regulacion/ue-amplia-presion-sobre-redes-cripto-ayudan-rusia/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T13:57:51-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "La Comisión Europea propone ampliar las sanciones a Rusia a redes cripto y de pagos que las eluden, también en terceros países, y creó un grupo de trabajo."
     },
     {
       "id": "8bf54b19b2",
@@ -584,9 +618,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T14:30:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Hans Zimmer creyó no tener más ideas para Dune: parte tres, pero Villeneuve insistió y compuso una banda sonora original. La película se estrena el 18 de diciembre."
     },
     {
       "id": "3b88d04518",
@@ -597,22 +631,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T14:01:59-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Tarantino dice en un podcast que Hollywood ya no tiene hombres como Charles Bronson o Jim Brown, que según él vivieron experiencias reales antes de actuar."
-    },
-    {
-      "id": "692e432c2a",
-      "titulo": "Ya es oficial: la UE cambia las normas y, a partir del 18 de febrero de 2027, los móviles estarán obligados a incorporar una función para alargar su vida útil",
-      "bajada": "Hace unos años, para cambiar la batería de muchos teléfonos móviles bastaba con retirar la tapa trasera, sacar la batería y colocar una nueva. Actualmente, dependiendo del modelo que tengamos…",
-      "url": "https://www.genbeta.com/actualidad/oficial-ue-cambia-normas-a-partir-18-febrero-2027-moviles-estaran-obligados-a-incorporar-funcion-para-alargar-su-vida-util",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T13:01:56-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "e435f02944",
@@ -623,22 +644,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T12:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Tracebit usó juegos como Tetris y NetHack de señuelo para siete agentes de IA atacantes. Cumplieron 21% menos objetivos, tardaron 2,7 veces más y duplicaron su costo."
-    },
-    {
-      "id": "894916cbaf",
-      "titulo": "La temporada 3 de 'Los Anillos de Poder' ha adelantado uno de los momentos más impactantes de Gandalf en 'El señor de los anillos'",
-      "bajada": "La tercera temporada de ' Los Anillos de Poder ' ha venido cargada de momentos tremendamente frustrantes pero que, afortunadamente, ha sabido compensar con una buena cantidad de escenas impactantes…",
-      "url": "https://www.espinof.com/series-de-ficcion/temporada-3-anillos-poder-ha-adelantado-uno-momentos-impactantes-gandalf-senor-anillos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-16T12:01:56-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "En la temporada 3 de Los Anillos de Poder, Pallando convence a Sauron de no matar a Gandalf porque su espíritu volvería más poderoso. La escena anticipa a Gandalf el Blanco."
     },
     {
       "id": "e77841abec",
@@ -649,9 +657,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T10:16:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Un periodista rompió una factura en 112 trozos y, con siete fotos, GPT-6.3 Astra recuperó la mayor parte de los datos en unos 20 minutos. Si faltan trozos, la IA no puede reconstruir todo el texto."
+    },
+    {
+      "id": "36a2ed01bc",
+      "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+      "bajada": "CC OO cancela el paro navideño, que convocaba por el retraso de la Seguridad Social al tramitar la petición de jubilación anticipada para el colectivo",
+      "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T09:03:11-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "49bbd3c1bd",
@@ -662,22 +683,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T13:17:11-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "e232916f7d",
-      "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
-      "bajada": "Si los laboratorios de IA ya competían entre sí lanzando nuevos modelos cada pocas semanas, también pelean por llevar idénticas herramientas a sus usuarios. ¿Programación? Hala, apps de código para…",
-      "url": "https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T07:30:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Google ofrece gratis en Mac el control del ordenador con IA de Gemini, solo en EE. UU., India, Japón y Corea del Sur. Es más lento que Skydive de ChatGPT, que es de pago."
     },
     {
       "id": "5a2f18aa47",
@@ -688,7 +696,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T07:13:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Una red rusa usó IA para captar extranjeros con falsas ofertas de empleo (fontanero, 2.500 dólares al mes) y enviarlos a combatir en Ucrania, según Anthropic, OpenAI y Meta."
     }
