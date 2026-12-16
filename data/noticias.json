@@ -1,9 +1,25 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T19:22:03-03:00",
+  "actualizado": "2026-12-16T20:22:16-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "14073117d9",
+      "titulo": "Cámara rechaza informe de comisión investigadora por 18-O que acusaba “excesivos incumplimientos” del gobierno de Piñera y restringía al INDH",
+      "bajada": "El texto impulsado desde el Partido Nacional Libertario (PNL) fue desestimado por 23 votos a favor, 32 en contra y 28 abstenciones.",
+      "url": "https://www.latercera.com/politica/noticia/camara-rechaza-informe-de-comision-investigadora-por-18-o-que-acusaba-excesivos-incumplimientos-del-gobierno-de-pinera-y-restringia-al-indh/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "El País América",
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-15T21:41:54-03:00",
+      "puntaje": 84,
+      "destacada": true,
+      "resumen": "La Cámara rechazó, por 23 votos a favor, 32 en contra y 28 abstenciones, el informe de la comisión investigadora del 18-O. Acusaba al gobierno de Piñera de falta de voluntad y limitaba al INDH."
+    },
     {
       "id": "fd942894e3",
       "titulo": "Dólar se desploma y pierde los $1.000 tras decisión del Banco Central de subir la tasa de interés",
@@ -16,22 +32,100 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T20:39:31-03:00",
-      "puntaje": 80,
+      "puntaje": 76,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Banco Central subió la tasa de política monetaria a 4,75%, lo que el mercado no esperaba. El dólar cayó más de $30 y quedó bajo los $1.000, cerca de $999."
     },
     {
-      "id": "c9af7b12f2",
-      "titulo": "IFE: Cronología de la revuelta oficialista que permitió la aprobación del proyecto del PC y del FA",
-      "bajada": "El respaldo de 15 diputados del oficialismo -y la abstención de otros 12- a la propuesta del PC y el FA para un nuevo Ingreso… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/politica/desmarque-oficialista-ife-del-pc-y-el-fa/",
+      "id": "af3f119103",
+      "titulo": "La economía argentina muestra señales de recuperación en octubre y apunta a salir de la recesión técnica",
+      "bajada": "Los datos sectoriales de octubre anticipan un rebote en la actividad en el inicio del último trimestre del año. El 2026 cerraría levemente positivo, según anticipa la consultora Invecq.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/la-economia-argentina-muestra-senales-de-recuperacion-en-octubre-y-apunta-a-salir-de-la-recesion-tecnica/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "DW Español"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T06:00:00-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "Según Invecq, la actividad argentina habría crecido entre 0,3% y 0,6% en octubre, lo que podría sacar al país de la recesión técnica en el cuarto trimestre."
+    },
+    {
+      "id": "79e0a59b3f",
+      "titulo": "Strategy compra 500 bitcoin y recompra acciones",
+      "bajada": "🆕 Strategy suma 500 BTC por 23,8 millones de dólares y destina 307 millones a recomprar acciones preferentes elevando el límite a 5.000 millones.",
+      "url": "https://news.bit2me.com/strategy-compra-bitcoin-recompra-acciones/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [
+        "CriptoNoticias",
+        "Investing.com"
+      ],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T10:00:22-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "Strategy compró 500 BTC por US$23,8 millones y suma 853.500 BTC. Además usó US$307 millones en recomprar acciones preferentes y amplió su programa de recompra a US$5.000 millones."
+    },
+    {
+      "id": "733de33fa3",
+      "titulo": "IFE: El trasfondo de la rebelión oficialista que venía incubándose hace meses",
+      "bajada": "Con el voto decisivo de diputados oficialistas se aprobó una indicación del PC y el Frente Amplio el mismo día en que Kast instaba a… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/politica/rebelion-ife-en-el-oficialismo/",
       "fuente": "Ex-Ante",
       "otras_fuentes": [
         "Diario Financiero"
       ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T20:55:15-03:00",
-      "puntaje": 74,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T21:11:43-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7d21c96f12",
+      "titulo": "Andes Iron niega pagos o pactos de apoyo a Dominga con sindicato investigado por asociación criminal",
+      "bajada": "\"La relación de nuestra compañía con el Sindicato Nacional Interempresa de Faeneros de Chile (FADECHI) es pública, de carácter exclusivamente laboral y una práctica totalmente habitual en el sector…",
+      "url": "https://www.latercera.com/pulso/noticia/andes-iron-niega-pagos-o-pactos-de-apoyo-a-dominga-con-sindicato-investigado-por-asociacion-criminal/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T17:51:13-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f0b417623e",
+      "titulo": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres",
+      "bajada": "El bloqueo se mantiene por el veto de Londres a la emiratí Nusseibeh, muy polémica por el papel de su país en Sudán, y el bloqueo de Washington y Moscú a la costarricense Grynspan",
+      "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T16:59:09-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "cff2507148",
+      "titulo": "El Ejército israelí atacó \"por error\" un puesto de la ONU en Siria: hay al menos 4 muertos y varios heridos",
+      "bajada": "El Ejército israelí informó este miércoles que un proyectil de artillería disparado por las tropas que ocupan la \"zona de seguridad\" del sur de Siria impactó \"accidentalmente\" una base de la ONU…",
+      "url": "https://www.france24.com/es/medio-oriente/20261216-el-ej%C3%A9rcito-israel%C3%AD-atac%C3%B3-por-error-un-puesto-de-la-onu-en-el-sur-de-siria-se-reportan-al-menos-dos-muertos-y-varios-heridos",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T12:13:33-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -46,24 +140,24 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T18:20:13-03:00",
-      "puntaje": 73,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Inconac convertirá el antiguo edificio de la Caja CChC en Concepción en un proyecto con 95 departamentos. La inversión es de 250.000 UF y la obra durará 14 meses desde los permisos."
     },
     {
-      "id": "c9cbb64eab",
-      "titulo": "PASO: Gobierno de Milei logra suspender elecciones primarias de 2027 tras votación en Diputados",
-      "bajada": "El oficialismo en la Cámara baja obtuvo las voluntades que necesitaba para volver a suspender las primarias. La votación cosechó 139 votos afirmativos, 113 negativos y 1 abstención.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paso-gobierno-de-milei-logra-suspender-elecciones-primarias-de-2027-tras-votacion-en-diputados/",
-      "fuente": "Bloomberg Línea",
+      "id": "08c23a4e10",
+      "titulo": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+      "bajada": "El Consejo Europeo formaliza el nombramiento del español como sustituto de Christine Lagarde",
+      "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+      "fuente": "El País",
       "otras_fuentes": [
-        "Diario Financiero"
+        "Expansión"
       ],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-16T17:32:02-03:00",
-      "puntaje": 71,
+      "publicado": "2026-12-16T18:47:27-03:00",
+      "puntaje": 68,
       "destacada": true,
-      "resumen": "Diputados aprobó con 139 votos contra 113 la reforma electoral de Milei que suspende las primarias PASO de 2027. Incluye Ficha Limpia y reduce la publicidad gratuita; el Senado ya la había aprobado."
+      "resumen": ""
     },
     {
       "id": "d8eda5d940",
@@ -76,24 +170,48 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T14:58:00-03:00",
-      "puntaje": 69,
-      "destacada": true,
+      "puntaje": 66,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "48fe541027",
-      "titulo": "Dueña de Minera Dominga aclara vínculo con sindicato investigado por lavar activos por $ 7 mil millones",
-      "bajada": "A través de una declaración pública, Andes Iron sostiene que su relación con Fadechi es \"exclusivamente laboral\" y que sus acuerdos no garantizan empleos. Lo hace luego de que diputados de Coquimbo…",
-      "url": "http://www.df.cl/empresas/mineria/duena-de-minera-dominga-aclara-vinculo-con-sindicato-investigado-por-lavar",
+      "id": "8d12c236c9",
+      "titulo": "Analista y posible cambio de gabinete: Quiroz ha ido acumulando poder",
+      "bajada": "",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-y-posible-cambio-de-gabinete-quiroz-ha-ido-acumulando-poder/2026-12-16/193904.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T19:39:04-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "db2e5764b2",
+      "titulo": "Paso atrás para AST SpaceMobile: Gobierno invalida su concesión en Chile por error de tramitación",
+      "bajada": "La cartera de Transporte y Telecomunicaciones dejó sin efecto el decreto de octubre que habilitaba a la compañía satelital a usar la banda S. Ahora, deberá publicar el extracto de su solicitud en el…",
+      "url": "http://www.df.cl/empresas/industria/paso-atras-para-ast-spacemobile-gobierno-invalida-su-concesion-en-chile",
       "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
+      "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-16T17:16:05-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": "Andes Iron, dueña de Dominga, niega pagos al sindicato Fadechi, investigado por crimen organizado, y dice que el vínculo era solo laboral. Diputados piden una comisión investigadora."
+      "publicado": "2026-12-16T20:08:38-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2293a70e00",
+      "titulo": "Senador Urrutia (REP) arremete contra la oposición durante discusión por IFE: “No hay plata porque en el gobierno anterior se la robaron toda”",
+      "bajada": "\"Ahora nos tratan a nosotros de amarrados, de apretados... Si no tenemos, porque ustedes se la llevaron, se la llevaron para la casa\", enrostró el legislador republicano a sus pares de la izquierda…",
+      "url": "https://www.latercera.com/politica/noticia/senador-urrutia-rep-arremete-contra-la-oposicion-durante-discusion-por-ife-no-hay-plata-porque-en-el-gobierno-anterior-se-la-robaron-toda/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T19:21:44-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b38676cc5c",
@@ -106,37 +224,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T15:03:48-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "En Corea del Sur crece una industria que usa IA para recrear digitalmente a personas fallecidas y acompañar el duelo de sus familiares. La práctica es polémica, pero atrae a más gente cada año."
     },
     {
-      "id": "0fffead3c1",
-      "titulo": "Diputado Mulet buscará revertir fallo que anuló creación del Parque Nacional Desierto Florido tras reclamo de Sonami",
-      "bajada": "El representante por Atacama evalúa hacerse parte de la causa, mientras el gobernador Miguel Vargas convocará al sector minero para recuperar la protección de más de 57 mil hectáreas en Copiapó. “Es…",
-      "url": "http://www.df.cl/regiones/atacama/mulet-anuncia-que-buscara-revertir-fallo-que-anulo-creacion-del-parque",
-      "fuente": "Diario Financiero",
+      "id": "94c1676337",
+      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+      "bajada": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de…",
+      "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T18:51:28-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "categoria": "ia",
+      "publicado": "2026-12-16T19:39:35-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "af3f119103",
-      "titulo": "La economía argentina muestra señales de recuperación en octubre y apunta a salir de la recesión técnica",
-      "bajada": "Los datos sectoriales de octubre anticipan un rebote en la actividad en el inicio del último trimestre del año. El 2026 cerraría levemente positivo, según anticipa la consultora Invecq.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/la-economia-argentina-muestra-senales-de-recuperacion-en-octubre-y-apunta-a-salir-de-la-recesion-tecnica/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T06:00:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": "Según Invecq, la actividad argentina habría crecido entre 0,3% y 0,6% en octubre, lo que podría sacar al país de la recesión técnica en el cuarto trimestre."
     },
     {
       "id": "89de779b23",
@@ -149,48 +252,59 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T13:58:56-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "India y la UE firmaron en Bruselas un tratado de libre comercio, el mayor que ambos han concluido, con un intercambio de unos US$210.000 millones al año, en medio de la ofensiva arancelaria de Trump."
     },
     {
-      "id": "b583dd8e6e",
-      "titulo": "FNE solicita al TDLC modificar la regulación sobre cobros por derechos de formación en el fútbol chileno",
-      "bajada": "El ente regulador pide ajustar el sistema de cobros por derechos de formación en los jugadores profesionales ya que “movilidad de futbolistas jóvenes y genera barreras económicas para los clubes de…",
-      "url": "http://www.df.cl/empresas/fiscalia-nacional-economica-solicita-al-tribunal-de-defensa-de-la-libre",
-      "fuente": "Diario Financiero",
+      "id": "6d89720155",
+      "titulo": "Las acciones de Protara Therapeutics caen tras anuncio de oferta pública",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-protara-therapeutics-caen-tras-anuncio-de-oferta-publica-3968154",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T18:41:49-03:00",
-      "puntaje": 63,
+      "categoria": "acciones",
+      "publicado": "2026-12-16T19:26:12-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "79e0a59b3f",
-      "titulo": "Strategy compra 500 bitcoin y recompra acciones",
-      "bajada": "🆕 Strategy suma 500 BTC por 23,8 millones de dólares y destina 307 millones a recomprar acciones preferentes elevando el límite a 5.000 millones.",
-      "url": "https://news.bit2me.com/strategy-compra-bitcoin-recompra-acciones/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [
-        "CriptoNoticias"
-      ],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T10:00:22-03:00",
-      "puntaje": 62,
+      "id": "f8b5ae9b0e",
+      "titulo": "Las acciones de Fluor suben tras ganar contrato de refinería en Azerbaiyán",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-fluor-suben-tras-ganar-contrato-de-refineria-en-azerbaiyan-3968157",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T19:27:35-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": "Strategy compró 500 BTC por US$23,8 millones y suma 853.500 BTC. Además usó US$307 millones en recomprar acciones preferentes y amplió su programa de recompra a US$5.000 millones."
+      "resumen": ""
     },
     {
-      "id": "08c23a4e10",
-      "titulo": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
-      "bajada": "El Consejo Europeo formaliza el nombramiento del español como sustituto de Christine Lagarde",
-      "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
-      "fuente": "El País",
+      "id": "69cba79828",
+      "titulo": "Ecopetrol apunta a volver a producir un millón de barriles y entrar a Venezuela y Argentina",
+      "bajada": "La petrolera prevé destinar hasta US$13.000 millones anuales a inversiones, impulsará los yacimientos no convencionales en Colombia y buscará abastecer el 70% del mercado nacional de gas en 2030.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ecopetrol-apunta-a-volver-a-producir-un-millon-de-barriles-y-entrar-a-venezuela-y-argentina/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T18:47:27-03:00",
-      "puntaje": 62,
+      "categoria": "acciones",
+      "publicado": "2026-12-16T19:34:03-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "87981db340",
+      "titulo": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+      "bajada": "Desde hace más de tres años, un pequeño empresario de Kansas mantiene una disputa legal con Airbnb por una marca comercial. A un lado están los abogados de una de las plataformas de alojamiento más…",
+      "url": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T19:54:27-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -203,7 +317,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T18:54:17-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -218,61 +332,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T08:33:57-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "El CEO de Saber Interactive espera que el remake de KOTOR sea enorme. El protagonista tendrá voz completa y el juego dejará el sistema de reglas de D&D, aunque conservará la esencia del combate."
-    },
-    {
-      "id": "438b96afc1",
-      "titulo": "¿Por qué sube hoy la acción de Corpay?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-corpay-93CH-3967979",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T16:22:48-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8d3119a994",
-      "titulo": "Informe desde Ciudad de México: ¿Qué busca la nueva alianza entre México, Brasil y Canadá?",
-      "bajada": "México, Brasil y Canadá buscan fortalecer su cooperación económica, comercial y de seguridad en medio de las tensiones arancelarias con Estados Unidos. La alianza contempla nuevas inversiones…",
-      "url": "https://www.france24.com/es/video/20261216-informe-desde-ciudad-de-m%C3%A9xico-qu%C3%A9-busca-la-nueva-alianza-entre-m%C3%A9xico-brasil-y-canad%C3%A1",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T17:51:19-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c1c44f79d8",
-      "titulo": "AfD en Sajonia-Anhalt: remigración y ofensiva contra los medios",
-      "bajada": "El ministro presidente de Sajonia-Anhalt, Ulrich Siegmund, trata de mostrarse conciliador, pero mantiene sus drásticos planes en materia de política migratoria y su ofensiva contra las cadenas de…",
-      "url": "https://www.dw.com/es/afd-en-sajonia-anhalt-remigración-y-ofensiva-contra-los-medios/a-80245522?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T17:59:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "10d4b81c58",
-      "titulo": "Pampa cierra el segundo mayor project finance en la historia argentina para su planta de urea",
-      "bajada": "La compañía de Marcelo Mindlin obtuvo el respaldo del Banco Mundial, el Grupo BID y seis bancos internacionales para construir su planta de fertilizantes en Bahía Blanca. Es el mayor crédito de este…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/pampa-cierra-el-segundo-mayor-project-finance-en-la-historia-argentina-para-su-planta-de-urea/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T18:26:52-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "42de67e79a",
@@ -283,7 +345,33 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-16T18:46:22-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "La Bolsa de Colombia sumó dos ETF de VanEck sobre centros de datos y robótica, con exposición a Nvidia, Broadcom y ASML. Ofrecen acceso a la inteligencia artificial desde el mercado local."
+    },
+    {
+      "id": "436d56f64f",
+      "titulo": "¿Bitcoin rumbo a USD 30.000? CryptoQuant plantea su peor escenario",
+      "bajada": "El problema para Bitcoin va más allá de su cotización: grandes compradores ya acumulan pérdidas de hasta 42% y las salidas de capital continúan. La nota ¿Bitcoin rumbo a USD 30.000? CryptoQuant…",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-rumbo-usd-30000-cryptoquant-plantea-peor-escenario/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T19:29:49-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f257cc5709",
+      "titulo": "Emily Blunt aclara si realmente mandó callar a Christopher Nolan en el rodaje de 'Oppenheimer': \"No me pongas límites\"",
+      "bajada": "Una anécdota del rodaje de 'Oppenheimer' ha vuelto a poner el foco en la relación entre Emily Blunt y Christopher Nolan. Hace unos días, el cineasta sorprendía al recordar que la actriz llegó a…",
+      "url": "https://www.espinof.com/actores-y-actrices/emily-blunt-aclara-realmente-mando-callar-a-christopher-nolan-rodaje-oppenheimer-no-me-pongas-limites",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-16T19:59:55-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -296,33 +384,23 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T19:16:47-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Ninguna herramienta de IA ha roto la criptografía de bitcoin, según el artículo. Mover fondos por miedo a la computación cuántica puede causar pérdidas; el riesgo real son las intrusiones a exchanges."
     },
     {
-      "id": "34525d4037",
-      "titulo": "Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast",
-      "bajada": "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos, esta…",
-      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T18:25:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5b7fcabbe3",
-      "titulo": "Los creadores de Expedition 33 están preparando un gran anuncio. Cada vez hay más pistas que apuntan a su nuevo juego",
-      "bajada": "Aunque no tuvo el papel protagonista de otros años, Clair Obscur: Expedition 33 estuvo presente en los Game Awards 2026 . No solo vimos cómo Guillaume Broche, el director del título, presentaba el…",
-      "url": "https://www.3djuegos.com/juegos/clair-obscur-expedition-33/noticias/creadores-expedition-33-estan-preparando-gran-anuncio-cada-vez-hay-pistas-que-apuntan-a-su-nuevo-juego",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
+      "id": "9810c31e22",
+      "titulo": "Electronic Arts y Savvy Games Group se fusionarán bajo el nombre Savvy Entertainment, con Andrew Wilson de CEO",
+      "bajada": "El PIF (Fondo de Inversiones Públicas) de Arabia Saudí combinará sus dos grupos de videojuegos en una única empresa, según informa el medio Variety ). Leer más",
+      "url": "https://www.eurogamer.es/electronic-arts-y-savvy-games-group-se-fusionaran-bajo-el-nombre-savvy-entertainment-con-andrew-wilson-de-ceo",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [
+        "Vida Extra",
+        "3DJuegos"
+      ],
       "categoria": "gaming",
-      "publicado": "2026-12-16T19:15:58-03:00",
-      "puntaje": 60,
+      "publicado": "2026-12-16T11:01:00-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -337,22 +415,9 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T12:01:56-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
-    },
-    {
-      "id": "809f355c72",
-      "titulo": "Wall Street enfrenta tres temores, pero este estratega aún ve posible un rally de Santa Claus",
-      "bajada": "Ed Yardeni considera excesivo el pesimismo sobre la inteligencia artificial y la Fed, aunque advierte que el S&P 500 podría profundizar sus pérdidas antes de tocar fondo.",
-      "url": "https://www.bloomberglinea.com/mercados/wall-street-enfrenta-tres-temores-pero-este-estratega-aun-ve-posible-un-rally-de-santa-claus/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T12:51:14-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Ed Yardeni cree posible un rally de Santa Claus pese a las pérdidas de diciembre y ve exagerado el pesimismo sobre IA. Advierte que el S&P 500, 11,8% bajo su máximo, podría caer hacia 6.000 puntos."
     },
     {
       "id": "24e1de7876",
@@ -363,7 +428,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T13:37:35-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Kast decidió remover a Tomás Rau de Trabajo entre tensiones del equipo económico y malestar oficialista por el desempleo; evalúa separar el biministerio de Daniel Mas."
     },
@@ -378,22 +443,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
     },
     {
-      "id": "bb0778eccb",
-      "titulo": "IPSA cierra con fuerte caída y muestra uno de los peores desempeños de la región tras el aumento de tasas del Banco Central",
-      "bajada": "En el IPoM de diciembre, el instituto emisor redujo sus estimaciones de crecimiento para 2027 a un rango que ya no considera la posibilidad de llegar a 3%. En Wall Street, por otro lado, el Nasdaq…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-4tb53",
-      "fuente": "Diario Financiero",
+      "id": "34525d4037",
+      "titulo": "Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast",
+      "bajada": "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos, esta…",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/",
+      "fuente": "Hipertextual",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T18:15:41-03:00",
-      "puntaje": 59,
+      "categoria": "ia",
+      "publicado": "2026-12-16T18:25:00-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "El IPSA cayó 1,2% a 10.625 puntos, su mínimo en tres semanas, tras el alza de tasa del Banco Central y el IPoM que recortó el crecimiento de 2027. Latam lideró las pérdidas con -3,3%."
+      "resumen": "Google sumó a Gemini Notebook los resúmenes de audio inmersivos, que convierten documentos en narraciones con música, efectos y varias voces. Se despliega en beta y de forma gradual."
     },
     {
       "id": "d4f5c4a977",
@@ -404,38 +469,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T18:53:40-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un minero individual habría encontrado el bloque 980.373 y ganó unos 3,14 BTC, cerca de US$140.000. La atribución a un equipo Bitaxe de baja potencia no está confirmada y viene de capturas en redes."
     },
     {
-      "id": "9810c31e22",
-      "titulo": "Electronic Arts y Savvy Games Group se fusionarán bajo el nombre Savvy Entertainment, con Andrew Wilson de CEO",
-      "bajada": "El PIF (Fondo de Inversiones Públicas) de Arabia Saudí combinará sus dos grupos de videojuegos en una única empresa, según informa el medio Variety ). Leer más",
-      "url": "https://www.eurogamer.es/electronic-arts-y-savvy-games-group-se-fusionaran-bajo-el-nombre-savvy-entertainment-con-andrew-wilson-de-ceo",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "Vida Extra",
-        "3DJuegos"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T11:01:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "74a3dbee77",
-      "titulo": "Colombia prepara nuevas reglas para los exchanges de criptomonedas que quiebren",
-      "bajada": "La iniciativa contempla leyes para empresas nacionales y extranjeras, además de reconocer el derecho a mantener criptomonedas bajo autocustodia. La nota Colombia prepara nuevas reglas para los…",
-      "url": "https://www.criptonoticias.com/regulacion/colombia-prepara-nuevas-reglas-exchanges-criptomonedas-quiebren/",
-      "fuente": "CriptoNoticias",
+      "id": "5b7fcabbe3",
+      "titulo": "Los creadores de Expedition 33 están preparando un gran anuncio. Cada vez hay más pistas que apuntan a su nuevo juego",
+      "bajada": "Aunque no tuvo el papel protagonista de otros años, Clair Obscur: Expedition 33 estuvo presente en los Game Awards 2026 . No solo vimos cómo Guillaume Broche, el director del título, presentaba el…",
+      "url": "https://www.3djuegos.com/juegos/clair-obscur-expedition-33/noticias/creadores-expedition-33-estan-preparando-gran-anuncio-cada-vez-hay-pistas-que-apuntan-a-su-nuevo-juego",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T18:26:18-03:00",
-      "puntaje": 58,
+      "categoria": "gaming",
+      "publicado": "2026-12-16T19:15:58-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Sandfall Interactive, creadora de Clair Obscur: Expedition 33, parecería preparar un gran anuncio para 2028, según pistas de la comunidad como el concierto final del 28 de julio de 2028."
+    },
+    {
+      "id": "809f355c72",
+      "titulo": "Wall Street enfrenta tres temores, pero este estratega aún ve posible un rally de Santa Claus",
+      "bajada": "Ed Yardeni considera excesivo el pesimismo sobre la inteligencia artificial y la Fed, aunque advierte que el S&P 500 podría profundizar sus pérdidas antes de tocar fondo.",
+      "url": "https://www.bloomberglinea.com/mercados/wall-street-enfrenta-tres-temores-pero-este-estratega-aun-ve-posible-un-rally-de-santa-claus/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T12:51:14-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Ed Yardeni cree posible un rally de Santa Claus pese a las pérdidas de diciembre y ve exagerado el pesimismo sobre IA. Advierte que el S&P 500, 11,8% bajo su máximo, podría caer hacia 6.000 puntos."
     },
     {
       "id": "a5db6c72e6",
@@ -446,87 +508,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T19:01:57-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c563de2b8c",
-      "titulo": "La nueva molestia del Partido Socialista con Osvaldo Andrade",
-      "bajada": "El exministro volvió a ser foco de críticas en la mesa del PS, que abordó la investigación por asociación criminal al sindicato que asesoró el otrora timonel. En su defensa, planteó que él dejó de…",
-      "url": "https://www.latercera.com/politica/noticia/la-nueva-molestia-del-partido-socialista-con-osvaldo-andrade/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T20:42:27-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3be36b63af",
-      "titulo": "Los 10 temas del sector internet que BMO seguirá en 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/los-10-temas-del-sector-internet-que-bmo-seguira-en-2027-3968015",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T17:27:24-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "El analista Brian Pitz, de BMO, detalla diez temas del sector internet para 2027, entre ellos IA, autos autónomos y regulación digital. Destaca Amazon, Alphabet, Meta, Netflix y Uber."
-    },
-    {
-      "id": "4259b610b2",
-      "titulo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
-      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
-      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T17:30:05-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Cuatro fiscales generales de EE. UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por desarrollar IA insegura y piden supervisión independiente, citando un incidente de julio."
-    },
-    {
-      "id": "445f3e9404",
-      "titulo": "Bitcoin y Nvidia registran cifras históricas, con solo un precedente que los inversores recuerdan",
-      "bajada": "Bitcoin y Nvidia alcanzaron extremos históricos en la misma semana. El gráfico de Nvidia remite a 2008, pero la Fed ha cambiado. El post Bitcoin y Nvidia registran cifras históricas, con solo un…",
-      "url": "https://es.beincrypto.com/lecturas-historicas-de-bitcoin-nvidia-precedente-2008/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T18:10:06-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a6f3eabecf",
-      "titulo": "14 años después de su anuncio, al fin tenemos fecha de lanzamiento para uno de los juegos más esperados de la historia. Squadron 42 cumple lo prometido",
-      "bajada": "Han pasado diez años desde que se anunció que Star Citizen tendría un modo campaña independiente para un solo jugador. El camino ha sido tortuoso y ha estado plagado de decepciones para unos fans…",
-      "url": "https://www.3djuegos.com/juegos/star-citizen/noticias/14-anos-despues-su-anuncio-al-fin-tenemos-fecha-lanzamiento-para-uno-juegos-esperados-historia-squadron-42-cumple-prometido",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T18:26:01-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e92a73f473",
-      "titulo": "La referencia de 'El señor de los anillos' que realmente es una referencia a una de las obras menos conocidas de JRR Tolkien",
-      "bajada": "Todos recordamos que Galadriel le da a Gimli tres mechones de pelo, pero lo que la mayoría de la gente no sabe es que hay un motivo para que sean tres mechones de pelo, y tiene que ver con una…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237591/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-16T18:30:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Penélope Cruz pidió incluir en La invitación una escena donde su personaje se enoja con Hawk por corregirle el inglés, inspirada en su experiencia. El reparto también ayudó a replantear el final."
     },
     {
       "id": "da4ebdb1d7",
@@ -540,9 +524,61 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Pearl Abyss mostró un nuevo gameplay de DokeV, mundo abierto de criaturas ambientado en una ciudad costera coreana. Es su prioridad tras Crimson Desert; saldría en el segundo semestre de 2028."
+    },
+    {
+      "id": "4259b610b2",
+      "titulo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
+      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
+      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T17:30:05-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Cuatro fiscales generales de EE. UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por desarrollar IA insegura y piden supervisión independiente, citando un incidente de julio."
+    },
+    {
+      "id": "74a3dbee77",
+      "titulo": "Colombia prepara nuevas reglas para los exchanges de criptomonedas que quiebren",
+      "bajada": "La iniciativa contempla leyes para empresas nacionales y extranjeras, además de reconocer el derecho a mantener criptomonedas bajo autocustodia. La nota Colombia prepara nuevas reglas para los…",
+      "url": "https://www.criptonoticias.com/regulacion/colombia-prepara-nuevas-reglas-exchanges-criptomonedas-quiebren/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T18:26:18-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "El Congreso de Colombia recibió el proyecto Crypto Ya, que obliga a los exchanges a separar los criptoactivos de sus clientes de los propios y crea un registro a cargo de la Superfinanciera."
+    },
+    {
+      "id": "a6f3eabecf",
+      "titulo": "14 años después de su anuncio, al fin tenemos fecha de lanzamiento para uno de los juegos más esperados de la historia. Squadron 42 cumple lo prometido",
+      "bajada": "Han pasado diez años desde que se anunció que Star Citizen tendría un modo campaña independiente para un solo jugador. El camino ha sido tortuoso y ha estado plagado de decepciones para unos fans…",
+      "url": "https://www.3djuegos.com/juegos/star-citizen/noticias/14-anos-despues-su-anuncio-al-fin-tenemos-fecha-lanzamiento-para-uno-juegos-esperados-historia-squadron-42-cumple-prometido",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T18:26:01-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Squadron 42, la campaña para un jugador de Star Citizen, tendrá lanzamiento el 30 de junio de 2027, según Cloud Imperium Games. El juego ya está terminado y en fase de pulido, con unas 40 horas."
+    },
+    {
+      "id": "e92a73f473",
+      "titulo": "La referencia de 'El señor de los anillos' que realmente es una referencia a una de las obras menos conocidas de JRR Tolkien",
+      "bajada": "Todos recordamos que Galadriel le da a Gimli tres mechones de pelo, pero lo que la mayoría de la gente no sabe es que hay un motivo para que sean tres mechones de pelo, y tiene que ver con una…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237591/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-16T18:30:00-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Peter Jackson tomó un relato de los Cuentos inconclusos de Tolkien para explicar por qué Galadriel da tres cabellos a Gimli. El gesto simboliza la reconciliación entre elfos y enanos."
     },
     {
       "id": "5e674e58df",
@@ -553,20 +589,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T17:32:08-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Según Bloomberg, solo 3 de las 269 tiendas de Apple en EE. UU. entregan el Vision Pro comprado en línea, desde febrero de 2027. Apple apostaría por gafas inteligentes y podría descontinuarlo."
     },
     {
-      "id": "14073117d9",
-      "titulo": "Cámara rechaza informe de comisión investigadora por 18-O que acusaba “excesivos incumplimientos” del gobierno de Piñera y restringía al INDH",
-      "bajada": "El texto impulsado desde el Partido Nacional Libertario (PNL) fue desestimado por 23 votos a favor, 32 en contra y 28 abstenciones.",
-      "url": "https://www.latercera.com/politica/noticia/camara-rechaza-informe-de-comision-investigadora-por-18-o-que-acusaba-excesivos-incumplimientos-del-gobierno-de-pinera-y-restringia-al-indh/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T21:41:54-03:00",
-      "puntaje": 53,
+      "id": "66af2b241f",
+      "titulo": "Canadá y Brasil iniciarán negociaciones de acuerdo de libre comercio",
+      "bajada": "El anuncio de ambas naciones se produce en el marco de la Cumbre del G20 que se desarrolla en Florida, Estados Unidos.",
+      "url": "https://www.dw.com/es/canadá-y-brasil-iniciarán-negociaciones-de-acuerdo-de-libre-comercio/a-80235303?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-15T21:20:00-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -581,22 +619,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T14:42:52-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El Congreso despachó a ley la reforma a la Responsabilidad Penal Adolescente, con 111 votos a favor. Aumenta las penas máximas para homicidio, violación y secuestro."
     },
     {
-      "id": "d71156d8a4",
-      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
-      "bajada": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han…",
-      "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
-      "fuente": "Xataka",
+      "id": "f4d0f5f630",
+      "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+      "bajada": "La compañía pública denuncia el caso, en el que se ha visto comprometida al menos la plataforma de reservas de los aparcamientos",
+      "url": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T16:49:00-03:00",
-      "puntaje": 53,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T16:24:29-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Aena y SEUR confirman accesos no autorizados que filtraron datos personales, aunque Aena afirma que no afectó la operación aeroportuaria. Ocurre en una oleada de ciberataques en España."
+      "resumen": ""
     },
     {
       "id": "1535b41fbc",
@@ -607,22 +645,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T16:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La ONU identifica diez riesgos de la IA para los niños, desde explotación sexual hasta dependencia emocional de chatbots, y pide responsabilidad a empresas y Estados."
     },
     {
-      "id": "8da3b688ac",
-      "titulo": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
-      "bajada": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona…",
-      "url": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
-      "fuente": "Genbeta",
+      "id": "d71156d8a4",
+      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
+      "bajada": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han…",
+      "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+      "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-16T16:01:56-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-16T16:49:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Encarna Rodríguez, con discapacidad visual y vecina de Roses (Girona), entrena con Quark, un labrador guía, y pide no distraerlo ni acariciarlo mientras trabaja."
+      "resumen": "Aena y SEUR confirman accesos no autorizados que filtraron datos personales, aunque Aena afirma que no afectó la operación aeroportuaria. Ocurre en una oleada de ciberataques en España."
     },
     {
       "id": "0e37de6ab9",
@@ -633,9 +671,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T15:05:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Google presentó Gemini Titanium, una IA de ciberseguridad que halló más de 100 vulnerabilidades zero-day. Solo estará disponible para organizaciones del programa Fairwind."
+    },
+    {
+      "id": "8da3b688ac",
+      "titulo": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
+      "bajada": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona…",
+      "url": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T16:01:56-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Encarna Rodríguez, con discapacidad visual y vecina de Roses (Girona), entrena con Quark, un labrador guía, y pide no distraerlo ni acariciarlo mientras trabaja."
     },
     {
       "id": "b37875aced",
@@ -646,48 +697,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T16:30:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Kurt Russell y Robert Redford consideran a Meryl Streep la mejor actriz desde Marlon Brando. Streep suma 21 nominaciones al Oscar y tres estatuillas."
-    },
-    {
-      "id": "4f9965e99e",
-      "titulo": "Ya es oficial. Netflix anuncia la fecha de estreno de la versión extendida de una de sus mejores películas: ganó 3 Óscar",
-      "bajada": "Netflix por fin ha anunciado la fecha de estreno de una de las mejores películas de la plataforma en 2025. Será el 1 de enero de 2027 cuando se lance la versión extendida de 'Frankenstein' , el…",
-      "url": "https://www.espinof.com/netflix/oficial-netflix-anuncia-fecha-estreno-version-extendida-sus-mejores-peliculas-gano-3-oscar",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-16T16:01:56-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "El 1 de enero de 2027 llega a Netflix 'Frankenstein: The Reborn Cut', versión de unos 158 minutos con tres escenas nuevas. La película de Guillermo del Toro ganó 3 Óscar."
-    },
-    {
-      "id": "002a777d6a",
-      "titulo": "Mario Sandoval, chef: «En Navidad no hace falta comerse un bogavante, nosotros tomamos la sopita al cuarto de hora con receta de mi madre y soy feliz. De pequeño, siempre me ponía dos raciones»",
-      "bajada": "En casa de los Sandoval había una sopera de porcelana de La Cartuja que la madre de Mario sacaba durante las fiestas navideñas. Dentro servía una sopa de marisco con fideos y jamón. El pequeño de…",
-      "url": "https://www.genbeta.com/actualidad/mario-sandoval-chef-navidad-no-hace-falta-comerse-bogavante-nosotros-tomamos-sopita-al-cuarto-hora-receta-mi-madre-soy-feliz-pequeno-siempre-me-ponia-dos-raciones",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T14:31:56-03:00",
       "puntaje": 47,
       "destacada": false,
-      "resumen": "Mario Sandoval, chef de Coque (dos estrellas Michelin), recuerda la sopa de marisco de su madre. Ella cocinaba con antelación para pasar tiempo con la familia en Navidad."
-    },
-    {
-      "id": "e77841abec",
-      "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
-      "bajada": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy…",
-      "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T10:16:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Un periodista rompió una factura en 112 trozos y, con siete fotos, GPT-6.3 Astra recuperó la mayor parte de los datos en unos 20 minutos. Si faltan trozos, la IA no puede reconstruir todo el texto."
+      "resumen": "Kurt Russell y Robert Redford consideran a Meryl Streep la mejor actriz desde Marlon Brando. Streep suma 21 nominaciones al Oscar y tres estatuillas."
     }
   ]
 }
