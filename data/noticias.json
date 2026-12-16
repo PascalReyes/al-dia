@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T08:21:24-03:00",
+  "actualizado": "2026-12-16T09:21:27-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,11 +12,12 @@
       "fuente": "El País América",
       "otras_fuentes": [
         "DW Español",
-        "Diario Financiero"
+        "Diario Financiero",
+        "La Tercera"
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-15T23:25:43-03:00",
-      "puntaje": 80,
+      "puntaje": 85,
       "destacada": true,
       "resumen": ""
     },
@@ -32,25 +33,55 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-15T16:21:43-03:00",
-      "puntaje": 76,
+      "puntaje": 79,
       "destacada": true,
       "resumen": "El dólar bajó $12,6 a $1.019,5 mientras el mercado daba cerca de 50% de opciones a un alza de 25 pb de la tasa del Banco Central, que se anunciaba esa tarde."
     },
     {
-      "id": "09e12d9baf",
-      "titulo": "Comisión de Hacienda del Senado aprueba en general reajuste el sector público y Quiroz los llama a rechazar IFE para cesantes",
-      "bajada": "Durante la tarde de este martes, la instancia votará en particular la iniciativa, por lo que tendrá que pronunciarse sobre la creación del IFE para cesantes.",
-      "url": "https://www.latercera.com/pulso/noticia/comision-de-hacienda-aprueba-en-general-reajuste-el-sector-publico-y-quiroz-los-llama-a-rechazar-ife-para-cesantes/",
+      "id": "1479f393c9",
+      "titulo": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+      "bajada": "La presidenta encargada llama a consultas a su embajador ante la Unión Europea",
+      "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "France 24",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-15T16:16:46-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "17306d0aa4",
+      "titulo": "Senadores Squella, Balladares y Macaya instan al Presidente Kast a adelantar cambio de gabinete a enero",
+      "bajada": "Al interior del oficialismo hay consenso en la necesidad reforzar algunas carteras. Donde hay discrepancia es en el cuándo. Los timoneles de REP y RN hacen llamados a adelantar el ajuste para…",
+      "url": "https://www.latercera.com/politica/noticia/senadores-squella-balladares-y-macaya-instan-al-presidente-kast-a-adelantar-cambio-de-gabinete-a-enero/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Cooperativa",
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-15T13:30:00-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0b5c5634ac",
+      "titulo": "Banco Central confirma recesión para la economía chilena en 2026 y ajusta a la baja crecimiento del 2027",
+      "bajada": "Para el próximo año, el escenario tampoco es aupsicioso, puesto que recorta la proyección de crecimiento desde el rango 2% a 3% a uno entrer 1,75% y 2,75%.",
+      "url": "https://www.latercera.com/pulso/noticia/banco-central-confirma-recesion-para-la-economia-chilena-en-2026-y-justa-a-la-baja-crecimiento-del-2027/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-15T13:31:08-03:00",
-      "puntaje": 75,
+      "publicado": "2026-12-16T09:10:09-03:00",
+      "puntaje": 73,
       "destacada": true,
-      "resumen": "La comisión aprobó en general el reajuste del sector público. El ministro Quiroz pidió rechazar el IFE para cesantes, que calificó de inconstitucional; se votará en particular."
+      "resumen": ""
     },
     {
       "id": "1edcdfcebf",
@@ -63,7 +94,50 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T20:15:48-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "469f0225a5",
+      "titulo": "Iberdrola arrebata a NextEra el trono mundial de las eléctricas en Bolsa",
+      "bajada": "El grupo que preside Ignacio Galán vale en el mercado unos 156.000 millones de euros y saca ventaja a su histórico rival estadounidense",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/iberdrola-arrebata-a-nextera-el-trono-mundial-de-las-electricas-en-bolsa.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Expansión"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-15T18:22:00-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e475fd5f60",
+      "titulo": "7 años después de Endgame, Marvel se estrella contra el villano más previsible del cine. Crítica de Vengadores: Doomsday",
+      "bajada": "¡Ya está aquí, ya llegó! Vengadores: Doomsday (Avengers: Doomsday) es la peli evento del año y la pieza que los marvelitas llevamos esperando desde Vengadores: Endgame (Avengers: Endgame, 2019)…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/7-anos-despues-endgame-marvel-se-estrella-villano-previsible-cine-critica-vengadores-doomsday",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-15T20:01:57-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d37ff6c053",
+      "titulo": "Juan Luis Castro tras dejar jefatura de comité de senadores PS-PPD-PL por caso Firmas: “Estoy con la conciencia tranquila”",
+      "bajada": "“En el rol que a uno le toca como senador del Socialismo Democrático mi llamado es, justamente, a preservar un proyecto colectivo y no individualidades\", manifestó el senador socialista.",
+      "url": "https://www.latercera.com/politica/noticia/juan-luis-castro-tras-dejar-jefatura-de-comite-de-senadores-ps-ppd-pl-por-caso-firmas-estoy-con-la-conciencia-tranquila/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-15T10:25:30-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -78,8 +152,36 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-15T21:19:26-03:00",
-      "puntaje": 70,
+      "puntaje": 66,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b638cb3db7",
+      "titulo": "Adaptar las reglas de Dungeons & Dragons al universo Star Wars convirtió a KOTOR en el clásico de los RPG que es hoy. Su remake habla ahora de los cambios en su combate",
+      "bajada": "Como fan de Star Wars pero, sobre todo, como alguien que adora el clásico KOTOR de PC y Xbox, ver al fin el ansiado remake de Knight of the Old Republic se sintió muy especial. Este RPG, que trae de…",
+      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/adaptar-reglas-dungeons-dragons-al-universo-star-wars-convirtio-a-kotor-clasico-rpg-que-hoy-su-remake-habla-ahora-cambios-su-combate",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [
+        "Vida Extra"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-15T14:01:58-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "039cc2d49c",
+      "titulo": "México y EE.UU. estiran las negociaciones al último minuto del año para llegar a un acuerdo arancelario",
+      "bajada": "Trump y su embajador comercial, Jamieson Greer, se mostraron confiados de alcanzar un acuerdo con México en los próximos días.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-eeuu-estiran-las-negociaciones-al-ultimo-minuto-del-ano-para-llegar-a-un-acuerdo-arancelario/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T09:17:29-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -93,8 +195,76 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-16T07:35:09-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "36a2ed01bc",
+      "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+      "bajada": "CC OO cancela el paro navideño tras la primera reunión de la comisión de evaluación que recomendará a la Seguridad Social si anticipar la jubilación de los camioneros. El resto de sindicatos se…",
+      "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T09:03:11-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "60389b3dc2",
+      "titulo": "Trump y Xi se abren a cooperar en chips, pero no confirman la extensión de la tregua comercial",
+      "bajada": "Beijing aseguró que el mandatario estadounidense está dispuesto a aumentar las exportaciones de estos componentes al gigante asiático, en momentos en que el Congreso de EEUU busca endurecer las…",
+      "url": "http://www.df.cl/internacional/economia/trump-y-xi-se-abren-a-cooperar-en-chips-pero-no-confirman-la-extension-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T09:06:03-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "09e12d9baf",
+      "titulo": "Comisión de Hacienda del Senado aprueba en general reajuste el sector público y Quiroz los llama a rechazar IFE para cesantes",
+      "bajada": "Durante la tarde de este martes, la instancia votará en particular la iniciativa, por lo que tendrá que pronunciarse sobre la creación del IFE para cesantes.",
+      "url": "https://www.latercera.com/pulso/noticia/comision-de-hacienda-aprueba-en-general-reajuste-el-sector-publico-y-quiroz-los-llama-a-rechazar-ife-para-cesantes/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-15T13:31:08-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "La comisión aprobó en general el reajuste del sector público. El ministro Quiroz pidió rechazar el IFE para cesantes, que calificó de inconstitucional; se votará en particular."
+    },
+    {
+      "id": "0210b0f7d9",
+      "titulo": "¿Por qué sube hoy la acción de Ciena?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-ciena-93CH-3967182",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T08:21:36-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2622f655b6",
+      "titulo": "5 acciones que podrían beneficiarse de la criptografía poscuántica en centros de datos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/5-acciones-que-podrian-beneficiarse-de-la-criptografia-poscuantica-en-centros-de-datos-3967236",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T08:56:19-03:00",
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -106,23 +276,99 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T07:54:25-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "509865a3d9",
-      "titulo": "Trump hace negocio en la cumbre del G-20: botellas de agua con su nombre a tres dólares y bocadillos a ocho",
-      "bajada": "El presidente estadounidense celebra la cumbre de líderes mundiales en su club de golf de Doral, donde sus empresas se benefician por los servicios derivados de la reunión",
-      "url": "https://elpais.com/internacional/2026-12-15/trump-hace-negocio-en-la-cumbre-del-g-20-botellas-de-agua-con-su-nombre-a-tres-dolares-y-bocadillos-a-ocho.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-15T13:42:32-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "id": "bd2b57b26e",
+      "titulo": "Euríbor hoy, 16 de diciembre: El euríbor enfila a máximos",
+      "bajada": "Tras la subida del Euríbor diario, la media mensual vuelve al 3,314%. Leer",
+      "url": "https://www.expansion.com/mercados/euribor/2026/12/16/euribor-hoy-16-diciembre-euribor-enfila-maximos.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T08:37:41-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a4c4715d25",
+      "titulo": "Hipólito, funcionario: “Mi jubilación pintaba fatal, pero vi que era una buena salida en vez de hundirme”",
+      "bajada": "Hipólito había estudiado Arquitectura y, tras trabajar en varios estudios, llegó a montar su propio despacho. Sin embargo, acabó dedicándose a algo bastante diferente: la iluminación en el teatro…",
+      "url": "https://www.genbeta.com/actualidad/hipolito-funcionario-mi-jubilacion-pintaba-fatal-vi-que-era-buena-salida-vez-hundirme",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T09:01:55-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "11a95fc362",
+      "titulo": "Juan Rodríguez, almirante español: “El error es creer que una guerra por Ceuta sería en Ceuta. Sería en todo el territorio marroquí y español”",
+      "bajada": "Una guerra por Ceuta no tendría por qué librarse en Ceuta. Esa es una de las reflexiones más interesantes que ha dejado el almirante retirado Juan Rodríguez Garat . El militar plantea un escenario…",
+      "url": "https://www.xataka.com/magnet/juan-rodriguez-almirante-espanol-error-creer-que-guerra-ceuta-seria-ceuta-seria-todo-territorio-marroqui-espanol",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T09:02:11-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e54900280a",
+      "titulo": "Alain de Botton: \"Hemos construido un mundo en el que llevar una vida normal no es suficientemente bueno\"",
+      "bajada": "Hay días en los que parece bastar con abrir el móvil un segundo para que tu vida parezca poca cosa frente a vidas editadas al milímetro, viajes constantes y promesas de dinero fácil . Un vistazo…",
+      "url": "https://www.xataka.com/magnet/alain-botton-hemos-construido-mundo-que-llevar-vida-normal-no-suficientemente-bueno",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T09:06:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b580f09f93",
+      "titulo": "Reporte WAGMI: cómo la tokenización se quedó a medio camino",
+      "bajada": "El volumen y la eficiencia crecen, pero también lo hacen la fragmentación y las fricciones La nota Reporte WAGMI: cómo la tokenización se quedó a medio camino se publicó primero en CriptoNoticias -…",
+      "url": "https://www.criptonoticias.com/finanzas/reporte-wagmi-como-tokenizacion-se-quedo-a-medio/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T09:15:41-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "53d7ea4718",
+      "titulo": "Reforma financiera de Milei: qué se dijo sobre bitcoin en el primer debate",
+      "bajada": "El Gobierno explicó cómo podrían utilizarse las criptomonedas como garantía, pero quedó pendiente la polémica sobre las claves privadas. La nota Reforma financiera de Milei: qué se dijo sobre…",
+      "url": "https://www.criptonoticias.com/regulacion/reforma-financiera-milei-bitcoin-primer-debate-diputados/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T09:18:16-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f909ae8261",
+      "titulo": "Denunciado el centro comercial de Coruña que tuvo a tres mujeres 53 horas con la mano pegada a un Fiat",
+      "bajada": "El sábado 12 de diciembre, a las 11:00, 35 personas pusieron una mano sobre la carrocería de un Fiat 500 blanco, en Coruña The Style Outlets, en Culleredo. La regla: no apartarla. Quién más aguante…",
+      "url": "https://www.xataka.com/magnet/denunciado-atentar-dignidad-humana-centro-comercial-corunes-que-tuvo-a-tres-mujeres-53-horas-mano-fiat",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T08:47:57-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -134,8 +380,21 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T07:39:14-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Parisi (PDG) criticó el alza de 25 puntos base de la TPM, hasta 4,75%, y propuso revisar la ley del Banco Central para que considere también el desempleo y no solo la estabilidad monetaria."
+    },
+    {
+      "id": "177ba5257d",
+      "titulo": "Jesús Redondo, 111 años: «Salgo a tomar tres vinos a las 11 y siempre como a las 2 de la tarde. He sido funcionario desde los 19 años»",
+      "bajada": "Cuando Jacinto Redondo era pequeño, algunos vecinos de su pueblo acudían a su casa para aprender a leer y escribir. Su padre, Jesús, era funcionario municipal en Cañaveral (Cáceres), donde había…",
+      "url": "https://www.genbeta.com/actualidad/jesus-redondo-111-anos-salgo-a-tomar-tres-vinos-a-11-siempre-como-a-2-tarde-he-sido-funcionario-19-anos",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T08:31:58-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -149,8 +408,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-15T17:03:31-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0194671c0b",
+      "titulo": "Israel: Eisenkot condena ataques \"racistas\" contra ciudadanos árabes",
+      "bajada": "Cientos de personas participaron en protestas contra el Gobierno de Eisenkot, que derivaron en disturbios y ataques a ciudadanos árabes, y obligaron a intervenir a la Policía en Jerusalén el martes…",
+      "url": "https://www.dw.com/es/israel-eisenkot-condena-ataques-racistas-contra-ciudadanos-árabes/a-80236248?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T06:50:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -162,33 +434,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T07:48:10-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jorge Yarur, fundador del Museo de la Moda, compró el vestido negro de Diana por US$7,2 millones. Las subastas de lujo llegaron a un récord de US$2.130 millones este año, 16% más que en 2025."
     },
     {
-      "id": "67eb4deb8f",
-      "titulo": "¿Por qué sube hoy la acción de Imperial Brands?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-imperial-brands-93CH-3967007",
-      "fuente": "Investing.com",
+      "id": "c1e42978c7",
+      "titulo": "Los fans de GTA 6 han creado la web definitiva para encontrar ropa, saber dónde comprarla y hasta copiarle el modelito a otro jugador",
+      "bajada": "Si hay algo que llevamos haciendo desde que GTA San Andreas llevó la expresión estética del personaje un paso más allá con la posibilidad de modificar el aspecto de CJ, su pelo, su ropa y su look en…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/fans-gta-6-han-creado-web-definitiva-para-encontrar-ropa-saber-donde-comprarla-copiarle-modelito-a-otro-jugador",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T06:48:42-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0194671c0b",
-      "titulo": "Israel: Eisenkot condena ataques \"racistas\" contra ciudadanos árabes",
-      "bajada": "Cientos de personas participaron en movilizaciones contra el Gobierno de Eisenkot, que derivaron en disturbios y ataques a conductores árabes, y obligaron a intervenir a la Policía en Jerusalén.",
-      "url": "https://www.dw.com/es/israel-eisenkot-condena-ataques-racistas-contra-ciudadanos-árabes/a-80236248?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T06:50:00-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-16T08:45:54-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -201,76 +460,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T07:00:00-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ef092f00bb",
-      "titulo": "Springer Nature inicia cobertura con compra en BofA como historia de crecimiento infravalorada",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/springer-nature-inicia-cobertura-con-compra-en-bofa-como-historia-de-crecimiento-infravalorada-3967112",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T07:42:08-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e8f10173d6",
-      "titulo": "Waterdrop WD-M6HG, análisis: llevo una semana sin comprar garrafas de agua. Esta máquina tiene parte de culpa",
-      "bajada": "Waterdrop WD-M6HG. Bajo este nombre tan poco intuitivo se esconde un calentador de agua, purificador de gran rendimiento, al que le puedes meter cuatro litros de agua sucia y te devuelve agua libre…",
-      "url": "https://www.xataka.com/analisis/waterdrop-wd-m6hg-analisis-caracteristicas-precio-especificaciones",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T08:00:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "237c577559",
-      "titulo": "Abel Caballero se resiste a señalizar el Camino de Santiago en Vigo aunque mueve ya más de 110.000 peregrinos",
-      "bajada": "Vigo aspira a convertirse en la ‘capital de la Navidad’ , pero la realidad es que antes de verse inundada por millones de luces led , árboles XXL, norias gigantes y ‘fiestas del encendido’ en las…",
-      "url": "https://www.xataka.com/magnet/abel-caballero-se-resiste-a-senalizar-camino-santiago-vigo-mueve-110-000-peregrinos",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T08:04:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "717b78e6e9",
-      "titulo": "Digi confirma que no subirá precios en 2027: “Podemos soportar la inflación a través para no trasladárselo a los clientes”",
-      "bajada": "Cada diciembre se repite el mismo ritual en las telecos españolas: anuncian su revisión de tarifas al alza y los clientes hacen números antes de la cuesta de enero. Pues bien, en 2027 no va a ser…",
-      "url": "https://www.xataka.com/telecomunicaciones/enero-volvera-a-traer-subidas-fibra-movil-hay-excepcion-confirmada-digi-congela-precios-para-2027",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T08:12:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d9658d84f6",
-      "titulo": "Impecable pero conservador: los diseñadores españoles evalúan los nuevos billetes del euro",
-      "bajada": "Los estudios finalistas creen que se ha perdido la oportunidad de apostar por algo más innovador que pusiera en valor la cultura europea, aunque entienden la decisión",
-      "url": "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html",
-      "fuente": "El País",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T01:30:01-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Richard Rogerson (Princeton) dice que la IA aún no provoca una crisis laboral y que los datos no muestran pérdida de empleo. Propone flexibilidad, innovación y mirar el modelo danés."
     },
     {
       "id": "e232916f7d",
@@ -281,72 +473,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T07:32:01-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Google ofrece gratis en Mac el control del ordenador con IA de Gemini, solo en EE. UU., India, Japón y Corea del Sur. Es más lento que Skydive de ChatGPT, que es de pago."
     },
     {
-      "id": "468b85e59b",
-      "titulo": "Citi abre una alerta de catalizador alcista sobre Ryanair antes de resultados",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/citi-abre-una-alerta-de-catalizador-alcista-sobre-ryanair-antes-de-resultados-93CH-3967076",
-      "fuente": "Investing.com",
+      "id": "135f9a66c5",
+      "titulo": "Netflix recupera uno de los crímenes más famosos de Estados Unidos con esta fascinante miniserie de solo seis episodios. Casi 30 años después, sigue sin resolverse",
+      "bajada": "El caso de JonBenét Ramsey lleva casi tres décadas rodeado de incógnitas , teorías y una atención mediática inmensa. Para los que no lo conozcan -yo tampoco lo hacía antes de ver la serie de…",
+      "url": "https://www.espinof.com/criticas/netflix-recupera-uno-crimenes-famosos-estados-unidos-esta-fascinante-miniserie-solo-seis-episodios-casi-30-anos-despues-sigue-resolverse",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T07:33:01-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c26502761e",
-      "titulo": "Provincia argentina obliga a funcionarios a declarar sus direcciones de bitcoin",
-      "bajada": "Quienes deseen conocer cuánto bitcoin o criptomonedas posee un funcionario entrerriano encontrarán una limitación en la propia ley. La nota Provincia argentina obliga a funcionarios a declarar sus…",
-      "url": "https://www.criptonoticias.com/regulacion/provincia-argentina-obliga-funcionarios-declarar-direcciones-bitcoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T08:02:58-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e388104264",
-      "titulo": "Anunciado el final de la trilogía de la celebrada saga RPG Tainted Grail",
-      "bajada": "Los juegos de rol en primera persona tuvieron un antes y un después tras Skyrim, y mucho se ha andado desde entonces. No sólo tenemos grandes ejemplos como el de Kingdom Come Deliverance dentro del…",
-      "url": "https://www.vidaextra.com/rpg/anunciado-final-trilogia-celebrada-saga-rpg-tainted-grail",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T08:15:56-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "05b375ba3a",
-      "titulo": "CEO del GEB advierte que Colombia no va ganando la batalla a El Niño y pide cobrar más a consumos no esenciales",
-      "bajada": "Juan Ricardo Ortega alerta que los embalses iniciaron diciembre por debajo de los niveles esperados y pide reducir el consumo de electricidad. El exministro Tomás González advierte que no se pueden…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ceo-del-geb-advierte-que-colombia-no-va-ganando-la-batalla-a-el-nino-y-pide-cobrar-mas-a-consumos-no-esenciales/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T07:00:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7087879745",
-      "titulo": "Los cambios de última hora en la tributaria de De la Espriella y cómo afectarían el precio de la luz",
-      "bajada": "La ponencia para segundo debate en la Cámara retira un beneficio al transporte, ajusta tributos al consumo y crea una contribución eléctrica con potencial traslado a tarifas",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-cambios-de-ultima-hora-en-la-tributaria-de-de-la-espriella-y-como-afectarian-el-precio-de-la-luz/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T07:00:00-03:00",
-      "puntaje": 59,
+      "categoria": "cine",
+      "publicado": "2026-12-16T08:31:58-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -359,22 +499,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T07:13:22-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "82850b4727",
-      "titulo": "Europa quiere tener su propio Falcon 9 reutilizable, pero su primer prototipo acaba de sufrir un nuevo retraso",
-      "bajada": "Europa no quiere quedarse a la zaga en la carrera de los cohetes reutilizables. SpaceX lleva una ventaja considerable , aunque otros actores, como China y empresas como Rocket Lab, también están…",
-      "url": "https://www.xataka.com/espacio/europa-quiere-tener-su-propio-falcon-9-reutilizable-su-primer-prototipo-acaba-sufrir-nuevo-retraso",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T07:42:16-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Una red rusa usó IA para captar extranjeros con falsas ofertas de empleo (fontanero, 2.500 dólares al mes) y enviarlos a combatir en Ucrania, según Anthropic, OpenAI y Meta."
     },
     {
       "id": "ca81711f90",
@@ -385,7 +512,46 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-16T08:01:58-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c26502761e",
+      "titulo": "Provincia argentina obliga a funcionarios a declarar sus direcciones de bitcoin",
+      "bajada": "Quienes deseen conocer cuánto bitcoin o criptomonedas posee un funcionario entrerriano encontrarán una limitación en la propia ley. La nota Provincia argentina obliga a funcionarios a declarar sus…",
+      "url": "https://www.criptonoticias.com/regulacion/provincia-argentina-obliga-funcionarios-declarar-direcciones-bitcoin/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T08:02:58-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Entre Ríos exige a sus funcionarios declarar sus tenencias de bitcoin y criptomonedas, custodios y direcciones, incluidas las de familiares. Ley 11.350; la multa llega a un sueldo."
+    },
+    {
+      "id": "e388104264",
+      "titulo": "Anunciado el final de la trilogía de la celebrada saga RPG Tainted Grail",
+      "bajada": "Los juegos de rol en primera persona tuvieron un antes y un después tras Skyrim, y mucho se ha andado desde entonces. No sólo tenemos grandes ejemplos como el de Kingdom Come Deliverance dentro del…",
+      "url": "https://www.vidaextra.com/rpg/anunciado-final-trilogia-celebrada-saga-rpg-tainted-grail",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T08:15:56-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Questline anuncia A King Foretold, tercera y última entrega de Tainted Grail. Llegará en primavera de 2027 a PC, PS5 y Xbox Series, y no hace falta haber jugado las anteriores."
+    },
+    {
+      "id": "e4e481d6f6",
+      "titulo": "Si eres fan de 'Harry Potter', ni se te ocurra acercarte a la première de 'La piedra filosofal'. HBO te lo urge",
+      "bajada": "Miércoles 16 de diciembre. Nueve días antes del estreno de ' Harry Potter y la piedra filosofal ', la primera temporada de la gran nueva adaptación de las novelas mágicas de J.K. Rowling, se produce…",
+      "url": "https://www.espinof.com/hbo/eres-fan-harry-potter-se-te-ocurra-acercarte-a-premiere-piedra-filosofal-hbo-te-urge",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-16T08:01:58-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -398,24 +564,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T08:07:00-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "58166c3c9b",
-      "titulo": "Jean Paul Luksic evoca a su padre: “En la mesa familiar, no recuerdo conversaciones de política, pero sí de negocios”",
-      "bajada": "En el lanzamiento de un libro que publicó la inédita tesis sobre liberalismo para optar al título de abogado que escribió el patriarca del grupo empresarial a mediados del siglo pasado, su hijo…",
-      "url": "https://www.latercera.com/pulso/noticia/jean-paul-luksic-evoca-a-su-padre-en-la-mesa-familiar-no-recuerdo-conversaciones-de-politica-pero-si-de-negocios/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-15T20:11:58-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "En un lanzamiento en el CEP, Jean Paul Luksic dio a conocer una tesis inédita de su padre sobre liberalismo y recordó que en casa se hablaba de negocios, no de política."
     },
     {
       "id": "92e4234283",
@@ -426,59 +577,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T07:23:18-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7504c078b5",
-      "titulo": "007 First Light está disponible para jugar en la nube con Amazon Luna, gratis para suscriptores de Prime",
-      "bajada": "Amazon ha añadido 007 First Light a su servicio de streaming en la nube Luna. Leer más",
-      "url": "https://www.eurogamer.es/007-first-light-esta-disponible-para-jugar-en-la-nube-con-amazon-luna-gratis-para-suscriptores-de-prime",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T07:43:30-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e4e481d6f6",
-      "titulo": "Si eres fan de 'Harry Potter', ni se te ocurra acercarte a la première de 'La piedra filosofal'. HBO te lo urge",
-      "bajada": "Miércoles 16 de diciembre. Nueve días antes del estreno de ' Harry Potter y la piedra filosofal ', la primera temporada de la gran nueva adaptación de las novelas mágicas de J.K. Rowling, se produce…",
-      "url": "https://www.espinof.com/hbo/eres-fan-harry-potter-se-te-ocurra-acercarte-a-premiere-piedra-filosofal-hbo-te-urge",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-16T08:01:58-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "574cc5675e",
-      "titulo": "Inditex destrona a LVMH y recupera el liderazgo de la moda europea en Bolsa",
-      "bajada": "Han tenido que pasar casi diez años para que el gigante español vuelva a superar a la firma del lujo y se convierta en la cotizada de moda más valiosa de Europa",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/inditex-destrona-a-lvmh-y-recupera-el-liderazgo-de-la-moda-europea-en-bolsa.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T06:25:58-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "afdbe73e8b",
-      "titulo": "Marta González, monja de clausura: \"Tenemos contacto por teléfono o llamadas, es como irse a estudiar fuera\"",
-      "bajada": "Los domingos son los días en los que las monjas del monasterio de Santa Cruz de Sahagún, en León, suelen aprovechar para hablar por teléfono con sus familiares, ya que disponen de más tiempo libre…",
-      "url": "https://www.genbeta.com/actualidad/marta-gonzalez-monja-clausura-tenemos-contacto-telefono-llamadas-como-irse-a-estudiar-fuera",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T07:01:57-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -491,59 +590,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T07:32:01-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7059e6cd31",
-      "titulo": "CD Projekt Red señala que \"es pronto\" para hablar de The Witcher 4 en Switch 2, pero que hay esperanza para Nintendo",
-      "bajada": "En CD Projekt Red no confirman ni descartan todavía que The Witcher 4 vaya a aterrizar en Nintendo Switch 2, aunque el estudio ha dejado claro que su filosofía habitual pasa por llevar sus juegos al…",
-      "url": "https://www.vidaextra.com/rpg/cd-projekt-red-senala-que-pronto-para-hablar-the-witcher-4-switch-2-que-hay-esperanza-para-nintendo",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T07:33:58-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9152ba64ad",
-      "titulo": "Kalshi ve bloqueados sus contratos deportivos en Massachusetts",
-      "bajada": "🆕 El Tribunal Supremo de Massachusetts ratifica la suspensión contra Kalshi al determinar que sus contratos deportivos no escapan a la ley de juego estatal.",
-      "url": "https://news.bit2me.com/kalshi-tribunal-massachusetts-suspension-contratos-deportivos/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T07:00:27-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e228b4a507",
-      "titulo": "Masashi Kishimoto, a los 52 años: \"Creé Naruto como una continuación de otro gran anime. Sin él, mi serie no existiría\"",
-      "bajada": "Cuando pensamos en Naruto , una de las primeras inspiraciones que nos vienen a la mente por parte de Masashi Kishimoto es sin duda Dragon Ball . Sin embargo, hay otro anime de la década de los…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/masashi-kishimoto-a-52-anos-cree-naruto-como-continuacion-otro-gran-anime-mi-serie-no-existiria",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T07:15:55-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6177142047",
-      "titulo": "Los bancos movieron dinero on-chain en 2026, pero la mayoría mantuvo las puertas cerradas",
-      "bajada": "Lloyds, el banco minorista más grande de Reino Unido, ha estado recibiendo depósitos desde 1765. Este mes, permitió a sus clientes corporativos mover parte de esos depósitos a una blockchain…",
-      "url": "https://es.beincrypto.com/bancos-tokenizacion-cadenas-de-bloques-publicas-privadas/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T06:31:27-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -556,20 +603,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T06:31:57-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3cb742f0f2",
-      "titulo": "Charlie Cox: \"Cuando Daredevil fue cancelada en 2018, ya sabía toda la historia de la temporada 4. Fue un golpe inesperado\"",
-      "bajada": "Charlie Cox puede que fuese viejo para James Bond , pero da la talla como Daredevil... al menos hasta que acabe próximamente ' Daredevil: Born Again '. La serie de Disney+ está en pleno proceso de…",
-      "url": "https://www.espinof.com/series-de-ficcion/charlie-cox-cuando-daredevil-fue-cancelada-2018-sabia-toda-historia-temporada-4-fue-golpe-inesperado",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-16T06:02:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -582,7 +616,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T04:31:55-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -595,24 +629,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T04:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "32805146fb",
-      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
-      "bajada": "La presentación de Skydive , la nueva herramienta de OpenAI para controlar el ordenador mediante la voz, ha dado bastante de qué hablar. Es una de esas demostraciones que te dejan con la boca…",
-      "url": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-15T09:09:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "OpenAI presentó Skydive, que controla el computador por voz. Solo está en planes desde 100 dólares al mes y únicamente en macOS; los modelos locales son alternativa, pero exigen mucha memoria."
     },
     {
       "id": "6d1c5f0e5e",
@@ -623,7 +642,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T21:10:28-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Jorge Alessandri y Pablo Longueira inscribieron su lista para dirigir la UDI, con elección en enero de 2027. No hubo acuerdo de unidad con la lista de Constanza Hube y Gustavo Sanhueza."
     },
@@ -636,9 +655,24 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T10:20:50-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El diputado Álvaro Carter pidió a Cancillería una postura más dura con Argentina por el Estrecho de Magallanes y Campos de Hielo Sur, y rechazó la neutralidad sobre Malvinas que propuso Riquelme."
+    },
+    {
+      "id": "08f5b1fb2d",
+      "titulo": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU",
+      "bajada": "Tras develarse que algunos de sus procesadores avanzados para la IA terminaron en centros de datos de China , Nvidia ha entrado en modo estricto y, según recogía una exclusiva de Reuters , ha…",
+      "url": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-15T11:45:54-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "cbb20d2e1d",
@@ -649,32 +683,6 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T12:50:34-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "14073117d9",
-      "titulo": "Cámara rechaza informe de comisión investigadora por 18-O que acusaba “excesivos incumplimientos” del gobierno de Piñera y restringía al INDH",
-      "bajada": "El texto impulsado desde el Partido Nacional Libertario (PNL) fue desestimado por 23 votos a favor, 32 en contra y 28 abstenciones.",
-      "url": "https://www.latercera.com/politica/noticia/camara-rechaza-informe-de-comision-investigadora-por-18-o-que-acusaba-excesivos-incumplimientos-del-gobierno-de-pinera-y-restringia-al-indh/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T21:41:54-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "El informe de la comisión sobre el 18-O, que criticaba al gobierno de Piñera y buscaba restringir al INDH, fue rechazado: 23 a favor, 32 en contra y 28 abstenciones."
-    },
-    {
-      "id": "54b0ccf4b0",
-      "titulo": "Caso Firmas: Paulina Vodanovic ficha a Ciro Colombara, el abogado experto en casos políticos y delitos de cuello y corbata",
-      "bajada": "El penalista, especialista en litigación compleja, defenderá a la presidenta del PS en el caso Firmas, donde aún no ha sido invitada a declarar. Ex PPD… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/vodanovic-ciro-colombara-caso-firmas-ps/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T20:17:47-03:00",
       "puntaje": 42,
       "destacada": false,
       "resumen": ""
