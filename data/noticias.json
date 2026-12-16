@@ -1,25 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T17:21:34-03:00",
+  "actualizado": "2026-12-16T18:21:13-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "0b5c5634ac",
-      "titulo": "Banco Central confirma recesión para la economía chilena en 2026 y ajusta a la baja crecimiento del 2027",
-      "bajada": "Para el próximo año, el escenario tampoco es auspicioso, puesto que recorta la proyección de crecimiento desde el rango 2% a 3% a uno entre 1,75% y 2,75%. Para la inflación también hubo aumentos: si…",
-      "url": "https://www.latercera.com/pulso/noticia/banco-central-confirma-recesion-para-la-economia-chilena-en-2026-y-justa-a-la-baja-crecimiento-del-2027/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T09:10:09-03:00",
-      "puntaje": 79,
-      "destacada": true,
-      "resumen": "El Banco Central proyecta que el PIB caerá 0,5% en 2026 y recorta el crecimiento de 2027 a 1,75%-2,75%. Sube la tasa a 4,75% y posterga la meta de inflación de 3% hasta mediados de 2028."
-    },
     {
       "id": "8f06bff7b6",
       "titulo": "El gobierno nomina al economista y exministro Juan Andrés Fontaine para suceder en el Banco Central a Rosanna Costa",
@@ -32,7 +16,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T14:31:12-03:00",
-      "puntaje": 78,
+      "puntaje": 75,
       "destacada": true,
       "resumen": "El Gobierno nominó al economista y exministro Juan Andrés Fontaine, de 72 años, para reemplazar a Rosanna Costa, que deja el Banco Central el 3 de febrero. Falta el acuerdo del Senado."
     },
@@ -52,6 +36,21 @@
       "resumen": ""
     },
     {
+      "id": "48fe541027",
+      "titulo": "Dueña de Minera Dominga aclara vínculo con sindicato investigado por lavar activos por $ 7 mil millones",
+      "bajada": "A través de una declaración pública, Andes Iron sostiene que su relación con Fadechi es \"exclusivamente laboral\" y que sus acuerdos no garantizan empleos. Lo hace luego de que diputados de Coquimbo…",
+      "url": "http://www.df.cl/empresas/mineria/duena-de-minera-dominga-aclara-vinculo-con-sindicato-investigado-por-lavar",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T17:16:05-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "af3f119103",
       "titulo": "La economía argentina muestra señales de recuperación en octubre y apunta a salir de la recesión técnica",
       "bajada": "Los datos sectoriales de octubre anticipan un rebote en la actividad en el inicio del último trimestre del año. El 2026 cerraría levemente positivo, según anticipa la consultora Invecq.",
@@ -62,54 +61,24 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T06:00:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Según Invecq, la actividad argentina habría crecido entre 0,3% y 0,6% en octubre, lo que podría sacar al país de la recesión técnica en el cuarto trimestre."
     },
     {
-      "id": "b38676cc5c",
-      "titulo": "En Corea del Sur, empresas utilizan la IA para \"resucitar\" a los muertos",
-      "bajada": "Una nueva industria comienza a abrirse paso en Corea del Sur: el acompañamiento del duelo mediante inteligencia artificial. A través de esta tecnología, es posible recrear digitalmente a personas…",
-      "url": "https://www.france24.com/es/programas/en-foco/20261216-en-corea-del-sur-empresas-utilizan-la-ia-para-resucitar-a-los-muertos",
-      "fuente": "France 24",
+      "id": "79e0a59b3f",
+      "titulo": "Strategy compra 500 bitcoin y recompra acciones",
+      "bajada": "🆕 Strategy suma 500 BTC por 23,8 millones de dólares y destina 307 millones a recomprar acciones preferentes elevando el límite a 5.000 millones.",
+      "url": "https://news.bit2me.com/strategy-compra-bitcoin-recompra-acciones/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [
-        "Hipertextual"
+        "CriptoNoticias"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T15:03:48-03:00",
-      "puntaje": 70,
+      "categoria": "cripto",
+      "publicado": "2026-12-16T10:00:22-03:00",
+      "puntaje": 66,
       "destacada": true,
-      "resumen": "En Corea del Sur, empresas usan IA para recrear digitalmente a personas fallecidas y que sus familiares interactúen con ellas. La práctica es controvertida."
-    },
-    {
-      "id": "015c110337",
-      "titulo": "En directo: Macron respalda a Zelenski y afirma que Ucrania, y no Rusia, busca la paz",
-      "bajada": "El presidente francés, Emmanuel Macron, respaldó este miércoles a su homólogo ucraniano, Volodímir Zelenski, y sostuvo que Kiev es la parte que busca poner fin a la guerra, en una aparente respuesta…",
-      "url": "https://www.france24.com/es/europa/20261216-en-directo-el-primer-interceptor-antibal%C3%ADstico-ucraniano-europeo-ser%C3%A1-probado-a-principios-de-2027-seg%C3%BAn-macron",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T10:17:43-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": "Macron respaldó a Zelenski en París y dijo que Ucrania, no Rusia, busca la paz. Rusia y Ucrania canjearon 502 prisioneros cada una."
-    },
-    {
-      "id": "89de779b23",
-      "titulo": "India abre un “capítulo dorado” con la Unión Europea en medio de su ascenso como nuevo polo comercial mundial",
-      "bajada": "El tratado que se firmó este miércoles en Bruselas se suma a los avances alcanzados en estos días con EEUU y Canadá y a los pactos que entraron en vigor este año con Reino Unido, Nueva Zelanda y…",
-      "url": "http://www.df.cl/internacional/economia/india-firma-historico-acuerdo-con-la-ue-y-corona-su-ascenso-como-nuevo-polo",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T13:58:56-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": "India y la Unión Europea firmaron en Bruselas un tratado de libre comercio, el mayor entre ambas, tras acuerdos recientes de India con EE.UU. y Canadá."
+      "resumen": ""
     },
     {
       "id": "540bd9e571",
@@ -122,22 +91,33 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T14:42:52-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "El Congreso despachó a ley la reforma a la Responsabilidad Penal Adolescente, con 111 votos a favor. Aumenta las penas máximas para homicidio, violación y secuestro."
     },
     {
-      "id": "acb7e70e22",
-      "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
-      "bajada": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
-      "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
+      "id": "c6e824b085",
+      "titulo": "Comisión comienza a votar reforma al INDH con debate por protección de los derechos humanos del que está por nacer",
+      "bajada": "Durante esta sesión se aprobó también que la institución mantenga su domicilio en Santiago “sin perjuicio de las oficinas o agencias que pueda establecer en otros puntos del país”.",
+      "url": "https://www.latercera.com/politica/noticia/inicia-en-comision-votacion-de-reforma-al-indh-con-debate-por-proteccion-de-los-derechos-humanos-del-que-esta-por-nacer/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T17:35:59-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c1c44f79d8",
+      "titulo": "AfD en Sajonia-Anhalt: remigración y ofensiva contra los medios",
+      "bajada": "El ministro presidente de Sajonia-Anhalt, Ulrich Siegmund, trata de mostrarse conciliador, pero mantiene sus drásticos planes en materia de política migratoria y su ofensiva contra las cadenas de…",
+      "url": "https://www.dw.com/es/afd-en-sajonia-anhalt-remigración-y-ofensiva-contra-los-medios/a-80245522?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-15T18:08:35-03:00",
-      "puntaje": 68,
+      "publicado": "2026-12-16T17:59:00-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -152,40 +132,79 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T08:33:57-03:00",
-      "puntaje": 68,
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": "El CEO de Saber Interactive espera que el remake de KOTOR sea enorme. El protagonista tendrá voz completa y el juego dejará el sistema de reglas de D&D, aunque conservará la esencia del combate."
+    },
+    {
+      "id": "4e40ce0c8b",
+      "titulo": "El Reino Unido fija una tasa universal de 180 euros al año para financiar la BBC",
+      "bajada": "El Gobierno de Burnham reemplaza el histórico canon a los hogares con televisión para garantizar la sostenibilidad de la corporación de medios",
+      "url": "https://elpais.com/internacional/2026-12-16/el-reino-unido-fija-una-tasa-universal-de-180-euros-al-ano-para-financiar-la-bbc.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T11:28:12-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "da4ce50c9b",
-      "titulo": "Banco Central sube la Tasa de Política Monetaria ante mayor inflación y retrasa regreso a la meta para mediados de 2028",
-      "bajada": "En su Reunión de Política Monetaria, el Consejo del Banco Central acordó subir la tasa de interés en 25 puntos base, hasta 4,75%. La decisión fue adoptada con el voto favorable de la Presidenta…",
-      "url": "https://www.latercera.com/pulso/noticia/banco-central-sorprende-al-mercado-y-sube-la-tasa-de-politica-monetaria/",
+      "id": "588a7d30e6",
+      "titulo": "Ultraderecha de Sajonia-Anhalt mueve ficha contra la radiotelevisión",
+      "bajada": "El Parlamento regional aprobó una moción para avanzar en la rescisión de contratos con varias cadenas públicas, entre ellas las nacionales ARD y ZDF y la regional MDR.",
+      "url": "https://www.dw.com/es/ultraderecha-de-sajonia-anhalt-mueve-ficha-contra-la-radiotelevisión/a-80245849?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T17:43:00-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bede2db679",
+      "titulo": "Justicia suspende provisoriamente la decisión de BancoEstado de poner fin al teletrabajo",
+      "bajada": "El Segundo Juzgado de Letras del Trabajo acogió una medida cautelar solicitada por el sindicato, que estima en 3.000 los trabajadores bajo esa modalidad.",
+      "url": "https://www.latercera.com/pulso/noticia/justicia-suspende-provisoriamente-la-decision-de-bancoestado-de-poner-fin-al-teletrabajo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T17:53:40-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "25544241ee",
+      "titulo": "Coeva de Maule rechaza instalación de relleno sanitario Piedra Laja en Linares por US$ 10 millones",
+      "bajada": "La iniciativa, impulsada por la compañía chilena Inser, enfrenta así su quinta tramitación fallida. Mientras tanto, los ocho municipios de la provincia de Linares deberán continuar trasladando sus…",
+      "url": "http://www.df.cl/regiones/maule/coeva-del-maule-rechaza-instalacion-de-relleno-sanitario-piedra-laja-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T17:56:54-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "87523246b6",
+      "titulo": "Dólar se desploma y pierde los $1.000 tras alza de tasas del BC",
+      "bajada": "El Emisor señaló que “la inflación ha seguido aumentando en los últimos meses, impulsada principalmente por sus componentes volátiles”.",
+      "url": "https://www.latercera.com/pulso/noticia/dolar-se-desploma-y-queda-ad-portas-de-perder-los-1000-tras-alza-de-tasas-del-bc/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Cooperativa",
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-15T18:08:08-03:00",
-      "puntaje": 67,
+      "publicado": "2026-12-15T18:44:51-03:00",
+      "puntaje": 63,
       "destacada": false,
-      "resumen": "El Banco Central subió la tasa a 4,75% con una división en el Consejo: Naudon votó por 50 pb. La inflación anual llegó a 4,8% y la meta de 3% se alcanzaría a mediados de 2028."
-    },
-    {
-      "id": "13e38b7b86",
-      "titulo": "Directorio de noruega Statkraft aprueba inversión en el norte de Chile de su mayor desarrollo solar con baterías de su cartera mundial",
-      "bajada": "El proyecto Pauna, en María Elena, Región de Antofagasta, contempla una inversión de US$ 300 millones. El inicio de su construcción está programado para el segundo semestre de 2027.",
-      "url": "http://www.df.cl/empresas/energia/directorio-de-noruega-statkraft-aprueba-inversion-en-el-norte-de-chile-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T09:53:24-03:00",
-      "puntaje": 67,
-      "destacada": false,
-      "resumen": "Statkraft aprobó invertir US$ 300 millones en Pauna, un proyecto solar con baterías en María Elena (Antofagasta), cuya construcción partiría en el segundo semestre de 2027."
+      "resumen": ""
     },
     {
       "id": "d71a88005a",
@@ -198,22 +217,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T00:08:45-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "24e1de7876",
-      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo",
-      "bajada": "En medio de las diferencias públicas del equipo económico y de malos indicadores que atizan el descontento ciudadano, el Mandatario tomó la decisión de hacer un cambio en la cartera del Trabajo y…",
-      "url": "https://www.latercera.com/politica/noticia/kast-decide-remocion-de-rau-en-medio-de-tensiones-del-equipo-economico-y-tras-rebelion-oficialista-por-desempleo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T13:37:35-03:00",
-      "puntaje": 66,
-      "destacada": false,
-      "resumen": "Kast decidió remover a Tomás Rau de Trabajo entre tensiones del equipo económico y malestar oficialista por el desempleo; evalúa separar el biministerio de Daniel Mas."
     },
     {
       "id": "986159161f",
@@ -226,37 +232,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
     },
     {
-      "id": "616982edee",
-      "titulo": "Gigante argentino Lucens se queda con los 94 locales de Burger King en Chile tras comprárselos a Alsea",
-      "bajada": "La firma de capital privado nombró como CEO a Santiago Farinati, exjefe de Alsea en el Cono Sur. Los nuevos dueños planean invertir en la remodelación de los restaurantes y en tecnología.",
-      "url": "http://www.df.cl/empresas/retail/gigante-argentino-lucens-se-queda-con-los-94-locales-de-burger-king-en",
+      "id": "bb0778eccb",
+      "titulo": "IPSA cierra con fuerte caída y muestra uno de los peores desempeños de la región tras el aumento de tasas del Banco Central",
+      "bajada": "En el IPoM de diciembre, el instituto emisor redujo sus estimaciones de crecimiento para 2027 a un rango que ya no considera la posibilidad de llegar a 3%. En Wall Street, por otro lado, el Nasdaq…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-4tb53",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T17:21:21-03:00",
-      "puntaje": 66,
+      "categoria": "acciones",
+      "publicado": "2026-12-16T18:15:41-03:00",
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "3e6d0dda5f",
-      "titulo": "Ciberataque a Redsys en España: cómo saber si tu tarjeta está afectada, cómo protegerte y qué hacer para reclamar",
-      "bajada": "Si aprovechaste el Black Friday o el Cyber Monday para comprar algo por internet usando tu tarjeta, es posible que sus datos se hayan filtrado. Redsys, la empresa a la que los grandes bancos…",
-      "url": "https://www.genbeta.com/actualidad/ciberataque-a-redsys-espana-como-saber-tu-tarjeta-esta-afectada-como-protegerte-que-hacer-para-reclamar",
-      "fuente": "Genbeta",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T12:01:56-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
     },
     {
       "id": "e475fd5f60",
@@ -270,9 +261,76 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-15T20:01:57-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": false,
       "resumen": "Crítica de Vengadores: Doomsday: entretenida pero desordenada, con demasiados personajes y pocas explicaciones; solo Robert Downey Jr. como Doom destaca de verdad."
+    },
+    {
+      "id": "3e6d0dda5f",
+      "titulo": "Ciberataque a Redsys en España: cómo saber si tu tarjeta está afectada, cómo protegerte y qué hacer para reclamar",
+      "bajada": "Si aprovechaste el Black Friday o el Cyber Monday para comprar algo por internet usando tu tarjeta, es posible que sus datos se hayan filtrado. Redsys, la empresa a la que los grandes bancos…",
+      "url": "https://www.genbeta.com/actualidad/ciberataque-a-redsys-espana-como-saber-tu-tarjeta-esta-afectada-como-protegerte-que-hacer-para-reclamar",
+      "fuente": "Genbeta",
+      "otras_fuentes": [
+        "Xataka"
+      ],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T12:01:56-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
+    },
+    {
+      "id": "809f355c72",
+      "titulo": "Wall Street enfrenta tres temores, pero este estratega aún ve posible un rally de Santa Claus",
+      "bajada": "Ed Yardeni considera excesivo el pesimismo sobre la inteligencia artificial y la Fed, aunque advierte que el S&P 500 podría profundizar sus pérdidas antes de tocar fondo.",
+      "url": "https://www.bloomberglinea.com/mercados/wall-street-enfrenta-tres-temores-pero-este-estratega-aun-ve-posible-un-rally-de-santa-claus/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T12:51:14-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "24e1de7876",
+      "titulo": "Kast decide remoción de Rau en medio de tensiones del equipo económico y tras rebelión oficialista por desempleo",
+      "bajada": "En medio de las diferencias públicas del equipo económico y de malos indicadores que atizan el descontento ciudadano, el Mandatario tomó la decisión de hacer un cambio en la cartera del Trabajo y…",
+      "url": "https://www.latercera.com/politica/noticia/kast-decide-remocion-de-rau-en-medio-de-tensiones-del-equipo-economico-y-tras-rebelion-oficialista-por-desempleo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T13:37:35-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Kast decidió remover a Tomás Rau de Trabajo entre tensiones del equipo económico y malestar oficialista por el desempleo; evalúa separar el biministerio de Daniel Mas."
+    },
+    {
+      "id": "daedd0a0c7",
+      "titulo": "\"Ojalá que ocurra un milagro\": Ucrania se prepara para la Navidad",
+      "bajada": "A pesar de los bombardeos y los apagones, los ucranianos se preparan para las fiestas de Navidad. El anuncio de una tregua temporal les da esperanza de no tener que pasarlas en los refugios aéreos.",
+      "url": "https://www.dw.com/es/ojalá-que-ocurra-un-milagro-ucrania-se-prepara-para-la-navidad/a-80245158?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T17:03:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d18047fbda",
+      "titulo": "Anthropic negocia financiamiento por US$ 17.000 millones para comprar chips de Nvidia",
+      "bajada": "El movimiento busca impulsar el plan de cómputo tras su reciente salida a bolsa y aún está en etapa preliminar.",
+      "url": "http://www.df.cl/internacional/multinacionales/anthropic-negocia-financiamiento-por-us-17-000-millones-para-comprar-chips",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T17:47:40-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "dcd9a5c919",
@@ -283,22 +341,35 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T16:19:50-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": "Kast critica que la Cámara aprobara el IFE, incluso con votos oficialistas, por invadir atribuciones del Ejecutivo. Hacienda recurrirá al Tribunal Constitucional."
     },
     {
-      "id": "c563de2b8c",
-      "titulo": "La nueva molestia del Partido Socialista con Osvaldo Andrade",
-      "bajada": "El exministro volvió a ser foco de críticas en la mesa del PS, que abordó la investigación por asociación criminal al sindicato que asesoró el otrora timonel. En su defensa, planteó que él dejó de…",
-      "url": "https://www.latercera.com/politica/noticia/la-nueva-molestia-del-partido-socialista-con-osvaldo-andrade/",
-      "fuente": "La Tercera",
+      "id": "c9cbb64eab",
+      "titulo": "PASO: Gobierno de Milei logra suspender elecciones primarias de 2027 tras votación en Diputados",
+      "bajada": "El oficialismo en la Cámara baja obtuvo las voluntades que necesitaba para volver a suspender las primarias. La votación cosechó 139 votos afirmativos, 113 negativos y 1 abstención.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paso-gobierno-de-milei-logra-suspender-elecciones-primarias-de-2027-tras-votacion-en-diputados/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-15T20:42:27-03:00",
-      "puntaje": 63,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T17:32:02-03:00",
+      "puntaje": 61,
       "destacada": false,
-      "resumen": "Osvaldo Andrade enfrenta críticas en el PS por su asesoría al sindicato Fadechi, investigado por asociación criminal. Él dice que supo del caso por la prensa."
+      "resumen": ""
+    },
+    {
+      "id": "fe36686e9f",
+      "titulo": "Northrop Grumman cae tras el retraso de cinco años del programa Sentinel",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/northrop-grumman-cae-tras-el-retraso-de-cinco-anos-del-programa-sentinel-3968018",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T17:36:55-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9810c31e22",
@@ -312,22 +383,74 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:01:00-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "2d4ad4c07a",
-      "titulo": "Micron y Apple anuncian acuerdo de US$ 8.500 millones para fabricar chips en EEUU",
-      "bajada": "En medio de la presión de Donald Trump para relocalizar la manufactura tecnológica, ambas firmas sellaron un pacto para producir chips de memoria en EEUU desde 2028.",
-      "url": "http://www.df.cl/internacional/multinacionales/micron-y-apple-anuncian-acuerdo-de-us-8-500-millones-para-fabricar-chips",
-      "fuente": "Diario Financiero",
+      "id": "3be36b63af",
+      "titulo": "Los 10 temas del sector internet que BMO seguirá en 2027",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/los-10-temas-del-sector-internet-que-bmo-seguira-en-2027-3968015",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T16:52:58-03:00",
-      "puntaje": 62,
+      "categoria": "acciones",
+      "publicado": "2026-12-16T17:27:24-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": "Micron y Apple acordaron US$ 8.500 millones para fabricar chips de memoria en EE.UU. desde 2028, en medio de la presión de Trump por traer manufactura al país."
+      "resumen": ""
+    },
+    {
+      "id": "4259b610b2",
+      "titulo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
+      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
+      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T17:30:05-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5e674e58df",
+      "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
+      "bajada": "Apple parece estar dejando morir al Vision Pro, sin que por ahora exista un anuncio o despedida formal. Un nuevo reporte de Bloomberg indica que apenas un puñado tiendas de la empresa en Estados…",
+      "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T17:32:08-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a05ad43b76",
+      "titulo": "USDT superó la capitalización de mercado de ETH en medio de la crisis criptográfica",
+      "bajada": "La stablecoin de Tether se posiciona como el segundo activo digital más valioso del mercado, en medio de una nueva caída de las criptomonedas. La nota USDT superó la capitalización de mercado de ETH…",
+      "url": "https://www.criptonoticias.com/mercados/usdt-capitalizacion-mercado-eth-crisis-criptografica/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T17:46:47-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c5f771547b",
+      "titulo": "Se confirma una versión gratuita de Marathon que llegará muy pronto. El shooter de Bungie tendrá una última oportunidad para brillar",
+      "bajada": "Muchos esperaban que, a estas alturas, Bungie ya hubiera tirado la toalla con Marathon . Sin embargo, el extraction shooter sigue recibiendo actualizaciones importantes y buscando la forma de…",
+      "url": "https://www.3djuegos.com/juegos/marathon-2026/noticias/se-confirma-version-gratuita-marathon-que-llegara-muy-pronto-shooter-bungie-tendra-ultima-oportunidad-para-brillar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T17:54:01-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "2e9de65e44",
@@ -338,113 +461,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-16T16:17:27-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Heico cayó cerca de 6% pese a superar previsiones de utilidades e ingresos. Inversionistas se preocupan por el menor crecimiento orgánico, la valoración alta y la falta de guía para 2027."
-    },
-    {
-      "id": "f4d0f5f630",
-      "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
-      "bajada": "La compañía pública denuncia el caso, en el que se ha visto comprometida al menos la plataforma de reservas de los aparcamientos",
-      "url": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T16:24:29-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "57d3f38353",
-      "titulo": "Diplomacia en las sombras: empresario acusado de fraude se infiltra como intermediario entre EEUU e Irán",
-      "bajada": "Gaurav Srivastava, un informante del FBI desacreditado, recurrió a sus contactos en el Departamento del Tesoro de EEUU para presentarse como un canal entre Washington y Teherán.",
-      "url": "http://www.df.cl/internacional/politica/diplomacia-en-las-sombras-empresario-acusado-de-fraude-se-infiltra-como",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T16:32:11-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "Gaurav Srivastava, acusado de fraude y exinformante del FBI, se ofreció como intermediario entre EE.UU. e Irán. Un comerciante lo demandó por US$ 43 millones."
-    },
-    {
-      "id": "3dd3037a6d",
-      "titulo": "Los rendimientos canadienses suben ante las expectativas de alzas de tipos de la Fed",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-suben-ante-las-expectativas-de-alzas-de-tipos-de-la-fed-3967993",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T16:37:03-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "Los rendimientos canadienses subieron tras ventas minoristas de EE.UU. más sólidas que lo previsto, que refuerzan la expectativa de nuevas alzas de tasas de la Fed."
-    },
-    {
-      "id": "ca235b8333",
-      "titulo": "JAP & Asociados incorpora a un exinspector jefe de Grandes Contribuyentes a su equipo fiscal",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/jap--asociados-incorpora-a-un-exinspector-jefe-de-grandes-contribuyentes-a-su-equipo-fiscal-3967986",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T16:32:58-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "JAP & Asociados suma a un exinspector jefe de la Agencia Tributaria, con 44 años de experiencia, para reforzar la auditoría fiscal preventiva y la defensa ante Hacienda."
-    },
-    {
-      "id": "49496ae62c",
-      "titulo": "Las mejores apuestas biotecnológicas de Mizuho para 2027: seis acciones a seguir",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-mejores-apuestas-biotecnologicas-de-mizuho-para-2027-seis-acciones-a-seguir-3967989",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T16:34:49-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Mizuho presenta sus apuestas biotecnológicas para 2027: seis valores favoritos, con Alkermes al frente, y más cautela con Amgen, Iovance y Neurocrine."
-    },
-    {
-      "id": "d71156d8a4",
-      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
-      "bajada": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han…",
-      "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T16:49:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Aena y SEUR confirman accesos no autorizados que filtraron datos personales, aunque Aena afirma que no afectó la operación aeroportuaria. Ocurre en una oleada de ciberataques en España."
-    },
-    {
-      "id": "383feeda12",
-      "titulo": "Resumen cripto del 16 de diciembre: jornada en rojo, Near Protocol -6 %",
-      "bajada": "🆕 Jornada en rojo: 8 de las 10 mayores criptomonedas caen en las últimas 24 horas. Near Protocol lidera las caídas (-6,19%) y Bitcoin cede un 2,75% hasta 41.000…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-16/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T17:00:21-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "El 16 de diciembre, 8 de las 10 mayores criptomonedas cayeron. Near lideró las bajas (-6,19 %) y Bitcoin retrocedió 2,75 %, a unos 41.000 €, tras salidas de ETF."
-    },
-    {
-      "id": "06d7944f3f",
-      "titulo": "La amenaza cuántica puso a Bitcoin en una encrucijada, y es para bien",
-      "bajada": "Voluntarios con agentes de inteligencia artificial intentan romper en público a SHRINCS, una defensa cuántica que Bitcoin todavía no activó. La nota La amenaza cuántica puso a Bitcoin en una…",
-      "url": "https://www.criptonoticias.com/tecnologia/amenaza-cuantica-bitcoin-encrucijada-ia/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T17:08:42-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Agentes de IA revisan en público SHRINCS, una firma candidata contra la amenaza cuántica. Sus autores reconocieron una garantía que no ofrece; se aceptaron 1.596 hallazgos."
     },
     {
       "id": "da4ebdb1d7",
@@ -458,9 +477,48 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Pearl Abyss mostró un nuevo gameplay de DokeV, mundo abierto de criaturas ambientado en una ciudad costera coreana. Es su prioridad tras Crimson Desert; saldría en el segundo semestre de 2028."
+    },
+    {
+      "id": "f4d0f5f630",
+      "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+      "bajada": "La compañía pública denuncia el caso, en el que se ha visto comprometida al menos la plataforma de reservas de los aparcamientos",
+      "url": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T16:24:29-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "345db6c68e",
+      "titulo": "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
+      "bajada": "Una brecha en Thredd expuso los nombres, correos electrónicos y direcciones de domicilio de los usuarios de Bybit Card. Los fondos están seguros, pero la filtración no se puede deshacer. El post…",
+      "url": "https://es.beincrypto.com/filtracion-de-datos-de-la-tarjeta-bybit-thredd/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T17:08:16-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "06d7944f3f",
+      "titulo": "La amenaza cuántica puso a Bitcoin en una encrucijada, y es para bien",
+      "bajada": "Voluntarios con agentes de inteligencia artificial intentan romper en público a SHRINCS, una defensa cuántica que Bitcoin todavía no activó. La nota La amenaza cuántica puso a Bitcoin en una…",
+      "url": "https://www.criptonoticias.com/tecnologia/amenaza-cuantica-bitcoin-encrucijada-ia/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T17:08:42-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Agentes de IA revisan en público SHRINCS, una firma candidata contra la amenaza cuántica. Sus autores reconocieron una garantía que no ofrece; se aceptaron 1.596 hallazgos."
     },
     {
       "id": "b40790681c",
@@ -474,9 +532,48 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T07:28:00-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "9110bf95bb",
+      "titulo": "Adobe por fin te dejará desactivar la IA en Photoshop y Lightroom",
+      "bajada": "Adobe añadirá una nueva opción para desactivar la inteligencia artificial de sus aplicaciones Creative Cloud. En un paso que podría parecer extraño si consideramos la inversión en esta tecnología…",
+      "url": "https://hipertextual.com/inteligencia-artificial/adobe-desactivar-ia-photoshop-lightroom/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T16:15:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d71156d8a4",
+      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
+      "bajada": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han…",
+      "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T16:49:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Aena y SEUR confirman accesos no autorizados que filtraron datos personales, aunque Aena afirma que no afectó la operación aeroportuaria. Ocurre en una oleada de ciberataques en España."
+    },
+    {
+      "id": "383feeda12",
+      "titulo": "Resumen cripto del 16 de diciembre: jornada en rojo, Near Protocol -6 %",
+      "bajada": "🆕 Jornada en rojo: 8 de las 10 mayores criptomonedas caen en las últimas 24 horas. Near Protocol lidera las caídas (-6,19%) y Bitcoin cede un 2,75% hasta 41.000…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-16/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T17:00:21-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El 16 de diciembre, 8 de las 10 mayores criptomonedas cayeron. Near lideró las bajas (-6,19 %) y Bitcoin retrocedió 2,75 %, a unos 41.000 €, tras salidas de ETF."
     },
     {
       "id": "1535b41fbc",
@@ -487,37 +584,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T16:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La ONU identifica diez riesgos de la IA para los niños, desde explotación sexual hasta dependencia emocional de chatbots, y pide responsabilidad a empresas y Estados."
-    },
-    {
-      "id": "eaeb16a290",
-      "titulo": "Paraguay y las criptomonedas: lo que el sistema territorial cambia de verdad, y lo que no",
-      "bajada": "En 2026 llegó a Paraguay la obligación de informar operaciones con criptomonedas y ahora se gravan las rentas de fuente local. La nota Paraguay y las criptomonedas: lo que el sistema territorial…",
-      "url": "https://www.criptonoticias.com/regulacion/paraguay-criptomonedas-sistema-territorial-cambia/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T16:22:59-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Paraguay grava solo rentas de fuente local, como minería y servicios con bitcoin. Desde 2026 se deben informar operaciones cripto superiores a USD 5.000 anuales."
-    },
-    {
-      "id": "c9d22146a0",
-      "titulo": "Tono más duro de banqueros centrales da renovado impulso al dólar",
-      "bajada": "Acciones tecnológicas repuntan hacia la apertura de Wall Street.",
-      "url": "http://www.df.cl/primer-click/tono-mas-duro-de-banqueros-centrales-da-renovado-impulso-al-dolar",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "Bloomberg Línea"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T07:37:04-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "El dólar sube 0,5% y llega a su mayor nivel desde marzo de 2025 por expectativas de más alzas de tasas de la Fed. Goldman eleva a 20% la probabilidad de recesión en EE. UU."
     },
     {
       "id": "8da3b688ac",
@@ -528,48 +597,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T16:01:56-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Encarna Rodríguez, con discapacidad visual y vecina de Roses (Girona), entrena con Quark, un labrador guía, y pide no distraerlo ni acariciarlo mientras trabaja."
-    },
-    {
-      "id": "162cb4972f",
-      "titulo": "El oro y Bitcoin enfrentan su primera triple subida de tasas registrada, y un banco aún podría arruinarlo",
-      "bajada": "El BoE, el BCE y el BoJ podrían realizar la primera triple subida de tasas registrada. Mira qué significa para el oro, la plata y Bitcoin. El post El oro y Bitcoin enfrentan su primera triple subida…",
-      "url": "https://es.beincrypto.com/triple-subida-tasas-bitcoin-oro-plata/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T16:09:29-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b0f9ba44eb",
-      "titulo": "Reino Unido investiga stablecoins y la libra digital",
-      "bajada": "🆕 El Parlamento británico analiza el impacto de las stablecoins, la libra digital y la tokenización ante el nuevo marco regulatorio previsto para 2027.",
-      "url": "https://news.bit2me.com/reino-unido-investigacion-stablecoins-libra-digital/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T16:00:32-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "El Parlamento británico investiga ventajas y riesgos de las stablecoins, la libra digital y la tokenización, antes del nuevo régimen cripto de octubre de 2027."
-    },
-    {
-      "id": "d40e01707e",
-      "titulo": "Solo vas a poder ver Vengadores: Doomsday entera en España en una de estas 250 salas",
-      "bajada": "Si vais a ver Vengadores: Doomsday (Avengers: Doomsday) a partir de este jueves 17 de diciembre , mirad bien la entrada antes de pagar. Disney ha confirmado a IGN que la escena poscréditos solo se…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/solo-vas-a-poder-ver-vengadores-doomsday-entera-espana-estas-250-salas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T16:16:01-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Disney reserva la escena poscréditos de Vengadores: Doomsday para salas con sello Infinity Vision, que en algunos cines cuestan más. En España hay 248 con ese sello."
     },
     {
       "id": "b37875aced",
@@ -579,8 +609,8 @@
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-16T16:30:02-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-16T16:30:00-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Kurt Russell y Robert Redford consideran a Meryl Streep la mejor actriz desde Marlon Brando. Streep suma 21 nominaciones al Oscar y tres estatuillas."
     },
@@ -593,7 +623,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T15:05:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Google presentó Gemini Titanium, una IA de ciberseguridad que halló más de 100 vulnerabilidades zero-day. Solo estará disponible para organizaciones del programa Fairwind."
     },
@@ -606,9 +636,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T16:01:56-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El 1 de enero de 2027 llega a Netflix 'Frankenstein: The Reborn Cut', versión de unos 158 minutos con tres escenas nuevas. La película de Guillermo del Toro ganó 3 Óscar."
     },
     {
       "id": "002a777d6a",
@@ -619,22 +649,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T14:31:56-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Mario Sandoval, chef de Coque (dos estrellas Michelin), recuerda la sopa de marisco de su madre. Ella cocinaba con antelación para pasar tiempo con la familia en Navidad."
-    },
-    {
-      "id": "68fbec9901",
-      "titulo": "El nuevo Motorola Razr Flex 27, al descubierto: se filtran sus principales características y el precio",
-      "bajada": "Los planes de Motorola con el nuevo Razr Flex 27 se han filtrado al completo. El portal alemán WinFuture ha publicado una serie de imágenes promocionales oficiales que han salido a la luz antes de…",
-      "url": "https://hipertextual.com/mobile/motorola-razr-flex-27-filtradas-todas-sus-caracteristicas/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T13:52:11-03:00",
       "puntaje": 50,
       "destacada": false,
-      "resumen": "Se filtraron diseño, especificaciones y precio del Motorola Razr Flex 27: costaría 1.799 euros en España y se presentaría el 6 de enero en el CES 2027."
+      "resumen": "Mario Sandoval, chef de Coque (dos estrellas Michelin), recuerda la sopa de marisco de su madre. Ella cocinaba con antelación para pasar tiempo con la familia en Navidad."
     },
     {
       "id": "8bf54b19b2",
@@ -645,7 +662,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T14:30:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Hans Zimmer creyó no tener más ideas para Dune: parte tres, pero Villeneuve insistió y compuso una banda sonora original. La película se estrena el 18 de diciembre."
     },
@@ -658,7 +675,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T14:01:59-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Tarantino dice en un podcast que Hollywood ya no tiene hombres como Charles Bronson o Jim Brown, que según él vivieron experiencias reales antes de actuar."
     },
@@ -671,35 +688,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T10:16:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Un periodista rompió una factura en 112 trozos y, con siete fotos, GPT-6.3 Astra recuperó la mayor parte de los datos en unos 20 minutos. Si faltan trozos, la IA no puede reconstruir todo el texto."
-    },
-    {
-      "id": "e232916f7d",
-      "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
-      "bajada": "Si los laboratorios de IA ya competían entre sí lanzando nuevos modelos cada pocas semanas, también pelean por llevar idénticas herramientas a sus usuarios. ¿Programación? Hala, apps de código para…",
-      "url": "https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T07:30:00-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Google ofrece gratis en Mac el control del ordenador con IA de Gemini, solo en EE. UU., India, Japón y Corea del Sur. Es más lento que Skydive de ChatGPT, que es de pago."
-    },
-    {
-      "id": "5a2f18aa47",
-      "titulo": "Hay ofertas de empleo con trampa y luego está la de viajar a Rusia para arreglar tuberías y acabar en una guerra",
-      "bajada": "Una oferta de trabajo en Facebook, un sueldo difícil de rechazar y un billete de avión a Rusia. Una investigación conjunta de tres de las mayores compañías tecnológicas de Estados Unidos ha…",
-      "url": "https://www.xataka.com/robotica-e-ia/rusia-ha-encontrado-forma-conseguir-soldados-anunciar-puestos-soldado-ofrecer-trabajo-fontanero-sueldo-2-500-euros-mensuales",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T07:13:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Una red rusa usó IA para captar extranjeros con falsas ofertas de empleo (fontanero, 2.500 dólares al mes) y enviarlos a combatir en Ucrania, según Anthropic, OpenAI y Meta."
     }
   ]
 }
