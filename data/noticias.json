@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T17:14:48-03:00",
+  "actualizado": "2026-12-16T17:21:34-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,7 +16,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T09:10:09-03:00",
-      "puntaje": 80,
+      "puntaje": 79,
       "destacada": true,
       "resumen": "El Banco Central proyecta que el PIB caerá 0,5% en 2026 y recorta el crecimiento de 2027 a 1,75%-2,75%. Sube la tasa a 4,75% y posterga la meta de inflación de 3% hasta mediados de 2028."
     },
@@ -47,7 +47,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-15T20:55:15-03:00",
-      "puntaje": 74,
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
     },
@@ -62,9 +62,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T06:00:00-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Según Invecq, la actividad argentina habría crecido entre 0,3% y 0,6% en octubre, lo que podría sacar al país de la recesión técnica en el cuarto trimestre."
     },
     {
       "id": "b38676cc5c",
@@ -77,24 +77,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T15:03:48-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "acb7e70e22",
-      "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
-      "bajada": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
-      "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-15T18:08:35-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "En Corea del Sur, empresas usan IA para recrear digitalmente a personas fallecidas y que sus familiares interactúen con ellas. La práctica es controvertida."
     },
     {
       "id": "015c110337",
@@ -142,6 +127,36 @@
       "resumen": "El Congreso despachó a ley la reforma a la Responsabilidad Penal Adolescente, con 111 votos a favor. Aumenta las penas máximas para homicidio, violación y secuestro."
     },
     {
+      "id": "acb7e70e22",
+      "titulo": "La ONU condena una operación de seguridad contra bandas criminales en Haití en la que murieron cerca de 300 personas",
+      "bajada": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
+      "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-15T18:08:35-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4bd8beaebd",
+      "titulo": "Quieren que Star Wars KOTOR sea \"el mayor remake de la historia\"",
+      "bajada": "Después de años de silencios eternos, bailes de estudios y mil rumores que lo daban casi por muerto, el remake de Star Wars: Knights of the Old Republic volvió a dar señales de vida en The Game…",
+      "url": "https://www.vidaextra.com/rpg/quieren-que-star-wars-kotor-sea-mayor-remake-historia",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [
+        "3DJuegos"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T08:33:57-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "da4ce50c9b",
       "titulo": "Banco Central sube la Tasa de Política Monetaria ante mayor inflación y retrasa regreso a la meta para mediados de 2028",
       "bajada": "En su Reunión de Política Monetaria, el Consejo del Banco Central acordó subir la tasa de interés en 25 puntos base, hasta 4,75%. La decisión fue adoptada con el voto favorable de la Presidenta…",
@@ -154,7 +169,7 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-15T18:08:08-03:00",
       "puntaje": 67,
-      "destacada": true,
+      "destacada": false,
       "resumen": "El Banco Central subió la tasa a 4,75% con una división en el Consejo: Naudon votó por 50 pb. La inflación anual llegó a 4,8% y la meta de 3% se alcanzaría a mediados de 2028."
     },
     {
@@ -170,22 +185,7 @@
       "publicado": "2026-12-16T09:53:24-03:00",
       "puntaje": 67,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "986159161f",
-      "titulo": "Dick Van Dyke, a sus 101 años: \"Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio\"",
-      "bajada": "El legendario Dick Van Dyke cumplió 101 años este pasado 13 de diciembre, y todo hace pensar que todavía le queda cuerda para rato. El actor de 'Mary Poppins' celebró esa ocasión tan especial en su…",
-      "url": "https://www.espinof.com/actores-y-actrices/dick-van-dyke-a-sus-101-anos-siempre-he-hecho-ejercicio-tres-dias-a-semana-sigo-yendo-al-gimnasio",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 67,
-      "destacada": false,
-      "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
+      "resumen": "Statkraft aprobó invertir US$ 300 millones en Pauna, un proyecto solar con baterías en María Elena (Antofagasta), cuya construcción partiría en el segundo semestre de 2027."
     },
     {
       "id": "d71a88005a",
@@ -213,6 +213,34 @@
       "publicado": "2026-12-16T13:37:35-03:00",
       "puntaje": 66,
       "destacada": false,
+      "resumen": "Kast decidió remover a Tomás Rau de Trabajo entre tensiones del equipo económico y malestar oficialista por el desempleo; evalúa separar el biministerio de Daniel Mas."
+    },
+    {
+      "id": "986159161f",
+      "titulo": "Dick Van Dyke, a sus 101 años: \"Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio\"",
+      "bajada": "El legendario Dick Van Dyke cumplió 101 años este pasado 13 de diciembre, y todo hace pensar que todavía le queda cuerda para rato. El actor de 'Mary Poppins' celebró esa ocasión tan especial en su…",
+      "url": "https://www.espinof.com/actores-y-actrices/dick-van-dyke-a-sus-101-anos-siempre-he-hecho-ejercicio-tres-dias-a-semana-sigo-yendo-al-gimnasio",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-16T15:01:58-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
+    },
+    {
+      "id": "616982edee",
+      "titulo": "Gigante argentino Lucens se queda con los 94 locales de Burger King en Chile tras comprárselos a Alsea",
+      "bajada": "La firma de capital privado nombró como CEO a Santiago Farinati, exjefe de Alsea en el Cono Sur. Los nuevos dueños planean invertir en la remodelación de los restaurantes y en tecnología.",
+      "url": "http://www.df.cl/empresas/retail/gigante-argentino-lucens-se-queda-con-los-94-locales-de-burger-king-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T17:21:21-03:00",
+      "puntaje": 66,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -228,20 +256,7 @@
       "publicado": "2026-12-16T12:01:56-03:00",
       "puntaje": 65,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "48fe541027",
-      "titulo": "Dueña de Minera Dominga aclara vínculo con sindicato investigado por lavar activos por $ 7 mil millones",
-      "bajada": "A través de una declaración pública, Andes Iron sostiene que su relación con Fadechi es \"exclusivamente laboral\" y que sus acuerdos no garantizan empleos. Lo hace luego de que diputados de Coquimbo…",
-      "url": "http://www.df.cl/empresas/mineria/duena-de-minera-dominga-aclara-vinculo-con-sindicato-investigado-por-lavar",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T17:10:50-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
     },
     {
       "id": "e475fd5f60",
@@ -270,7 +285,7 @@
       "publicado": "2026-12-16T16:19:50-03:00",
       "puntaje": 64,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Kast critica que la Cámara aprobara el IFE, incluso con votos oficialistas, por invadir atribuciones del Ejecutivo. Hacienda recurrirá al Tribunal Constitucional."
     },
     {
       "id": "c563de2b8c",
@@ -283,7 +298,7 @@
       "publicado": "2026-12-15T20:42:27-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Osvaldo Andrade enfrenta críticas en el PS por su asesoría al sindicato Fadechi, investigado por asociación criminal. Él dice que supo del caso por la prensa."
     },
     {
       "id": "9810c31e22",
@@ -297,7 +312,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:01:00-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -310,9 +325,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T16:52:58-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Micron y Apple acordaron US$ 8.500 millones para fabricar chips de memoria en EE.UU. desde 2028, en medio de la presión de Trump por traer manufactura al país."
     },
     {
       "id": "2e9de65e44",
@@ -325,7 +340,7 @@
       "publicado": "2026-12-16T16:17:27-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Heico cayó cerca de 6% pese a superar previsiones de utilidades e ingresos. Inversionistas se preocupan por el menor crecimiento orgánico, la valoración alta y la falta de guía para 2027."
     },
     {
       "id": "f4d0f5f630",
@@ -351,33 +366,7 @@
       "publicado": "2026-12-16T16:32:11-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ca235b8333",
-      "titulo": "JAP & Asociados incorpora a un exinspector jefe de Grandes Contribuyentes a su equipo fiscal",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/jap--asociados-incorpora-a-un-exinspector-jefe-de-grandes-contribuyentes-a-su-equipo-fiscal-3967986",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T16:32:58-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "49496ae62c",
-      "titulo": "Las mejores apuestas biotecnológicas de Mizuho para 2027: seis acciones a seguir",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-mejores-apuestas-biotecnologicas-de-mizuho-para-2027-seis-acciones-a-seguir-3967989",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T16:34:49-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Gaurav Srivastava, acusado de fraude y exinformante del FBI, se ofreció como intermediario entre EE.UU. e Irán. Un comerciante lo demandó por US$ 43 millones."
     },
     {
       "id": "3dd3037a6d",
@@ -390,25 +379,38 @@
       "publicado": "2026-12-16T16:37:03-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los rendimientos canadienses subieron tras ventas minoristas de EE.UU. más sólidas que lo previsto, que refuerzan la expectativa de nuevas alzas de tasas de la Fed."
     },
     {
-      "id": "06d7944f3f",
-      "titulo": "La amenaza cuántica puso a Bitcoin en una encrucijada, y es para bien",
-      "bajada": "Voluntarios con agentes de inteligencia artificial intentan romper en público a SHRINCS, una defensa cuántica que Bitcoin todavía no activó. La nota La amenaza cuántica puso a Bitcoin en una…",
-      "url": "https://www.criptonoticias.com/tecnologia/amenaza-cuantica-bitcoin-encrucijada-ia/",
-      "fuente": "CriptoNoticias",
+      "id": "ca235b8333",
+      "titulo": "JAP & Asociados incorpora a un exinspector jefe de Grandes Contribuyentes a su equipo fiscal",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/jap--asociados-incorpora-a-un-exinspector-jefe-de-grandes-contribuyentes-a-su-equipo-fiscal-3967986",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T17:08:42-03:00",
-      "puntaje": 61,
+      "categoria": "acciones",
+      "publicado": "2026-12-16T16:32:58-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "JAP & Asociados suma a un exinspector jefe de la Agencia Tributaria, con 44 años de experiencia, para reforzar la auditoría fiscal preventiva y la defensa ante Hacienda."
+    },
+    {
+      "id": "49496ae62c",
+      "titulo": "Las mejores apuestas biotecnológicas de Mizuho para 2027: seis acciones a seguir",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-mejores-apuestas-biotecnologicas-de-mizuho-para-2027-seis-acciones-a-seguir-3967989",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T16:34:49-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Mizuho presenta sus apuestas biotecnológicas para 2027: seis valores favoritos, con Alkermes al frente, y más cautela con Amgen, Iovance y Neurocrine."
     },
     {
       "id": "d71156d8a4",
       "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
-      "bajada": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. Tras conocerse los ciberataques a Redsys y a la plataforma de pagos de Indra, Aena y SEUR han confirmado que…",
+      "bajada": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han…",
       "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
       "fuente": "Xataka",
       "otras_fuentes": [],
@@ -416,7 +418,7 @@
       "publicado": "2026-12-16T16:49:00-03:00",
       "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Aena y SEUR confirman accesos no autorizados que filtraron datos personales, aunque Aena afirma que no afectó la operación aeroportuaria. Ocurre en una oleada de ciberataques en España."
     },
     {
       "id": "383feeda12",
@@ -429,7 +431,20 @@
       "publicado": "2026-12-16T17:00:21-03:00",
       "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El 16 de diciembre, 8 de las 10 mayores criptomonedas cayeron. Near lideró las bajas (-6,19 %) y Bitcoin retrocedió 2,75 %, a unos 41.000 €, tras salidas de ETF."
+    },
+    {
+      "id": "06d7944f3f",
+      "titulo": "La amenaza cuántica puso a Bitcoin en una encrucijada, y es para bien",
+      "bajada": "Voluntarios con agentes de inteligencia artificial intentan romper en público a SHRINCS, una defensa cuántica que Bitcoin todavía no activó. La nota La amenaza cuántica puso a Bitcoin en una…",
+      "url": "https://www.criptonoticias.com/tecnologia/amenaza-cuantica-bitcoin-encrucijada-ia/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T17:08:42-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Agentes de IA revisan en público SHRINCS, una firma candidata contra la amenaza cuántica. Sus autores reconocieron una garantía que no ofrece; se aceptaron 1.596 hallazgos."
     },
     {
       "id": "da4ebdb1d7",
@@ -448,19 +463,6 @@
       "resumen": "Pearl Abyss mostró un nuevo gameplay de DokeV, mundo abierto de criaturas ambientado en una ciudad costera coreana. Es su prioridad tras Crimson Desert; saldría en el segundo semestre de 2028."
     },
     {
-      "id": "1535b41fbc",
-      "titulo": "La ONU identifica diez formas en que la IA pone en riesgo a los niños, de la explotación sexual a la dependencia emocional",
-      "bajada": "Un panel científico de la ONU identifica diez riesgos de la IA para los niños, de la explotación sexual a la dependencia emocional, y pide actuar ya. La noticia La ONU identifica diez formas en que…",
-      "url": "https://wwwhatsnew.com/2026/12/16/onu-diez-riesgos-inteligencia-artificial-ninos/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T16:00:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "b40790681c",
       "titulo": "CEO de Nvidia admite más relaciones con mujeres extranjeras, según NYT",
       "bajada": "El director ejecutivo de Nvidia, Jensen Huang, admitió ante el Congreso haber mantenido relaciones sexuales con más mujeres extranjeras de las que había reconocido anteriormente, informó The New…",
@@ -477,19 +479,17 @@
       "resumen": ""
     },
     {
-      "id": "c9d22146a0",
-      "titulo": "Tono más duro de banqueros centrales da renovado impulso al dólar",
-      "bajada": "Acciones tecnológicas repuntan hacia la apertura de Wall Street.",
-      "url": "http://www.df.cl/primer-click/tono-mas-duro-de-banqueros-centrales-da-renovado-impulso-al-dolar",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "Bloomberg Línea"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T07:37:04-03:00",
+      "id": "1535b41fbc",
+      "titulo": "La ONU identifica diez formas en que la IA pone en riesgo a los niños, de la explotación sexual a la dependencia emocional",
+      "bajada": "Un panel científico de la ONU identifica diez riesgos de la IA para los niños, de la explotación sexual a la dependencia emocional, y pide actuar ya. La noticia La ONU identifica diez formas en que…",
+      "url": "https://wwwhatsnew.com/2026/12/16/onu-diez-riesgos-inteligencia-artificial-ninos/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T16:00:00-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": "El dólar sube 0,5% y llega a su mayor nivel desde marzo de 2025 por expectativas de más alzas de tasas de la Fed. Goldman eleva a 20% la probabilidad de recesión en EE. UU."
+      "resumen": "La ONU identifica diez riesgos de la IA para los niños, desde explotación sexual hasta dependencia emocional de chatbots, y pide responsabilidad a empresas y Estados."
     },
     {
       "id": "eaeb16a290",
@@ -502,20 +502,22 @@
       "publicado": "2026-12-16T16:22:59-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Paraguay grava solo rentas de fuente local, como minería y servicios con bitcoin. Desde 2026 se deben informar operaciones cripto superiores a USD 5.000 anuales."
     },
     {
-      "id": "b0f9ba44eb",
-      "titulo": "Reino Unido investiga stablecoins y la libra digital",
-      "bajada": "🆕 El Parlamento británico analiza el impacto de las stablecoins, la libra digital y la tokenización ante el nuevo marco regulatorio previsto para 2027.",
-      "url": "https://news.bit2me.com/reino-unido-investigacion-stablecoins-libra-digital/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T16:00:32-03:00",
+      "id": "c9d22146a0",
+      "titulo": "Tono más duro de banqueros centrales da renovado impulso al dólar",
+      "bajada": "Acciones tecnológicas repuntan hacia la apertura de Wall Street.",
+      "url": "http://www.df.cl/primer-click/tono-mas-duro-de-banqueros-centrales-da-renovado-impulso-al-dolar",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T07:37:04-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El dólar sube 0,5% y llega a su mayor nivel desde marzo de 2025 por expectativas de más alzas de tasas de la Fed. Goldman eleva a 20% la probabilidad de recesión en EE. UU."
     },
     {
       "id": "8da3b688ac",
@@ -528,20 +530,33 @@
       "publicado": "2026-12-16T16:01:56-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Encarna Rodríguez, con discapacidad visual y vecina de Roses (Girona), entrena con Quark, un labrador guía, y pide no distraerlo ni acariciarlo mientras trabaja."
     },
     {
-      "id": "2b575a4470",
-      "titulo": "Bitso cerrará cuentas si reciben o envían criptomonedas vinculadas a MEXC",
-      "bajada": "El exchange advirtió que la medida aplica a transferencias directas e indirectas para cumplir con una orden del Departamento del Tesoro de EE. UU. La nota Bitso cerrará cuentas si reciben o envían…",
-      "url": "https://www.criptonoticias.com/regulacion/bitso-cerrara-cuentas-criptomonedas-vinculadas-mexc/",
-      "fuente": "CriptoNoticias",
+      "id": "162cb4972f",
+      "titulo": "El oro y Bitcoin enfrentan su primera triple subida de tasas registrada, y un banco aún podría arruinarlo",
+      "bajada": "El BoE, el BCE y el BoJ podrían realizar la primera triple subida de tasas registrada. Mira qué significa para el oro, la plata y Bitcoin. El post El oro y Bitcoin enfrentan su primera triple subida…",
+      "url": "https://es.beincrypto.com/triple-subida-tasas-bitcoin-oro-plata/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-16T16:03:28-03:00",
+      "publicado": "2026-12-16T16:09:29-03:00",
       "puntaje": 57,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "b0f9ba44eb",
+      "titulo": "Reino Unido investiga stablecoins y la libra digital",
+      "bajada": "🆕 El Parlamento británico analiza el impacto de las stablecoins, la libra digital y la tokenización ante el nuevo marco regulatorio previsto para 2027.",
+      "url": "https://news.bit2me.com/reino-unido-investigacion-stablecoins-libra-digital/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T16:00:32-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El Parlamento británico investiga ventajas y riesgos de las stablecoins, la libra digital y la tokenización, antes del nuevo régimen cripto de octubre de 2027."
     },
     {
       "id": "d40e01707e",
@@ -552,9 +567,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-16T16:16:01-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Disney reserva la escena poscréditos de Vengadores: Doomsday para salas con sello Infinity Vision, que en algunos cines cuestan más. En España hay 248 con ese sello."
     },
     {
       "id": "b37875aced",
@@ -565,9 +580,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T16:30:02-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Kurt Russell y Robert Redford consideran a Meryl Streep la mejor actriz desde Marlon Brando. Streep suma 21 nominaciones al Oscar y tres estatuillas."
     },
     {
       "id": "0e37de6ab9",
@@ -578,7 +593,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T15:05:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Google presentó Gemini Titanium, una IA de ciberseguridad que halló más de 100 vulnerabilidades zero-day. Solo estará disponible para organizaciones del programa Fairwind."
     },
@@ -596,19 +611,6 @@
       "resumen": ""
     },
     {
-      "id": "83b7d3f0bd",
-      "titulo": "\"Aprendí más en 4 horas de película que en tres años de escuela\". Para Denis Villeneuve, esta obra maestra es \"una lección extraordinaria de cine\"",
-      "bajada": "Denis Villeneuve es uno de los grandes referentes del cine de ciencia ficción gracias a películas como La llegada , Blade Runner 2049 o Dune , pero antes, fue un estudiante de cine que, como…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/aprendi-4-horas-pelicula-que-tres-anos-escuela-para-denis-villeneuve-esta-obra-maestra-leccion-extraordinaria-cine",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T15:30:04-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "002a777d6a",
       "titulo": "Mario Sandoval, chef: «En Navidad no hace falta comerse un bogavante, nosotros tomamos la sopita al cuarto de hora con receta de mi madre y soy feliz. De pequeño, siempre me ponía dos raciones»",
       "bajada": "En casa de los Sandoval había una sopera de porcelana de La Cartuja que la madre de Mario sacaba durante las fiestas navideñas. Dentro servía una sopa de marisco con fideos y jamón. El pequeño de…",
@@ -617,7 +619,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T14:31:56-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Mario Sandoval, chef de Coque (dos estrellas Michelin), recuerda la sopa de marisco de su madre. Ella cocinaba con antelación para pasar tiempo con la familia en Navidad."
     },
@@ -630,7 +632,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T13:52:11-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Se filtraron diseño, especificaciones y precio del Motorola Razr Flex 27: costaría 1.799 euros en España y se presentaría el 6 de enero en el CES 2027."
     },
