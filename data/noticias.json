@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T18:22:09-03:00",
+  "actualizado": "2026-12-17T18:58:04-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T08:01:29-03:00",
-      "puntaje": 90,
+      "puntaje": 88,
       "destacada": true,
       "resumen": ""
     },
@@ -34,7 +34,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T13:34:54-03:00",
-      "puntaje": 88,
+      "puntaje": 86,
       "destacada": true,
       "resumen": ""
     },
@@ -51,7 +51,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T10:09:34-03:00",
-      "puntaje": 86,
+      "puntaje": 84,
       "destacada": true,
       "resumen": "Rau dejó el Trabajo por diferencias de política económica en plena crisis de desempleo. Su reemplazo se anunciará mañana a las 08:00."
     },
@@ -67,9 +67,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T19:11:05-03:00",
-      "puntaje": 80,
+      "puntaje": 78,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "c765c1c534",
+      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
+      "bajada": "Después de las diferencias públicas del equipo económico, y de malos indicadores que atizan el descontento ciudadano, el Mandatario tomó la decisión de hacer un cambio en la cartera del Trabajo y…",
+      "url": "https://www.latercera.com/politica/noticia/crisis-de-desempleo-obliga-a-kast-a-realizar-ajuste-en-equipo-economico-e-incorporar-a-politicos-en-su-gabinete/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Ex-Ante"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T21:01:33-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "Kast prepara cambios por el desempleo cercano al 10%: Rau dejaría Trabajo y Mas se quedaría solo con Minería. También sumaría figuras políticas, como los diputados Schalper y Ramírez."
     },
     {
       "id": "577f473d27",
@@ -83,9 +98,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T10:48:19-03:00",
-      "puntaje": 76,
+      "puntaje": 74,
       "destacada": true,
       "resumen": "Burnham propone reemplazar los Lores por un Senado electo de naciones y regiones, que empezaría a funcionar tras las elecciones de 2029."
+    },
+    {
+      "id": "ddaceef8de",
+      "titulo": "Las razones que entregó Rosanna Costa al Senado para explicar el alza de la TPM",
+      "bajada": "La presidenta del Banco Central presentó por última vez en su mandato el Ipom ante la Comisión de Hacienda del Senado. Se refirió a la situación de la inflación y del tipo de cambio. \"Las fuerzas…",
+      "url": "https://www.latercera.com/pulso/noticia/las-razones-que-entrego-rosanna-costa-al-senado-para-explicar-el-alza-de-la-tpm/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T20:56:00-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "d166456337",
@@ -99,7 +129,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T11:41:47-03:00",
-      "puntaje": 74,
+      "puntaje": 72,
       "destacada": false,
       "resumen": ""
     },
@@ -114,7 +144,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T16:44:49-03:00",
-      "puntaje": 73,
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -130,7 +160,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -146,7 +176,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T01:30:01-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -161,8 +191,8 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T16:59:05-03:00",
-      "puntaje": 71,
-      "destacada": true,
+      "puntaje": 69,
+      "destacada": false,
       "resumen": "Huenchumilla renunció a la DC tras meses de reflexión y ya tramitó su salida en el Servel. Dice irse en silencio, aunque critica el rumbo del partido."
     },
     {
@@ -176,8 +206,8 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T07:41:35-03:00",
-      "puntaje": 69,
-      "destacada": true,
+      "puntaje": 67,
+      "destacada": false,
       "resumen": "Las tecnológicas extienden su repunte y el cobre sube más de 3% en Londres, a US$12.000 la tonelada, por anuncios de IA. Hoy el foco está en Micron."
     },
     {
@@ -192,51 +222,25 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T13:07:50-03:00",
-      "puntaje": 68,
+      "puntaje": 66,
       "destacada": false,
       "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
-      "id": "d9d55f080e",
-      "titulo": "Final explicado de 'La bola negra': qué significa la escena de la nieve y cuál es su conexión con la obra de Federico García Lorca",
-      "bajada": "Javier Calvo y Javier Ambrossi explican el significado de una de las escenas más bellas y enigmáticas de ‘La bola negra’.",
-      "url": "https://www.fotogramas.es/noticias-cine/a73921450/la-bola-negra-pelicula-final-explicado-escena-nieve-significado-javis-conexion-obra-federico-garcia-lorca/",
-      "fuente": "Fotogramas",
+      "id": "80f391e238",
+      "titulo": "Antonio Walker confirmado como nuevo presidente de la CPC",
+      "bajada": "El exministro Antonio Walker Prieto fue elegido este jueves como nuevo presidente de la Confederación de la Producción y del Comercio (CPC) para el período 2027-2028, tras una votación de los…",
+      "url": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-confirmado-como-nuevo-presidente-de-la-cpc/2026-12-17/111304.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [
-        "Espinof",
-        "SensaCine"
+        "La Tercera",
+        "Diario Financiero"
       ],
-      "categoria": "cine",
-      "publicado": "2026-12-17T05:01:00-03:00",
-      "puntaje": 67,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "840317903c",
-      "titulo": "“La ciudad está perfecta”, presidente Kast da fuerte espaldarazo al futuro Metro de Antofagasta",
-      "bajada": "El mandatario planteó una alianza público-privada para aprovechar la línea férrea que atraviesa la capital minera. El proyecto contempla 22 estaciones y una cobertura de más de 286 mil habitantes…",
-      "url": "http://www.df.cl/regiones/antofagasta/la-ciudad-esta-perfecta-el-espaldarazo-de-kast-al-futuro-metro-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-17T18:18:39-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-17T11:13:04-03:00",
+      "puntaje": 64,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "21da56cf66",
-      "titulo": "Conexión Kimal-Lo Aguirre cierra financiamiento por US$ 2.095 millones para megalínea que unirá Antofagasta y Santiago",
-      "bajada": "La operación contempla un préstamo principal a siete años, asegurado bajo la modalidad de underwriting por Santander, Mitsubishi UFJ Financial Group (MUFG), Crédit Agricole CIB y Bank of China.",
-      "url": "http://www.df.cl/empresas/energia/conexion-kimal-lo-aguirre-cierra-financiamiento-por-us-2-095-millones-para",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T18:20:35-03:00",
-      "puntaje": 66,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Antonio Walker, de la SNA, fue elegido presidente de la CPC para 2027-2028 y releva a Susana Jiménez. Dice que su prioridad será ayudar a recuperar el empleo."
     },
     {
       "id": "5c49ad0035",
@@ -249,47 +253,58 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T13:55:20-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "c765c1c534",
-      "titulo": "Crisis de desempleo obliga a Kast a realizar ajuste en equipo económico e incorporar a políticos en su gabinete",
-      "bajada": "Después de las diferencias públicas del equipo económico, y de malos indicadores que atizan el descontento ciudadano, el Mandatario tomó la decisión de hacer un cambio en la cartera del Trabajo y…",
-      "url": "https://www.latercera.com/politica/noticia/crisis-de-desempleo-obliga-a-kast-a-realizar-ajuste-en-equipo-economico-e-incorporar-a-politicos-en-su-gabinete/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T21:01:33-03:00",
+      "id": "58c2092cc6",
+      "titulo": "Milei repunta, Kast retrocede, y Bukele y Sheinbaum los de mayor respaldo: la última encuesta de popularidad de la región en 2026",
+      "bajada": "El Presidente argentino volvió a superar los 40 puntos de imagen positiva en la última medición del año de CB Global Data, aunque todavía prevalece el rechazo. El contraste con sus pares del…",
+      "url": "http://www.df.cl/internacional/politica/milei-repunta-kast-retrocede-y-bukele-y-sheinbaum-los-de-mayor-respaldo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T18:44:58-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": "Kast prepara cambios por el desempleo cercano al 10%: Rau dejaría Trabajo y Mas se quedaría solo con Minería. También sumaría figuras políticas, como los diputados Schalper y Ramírez."
+      "resumen": ""
     },
     {
-      "id": "7d92a32dd2",
-      "titulo": "Elliott aumenta la presión sobre PepsiCo y estudia nominaciones al consejo",
+      "id": "9ca29746f0",
+      "titulo": "¿Por qué las acciones de Agility Robotics se disparan hoy?",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/elliott-aumenta-la-presion-sobre-pepsico-y-estudia-nominaciones-al-consejo-3969363",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-agility-robotics-se-disparan-hoy-93CH-3969311",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-17T17:54:54-03:00",
+      "publicado": "2026-12-17T16:30:12-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Agility Robotics subió 21,7% tras reportar más de US$300 millones en pedidos condicionales de su robot Digit 5. Acceso anticipado en 2027."
+    },
+    {
+      "id": "3ee3ed699a",
+      "titulo": "¿Qué pasó con Cali y Armenia? El 42% de los seguros por terremoto se han desembolsado sólo en Risaralda",
+      "bajada": "Los desembolsos crecieron 14,7% entre el dos y el 10 de diciembre, con Risaralda y Valle del Cauca concentrando el grueso de los giros",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/que-paso-con-cali-y-armenia-el-42-de-los-seguros-por-terremoto-se-han-desembolsado-solo-en-risaralda/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T18:25:02-03:00",
       "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "d8827871f5",
-      "titulo": "Wall Street prolonga su recuperación y Nvidia se dispara casi 12% tras anuncios sobre IA",
-      "bajada": "Los anuncios de Apple, Micron y Samsung devolvieron la confianza en la demanda de semiconductores y extendieron la recuperación de Wall Street por segunda jornada consecutiva.",
-      "url": "https://www.bloomberglinea.com/mercados/sp-500-extiende-su-recuperacion-de-la-mano-de-nvidia-y-a-la-espera-de-los-resultados-de-micron/",
-      "fuente": "Bloomberg Línea",
+      "id": "14c6fa74c8",
+      "titulo": "Mientras la tecnología ruge de nuevo, esta acción de chips elegida por IA ya sube un +20% en el mes",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/con-el-resurgir-tecnologico-esta-nueva-accion-de-chips-elegida-por-ia-ya-sube-un-20-en-el-mes-3969466",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-17T18:03:04-03:00",
+      "publicado": "2026-12-17T18:32:46-03:00",
       "puntaje": 62,
       "destacada": false,
       "resumen": ""
@@ -305,7 +320,33 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:19:16-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d8827871f5",
+      "titulo": "Wall Street prolonga su recuperación y Nvidia se dispara casi 12% tras anuncios sobre IA",
+      "bajada": "Los anuncios de Apple, Micron y Samsung devolvieron la confianza en la demanda de semiconductores y extendieron la recuperación de Wall Street por segunda jornada consecutiva.",
+      "url": "https://www.bloomberglinea.com/mercados/sp-500-extiende-su-recuperacion-de-la-mano-de-nvidia-y-a-la-espera-de-los-resultados-de-micron/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T18:03:04-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7d92a32dd2",
+      "titulo": "Elliott intensifica la presión sobre PepsiCo y estudia candidatos para su consejo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/elliott-aumenta-la-presion-sobre-pepsico-y-estudia-nominaciones-al-consejo-3969363",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T17:54:54-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -318,7 +359,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T17:32:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6172f83ffe",
+      "titulo": "Timothée Chalamet, a Matthew McConaughey: \"Nunca podré agradecerte lo suficiente tu cercanía cuando no tenías por qué tenerla; me cambió la vida\"",
+      "bajada": "Mañana, 18 de diciembre, es la fecha marcada por Warner Bros. para el estreno de 'Dune: Parte 3' , la tercera y última entrega de la saga dirigida magistralmente por Denis Villeneuve , que nos…",
+      "url": "https://www.espinof.com/actores-y-actrices/timothee-chalamet-a-matthew-mcconaughey-nunca-podre-agradecerte-suficiente-tu-cercania-cuando-no-tenias-que-tenerla-me-cambio-vida",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-17T18:31:00-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -333,22 +387,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T12:33:50-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "554c481e4f",
-      "titulo": "Los rendimientos canadienses se disparan mientras los traders abandonan los bonos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-se-disparan-mientras-los-traders-abandonan-los-bonos-3969328",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T17:03:31-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Los rendimientos canadienses subieron por ventas de bonos. Canadá y EE.UU. retomarían pronto las conversaciones por un acuerdo comercial."
     },
     {
       "id": "2aa4aea3c1",
@@ -359,50 +400,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-17T18:01:05-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "dee6b1c6a0",
-      "titulo": "Lista de todos los personajes que aparecen en 'Vengadores: Doomsday'",
-      "bajada": "Este jueves 17 de diciembre llega a los cines la nueva aventura de los superhéroes dirigida por los hermanos Russo",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237651/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-17T04:58:52-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "La película de los Russo, con Robert Downey Jr. como Doom, llega hoy a cines. Suma 600.000 entradas en España y se espera más taquilla en Navidad."
-    },
-    {
-      "id": "9ca29746f0",
-      "titulo": "¿Por qué las acciones de Agility Robotics se disparan hoy?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-agility-robotics-se-disparan-hoy-93CH-3969311",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T16:30:12-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Agility Robotics subió 21,7% tras reportar más de US$300 millones en pedidos condicionales de su robot Digit 5. Acceso anticipado en 2027."
-    },
-    {
-      "id": "7e3c071c8c",
-      "titulo": "Reservas del BCRA suben US$1.300 millones tras el ingreso del desembolso del FMI",
-      "bajada": "Las reservas internaciones de la autoridad monetaria treparon con fuerza este jueves tras el ingreso de unos US$845 millones del FMI",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/reservas-del-bcra-suben-us1300-millones-tras-el-ingreso-del-desembolso-del-fmi/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T16:48:38-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Las reservas del BCRA subieron US$1.326 millones, a US$51.574 millones, tras un desembolso del FMI. El Gobierno busca fondos para pagar a bonistas el 9 de enero."
     },
     {
       "id": "7e998eaf0f",
@@ -413,7 +413,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T17:28:20-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -426,7 +426,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T17:29:06-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -441,48 +441,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T01:16:02-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Blizzard admite que actualizar cada ocho semanas afectó la calidad de World of Warcraft. Retrasa el parche Eclipse a mediados de febrero de 2027 y rebajará la dificultad de las nuevas bandas."
-    },
-    {
-      "id": "31845ef3df",
-      "titulo": "PDVSA revela algunos datos sobre cuánto petróleo exportó Venezuela al cierre de 2026",
-      "bajada": "El dato fue divulgado por su presidente, Héctor Obregón, durante un balance de la industria petrolera presentado el 16 de diciembre.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/pdvsa-revela-algunos-datos-de-cuanto-petroleo-exporto-venezuela-al-cierre-del-2026/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T16:28:58-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "12239f0e1e",
-      "titulo": "¿Por qué se dispara hoy la acción de Galaxy Digital?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-galaxy-digital-93CH-3969313",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T16:32:20-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Galaxy Digital subió 14,4% tras la confirmación de ERCOT para sus centros de datos Helios I y II en Texas (1,63 GW). Otros dos esperan confirmación formal."
-    },
-    {
-      "id": "6d31c19118",
-      "titulo": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
-      "bajada": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer…",
-      "url": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "El Gobierno español da hasta octubre de 2029 a las plantas de biomasa de la subasta de 2022 por retrasos en la red. Si no cumplen, perderán su régimen económico."
     },
     {
       "id": "783f37e05c",
@@ -495,9 +456,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:56:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "6d31c19118",
+      "titulo": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
+      "bajada": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer…",
+      "url": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T17:00:59-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El Gobierno español da hasta octubre de 2029 a las plantas de biomasa de la subasta de 2022 por retrasos en la red. Si no cumplen, perderán su régimen económico."
     },
     {
       "id": "85a1bba297",
@@ -508,7 +482,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T16:54:05-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -521,7 +495,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T17:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -534,7 +508,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T17:00:30-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Las 10 mayores criptos subieron: Ethena lideró con 16,78% y Bitcoin avanzó 4,32%. Hubo liquidaciones por más de US$500 millones."
     },
@@ -547,7 +521,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-17T17:31:05-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -560,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T14:01:47-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -573,7 +547,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Kojima dijo a la revista anan que OD, su juego de terror para Xbox, entra en su fase más avanzada. Podría salir en 2027, sin fecha confirmada."
     },
@@ -588,22 +562,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:15:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Brad Bird estrena en Netflix 'Ray Gunn', neo-noir futurista con Sam Rockwell y Scarlett Johansson. La crítica la ve ambiciosa y entretenida, pero con un misterio previsible."
-    },
-    {
-      "id": "8860ae5184",
-      "titulo": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una paguita\"",
-      "bajada": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los trabajadores…",
-      "url": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T16:01:57-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
     {
       "id": "c1c67ca838",
@@ -614,9 +575,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T13:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "8860ae5184",
+      "titulo": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una paguita\"",
+      "bajada": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los trabajadores…",
+      "url": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T16:01:57-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
     {
       "id": "6a9d9fefbc",
@@ -627,7 +601,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T15:01:54-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
     },
@@ -640,22 +614,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:35:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
     },
     {
-      "id": "7d1e66aa31",
-      "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
-      "bajada": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una…",
-      "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
-      "fuente": "Xataka",
+      "id": "2b9cdedabe",
+      "titulo": "'Desmadre en la granja' lo dice todo con su título. El clásico de George Orwell no necesitaba una adaptación con chistes de pedos y su propia versión de Elon Musk",
+      "bajada": "Conocemos mucho mejor a Andy Serkis por su faceta de actor, aunque lleva ya más de una década trabajando como director. Se ha atrevido en el terreno de la animación en un par de ocasiones, primero…",
+      "url": "https://www.espinof.com/criticas/desmadre-granja-dice-todo-su-titulo-no-para-bien-ciertamente-clasico-george-orwell-no-necesitaba-adaptacion-chistes-pedos-su-propio-elon-musk",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T14:28:34-03:00",
+      "categoria": "cine",
+      "publicado": "2026-12-17T16:31:04-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
+      "resumen": "Andy Serkis dirige esta animación basada en Orwell, que llega a cines el 18 de diciembre. La crítica la ve irregular: mezcla alegoría con humor infantil sin acierto."
+    },
+    {
+      "id": "38471fba52",
+      "titulo": "Wall Street crea una cadena de producción para las demandas por daños",
+      "bajada": "Los bufetes de abogados no pueden recurrir a las salidas a Bolsa para captar capital nuevo, pero la ‘start up’ de IA Atticor ha encontrado una solución intrigante. Leer",
+      "url": "https://www.expansion.com/economia/financial-times/2026/12/17/wall-street-crea-cadena-produccion-demandas-danos.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T14:50:10-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "954d976b62",
@@ -666,9 +653,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:16:02-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
+    },
+    {
+      "id": "7d1e66aa31",
+      "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
+      "bajada": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una…",
+      "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T14:28:34-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
     },
     {
       "id": "2fe626e106",
@@ -679,35 +679,35 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Allstate informó a la SEC que la caída de noviembre se debió a ciberataques que cree impulsados por IA. Afectó atención al cliente y venta de pólizas; no está claro si hubo robo de datos."
     },
     {
-      "id": "1fb1b1cd63",
-      "titulo": "No eres solo tú: un fallo en móviles Samsung Galaxy provoca cuelgues al instalar apps de la Play Store",
-      "bajada": "Si tu Samsung Galaxy sufre cuelgues o reinicios repentinos cuando intentas instalar apps de la Play Store, no estás solo. Usuarios de algunos modelos de la marca coreana reportan fallos al tratar de…",
-      "url": "https://hipertextual.com/mobile/fallo-samsung-galaxy-instalar-apps-play-store/",
-      "fuente": "Hipertextual",
+      "id": "a7b8d8c644",
+      "titulo": "Kiki, albañila con 20 años de experiencia: \"No hay jóvenes en la construcción porque no quieren estudiar ni trabajar\"",
+      "bajada": "Cristina Moya tenía unos 23 años cuando empezó a buscar trabajo en la construcción. No tenía familiares que se dedicaran a este oficio, pero había conseguido entrar en una escuela donde pasó dos…",
+      "url": "https://www.genbeta.com/actualidad/kiki-albanila-20-anos-experiencia-no-hay-jovenes-construccion-porque-no-quieren-estudiar-trabajar",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-17T14:34:16-03:00",
-      "puntaje": 50,
+      "publicado": "2026-12-17T14:31:59-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Kiki, albañila con 20 años de oficio, lamenta la falta de relevo en la construcción. Sin embargo, los menores de 30 años en el sector suben 10,3% en un año, hasta 181.006 trabajadores."
     },
     {
-      "id": "d39603ee6a",
-      "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
-      "bajada": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces…",
-      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
-      "fuente": "Xataka",
+      "id": "85fb73bb31",
+      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
+      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
+      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-17T09:31:59-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-17T09:01:59-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": "Un periodista de Xataka creó con Claude un widget del tiempo para Android e iPhone. Requiere un plan de pago y los widgets se actualizan cada 15 a 60 minutos."
+      "resumen": ""
     }
   ]
 }
