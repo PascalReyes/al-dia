@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T23:21:44-03:00",
+  "actualizado": "2026-12-17T00:21:01-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,25 +17,25 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T13:30:05-03:00",
-      "puntaje": 88,
+      "puntaje": 84,
       "destacada": true,
       "resumen": "La Cámara aprobó con 98 votos a favor y 20 en contra la prórroga solicitada por Kast. El ministro Arrau dijo que el Gobierno no prevé levantar la medida en el corto o mediano plazo."
     },
     {
-      "id": "ccc71a75e8",
-      "titulo": "Rosanna Costa en su último Ipom: agradeció a Bachelet y Piñera, y llamó a que más mujeres participen en matemáticas y ciencias",
-      "bajada": "En su presentación ante la Comisión de Hacienda del Senado, la presidenta del Banco Central repasó sus cinco años al mando de la entidad, y sostuvo que la economía se ha debilitado durante el año…",
-      "url": "https://www.latercera.com/pulso/noticia/rosanna-costa-en-su-ultimo-ipom-agradecio-a-bachelet-y-pinera-y-llamo-a-que-mas-mujeres-participen-en-matematicas-y-ciencias/",
-      "fuente": "La Tercera",
+      "id": "840f6840d4",
+      "titulo": "Los mayores ganadores del acuerdo comercial que De La Espriella cerró con Estados Unidos",
+      "bajada": "Las empresas del agro colombiano con actividades de exportación a Estados Unidos tendrán un respiro con el Acuerdo de Comercio Recíproco",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-mayores-ganadores-del-acuerdo-comercial-que-de-la-espriella-cerro-con-estados-unidos/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [
-        "Diario Financiero",
-        "Ex-Ante"
+        "France 24",
+        "DW Español"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T12:21:03-03:00",
-      "puntaje": 78,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T20:53:31-03:00",
+      "puntaje": 76,
       "destacada": true,
-      "resumen": "En su último Ipom ante el Senado, Rosanna Costa afirmó que la economía se debilitó y la inflación subió. Dejará el Banco Central el 3 de febrero de 2027."
+      "resumen": "El acuerdo comercial de Colombia con EE.UU. elimina aranceles a flores, confecciones y otros productos. Unos US$2.100 millones dejarán de pagar la sobretasa; las flores serían lo más beneficiado."
     },
     {
       "id": "cdf0679f6e",
@@ -49,9 +49,25 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T13:48:00-03:00",
-      "puntaje": 78,
+      "puntaje": 75,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "ccc71a75e8",
+      "titulo": "Rosanna Costa en su último Ipom: agradeció a Bachelet y Piñera, y llamó a que más mujeres participen en matemáticas y ciencias",
+      "bajada": "En su presentación ante la Comisión de Hacienda del Senado, la presidenta del Banco Central repasó sus cinco años al mando de la entidad, y sostuvo que la economía se ha debilitado durante el año…",
+      "url": "https://www.latercera.com/pulso/noticia/rosanna-costa-en-su-ultimo-ipom-agradecio-a-bachelet-y-pinera-y-llamo-a-que-mas-mujeres-participen-en-matematicas-y-ciencias/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Ex-Ante"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T12:21:03-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "En su último Ipom ante el Senado, Rosanna Costa afirmó que la economía se debilitó y la inflación subió. Dejará el Banco Central el 3 de febrero de 2027."
     },
     {
       "id": "3e6d0dda5f",
@@ -65,7 +81,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T12:01:56-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
     },
@@ -81,7 +97,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T09:10:09-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "El Banco Central proyecta que la economía chilena caerá 0,5% en 2026 y recortó el crecimiento de 2027 a 1,75%-2,75%. Subió la inflación esperada a 5% y la TPM a 4,75%."
     },
@@ -96,7 +112,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T00:38:59-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -112,7 +128,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-16T10:00:22-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Strategy compró 500 BTC por US$23,8 millones y suma 853.500 BTC. Además usó US$307 millones en recomprar acciones preferentes y amplió su programa de recompra a US$5.000 millones."
     },
@@ -128,7 +144,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T14:31:12-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "Kast pidió al Senado aprobar a Fontaine, de 72 años, para el cupo de Costa, quien deja el cargo el 3 de febrero. Basta mayoría simple, y si el Senado no responde en 30 días se da por aprobado."
     },
@@ -143,24 +159,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T18:01:46-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "La Corte de Casación rechazó los recursos constitucionales de Le Pen. Verá su apelación el 4 de marzo de 2027, antes de la elección, y podría inhabilitarla pese a que lidera las encuestas."
     },
     {
-      "id": "840f6840d4",
-      "titulo": "Los mayores ganadores del acuerdo comercial que De La Espriella cerró con Estados Unidos",
-      "bajada": "Las empresas del agro colombiano con actividades de exportación a Estados Unidos tendrán un respiro con el Acuerdo de Comercio Recíproco",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-mayores-ganadores-del-acuerdo-comercial-que-de-la-espriella-cerro-con-estados-unidos/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-16T20:53:31-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": "El acuerdo comercial de Colombia con EE.UU. elimina aranceles a flores, confecciones y otros productos. Unos US$2.100 millones dejarán de pagar la sobretasa; las flores serían lo más beneficiado."
+      "id": "150a0c72f5",
+      "titulo": "Senado aprueba propuesta del gobierno para inyectar hasta US$15 millones a TVN pese a reparos del oficialismo",
+      "bajada": "La propuesta del Ejecutivo fue respaldada por 26 votos a favor, cinco en contra y una abstención. La entrega de los recursos estará condicionada a la presentación de un presupuesto de caja y un plan…",
+      "url": "https://www.latercera.com/politica/noticia/senado-aprueba-inyeccion-de-hasta-us15-millones-a-tvn-pese-a-reparos-del-oficialismo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T23:41:02-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "af3f119103",
@@ -174,24 +188,24 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T06:00:00-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": false,
       "resumen": "Según Invecq, la actividad argentina habría crecido entre 0,3% y 0,6% en octubre, lo que podría sacar al país de la recesión técnica en el cuarto trimestre."
     },
     {
-      "id": "1ce1d58ebf",
-      "titulo": "Ministro Rau lamenta falta recursos para reforzar los subsidios al empleo: “La crítica es gratis y gobernar es costoso”",
-      "bajada": "El titular del Trabajo respondió a los cuestionamientos al Plan Chile Despega y dijo que, con más financiamiento, optaría por entregar al menos 200 mil subsidios y por pagarlos durante ocho a diez…",
-      "url": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
+      "id": "e957f61761",
+      "titulo": "Quiroz: “Los cambios de gabinete los decide el Presidente, quiénes, cuándo, y cómo”",
+      "bajada": "El ministro de Hacienda, Jorge Quiroz, evitó referirse a la eventual salida de su par de Trabajo, Tomás Rau.",
+      "url": "https://www.latercera.com/pulso/noticia/quiroz-los-cambios-de-gabinete-los-decide-el-presidente-quienes-cuando-y-como/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-16T13:03:38-03:00",
-      "puntaje": 67,
+      "publicado": "2026-12-16T16:21:20-03:00",
+      "puntaje": 64,
       "destacada": false,
-      "resumen": "El ministro Rau dice que Trabajo no tiene recursos para reforzar los subsidios al empleo, con desempleo de 10%. Con más fondos daría 200 mil subsidios de mayor duración."
+      "resumen": ""
     },
     {
       "id": "e31e7bdd3f",
@@ -202,35 +216,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T22:38:10-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": "El Senado declaró inadmisible el IFE para cesantes que había agregado la oposición. El proyecto vuelve a la Cámara; si esta no acepta el cambio, la diferencia pasará a una comisión mixta."
-    },
-    {
-      "id": "65a84c88b3",
-      "titulo": "La UE arropa a Ucrania e insta a Rusia a poder negociar la paz en G20",
-      "bajada": "El presidente del Consejo Europeo, António Costa, reivindicó hoy que \"la voz de Ucrania estuvo presente\" en la cumbre del G20.",
-      "url": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T22:33:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "06f2e5e161",
-      "titulo": "Senador Saavedra (PS) señala que salida de Juan Luis Castro “se estiró demasiado”: “Hay tragos amargos que se tienen que tomar rapidito”",
-      "bajada": "El parlamentario también marcó distancia con el IFE para cesantes aprobado en la Cámara de Diputados, asegurando que es \"inconstitucional\".",
-      "url": "https://www.latercera.com/politica/noticia/senador-saavedra-ps-por-renuncia-de-de-juan-luis-castro-creo-que-se-estiro-demasiado/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T08:43:34-03:00",
       "puntaje": 62,
       "destacada": false,
-      "resumen": "El senador Saavedra dijo que la salida de Castro de la presidencia del comité socialista tardó demasiado y dañará al partido. Además calificó de inconstitucional el IFE para cesantes y pidió negociar."
+      "resumen": "El Senado declaró inadmisible el IFE para cesantes que había agregado la oposición. El proyecto vuelve a la Cámara; si esta no acepta el cambio, la diferencia pasará a una comisión mixta."
     },
     {
       "id": "f0b417623e",
@@ -243,9 +231,50 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T16:59:09-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "928d5d9111",
+      "titulo": "📷 En imágenes: el último adiós al cacique Raoni Metuktire, la voz global de la Amazonía",
+      "bajada": "",
+      "url": "https://www.france24.com/es/diaporama/20261216-en-im%C3%A1genes-el-%C3%BAltimo-adi%C3%B3s-al-cacique-raoni-metuktire-la-voz-global-de-la-amazon%C3%ADa?dp=1",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T20:20:21-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d370b8dc8b",
+      "titulo": "Santos y sus socios aprueban una inversión de ~14.000 millones de dólares en Papua LNG",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/santos-y-sus-socios-aprueban-una-inversion-de-14000-millones-de-dolares-en-papua-lng-3968261",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-16T23:26:36-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "06f2e5e161",
+      "titulo": "Senador Saavedra (PS) señala que salida de Juan Luis Castro “se estiró demasiado”: “Hay tragos amargos que se tienen que tomar rapidito”",
+      "bajada": "El parlamentario también marcó distancia con el IFE para cesantes aprobado en la Cámara de Diputados, asegurando que es \"inconstitucional\".",
+      "url": "https://www.latercera.com/politica/noticia/senador-saavedra-ps-por-renuncia-de-de-juan-luis-castro-creo-que-se-estiro-demasiado/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T08:43:34-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "El senador Saavedra dijo que la salida de Castro de la presidencia del comité socialista tardó demasiado y dañará al partido. Además calificó de inconstitucional el IFE para cesantes y pidió negociar."
     },
     {
       "id": "42de67e79a",
@@ -258,24 +287,9 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-16T18:46:22-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "La Bolsa de Colombia sumó dos ETF de VanEck sobre centros de datos y robótica, con exposición a Nvidia, Broadcom y ASML. Ofrecen acceso a la inteligencia artificial desde el mercado local."
-    },
-    {
-      "id": "133427d12a",
-      "titulo": "SpaceX se asocia con Broadcom para desarrollar un chip de IA personalizado",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/spacex-se-asocia-con-broadcom-para-desarrollar-un-chip-de-ia-personalizado-3968138",
-      "fuente": "Investing.com",
-      "otras_fuentes": [
-        "Hipertextual"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-16T19:03:11-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Según Reuters, SpaceX desarrolla con Broadcom un chip de IA propio para depender menos de Nvidia. La producción empezaría a mediados de 2028 y la fabricaría TSMC."
     },
     {
       "id": "cd3a990fb4",
@@ -286,35 +300,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T21:40:36-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "El ministro Arenas reconoció que el Gobierno conocía la querella contra el exministro Poduje desde hace más de cuatro meses. Tras allanamientos de la PDI en el Minvu, Poduje entregó su celular."
-    },
-    {
-      "id": "0138b43ae8",
-      "titulo": "Permisos, pareos y firmas: el viaje a Tanzania que expone el desorden administrativo en el Senado",
-      "bajada": "Cuatro senadores viajaron en octubre a África en una misma misión oficial, pero utilizaron tres criterios distintos respecto de los permisos constitucionales. El caso de… Lee la nota completa en…",
-      "url": "https://www.ex-ante.cl/politica/permisos-pareos-tanzania-desorden-senado/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T21:25:14-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0049861b23",
-      "titulo": "Reajuste salarial del sector público avanza en el Senado, pero con rechazo al IFE laboral",
-      "bajada": "A tercer trámite despachó este miércoles la Sala de la Cámara Alta el proyecto misceláneo que mejora los salarios de funcionarios del Estado. Esto se respaldó por 44 votos a favor y el solo voto en…",
-      "url": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-salarial-del-sector-publicoavanza-en-el-senado-pero-con-rechazo",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-16T21:59:57-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "El Senado despachó a tercer trámite el reajuste con 44 votos a favor y uno en contra. La oposición intentó reponer el IFE para cesantes, pero no pasó la admisibilidad y se ratificó su eliminación."
     },
     {
       "id": "08c23a4e10",
@@ -327,7 +315,33 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T18:47:27-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0049861b23",
+      "titulo": "Reajuste salarial del sector público avanza en el Senado, pero con rechazo al IFE laboral",
+      "bajada": "A tercer trámite despachó este miércoles la Sala de la Cámara Alta el proyecto misceláneo que mejora los salarios de funcionarios del Estado. Esto se respaldó por 44 votos a favor y el solo voto en…",
+      "url": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-salarial-del-sector-publicoavanza-en-el-senado-pero-con-rechazo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-16T21:59:57-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El Senado despachó a tercer trámite el reajuste con 44 votos a favor y uno en contra. La oposición intentó reponer el IFE para cesantes, pero no pasó la admisibilidad y se ratificó su eliminación."
+    },
+    {
+      "id": "267a2a4679",
+      "titulo": "Acción de Micron sube 8% por acuerdo con Apple, pero ¿los resultados impulsarán el rally o lo hundirán?",
+      "bajada": "Las acciones de Micron subieron tras un acuerdo de $8.5 mil millones con Apple. ¿Puede el informe de resultados del jueves mantener el rally? El post Acción de Micron sube 8% por acuerdo con Apple…",
+      "url": "https://es.beincrypto.com/micron-resultados-impulsan-o-hunden-accion/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T23:11:00-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -340,7 +354,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T22:50:27-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -353,7 +367,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-16T21:47:10-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -366,22 +380,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-16T22:01:37-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Trump anunció que Microsoft y Amazon firmarán el acuerdo voluntario de seguridad en IA que ya suscribieron Alphabet, Nvidia, Meta, OpenAI y otras. Una norma obligatoria requeriría al Congreso."
-    },
-    {
-      "id": "03c8b3b495",
-      "titulo": "Hace 5 años, la demo gráfica de Matrix nos hizo soñar con el futuro de los videojuegos. Hoy GTA 6 la supera",
-      "bajada": "¿Te acuerdas de lo que pasó en diciembre de 2021? En ese mes, Epic Games sorprendió a los jugadores y publicó una demo de The Matrix Awakens en PS5 y XBOX Series X|S . Fue una demostración jugable…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hace-5-anos-demo-grafica-matrix-nos-hizo-sonar-futuro-videojuegos-hoy-gta-6-supera",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T22:24:14-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Digital Foundry comparó GTA 6 con la demo The Matrix Awakens en Xbox Series X: el juego de Rockstar la supera, con esa calidad en mundo abierto completo y rendimiento más estable."
     },
     {
       "id": "88e3d8c60e",
@@ -392,22 +393,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T22:05:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4bd09d04d2",
-      "titulo": "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
-      "bajada": "Las acciones bancarias pusieron fin a una racha récord de 12 días a la baja, pero una curva de rendimiento plana y el riesgo cibernético mantienen a los prestamistas en un mercado bajista. El post…",
-      "url": "https://es.beincrypto.com/acciones-bancarias-mercado-bajista-curva-de-rendimiento/",
-      "fuente": "BeInCrypto",
+      "id": "03c8b3b495",
+      "titulo": "Hace 5 años, la demo gráfica de Matrix nos hizo soñar con el futuro de los videojuegos. Hoy GTA 6 la supera",
+      "bajada": "¿Te acuerdas de lo que pasó en diciembre de 2021? En ese mes, Epic Games sorprendió a los jugadores y publicó una demo de The Matrix Awakens en PS5 y XBOX Series X|S . Fue una demostración jugable…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hace-5-anos-demo-grafica-matrix-nos-hizo-sonar-futuro-videojuegos-hoy-gta-6-supera",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T21:30:00-03:00",
-      "puntaje": 54,
+      "categoria": "gaming",
+      "publicado": "2026-12-16T22:24:14-03:00",
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Digital Foundry comparó GTA 6 con la demo The Matrix Awakens en Xbox Series X: el juego de Rockstar la supera, con esa calidad en mundo abierto completo y rendimiento más estable."
     },
     {
       "id": "9810c31e22",
@@ -421,7 +422,33 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:01:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "34819e53a0",
+      "titulo": "SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo",
+      "bajada": "SpaceX estaría desarrollando su primer chip de IA en colaboración con Broadcom. La compañía liderada por Elon Musk quiere reducir su dependencia de NVIDIA y fabricar sus propios procesadores…",
+      "url": "https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T20:30:41-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4bd09d04d2",
+      "titulo": "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
+      "bajada": "Las acciones bancarias pusieron fin a una racha récord de 12 días a la baja, pero una curva de rendimiento plana y el riesgo cibernético mantienen a los prestamistas en un mercado bajista. El post…",
+      "url": "https://es.beincrypto.com/acciones-bancarias-mercado-bajista-curva-de-rendimiento/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T21:30:00-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -434,7 +461,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T20:48:35-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -449,35 +476,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T08:33:57-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El CEO de Saber Interactive espera que el remake de KOTOR sea enorme. El protagonista tendrá voz completa y el juego dejará el sistema de reglas de D&D, aunque conservará la esencia del combate."
-    },
-    {
-      "id": "94c1676337",
-      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
-      "bajada": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de…",
-      "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T19:39:35-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Jack Clark, de Anthropic, dice que la singularidad comenzó este verano; otros expertos lo ven ciencia ficción. Anthropic admite que sus modelos aún no crean a sus sucesores sin ayuda humana."
-    },
-    {
-      "id": "0954bdcbeb",
-      "titulo": "BNB, Solana y Cardano preparan nuevas defensas contra amenazas digitales",
-      "bajada": "El desafío no es solo evitar hackeos: también deben prepararse para una tecnología que podría dejar obsoletas sus defensas actuales. La nota BNB, Solana y Cardano preparan nuevas defensas contra…",
-      "url": "https://www.criptonoticias.com/tecnologia/bnb-solana-cardano-preparan-nuevas-defensas-contra-amenazas/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T20:24:09-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "BNB Chain evalúa un modo silencioso de emergencia que frenaría transacciones por dos horas. Solana y Cardano trabajan en defensas ante la computación cuántica."
     },
     {
       "id": "da4ebdb1d7",
@@ -491,9 +492,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-16T11:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Pearl Abyss mostró un nuevo gameplay de DokeV, mundo abierto de criaturas ambientado en una ciudad costera coreana. Es su prioridad tras Crimson Desert; saldría en el segundo semestre de 2028."
+    },
+    {
+      "id": "94c1676337",
+      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+      "bajada": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de…",
+      "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T19:39:35-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Jack Clark, de Anthropic, dice que la singularidad comenzó este verano; otros expertos lo ven ciencia ficción. Anthropic admite que sus modelos aún no crean a sus sucesores sin ayuda humana."
     },
     {
       "id": "986159161f",
@@ -506,7 +520,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
     },
@@ -519,7 +533,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T18:54:17-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -532,7 +546,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T19:54:27-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Un empresario de Kansas que litiga sin abogado contra Airbnb dejó que Codex accediera a documentos confidenciales. La jueza le prohibió usar IA con ellos y le ordenó pagar costos."
     },
@@ -545,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T18:25:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Google sumó a Gemini Notebook los resúmenes de audio inmersivos, que convierten documentos en narraciones con música, efectos y varias voces. Se despliega en beta y de forma gradual."
     },
@@ -558,7 +572,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T19:59:55-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Emily Blunt dijo a GQ que nunca mandó callar a Nolan en Oppenheimer; solo le pidió no ponerle límites antes de encontrar el ritmo. Desde entonces es un chiste entre ambos."
     },
@@ -571,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-16T19:15:58-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Sandfall Interactive, creadora de Clair Obscur: Expedition 33, parecería preparar un gran anuncio para 2028, según pistas de la comunidad como el concierto final del 28 de julio de 2028."
     },
@@ -584,7 +598,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T17:30:05-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Cuatro fiscales generales de EE. UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por desarrollar IA insegura y piden supervisión independiente, citando un incidente de julio."
     },
@@ -597,20 +611,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T19:01:57-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Penélope Cruz pidió incluir en La invitación una escena donde su personaje se enoja con Hawk por corregirle el inglés, inspirada en su experiencia. El reparto también ayudó a replantear el final."
     },
     {
-      "id": "f4d0f5f630",
-      "titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
-      "bajada": "La compañía pública denuncia el caso, en el que se ha visto comprometida al menos la plataforma de reservas de los aparcamientos",
-      "url": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
+      "id": "b40790681c",
+      "titulo": "CEO de Nvidia admite más relaciones con mujeres extranjeras, según NYT",
+      "bajada": "El director ejecutivo de Nvidia, Jensen Huang, admitió ante el Congreso haber mantenido relaciones sexuales con más mujeres extranjeras de las que había reconocido anteriormente, informó The New…",
+      "url": "https://www.dw.com/es/ceo-de-nvidia-admite-más-relaciones-con-mujeres-extranjeras-según-nyt/a-80238250?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-16T16:24:29-03:00",
-      "puntaje": 45,
+      "publicado": "2026-12-16T07:28:00-03:00",
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -623,7 +639,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T17:32:08-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Según Bloomberg, solo 3 de las 269 tiendas de Apple en EE. UU. entregan el Vision Pro comprado en línea, desde febrero de 2027. Apple apostaría por gafas inteligentes y podría descontinuarlo."
     },
@@ -636,7 +652,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T18:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Peter Jackson tomó un relato de los Cuentos inconclusos de Tolkien para explicar por qué Galadriel da tres cabellos a Gimli. El gesto simboliza la reconciliación entre elfos y enanos."
     },
@@ -649,7 +665,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T16:49:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Aena y SEUR confirman accesos no autorizados que filtraron datos personales, aunque Aena afirma que no afectó la operación aeroportuaria. Ocurre en una oleada de ciberataques en España."
     },
@@ -662,7 +678,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T15:05:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Google presentó Gemini Titanium, una IA de ciberseguridad que halló más de 100 vulnerabilidades zero-day. Solo estará disponible para organizaciones del programa Fairwind."
     },
@@ -675,35 +691,24 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T16:01:56-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Encarna Rodríguez, con discapacidad visual y vecina de Roses (Girona), entrena con Quark, un labrador guía, y pide no distraerlo ni acariciarlo mientras trabaja."
     },
     {
-      "id": "b37875aced",
-      "titulo": "\"La Brando de nuestra generación\": Kurt Russell y Robert Redford coinciden en que es la mejor actriz desde Marlon Brando",
-      "bajada": "Durante décadas, Marlon Brando ha sido considerado uno de los grandes referentes de la interpretación . Su trabajo en películas como ' El padrino ' (1972), donde dio vida a Vito Corleone, marcó a…",
-      "url": "https://www.espinof.com/actores-y-actrices/brando-nuestra-generacion-kurt-russell-robert-redford-coinciden-que-mejor-actriz-marlon-brando",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
+      "id": "3cd3bb5b02",
+      "titulo": "Crítica 'Vengadores: Doomsday': una película fea y barroca con una acción climática cada quince minutos y algún que otro instante potente",
+      "bajada": "Este jueves 17 de diciembre llega a los cines la nueva entrega del Universo Cinematográfico de Marvel. Las primeras críticas ya han salido y son mixtas",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237434/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
       "categoria": "cine",
-      "publicado": "2026-12-16T16:30:00-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-16T03:44:08-03:00",
+      "puntaje": 39,
       "destacada": false,
-      "resumen": "Kurt Russell y Robert Redford consideran a Meryl Streep la mejor actriz desde Marlon Brando. Streep suma 21 nominaciones al Oscar y tres estatuillas."
-    },
-    {
-      "id": "e77841abec",
-      "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
-      "bajada": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy…",
-      "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T10:16:00-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "Un usuario rompió una factura en 112 trozos y fotografió las piezas. GPT-6.3 Astra recuperó la mayor parte de los datos, aunque depende de tener todas las piezas y buenas imágenes."
+      "resumen": ""
     }
   ]
 }
