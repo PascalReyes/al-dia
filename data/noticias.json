@@ -1,26 +1,43 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T16:21:49-03:00",
+  "actualizado": "2026-12-17T17:22:21-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "c9cbb64eab",
-      "titulo": "PASO: Gobierno de Milei logra suspender elecciones primarias de 2027 tras votación en Diputados",
-      "bajada": "El oficialismo en la Cámara baja obtuvo las voluntades que necesitaba para volver a suspender las primarias. La votación cosechó 139 votos afirmativos, 113 negativos y 1 abstención.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paso-gobierno-de-milei-logra-suspender-elecciones-primarias-de-2027-tras-votacion-en-diputados/",
-      "fuente": "Bloomberg Línea",
+      "id": "c63e8d338f",
+      "titulo": "Donald Trump veta ley de transparencia en el caso Jeffrey Epstein",
+      "bajada": "El proyecto buscaba reforzar los mecanismos para exigir al Departamento de Justicia la entrega de documentos sobre Epstein.",
+      "url": "https://www.dw.com/es/donald-trump-veta-ley-de-transparencia-en-el-caso-jeffrey-epstein/a-80246791?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "El País América",
         "France 24",
-        "Diario Financiero",
-        "BBC Mundo"
+        "El País América",
+        "BBC Mundo",
+        "Diario Financiero"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-16T17:32:02-03:00",
-      "puntaje": 98,
+      "publicado": "2026-12-17T02:38:00-03:00",
+      "puntaje": 95,
       "destacada": true,
-      "resumen": "Diputados aprobó con 139 votos la reforma que suspende las PASO de 2027 en Argentina. Ya tenía media sanción del Senado; el Gobierno proyecta ahorrar entre US$200 y 250 millones."
+      "resumen": ""
+    },
+    {
+      "id": "7442ca52e9",
+      "titulo": "Tomás Rau confirma su salida del Ministerio del Trabajo en medio de crisis de desempleo",
+      "bajada": "El ahora exministro argumentó que su salida se debió a diferencias de criterio \"respecto de decisiones y prioridades de política económica y presupuestaria\" que afectaron tanto a su cartera \"como al…",
+      "url": "https://www.latercera.com/politica/noticia/kast-acepta-renuncia-de-rau-al-ministerio-del-trabajo-en-medio-de-crisis-de-desempleo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Cooperativa",
+        "Ex-Ante"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T10:09:34-03:00",
+      "puntaje": 90,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "f1f1e2df67",
@@ -35,7 +52,39 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T08:01:29-03:00",
-      "puntaje": 86,
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3ed12a96b9",
+      "titulo": "Las acciones tecnológicas amplían su repunte e impulsan al cobre en los mercados internacionales",
+      "bajada": "El dólar opera a la baja a la espera de decisiones de bancos centrales en Europa.",
+      "url": "http://www.df.cl/primer-click/las-acciones-tecnologicas-amplian-su-repunte-e-impulsan-al-cobre-en-los",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Bloomberg Línea",
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T07:41:35-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "577f473d27",
+      "titulo": "Reforma histórica: Burnham propone abolir la Cámara de los Lores y crear un Senado electo",
+      "bajada": "El primer ministro británico, Andy Burnham, presentó este jueves un plan a diez años para transformar el país que incluye una reforma profunda del Parlamento: suprimir la actual Cámara de los Lores…",
+      "url": "https://www.france24.com/es/europa/20261217-el-primer-ministro-brit%C3%A1nico-propone-reemplazar-la-c%C3%A1mara-de-los-lores-por-un-senado-electo",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T10:48:19-03:00",
+      "puntaje": 80,
       "destacada": true,
       "resumen": ""
     },
@@ -51,7 +100,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T11:41:47-03:00",
-      "puntaje": 81,
+      "puntaje": 77,
       "destacada": true,
       "resumen": ""
     },
@@ -67,9 +116,26 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 79,
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "c9cbb64eab",
+      "titulo": "PASO: Gobierno de Milei logra suspender elecciones primarias de 2027 tras votación en Diputados",
+      "bajada": "El oficialismo en la Cámara baja obtuvo las voluntades que necesitaba para volver a suspender las primarias. La votación cosechó 139 votos afirmativos, 113 negativos y 1 abstención.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paso-gobierno-de-milei-logra-suspender-elecciones-primarias-de-2027-tras-votacion-en-diputados/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "El País América",
+        "France 24",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T17:32:02-03:00",
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": "Diputados aprobó con 139 votos la reforma que suspende las PASO de 2027 en Argentina. Ya tenía media sanción del Senado; el Gobierno proyecta ahorrar entre US$200 y 250 millones."
     },
     {
       "id": "79156c1bbf",
@@ -83,7 +149,23 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T01:30:01-03:00",
-      "puntaje": 78,
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d9d55f080e",
+      "titulo": "Final explicado de 'La bola negra': qué significa la escena de la nieve y cuál es su conexión con la obra de Federico García Lorca",
+      "bajada": "Javier Calvo y Javier Ambrossi explican el significado de una de las escenas más bellas y enigmáticas de ‘La bola negra’.",
+      "url": "https://www.fotogramas.es/noticias-cine/a73921450/la-bola-negra-pelicula-final-explicado-escena-nieve-significado-javis-conexion-obra-federico-garcia-lorca/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [
+        "Espinof",
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-17T05:01:00-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -99,8 +181,8 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T13:07:50-03:00",
-      "puntaje": 73,
-      "destacada": true,
+      "puntaje": 70,
+      "destacada": false,
       "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
@@ -114,8 +196,23 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T13:33:27-03:00",
-      "puntaje": 73,
-      "destacada": true,
+      "puntaje": 69,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3e25bb814e",
+      "titulo": "Wall Street sube casi 3% con el liderazgo de las acciones tecnológicas antes de los resultados de Micron",
+      "bajada": "En Chile, el IPSA cerró con un leve avance de 0,1%, principalmente gracias a los buenos desempeños de acciones como Bci, Santander y SQM-B. Estos aseguraron el saldo positivo del índice, que tuvo 18…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-sjcov",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T16:32:11-03:00",
+      "puntaje": 69,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -130,39 +227,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T11:13:04-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "782d4b977a",
-      "titulo": "Tras crisis en el norte por El Niño, amplían capturas pesqueras para artesanales",
-      "bajada": "Desde el próximo lunes, los pescadores artesanales podrán capturas especies nuevas sin contar con autorización. Las vedas, en tanto, empezarán entre viernes y lunes próximo. “Necesitamos una…",
-      "url": "https://www.latercera.com/pulso/noticia/tras-crisis-pesquera-en-el-norte-por-el-nino-subpesca-autorizara-la-captura-de-especies-nuevas-y-levantara-vedas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T11:48:32-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": "Subpesca autorizó de forma excepcional capturar especies nuevas y adelantará el fin de vedas de erizo y pulpo en el norte, para dar ingresos a pescadores artesanales golpeados por El Niño."
-    },
-    {
-      "id": "48bec30652",
-      "titulo": "Tenpo comienza a operar como el primer neobanco de Chile",
-      "bajada": "\"Esto nos permite ofrecer una oferta de productos más amplia que la que teníamos hasta ahora\", dijo Fernando Araya, CEO y cofundador de Tenpo.",
-      "url": "https://www.latercera.com/pulso/noticia/tenpo-comienza-a-operar-como-el-primer-neobanco-de-chile/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T15:20:04-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": "Antonio Walker, de la SNA, fue elegido presidente de la CPC para 2027-2028 y releva a Susana Jiménez. Dice que su prioridad será ayudar a recuperar el empleo."
     },
     {
       "id": "902e7575ed",
@@ -177,9 +244,35 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T08:45:50-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": false,
       "resumen": "Bruselas sancionó a TikTok por no mitigar los riesgos de su diseño adictivo en menores, en especial el scroll infinito. Debe presentar un plan de cambios antes de mayo de 2027 o habrá más multas."
+    },
+    {
+      "id": "a7ffe798d2",
+      "titulo": "Presupuesto 2027: TC rechaza requerimiento por uso de fondos espejo por los gobiernos regionales en iniciativas ajenas a transporte",
+      "bajada": "La iniciativa de diputados del Partido Republicano, Partido Nacional Libertario, Partido Cristiano de Chile y el Partido de la Gente buscaba que el tribunal declarara la inconstitucionalidad de…",
+      "url": "https://www.latercera.com/politica/noticia/presupuesto-2027-tc-rechaza-requerimiento-por-uso-de-fondos-espejo-por-los-gobiernos-regionales-en-iniciativas-ajenas-a-transporte/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T16:46:22-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3d0c91573c",
+      "titulo": "Senador Huenchumilla renuncia a la DC: “Hemos terminado sin horizontes, sin rumbo fijo”",
+      "bajada": "El legislador, en una declaración pública, señala que fue un proceso de meses, “de reflexión, de dudas, y sin duda doloroso”.",
+      "url": "https://www.latercera.com/politica/noticia/senador-huenchumilla-renuncia-a-la-dc-hemos-terminado-sin-horizontes-sin-rumbo-fijo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T16:59:05-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c765c1c534",
@@ -192,24 +285,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T21:01:33-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": false,
       "resumen": "Kast prepara cambios por el desempleo cercano al 10%: Rau dejaría Trabajo y Mas se quedaría solo con Minería. También sumaría figuras políticas, como los diputados Schalper y Ramírez."
-    },
-    {
-      "id": "427c19a87a",
-      "titulo": "Trasfondo: Kast paga el precio de no haber hecho a tiempo los cambios que el oficialismo pedía",
-      "bajada": "Los 15 diputados oficialistas que se sumaron al IFE del PC y FA lograron en 48 horas las medidas que su sector pedía hace meses.… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/politica/kast-paga-por-no-hacer-tiempo-cambios/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T21:28:58-03:00",
-      "puntaje": 68,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "2ef1a11be5",
@@ -222,7 +300,20 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:19:16-03:00",
-      "puntaje": 68,
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "766047f5b1",
+      "titulo": "Tornado provoca daños en viviendas y deja una persona lesionada en Puerto Montt con vientos de más 100 km por hora",
+      "bajada": "El fenómeno, registrado en el sector alto de la ciudad, se produjo a eso de las 14:20 horas, en medio de un sistema frontal que afecta a la zona. Unidades de emergencia y las autoridades trabajan…",
+      "url": "http://www.df.cl/regiones/los-lagos/tornado-deja-viviendas-damnificadas-y-una-persona-lesionada-en-puerto-montt",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T16:50:39-03:00",
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
@@ -235,22 +326,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T16:00:00-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bd6f86f653",
-      "titulo": "Núñez y Mirosevic avanzan en acuerdo para destrabar reforma migratoria",
-      "bajada": "En la reunión de comités de este jueves, los comités parlamentarios resolvieron formalmente que el Senado verá la reforma constitucional el próximo lunes, como primer punto en tabla, sin el informe…",
-      "url": "https://www.latercera.com/politica/noticia/nunez-y-mirosevic-avanzan-en-acuerdo-por-reforma-migratoria/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T16:00:00-03:00",
-      "puntaje": 67,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La diputada Paulina Muñoz y la exsubsecretaria Quintana se querellaron por falsificación de instrumento público por el retiro de permisos de dos senadores. Ahora debe investigar el Ministerio Público."
     },
     {
       "id": "8a0d9fa95d",
@@ -263,7 +341,74 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T12:33:50-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7e3c071c8c",
+      "titulo": "Reservas del BCRA suben US$1.300 millones tras el ingreso del desembolso del FMI",
+      "bajada": "Las reservas internaciones de la autoridad monetaria treparon con fuerza este jueves tras el ingreso de unos US$845 millones del FMI",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/reservas-del-bcra-suben-us1300-millones-tras-el-ingreso-del-desembolso-del-fmi/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T16:48:38-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "554c481e4f",
+      "titulo": "Los rendimientos canadienses se disparan mientras los traders abandonan los bonos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/los-rendimientos-canadienses-se-disparan-mientras-los-traders-abandonan-los-bonos-3969328",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T17:03:31-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "dee6b1c6a0",
+      "titulo": "Lista de todos los personajes que aparecen en 'Vengadores: Doomsday'",
+      "bajada": "Este jueves 17 de diciembre llega a los cines la nueva aventura de los superhéroes dirigida por los hermanos Russo",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237651/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "3DJuegos"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-17T04:58:52-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9ca29746f0",
+      "titulo": "¿Por qué las acciones de Agility Robotics se disparan hoy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-agility-robotics-se-disparan-hoy-93CH-3969311",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T16:30:12-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6d31c19118",
+      "titulo": "España acaba de dar tres años más a sus plantas de biomasa: la transición energética también necesita tiempo para llegar a la red",
+      "bajada": "Construir una planta de energía renovable no solo es instalar maquinaria en un terreno y empezar a producir electricidad. También hacen falta otras cuestiones como conseguir los permisos, disponer…",
+      "url": "https://www.xataka.com/energia/espana-acaba-dar-tres-anos-a-sus-plantas-biomasa-transicion-energetica-tambien-necesita-tiempo-para-llegar-a-red",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T17:00:59-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -278,23 +423,46 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T01:16:02-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "Blizzard admite que actualizar cada ocho semanas afectó la calidad de World of Warcraft. Retrasa el parche Eclipse a mediados de febrero de 2027 y rebajará la dificultad de las nuevas bandas."
     },
     {
-      "id": "c63e8d338f",
-      "titulo": "Donald Trump veta ley de transparencia en el caso Jeffrey Epstein",
-      "bajada": "El proyecto buscaba reforzar los mecanismos para exigir al Departamento de Justicia la entrega de documentos sobre Epstein.",
-      "url": "https://www.dw.com/es/donald-trump-veta-ley-de-transparencia-en-el-caso-jeffrey-epstein/a-80246791?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "BBC Mundo",
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-17T02:38:00-03:00",
-      "puntaje": 63,
+      "id": "12239f0e1e",
+      "titulo": "¿Por qué se dispara hoy la acción de Galaxy Digital?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-galaxy-digital-93CH-3969313",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T16:32:20-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "516ec8c5b8",
+      "titulo": "Resumen cripto del 17 de diciembre: jornada en verde, Ethena +17 %",
+      "bajada": "🆕 Jornada en verde: 10 de las 10 mayores criptomonedas suben en las últimas 24 horas. Ethena lidera las subidas (+16,78%) y Bitcoin gana un 4,32% hasta 42.772 €.",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-17/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T17:00:30-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b2d69ccdcb",
+      "titulo": "Worldcoin dejó de escanear ojos en Argentina",
+      "bajada": "El proyecto, que registró cerca de tres millones de personas en el país, se queda sin personal en territorio argentino. La nota Worldcoin dejó de escanear ojos en Argentina se publicó primero en…",
+      "url": "https://www.criptonoticias.com/tecnologia/worldcoin-dejo-escanear-ojos-argentina/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T17:06:20-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -309,22 +477,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:56:00-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "c6ab734ab0",
-      "titulo": "Citi revela sus valores de software e IA preferidos tras cumbre de IA",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/citi-revela-sus-valores-de-software-e-ia-preferidos-tras-cumbre-de-ia-3969277",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T14:45:30-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Citi destaca a Snowflake, Palantir, MongoDB y Microsoft como sus apuestas de software e IA para 2027 tras el AI Summit de Nueva York. Es más cauteloso con Salesforce y ServiceNow."
     },
     {
       "id": "1151f50e3f",
@@ -335,46 +490,59 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T16:03:16-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "El director de B2BPRO plantea que las empresas deben convertir la reputación personal de sus directivos en un activo. Recomienda constancia, síntesis y presencia en video en LinkedIn y YouTube."
+    },
+    {
+      "id": "955439ed40",
+      "titulo": "Sheinbaum destacó el cierre de 5 granjas clandestinas de minería de criptomonedas",
+      "bajada": "La presidente de México atribuyó estas granjas a la delincuencia organizada y explicó que mantienen un monitoreo sobre el consumo eléctrico. La nota Sheinbaum destacó el cierre de 5 granjas…",
+      "url": "https://www.criptonoticias.com/regulacion/sheinbaum-destaco-cierre-5-granjas-clandestinas-mineria-criptomonedas/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T16:40:28-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "04e51d8eb0",
-      "titulo": "Argentina no usará el swap con Estados Unidos para recomprar deuda, aclara Luis Caputo",
-      "bajada": "El ministro de Economía explicó que esos fondos solo serán utilizados, de ser necesario, para estabilizar el tipo de cambio.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-no-usara-el-swap-con-estados-unidos-para-recomprar-deuda-aclara-luis-caputo/",
-      "fuente": "Bloomberg Línea",
+      "id": "85a1bba297",
+      "titulo": "La actualización poscuántica de Binance está completada en un 80%, con un comodín estadounidense",
+      "bajada": "Binance dice que su renovación post-cuántica está terminada en un 80%. La única parte que cualquiera puede testear funciona en Amazon. Esto es lo que cambió. El post La actualización poscuántica de…",
+      "url": "https://es.beincrypto.com/binance-actualizaciones-poscuanticas-80-completadas/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T15:25:11-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2026-12-17T16:54:05-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "aa2dabdb8f",
-      "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-      "bajada": "La mayoría de los pasajeros viajó sin miedo, a pesar de que el tren se detuvo, por un problema técnico, a la altura de Adamuz, donde ocurrió el primer accidente en enero",
-      "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
-      "fuente": "El País",
+      "id": "334b1eb4bd",
+      "titulo": "El nuevo juego de Kojima para XBOX podría estar más cerca de lo que pensábamos, aunque el japonés sigue jugando al despiste",
+      "bajada": "A estas alturas, sabemos más de cómo quiere hacernos pasar miedo Hideo Kojima con OD que de cómo se juega a su próximo videojuego. Desde su presentación en los The Game Awards 2023 , el japonés ha…",
+      "url": "https://www.3djuegos.com/juegos/nuevo-videojuego-de-hideo-kojima/noticias/nuevo-juego-kojima-para-xbox-podria-estar-cerca-que-pensabamos-japones-sigue-jugando-al-despiste",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T15:31:05-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-17T17:00:59-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "78f3f63218",
-      "titulo": "Nvidia estudia compartir ingresos en centros de datos fuera de EE.UU.",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/nvidia-estudia-compartir-ingresos-en-centros-de-datos-fuera-de-eeuu-3969298",
-      "fuente": "Investing.com",
+      "id": "a447b80dcf",
+      "titulo": "Las Rebajas de Invierno 2026 de Steam ya están aquí y te hemos seleccionado las mejores ofertas en la tienda de Valve",
+      "bajada": "Algo que no podía faltar antes de que acabara el año eran las Rebajas de Invierno de Steam . Como ya es habitual en este tipo de promociones, miles de videojuegos de todos los géneros han reducido…",
+      "url": "https://www.vidaextra.com/pc/rebajas-invierno-2026-steam-estan-aqui-te-hemos-seleccionado-mejores-ofertas-tienda-valve",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T15:51:12-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-17T16:38:30-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -387,63 +555,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T16:01:57-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5e674e58df",
-      "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
-      "bajada": "Apple parece estar dejando morir al Vision Pro, sin que por ahora exista un anuncio o despedida formal. Un nuevo reporte de Bloomberg indica que apenas un puñado tiendas de la empresa en Estados…",
-      "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T17:32:08-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Según Bloomberg, solo 3 de 269 tiendas de Apple en EE.UU. entregan el Vision Pro comprado en línea, con retiros en febrero de 2027. Apple se enfocaría en gafas inteligentes."
-    },
-    {
-      "id": "270b344140",
-      "titulo": "Tokenización de deuda: Euroclear y Banque de France",
-      "bajada": "🆕 Euroclear y el Banco de Francia lanzan infraestructura DLT para pagarés comerciales en un mercado de 300.000 millones de euros con liquidación mayorista.",
-      "url": "https://news.bit2me.com/euroclear-banque-de-france-deuda-tokenizada/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T16:00:25-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ff6f34e391",
-      "titulo": "\"Usar IA es obligatorio. Negarse tiene consecuencias\": Paradox amenaza a sus trabajadores que no quieren usar IA",
-      "bajada": "La directiva de Paradox Interactive ha amenazado con \"consecuencias\" a los trabajadores que se nieguen a emplear herramientas de IA generativa, según informa Vertical Slice . Leer más",
-      "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T16:08:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "598025e26b",
-      "titulo": "La llegada de Zootrópolis a Kingdom Hearts 4 ha reavivado una de las mayores ilusiones de los fans. Lo más interesante es lo que todavía no se ha anunciado",
-      "bajada": "Kingdom Hearts 4 partía con cierta desventaja : enganchar de nuevo a aquellos fans que durante la tercera entrega sintieron que se perdía cierta esencia característica de la saga. La ausencia de…",
-      "url": "https://www.3djuegos.com/juegos/kingdom-hearts-4/noticias/llegada-zootropolis-a-kingdom-hearts-4-ha-reavivado-mayores-ilusiones-fans-interesante-que-todavia-no-se-ha-anunciado",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T16:16:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
     {
       "id": "7777332c5b",
@@ -456,7 +570,46 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:15:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Brad Bird estrena en Netflix 'Ray Gunn', neo-noir futurista con Sam Rockwell y Scarlett Johansson. La crítica la ve ambiciosa y entretenida, pero con un misterio previsible."
+    },
+    {
+      "id": "270b344140",
+      "titulo": "Tokenización de deuda: Euroclear y Banque de France",
+      "bajada": "🆕 Euroclear y el Banco de Francia lanzan infraestructura DLT para pagarés comerciales en un mercado de 300.000 millones de euros con liquidación mayorista.",
+      "url": "https://news.bit2me.com/euroclear-banque-de-france-deuda-tokenizada/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T16:00:25-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El Banco de Francia y Euroclear lanzaron una plataforma DLT de pagarés tokenizados, con ocho emisores iniciales. Migrarán a 2028 todo el mercado NEU CP, de unos 300.000 millones de euros."
+    },
+    {
+      "id": "ff6f34e391",
+      "titulo": "\"Usar IA es obligatorio. Negarse tiene consecuencias\": Paradox amenaza a sus trabajadores que no quieren usar IA",
+      "bajada": "La directiva de Paradox Interactive ha amenazado con \"consecuencias\" a los trabajadores que se nieguen a emplear herramientas de IA generativa, según informa Vertical Slice . Leer más",
+      "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T16:08:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2b9cdedabe",
+      "titulo": "'Desmadre en la granja' lo dice todo con su título. El clásico de George Orwell no necesitaba una adaptación con chistes de pedos y su propia versión de Elon Musk",
+      "bajada": "Conocemos mucho mejor a Andy Serkis por su faceta de actor, aunque lleva ya más de una década trabajando como director. Se ha atrevido en el terreno de la animación en un par de ocasiones, primero…",
+      "url": "https://www.espinof.com/criticas/desmadre-granja-dice-todo-su-titulo-no-para-bien-ciertamente-clasico-george-orwell-no-necesitaba-adaptacion-chistes-pedos-su-propio-elon-musk",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-17T16:31:04-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -469,22 +622,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T15:01:54-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
-    },
-    {
-      "id": "a9c924f07c",
-      "titulo": "Los fundadores de Two Sigma buscan valoración muy superior a 20.000 millones en venta de participación",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/los-fundadores-de-two-sigma-buscan-valoracion-muy-superior-a-20000-millones-en-venta-de-participacion-3969291",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T15:13:43-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "43b7ea4f39",
@@ -495,104 +635,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:35:00-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cdc5927d4f",
-      "titulo": "Bitcoin cae con Wall Street, pero no sube con él",
-      "bajada": "Datos de 2026 muestran que las recuperaciones bursátiles no logran impulsar a bitcoin, en un mercado marcado por la debilidad de la demanda. La nota Bitcoin cae con Wall Street, pero no sube con él…",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-cae-wall-street-pero-no-sube/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T15:48:33-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4259b610b2",
-      "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
-      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
-      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "WWWhat's new"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-16T17:30:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Cuatro fiscales generales de EE.UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por IA que, dicen, podría eludir controles. Piden supervisión independiente y más cómputo para seguridad."
-    },
-    {
-      "id": "bd77dd67c5",
-      "titulo": "Las primeras reacciones a la serie de Harry Potter ya están aquí y el personaje más polémico de HBO se ha llevado la mayor ovación",
-      "bajada": "Apenas quedan unos días para que podamos volver a Hogwarts y comprobar qué es lo que HBO Max ha hecho con el universo de Harry Potter . Sin embargo, algunas personas y críticos ya han tenido la…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/primeras-reacciones-a-serie-harry-potter-estan-aqui-personaje-polemico-hbo-se-ha-llevado-mayor-ovacion",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [
-        "Vida Extra"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T08:00:02-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Los críticos valoran muy bien los dos primeros episodios de la serie de HBO, con ovación para el Snape de Paapa Essiedu. Estrenan el 25 de diciembre en HBO Max; el resto, semanal desde el 4 de enero."
-    },
-    {
-      "id": "4c0b8250ec",
-      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
-      "bajada": "En la antesala del cambio de gabinete, al interior de RN y la UDI se han desatado conversaciones para intentar definir quiénes sucederán a los diputados una vez que dejen sus escaños. En el primer…",
-      "url": "https://www.latercera.com/politica/noticia/quienes-seran-los-reemplazos-de-guillermo-ramirez-y-diego-schalper-en-la-camara-de-diputados/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T13:30:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "RN y la UDI dan por hecha la salida de Ramírez y Schalper de la Cámara al ser ministros. Suenan Martorell o Hadad por Schalper, y Pía Margarit por Ramírez; aún no hay decisión."
-    },
-    {
-      "id": "f5edad7498",
-      "titulo": "El tráfico en autopistas de Vinci cae un 6,2% en noviembre por los altos precios del combustible",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-trafico-en-autopistas-de-vinci-cae-un-62-en-noviembre-por-los-altos-precios-del-combustible-3969279",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T14:47:42-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "El tráfico en las autopistas interurbanas de Vinci en Francia bajó 6,2% en noviembre: los vehículos ligeros cayeron 8,1% por el combustible más caro; los pesados subieron 3,5%."
-    },
-    {
-      "id": "954d976b62",
-      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
-      "bajada": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas . Pero en poco más de un año de vida de Switch 2 son ya varias…",
-      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T15:16:02-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
-    },
-    {
-      "id": "34d542e074",
-      "titulo": "Argentina da un paso clave hacia su primera computadora cuántica",
-      "bajada": "La CNEA fabricó en Bariloche los primeros qubits superconductores del país, avanzando hacia un procesador propio. La nota Argentina da un paso clave hacia su primera computadora cuántica se publicó…",
-      "url": "https://www.criptonoticias.com/tecnologia/argentina-paso-clave-primera-computadora-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T15:39:03-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
     },
     {
       "id": "7d1e66aa31",
@@ -603,22 +648,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:28:34-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
     },
     {
-      "id": "8a5924f912",
-      "titulo": "'Dune: Parte Tres' no es el cierre que merecía la trilogía. Un espectáculo audiovisual arrollador que descarrila con su gestión del punto de vista",
-      "bajada": "Tras alzarse como una de las grandes voces del cine independiente con maravillas como 'Incendies' o 'Enemy' , Denis Villeneuve ha terminado proyectándose, junto a la escala de sus proyectos, hasta…",
-      "url": "https://www.espinof.com/criticas/dune-parte-tres-no-cierre-que-merecia-trilogia-espectaculo-audiovisual-arrollador-que-descarrila-su-gestion-punto-vista",
-      "fuente": "Espinof",
+      "id": "954d976b62",
+      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
+      "bajada": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas . Pero en poco más de un año de vida de Switch 2 son ya varias…",
+      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T15:32:04-03:00",
-      "puntaje": 57,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T15:16:02-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
     },
     {
       "id": "2fe626e106",
@@ -629,7 +674,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Allstate informó a la SEC que la caída de noviembre se debió a ciberataques que cree impulsados por IA. Afectó atención al cliente y venta de pólizas; no está claro si hubo robo de datos."
     },
@@ -642,72 +687,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T14:31:59-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Kiki, albañila con 20 años de oficio, lamenta la falta de relevo en la construcción. Sin embargo, los menores de 30 años en el sector suben 10,3% en un año, hasta 181.006 trabajadores."
     },
     {
-      "id": "4dadfe056f",
-      "titulo": "Buscan corroborar el hallazgo de IA que encendió las alarmas en Bitcoin",
-      "bajada": "Mientras OpenAI y Anthropic mantienen sus descubrimientos criptográficos en reserva, el trabajo de Kaiyi Zhang es sometido a una revisión pública. La nota Buscan corroborar el hallazgo de IA que…",
-      "url": "https://www.criptonoticias.com/tecnologia/buscan-corroborar-hallazgo-ia-zhang-alarmas-bitcoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T12:23:06-03:00",
-      "puntaje": 53,
+      "id": "4259b610b2",
+      "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
+      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
+      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "WWWhat's new"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-16T17:30:00-03:00",
+      "puntaje": 45,
       "destacada": false,
-      "resumen": "Un investigador de Tsinghua creó un método creado con IA contra el logaritmo discreto en curvas elípticas, base de Bitcoin. Su verificación no tiene revisión externa ni prueba de que vulnere la red."
+      "resumen": "Cuatro fiscales generales de EE.UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por IA que, dicen, podría eludir controles. Piden supervisión independiente y más cómputo para seguridad."
     },
     {
-      "id": "b2dc2ead3c",
-      "titulo": "2021 to THRIVE 2026: seguimiento de la expansión de Zoomex en los mercados",
-      "bajada": "En noviembre de 2021, un equipo con experiencia en grandes exchanges globales lanzó Zoomex, una plataforma de trading centrada en derivados cripto. Un mes después obtuvo su registro MSB. Para enero…",
-      "url": "https://es.beincrypto.com/expansion-zoomex-2021-2026-varios-mercados/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T14:00:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b661314f93",
-      "titulo": "Esta serie de solo seis episodios convierte la muerte de un oso en un fascinante thriller criminal. Me cuesta creer que esté basada en un caso real",
-      "bajada": "La muerte de un oso puede parecer, a simple vista, un suceso bastante alejado de los grandes thrillers criminales. Sin embargo, lo que ocurrió en el Valle de Arán durante el confinamiento de 2020…",
-      "url": "https://www.espinof.com/criticas/esta-serie-solo-seis-episodios-convierte-muerte-oso-fascinante-thriller-criminal-me-cuesta-creer-que-este-basada-caso-real",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T14:02:04-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Miniserie de seis episodios de Movistar Plus, con Eduard Fernández, inspirada en la muerte del oso Cachou en el Valle de Arán en 2020 y en el conflicto entre ganaderos, ecologistas y autoridades."
-    },
-    {
-      "id": "c53343372f",
-      "titulo": "El consejo que Robin Williams y Dustin Hoffman dieron al niño de 'Hook' sobre Hollywood: \"Sal de aquí mientras puedas\"",
-      "bajada": "Trabajar con grandes estrellas de Hollywood puede marcar una carrera, pero también puede cambiar por completo el rumbo de una vida. Charlie Korsmo, uno de los jóvenes actores que participó en 'Hook'…",
-      "url": "https://www.espinof.com/actores-y-actrices/consejo-que-robin-williams-dustin-hoffman-dieron-al-nino-hook-hollywood-sal-aqui-puedas",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T13:31:56-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Charlie Korsmo, el niño de 'Hook' (1991), cuenta que Robin Williams y Dustin Hoffman le aconsejaron dejar Hollywood. Les hizo caso: abandonó la actuación y se dedicó al derecho."
-    },
-    {
-      "id": "85fb73bb31",
-      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
-      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
-      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
-      "fuente": "Genbeta",
+      "id": "d39603ee6a",
+      "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
+      "bajada": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces…",
+      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-17T09:01:59-03:00",
-      "puntaje": 44,
+      "publicado": "2026-12-17T09:31:59-03:00",
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     }
