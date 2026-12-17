@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-16T22:21:41-03:00",
+  "actualizado": "2026-12-16T22:45:39-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,23 +17,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T13:30:05-03:00",
-      "puntaje": 91,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "cdf0679f6e",
-      "titulo": "Cuatro muertos en ataque “por error” de Israel contra puesto de la ONU",
-      "bajada": "Un proyectil de artillería golpeó contra instalaciones de la UNDOF, en el sur de Siria. Hay al menos doce personas heridas, algunas de ellas de gravedad.",
-      "url": "https://www.dw.com/es/cuatro-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24",
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T13:48:00-03:00",
-      "puntaje": 82,
+      "puntaje": 90,
       "destacada": true,
       "resumen": ""
     },
@@ -49,9 +33,25 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T12:21:03-03:00",
-      "puntaje": 81,
+      "puntaje": 80,
       "destacada": true,
       "resumen": "En su último Ipom ante el Senado, Rosanna Costa afirmó que la economía se debilitó y la inflación subió. Dejará el Banco Central el 3 de febrero de 2027."
+    },
+    {
+      "id": "cdf0679f6e",
+      "titulo": "Cuatro muertos en ataque “por error” de Israel contra puesto de la ONU",
+      "bajada": "Un proyectil de artillería golpeó contra instalaciones de la UNDOF, en el sur de Siria. Hay al menos doce personas heridas, algunas de ellas de gravedad.",
+      "url": "https://www.dw.com/es/cuatro-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T13:48:00-03:00",
+      "puntaje": 80,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "0b5c5634ac",
@@ -65,7 +65,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T09:10:09-03:00",
-      "puntaje": 79,
+      "puntaje": 77,
       "destacada": true,
       "resumen": "El Banco Central proyecta que la economía chilena caerá 0,5% en 2026 y recortó el crecimiento de 2027 a 1,75%-2,75%. Subió la inflación esperada a 5% y la TPM a 4,75%."
     },
@@ -81,7 +81,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-16T10:00:22-03:00",
-      "puntaje": 75,
+      "puntaje": 74,
       "destacada": true,
       "resumen": "Strategy compró 500 BTC por US$23,8 millones y suma 853.500 BTC. Además usó US$307 millones en recomprar acciones preferentes y amplió su programa de recompra a US$5.000 millones."
     },
@@ -97,7 +97,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T14:31:12-03:00",
-      "puntaje": 74,
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
     },
@@ -112,24 +112,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T18:01:46-03:00",
-      "puntaje": 74,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "a1ea80a559",
-      "titulo": "Alessandri tras fallidas gestiones por lista de unidad en la UDI: “A veces en los partidos es buena la competencia”",
-      "bajada": "Tras inscribir junto a Pablo Longueira su candidatura a la directiva del gremialismo, el diputado delineó los desafíos que espera asumir al frente de la colectividad y planteó la necesidad de…",
-      "url": "https://www.latercera.com/politica/noticia/alessandri-tras-fallidas-gestiones-por-lista-de-unidad-en-la-udi-a-veces-en-los-partidos-es-buena-la-competencia/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T00:37:23-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": "Alessandri y Longueira inscribieron lista para la UDI tras fracasar el acuerdo con Hube y Sanhueza por las vicepresidencias. Las internas son el 16 de enero."
     },
     {
       "id": "840f6840d4",
@@ -142,7 +127,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T20:53:31-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true,
       "resumen": "El acuerdo comercial de Colombia con EE.UU. elimina aranceles a flores, confecciones y otros productos. Unos US$2.100 millones dejarán de pagar la sobretasa; las flores serían lo más beneficiado."
     },
@@ -157,7 +142,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T13:03:38-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "El ministro Rau dice que Trabajo no tiene recursos para reforzar los subsidios al empleo, con desempleo de 10%. Con más fondos daría 200 mil subsidios de mayor duración."
     },
@@ -173,19 +158,32 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T06:00:00-03:00",
-      "puntaje": 69,
-      "destacada": false,
+      "puntaje": 68,
+      "destacada": true,
       "resumen": "Según Invecq, la actividad argentina habría crecido entre 0,3% y 0,6% en octubre, lo que podría sacar al país de la recesión técnica en el cuarto trimestre."
     },
     {
-      "id": "85dd187e2c",
-      "titulo": "¿La guerra híbrida afecta también a América Latina?",
-      "bajada": "La guerra híbrida está transformando las estrategias del crimen organizado en América Latina. En países como Colombia, México y Ecuador, los grupos armados combinan violencia, tecnología, corrupción…",
-      "url": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina",
-      "fuente": "France 24",
+      "id": "e31e7bdd3f",
+      "titulo": "Triunfo legislativo para Quiroz: Senado rechaza admisibilidad de IFE para cesantes y devuelve proyecto de reajuste a la Cámara",
+      "bajada": "Las indicaciones impulsadas por el PC y el Frente Amplio habían sido respaldadas el lunes por un grupo de diputados oficialistas, lo que motivó una serie de gestiones del ministro de Hacienda para…",
+      "url": "https://www.latercera.com/politica/noticia/triunfo-legislativo-para-quiroz-senado-rechaza-admisibilidad-de-ife-para-cesantes-y-devuelve-proyecto-de-reajuste-a-la-camara/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T22:38:10-03:00",
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "65a84c88b3",
+      "titulo": "La UE arropa a Ucrania e insta a Rusia a poder negociar la paz en G20",
+      "bajada": "El presidente del Consejo Europeo, António Costa, reivindicó hoy que \"la voz de Ucrania estuvo presente\" en la cumbre del G20.",
+      "url": "https://www.dw.com/es/la-ue-arropa-a-ucrania-e-insta-a-rusia-a-poder-negociar-la-paz-en-g20/a-80246465?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-16T22:12:00-03:00",
+      "publicado": "2026-12-16T22:33:00-03:00",
       "puntaje": 66,
       "destacada": false,
       "resumen": ""
@@ -199,7 +197,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T08:43:34-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
@@ -214,7 +212,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-16T16:59:09-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
@@ -229,9 +227,35 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-16T18:46:22-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": false,
       "resumen": "La Bolsa de Colombia sumó dos ETF de VanEck sobre centros de datos y robótica, con exposición a Nvidia, Broadcom y ASML. Ofrecen acceso a la inteligencia artificial desde el mercado local."
+    },
+    {
+      "id": "cd3a990fb4",
+      "titulo": "Arenas: Querella contra Poduje \"se conocía desde hace más de cuatro meses\"",
+      "bajada": "El ministro Secretario General de Gobierno, Gonzalo Arenas, reconoció este miércoles que el Gobierno conocía la querella contra el extitular de Vivienda y Urbanismo, Iván Poduje, por los eventuales…",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/arenas-querella-contra-poduje-se-conocia-desde-hace-mas-de-cuatro/2026-12-16/214036.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T21:40:36-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "85dd187e2c",
+      "titulo": "¿La guerra híbrida afecta también a América Latina?",
+      "bajada": "La guerra híbrida está transformando las estrategias del crimen organizado en América Latina. En países como Colombia, México y Ecuador, los grupos armados combinan violencia, tecnología, corrupción…",
+      "url": "https://www.france24.com/es/video/20261217-la-guerra-h%C3%ADbrida-afecta-tambi%C3%A9n-a-am%C3%A9rica-latina",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-16T22:12:00-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "133427d12a",
@@ -244,22 +268,9 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-16T19:03:11-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "Según Reuters, SpaceX desarrolla con Broadcom un chip de IA propio para depender menos de Nvidia. La producción empezaría a mediados de 2028 y la fabricaría TSMC."
-    },
-    {
-      "id": "cd3a990fb4",
-      "titulo": "Arenas: Querella contra Poduje \"se conocía desde hace más de cuatro meses\"",
-      "bajada": "El ministro Secretario General de Gobierno, Gonzalo Arenas, reconoció este miércoles que el Gobierno conocía la querella contra el extitular de Vivienda y Urbanismo, Iván Poduje, por los eventuales…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/arenas-querella-contra-poduje-se-conocia-desde-hace-mas-de-cuatro/2026-12-16/214036.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-16T21:40:36-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "0138b43ae8",
@@ -270,7 +281,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T21:25:14-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
@@ -283,19 +294,6 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T21:59:57-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "01f40d7252",
-      "titulo": "El opositor venezolano Perkins Rocha rechaza el discurso del perdón oficialista y reclama justicia y responsabilidades",
-      "bajada": "El asesor jurídico de María Corina Machado relata su paso por El Helicoide tras ser liberado de su arresto domiciliario y agradece a Washington su intervención del 3 de enero",
-      "url": "https://elpais.com/america/2026-12-17/el-opositor-venezolano-perkins-rocha-rechaza-el-discurso-del-perdon-oficialista-y-reclama-justicia-y-responsabilidades.html",
-      "fuente": "El País América",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T21:22:19-03:00",
       "puntaje": 63,
       "destacada": false,
       "resumen": ""
@@ -311,7 +309,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T18:47:27-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -324,7 +322,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-16T22:01:37-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -337,7 +335,33 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-16T21:47:10-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "88e3d8c60e",
+      "titulo": "Krinsky de BTIG dice que aún no hay un piso para el S&P 500 y apunta a 6.600",
+      "bajada": "Jonathan Krinsky de BTIG dice que el fondo del S&P 500 aún no ha llegado, con un gap de precio de abril cerca de 6,600 que todavía debe ser llenado. El post Krinsky de BTIG dice que aún no hay un…",
+      "url": "https://es.beincrypto.com/sp-500-fondo-krinsky-objetivo-6600/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T22:05:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "03c8b3b495",
+      "titulo": "Hace 5 años, la demo gráfica de Matrix nos hizo soñar con el futuro de los videojuegos. Hoy GTA 6 la supera",
+      "bajada": "¿Te acuerdas de lo que pasó en diciembre de 2021? En ese mes, Epic Games sorprendió a los jugadores y publicó una demo de The Matrix Awakens en PS5 y XBOX Series X|S . Fue una demostración jugable…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hace-5-anos-demo-grafica-matrix-nos-hizo-sonar-futuro-videojuegos-hoy-gta-6-supera",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T22:24:14-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -350,7 +374,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T21:30:00-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -363,50 +387,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T20:48:35-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "94c1676337",
-      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
-      "bajada": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de…",
-      "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-16T19:39:35-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Jack Clark, de Anthropic, dice que la singularidad comenzó este verano; otros expertos lo ven ciencia ficción. Anthropic admite que sus modelos aún no crean a sus sucesores sin ayuda humana."
-    },
-    {
-      "id": "0954bdcbeb",
-      "titulo": "BNB, Solana y Cardano preparan nuevas defensas contra amenazas digitales",
-      "bajada": "El desafío no es solo evitar hackeos: también deben prepararse para una tecnología que podría dejar obsoletas sus defensas actuales. La nota BNB, Solana y Cardano preparan nuevas defensas contra…",
-      "url": "https://www.criptonoticias.com/tecnologia/bnb-solana-cardano-preparan-nuevas-defensas-contra-amenazas/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T20:24:09-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "BNB Chain evalúa un modo silencioso de emergencia que frenaría transacciones por dos horas. Solana y Cardano trabajan en defensas ante la computación cuántica."
-    },
-    {
-      "id": "4bd8beaebd",
-      "titulo": "Quieren que Star Wars KOTOR sea \"el mayor remake de la historia\"",
-      "bajada": "Después de años de silencios eternos, bailes de estudios y mil rumores que lo daban casi por muerto, el remake de Star Wars: Knights of the Old Republic volvió a dar señales de vida en The Game…",
-      "url": "https://www.vidaextra.com/rpg/quieren-que-star-wars-kotor-sea-mayor-remake-historia",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T08:33:57-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "El CEO de Saber Interactive espera que el remake de KOTOR sea enorme. El protagonista tendrá voz completa y el juego dejará el sistema de reglas de D&D, aunque conservará la esencia del combate."
     },
     {
       "id": "9810c31e22",
@@ -425,6 +408,47 @@
       "resumen": ""
     },
     {
+      "id": "94c1676337",
+      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+      "bajada": "Una de las cosas más interesantes de la investigación científica es que resolver un problema no siempre es el final del camino. Comprender por qué funciona una solución puede abrir nuevas líneas de…",
+      "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-16T19:39:35-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Jack Clark, de Anthropic, dice que la singularidad comenzó este verano; otros expertos lo ven ciencia ficción. Anthropic admite que sus modelos aún no crean a sus sucesores sin ayuda humana."
+    },
+    {
+      "id": "0954bdcbeb",
+      "titulo": "BNB, Solana y Cardano preparan nuevas defensas contra amenazas digitales",
+      "bajada": "El desafío no es solo evitar hackeos: también deben prepararse para una tecnología que podría dejar obsoletas sus defensas actuales. La nota BNB, Solana y Cardano preparan nuevas defensas contra…",
+      "url": "https://www.criptonoticias.com/tecnologia/bnb-solana-cardano-preparan-nuevas-defensas-contra-amenazas/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-16T20:24:09-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "BNB Chain evalúa un modo silencioso de emergencia que frenaría transacciones por dos horas. Solana y Cardano trabajan en defensas ante la computación cuántica."
+    },
+    {
+      "id": "4bd8beaebd",
+      "titulo": "Quieren que Star Wars KOTOR sea \"el mayor remake de la historia\"",
+      "bajada": "Después de años de silencios eternos, bailes de estudios y mil rumores que lo daban casi por muerto, el remake de Star Wars: Knights of the Old Republic volvió a dar señales de vida en The Game…",
+      "url": "https://www.vidaextra.com/rpg/quieren-que-star-wars-kotor-sea-mayor-remake-historia",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [
+        "3DJuegos"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-16T08:33:57-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "El CEO de Saber Interactive espera que el remake de KOTOR sea enorme. El protagonista tendrá voz completa y el juego dejará el sistema de reglas de D&D, aunque conservará la esencia del combate."
+    },
+    {
       "id": "3471427c91",
       "titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
       "bajada": "La operadora española ingresará 93 millones en efectivo y financiará el resto mediante un crédito al comprador",
@@ -433,7 +457,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T18:54:17-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -446,39 +470,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T19:54:27-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un empresario de Kansas que litiga sin abogado contra Airbnb dejó que Codex accediera a documentos confidenciales. La jueza le prohibió usar IA con ellos y le ordenó pagar costos."
-    },
-    {
-      "id": "3e6d0dda5f",
-      "titulo": "Ciberataque a Redsys en España: cómo saber si tu tarjeta está afectada, cómo protegerte y qué hacer para reclamar",
-      "bajada": "Si aprovechaste el Black Friday o el Cyber Monday para comprar algo por internet usando tu tarjeta, es posible que sus datos se hayan filtrado. Redsys, la empresa a la que los grandes bancos…",
-      "url": "https://www.genbeta.com/actualidad/ciberataque-a-redsys-espana-como-saber-tu-tarjeta-esta-afectada-como-protegerte-que-hacer-para-reclamar",
-      "fuente": "Genbeta",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T12:01:56-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
-    },
-    {
-      "id": "986159161f",
-      "titulo": "Dick Van Dyke, a sus 101 años: \"Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio\"",
-      "bajada": "El legendario Dick Van Dyke cumplió 101 años este pasado 13 de diciembre, y todo hace pensar que todavía le queda cuerda para rato. El actor de 'Mary Poppins' celebró esa ocasión tan especial en su…",
-      "url": "https://www.espinof.com/actores-y-actrices/dick-van-dyke-a-sus-101-anos-siempre-he-hecho-ejercicio-tres-dias-a-semana-sigo-yendo-al-gimnasio",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-16T15:01:58-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
     },
     {
       "id": "da4ebdb1d7",
@@ -497,6 +491,36 @@
       "resumen": "Pearl Abyss mostró un nuevo gameplay de DokeV, mundo abierto de criaturas ambientado en una ciudad costera coreana. Es su prioridad tras Crimson Desert; saldría en el segundo semestre de 2028."
     },
     {
+      "id": "3e6d0dda5f",
+      "titulo": "Ciberataque a Redsys en España: cómo saber si tu tarjeta está afectada, cómo protegerte y qué hacer para reclamar",
+      "bajada": "Si aprovechaste el Black Friday o el Cyber Monday para comprar algo por internet usando tu tarjeta, es posible que sus datos se hayan filtrado. Redsys, la empresa a la que los grandes bancos…",
+      "url": "https://www.genbeta.com/actualidad/ciberataque-a-redsys-espana-como-saber-tu-tarjeta-esta-afectada-como-protegerte-que-hacer-para-reclamar",
+      "fuente": "Genbeta",
+      "otras_fuentes": [
+        "Xataka"
+      ],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T12:01:56-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Un ciberataque a Redsys pudo exponer datos de tarjetas en compras online. Se estiman 500.000 afectadas, aunque fuentes bancarias hablan de 2-3 millones. Conviene consultar al banco."
+    },
+    {
+      "id": "986159161f",
+      "titulo": "Dick Van Dyke, a sus 101 años: \"Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio\"",
+      "bajada": "El legendario Dick Van Dyke cumplió 101 años este pasado 13 de diciembre, y todo hace pensar que todavía le queda cuerda para rato. El actor de 'Mary Poppins' celebró esa ocasión tan especial en su…",
+      "url": "https://www.espinof.com/actores-y-actrices/dick-van-dyke-a-sus-101-anos-siempre-he-hecho-ejercicio-tres-dias-a-semana-sigo-yendo-al-gimnasio",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-16T15:01:58-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Dick Van Dyke cumplió 101 años el 13 de diciembre. Atribuye su buena forma a entrenar tres veces por semana en el gimnasio, aunque dice no cuidar mucho su dieta."
+    },
+    {
       "id": "34525d4037",
       "titulo": "Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast",
       "bajada": "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos, esta…",
@@ -505,7 +529,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T18:25:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Google sumó a Gemini Notebook los resúmenes de audio inmersivos, que convierten documentos en narraciones con música, efectos y varias voces. Se despliega en beta y de forma gradual."
     },
@@ -518,22 +542,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-16T19:16:47-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Ninguna herramienta de IA ha roto la criptografía de bitcoin, según el artículo. Mover fondos por miedo a la computación cuántica puede causar pérdidas; el riesgo real son las intrusiones a exchanges."
-    },
-    {
-      "id": "436d56f64f",
-      "titulo": "¿Bitcoin rumbo a USD 30.000? CryptoQuant plantea su peor escenario",
-      "bajada": "El problema para Bitcoin va más allá de su cotización: grandes compradores ya acumulan pérdidas de hasta 42% y las salidas de capital continúan. La nota ¿Bitcoin rumbo a USD 30.000? CryptoQuant…",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-rumbo-usd-30000-cryptoquant-plantea-peor-escenario/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-16T19:29:49-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "El CEO de CryptoQuant ve un piso cerca de USD 40.000 para bitcoin y USD 30.000 como caso extremo poco probable. Los inversionistas de ETF acumulan pérdidas de cerca de 42%."
     },
     {
       "id": "f257cc5709",
@@ -544,7 +555,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T19:59:55-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Emily Blunt dijo a GQ que nunca mandó callar a Nolan en Oppenheimer; solo le pidió no ponerle límites antes de encontrar el ritmo. Desde entonces es un chiste entre ambos."
     },
@@ -557,22 +568,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-16T19:15:58-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Sandfall Interactive, creadora de Clair Obscur: Expedition 33, parecería preparar un gran anuncio para 2028, según pistas de la comunidad como el concierto final del 28 de julio de 2028."
-    },
-    {
-      "id": "a5db6c72e6",
-      "titulo": "Penélope Cruz explica la experiencia personal que convirtió una de las escenas más reivindicativas de 'The Invite': \"Quería incorporar esa rabia\"",
-      "bajada": "Hay escenas que funcionan especialmente bien porque nacen de algo que va mucho más allá de la ficción . Es el caso de uno de los momentos más contundentes de 'La invitación' , película dirigida por…",
-      "url": "https://www.espinof.com/actores-y-actrices/penelope-cruz-explica-experiencia-personal-que-convirtio-escenas-reivindicativas-the-invite-queria-incorporar-esa-rabia",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-16T19:01:57-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": "Penélope Cruz pidió incluir en La invitación una escena donde su personaje se enoja con Hawk por corregirle el inglés, inspirada en su experiencia. El reparto también ayudó a replantear el final."
+      "resumen": "Sandfall Interactive, creadora de Clair Obscur: Expedition 33, parecería preparar un gran anuncio para 2028, según pistas de la comunidad como el concierto final del 28 de julio de 2028."
     },
     {
       "id": "4259b610b2",
@@ -588,17 +586,17 @@
       "resumen": "Cuatro fiscales generales de EE. UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por desarrollar IA insegura y piden supervisión independiente, citando un incidente de julio."
     },
     {
-      "id": "a6f3eabecf",
-      "titulo": "14 años después de su anuncio, al fin tenemos fecha de lanzamiento para uno de los juegos más esperados de la historia. Squadron 42 cumple lo prometido",
-      "bajada": "Han pasado diez años desde que se anunció que Star Citizen tendría un modo campaña independiente para un solo jugador. El camino ha sido tortuoso y ha estado plagado de decepciones para unos fans…",
-      "url": "https://www.3djuegos.com/juegos/star-citizen/noticias/14-anos-despues-su-anuncio-al-fin-tenemos-fecha-lanzamiento-para-uno-juegos-esperados-historia-squadron-42-cumple-prometido",
-      "fuente": "3DJuegos",
+      "id": "a5db6c72e6",
+      "titulo": "Penélope Cruz explica la experiencia personal que convirtió una de las escenas más reivindicativas de 'The Invite': \"Quería incorporar esa rabia\"",
+      "bajada": "Hay escenas que funcionan especialmente bien porque nacen de algo que va mucho más allá de la ficción . Es el caso de uno de los momentos más contundentes de 'La invitación' , película dirigida por…",
+      "url": "https://www.espinof.com/actores-y-actrices/penelope-cruz-explica-experiencia-personal-que-convirtio-escenas-reivindicativas-the-invite-queria-incorporar-esa-rabia",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T18:26:01-03:00",
+      "categoria": "cine",
+      "publicado": "2026-12-16T19:01:57-03:00",
       "puntaje": 48,
       "destacada": false,
-      "resumen": "Squadron 42, la campaña para un jugador de Star Citizen, tendrá lanzamiento el 30 de junio de 2027, según Cloud Imperium Games. El juego ya está terminado y en fase de pulido, con unas 40 horas."
+      "resumen": "Penélope Cruz pidió incluir en La invitación una escena donde su personaje se enoja con Hawk por corregirle el inglés, inspirada en su experiencia. El reparto también ayudó a replantear el final."
     },
     {
       "id": "f4d0f5f630",
@@ -609,7 +607,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T16:24:29-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -622,7 +620,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T17:32:08-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Según Bloomberg, solo 3 de las 269 tiendas de Apple en EE. UU. entregan el Vision Pro comprado en línea, desde febrero de 2027. Apple apostaría por gafas inteligentes y podría descontinuarlo."
     },
@@ -635,7 +633,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T18:30:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Peter Jackson tomó un relato de los Cuentos inconclusos de Tolkien para explicar por qué Galadriel da tres cabellos a Gimli. El gesto simboliza la reconciliación entre elfos y enanos."
     },
@@ -661,7 +659,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-16T15:05:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Google presentó Gemini Titanium, una IA de ciberseguridad que halló más de 100 vulnerabilidades zero-day. Solo estará disponible para organizaciones del programa Fairwind."
     },
@@ -674,7 +672,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-16T16:01:56-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Encarna Rodríguez, con discapacidad visual y vecina de Roses (Girona), entrena con Quark, un labrador guía, y pide no distraerlo ni acariciarlo mientras trabaja."
     },
@@ -687,7 +685,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-16T16:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Kurt Russell y Robert Redford consideran a Meryl Streep la mejor actriz desde Marlon Brando. Streep suma 21 nominaciones al Oscar y tres estatuillas."
     },
