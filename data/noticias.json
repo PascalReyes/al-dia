@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T19:21:38-03:00",
+  "actualizado": "2026-12-17T20:21:18-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,43 +18,26 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T13:34:54-03:00",
-      "puntaje": 97,
+      "puntaje": 94,
       "destacada": true,
       "resumen": "Cámara y Senado anularon el veto de Trump a la ley que obliga a publicar más archivos del caso Epstein (415-5 y 98-1). La norma entra en vigor y permite cuestionar la retención de documentos."
     },
     {
-      "id": "f1f1e2df67",
-      "titulo": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
-      "bajada": "La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”",
-      "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
-      "fuente": "El País América",
+      "id": "1b41432a12",
+      "titulo": "La CPI publica sus primeras órdenes de arresto contra militares venezolanos por crímenes de lesa humanidad",
+      "bajada": "La Corte Penal Internacional hizo públicas este jueves dos órdenes de arresto contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala por presuntos crímenes de lesa humanidad durante el…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-cpi-publica-sus-primeras-%C3%B3rdenes-de-arresto-contra-militares-venezolanos-por-cr%C3%ADmenes-de-lesa-humanidad",
+      "fuente": "France 24",
       "otras_fuentes": [
-        "France 24",
         "BBC Mundo",
-        "Bloomberg Línea"
+        "Bloomberg Línea",
+        "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-17T08:01:29-03:00",
-      "puntaje": 86,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "7442ca52e9",
-      "titulo": "Tomás Rau confirma su salida del Ministerio del Trabajo en medio de crisis de desempleo",
-      "bajada": "El ahora exministro argumentó que su salida se debió a diferencias de criterio \"respecto de decisiones y prioridades de política económica y presupuestaria\" que afectaron tanto a su cartera \"como al…",
-      "url": "https://www.latercera.com/politica/noticia/kast-acepta-renuncia-de-rau-al-ministerio-del-trabajo-en-medio-de-crisis-de-desempleo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Cooperativa",
-        "Ex-Ante"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T10:09:34-03:00",
+      "publicado": "2026-12-17T09:50:48-03:00",
       "puntaje": 83,
       "destacada": true,
-      "resumen": "Rau dejó el Trabajo por diferencias de política económica en plena crisis de desempleo. Su reemplazo se anunciará mañana a las 08:00."
+      "resumen": ""
     },
     {
       "id": "65522fce40",
@@ -63,8 +46,8 @@
       "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Diario Financiero",
-        "Ex-Ante"
+        "Ex-Ante",
+        "Diario Financiero"
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T13:07:50-03:00",
@@ -83,9 +66,25 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T21:01:33-03:00",
-      "puntaje": 75,
+      "puntaje": 76,
       "destacada": true,
       "resumen": "Kast prepara cambios por el desempleo cercano al 10%: Rau dejaría Trabajo y Mas se quedaría solo con Minería. También sumaría figuras políticas, como los diputados Schalper y Ramírez."
+    },
+    {
+      "id": "7442ca52e9",
+      "titulo": "Tomás Rau confirma su salida del Ministerio del Trabajo en medio de crisis de desempleo",
+      "bajada": "El ahora exministro argumentó que su salida se debió a diferencias de criterio \"respecto de decisiones y prioridades de política económica y presupuestaria\" que afectaron tanto a su cartera \"como al…",
+      "url": "https://www.latercera.com/politica/noticia/kast-acepta-renuncia-de-rau-al-ministerio-del-trabajo-en-medio-de-crisis-de-desempleo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Ex-Ante"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T10:09:34-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": "Rau dejó el Trabajo por diferencias de política económica en plena crisis de desempleo. Su reemplazo se anunciará mañana a las 08:00."
     },
     {
       "id": "cabc30029d",
@@ -98,24 +97,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T20:40:00-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b1aac55ee3",
-      "titulo": "UE ratifica su respaldo a Ucrania y avanza hacia la apertura de capítulos pendientes de adhesión",
-      "bajada": "El presidente de Ucrania, Volodímir Zelenski, se reunió con los líderes de la Unión Europea en una cumbre en la que el bloque ratificó su apoyo a Ucrania, luego de que este no fuera invitado al G20…",
-      "url": "https://www.france24.com/es/video/20261217-ue-ratifica-su-respaldo-a-ucrania-y-avanza-hacia-la-apertura-de-cap%C3%ADtulos-pendientes-de-adhesi%C3%B3n",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-17T14:48:49-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "El Banco Central proyecta que la economía chilena caerá 0,5% en 2026 y crecerá entre 1,75% y 2,75% en 2027. Subió la tasa a 4,75% y prevé inflación de 5% este año; el desempleo llegó a 10%."
     },
     {
       "id": "dee6b1c6a0",
@@ -129,9 +113,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T04:58:52-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "La película de los hermanos Russo se estrena este jueves 17 de diciembre y marca el regreso de Robert Downey Jr. como Doom. Pese a críticas tibias, suma unos US$100 millones en taquilla internacional."
     },
     {
       "id": "902e7575ed",
@@ -147,39 +131,38 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T08:45:50-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Bruselas multó a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Deberá cambiar funciones como el scroll infinito y presentar un plan antes de fines de mayo de 2027."
     },
     {
-      "id": "d166456337",
-      "titulo": "El secretario de Comercio de Estados Unidos anuncia que Alice Huang, la amante del jefe de Nvidia, “será imputada muy pronto”",
-      "bajada": "Howard Lutnick ha repartido responsabilidades con el secretario del Tesoro y la Oficina Comercial. Los senadores han cuestionado su credibilidad y han puesto en duda su continuidad",
-      "url": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
-      "fuente": "El País América",
+      "id": "b1aac55ee3",
+      "titulo": "UE ratifica su respaldo a Ucrania y avanza hacia la apertura de capítulos pendientes de adhesión",
+      "bajada": "El presidente de Ucrania, Volodímir Zelenski, se reunió con los líderes de la Unión Europea en una cumbre en la que el bloque ratificó su apoyo a Ucrania, luego de que este no fuera invitado al G20…",
+      "url": "https://www.france24.com/es/video/20261217-ue-ratifica-su-respaldo-a-ucrania-y-avanza-hacia-la-apertura-de-cap%C3%ADtulos-pendientes-de-adhesi%C3%B3n",
+      "fuente": "France 24",
       "otras_fuentes": [
-        "France 24",
-        "Diario Financiero"
+        "DW Español"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-17T11:41:47-03:00",
-      "puntaje": 71,
-      "destacada": false,
-      "resumen": ""
+      "publicado": "2026-12-17T14:48:49-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": "La UE reafirmó su respaldo a Kiev en una cumbre con Zelenski. Se prevé abrir todos los capítulos de adhesión a fines de 2026, pero los líderes exigen antes las reformas pendientes."
     },
     {
-      "id": "b298806200",
-      "titulo": "Nvidia suma 300 mil millones de dólares después de que la audiencia de Lutnick disipa un temor clave sobre chips en China",
-      "bajada": "Las acciones de Nvidia subieron casi un 10% después de que Lutnick dijera a los senadores que sus chips probablemente llegaron a Megaspeed a través de revendedores como Dell. El post Nvidia suma 300…",
-      "url": "https://es.beincrypto.com/nvidia-lutnick-audiencia-china-chip-megavelocidad/",
-      "fuente": "BeInCrypto",
+      "id": "6f0e1f9037",
+      "titulo": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
+      "bajada": "Los abogados del exmandatario de Venezuela y su esposa han pedido que se les reconozca como jefes de Estado en funciones al momento de su detención y que se desestimen los cargos, pero la jueza se…",
+      "url": "https://elpais.com/us/2026-12-17/nicolas-maduro-y-cilia-flores-defienden-su-inmunidad-como-jefes-de-estado-en-la-corte-federal-de-nueva-york.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "Investing.com"
+        "France 24"
       ],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T12:16:19-03:00",
-      "puntaje": 70,
-      "destacada": true,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T15:05:22-03:00",
+      "puntaje": 69,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -194,8 +177,8 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 69,
-      "destacada": false,
+      "puntaje": 67,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -210,7 +193,37 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T01:30:01-03:00",
-      "puntaje": 68,
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b298806200",
+      "titulo": "Nvidia suma 300 mil millones de dólares después de que la audiencia de Lutnick disipa un temor clave sobre chips en China",
+      "bajada": "Las acciones de Nvidia subieron casi un 10% después de que Lutnick dijera a los senadores que sus chips probablemente llegaron a Megaspeed a través de revendedores como Dell. El post Nvidia suma 300…",
+      "url": "https://es.beincrypto.com/nvidia-lutnick-audiencia-china-chip-megavelocidad/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T12:16:19-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "cb222e73e9",
+      "titulo": "Acciones mundiales suben con fuerza gracias a recuperación de firmas tecnológicas y de semiconductores",
+      "bajada": "En Chile, el IPSA cerró con un alza de 0,13%, la cual fue limitada por el retroceso que registró la acción de Latam, la más transada del mercado.",
+      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-nasdaq-ipsa-saltan-por-tecnologia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T16:44:49-03:00",
+      "puntaje": 66,
       "destacada": false,
       "resumen": ""
     },
@@ -225,9 +238,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T16:59:05-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": false,
       "resumen": "Huenchumilla renunció a la DC tras meses de reflexión y ya tramitó su salida en el Servel. Dice irse en silencio, aunque critica el rumbo del partido."
+    },
+    {
+      "id": "2ce772596c",
+      "titulo": "Marcel: La ciudadanía no aguanta esperar hasta que llegue el largo plazo en la economía",
+      "bajada": "El exministro de Hacienda y expresidente del Banco Central, Mario Marcel , subrayó en Cooperativa la importancia de que el Gobierno implemente medidas de corto plazo para ayudar a quienes ya sufren…",
+      "url": "https://www.cooperativa.cl/noticias/economia/crisis-financiera/marcel-la-ciudadania-no-aguanta-esperar-hasta-que-llegue-el-largo-plazo/2026-12-17/194822.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T19:48:22-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3ed12a96b9",
@@ -240,33 +266,46 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T07:41:35-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "Las tecnológicas extienden su repunte y el cobre sube más de 3% en Londres, a US$12.000 la tonelada, por anuncios de IA. Hoy el foco está en Micron."
     },
     {
-      "id": "77b08f5a36",
-      "titulo": "Chile y Bolivia firman hoja de ruta para impulsar una futura interconexión eléctrica entre ambos países",
-      "bajada": "El documento establece los primeros trazados donde podrían pasar las primeras líneas, lo que estará el primer semestre de 2027.",
-      "url": "http://www.df.cl/empresas/energia/chile-y-bolivia-firman-hoja-de-ruta-para-impulsar-una-futura-interconexion",
-      "fuente": "Diario Financiero",
+      "id": "2b24d77b4d",
+      "titulo": "Las subidas de tipos dejan en pérdidas al fondo de Diego Megía, dueño de Estudiantes",
+      "bajada": "Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/18/subidas-tipos-dejan-perdidas-fondo-diego-megia-dueno-estudiantes.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T19:20:06-03:00",
-      "puntaje": 66,
+      "categoria": "acciones",
+      "publicado": "2026-12-17T20:08:55-03:00",
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ab7635553e",
-      "titulo": "Fuga de amoníaco en planta de AquaChile en Magallanes afecta a 24 trabajadores de la empresa",
-      "bajada": "Del total, 22 ya están de alta y dos de ellos fueron trasladados a Santiago para recibir atención médica especializada. La salmonera confirmó que las instalaciones permanecen paralizadas mientras se…",
-      "url": "http://www.df.cl/empresas/industria/fuga-de-amoniaco-en-planta-de-aquachile-en-magallanes-afecto-a-24",
-      "fuente": "Diario Financiero",
+      "id": "a13d7b383e",
+      "titulo": "Tresmares Capital, la gestora de Santander que busca las pymes campeonas del futuro",
+      "bajada": "La firma fundada en 2019 por Borja Oyarzábal y Borja Pérez Arauna cuenta con unos activos bajo gestión de 4.000 millones de euros entre sus tres estrategias: fondos de ‘private equity’, de deuda…",
+      "url": "https://www.expansion.com/mercados/fondos/2026/12/18/tresmares-capital-gestora-santander-busca-pymes-campeonas-futuro.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T19:10:45-03:00",
-      "puntaje": 65,
+      "categoria": "acciones",
+      "publicado": "2026-12-17T20:09:25-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "eebb5207c4",
+      "titulo": "El número 1 del dividendo dará las campanadas con un pago de 80 millones de euros",
+      "bajada": "La compañía de la Bolsa española con mayor rentabilidad por dividendo, del 13,7% para 2027, es una clara opción de inversión para todas las firmas. El próximo 31 de diciembre realizará el primero de…",
+      "url": "https://www.expansion.com/inversion/2026/12/18/numero-1-dividendo-dara-campanadas-pago-80-millones-euros.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T20:11:26-03:00",
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
@@ -282,7 +321,33 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T05:01:00-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1593f005b1",
+      "titulo": "Amazon enfrenta nuevas restricciones de reparto en Nueva York",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/amazon-enfrenta-nuevas-restricciones-de-reparto-en-nueva-york-3969543",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T19:58:54-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e8d5f6da43",
+      "titulo": "Moody’s rebaja perspectiva de Colombia a negativa y advierte que ajuste fiscal sería insuficiente",
+      "bajada": "La calificadora mantuvo la nota soberana del país en Baa3, el último escalón del grado de inversión, pero alertó sobre el creciente endeudamiento, los elevados costos de financiación y los riesgos…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/moodys-rebaja-perspectiva-de-colombia-a-negativa-y-advierte-que-ajuste-fiscal-seria-insuficiente/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T19:22:52-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -297,72 +362,20 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T13:55:20-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "58c2092cc6",
-      "titulo": "Milei repunta, Kast retrocede, y Bukele y Sheinbaum los de mayor respaldo: la última encuesta de popularidad de la región en 2026",
-      "bajada": "El Presidente argentino volvió a superar los 40 puntos de imagen positiva en la última medición del año de CB Global Data, aunque todavía prevalece el rechazo. El contraste con sus pares del…",
-      "url": "http://www.df.cl/internacional/politica/milei-repunta-kast-retrocede-y-bukele-y-sheinbaum-los-de-mayor-respaldo",
-      "fuente": "Diario Financiero",
+      "id": "a7bc1f0dba",
+      "titulo": "58 años de carrera y 3 Óscar. Hoy cumple 80 años uno de los mejores directores de la historia, con obras maestras de ciencia ficción, terror, cine bélico y de aventuras",
+      "bajada": "El tiempo pasa igual para todos los humanos, ya seas alguien a quien no conoce nadie o uno de los directores más famosos de la historia del cine. Buena prueba de ello es que este 18 de diciembre de…",
+      "url": "https://www.espinof.com/directores-y-guionistas/58-anos-carrera-3-oscar-hoy-cumple-80-anos-uno-mejores-directores-historia-obras-maestras-ciencia-ficcion-terror-cine-belico-aventuras",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T18:44:58-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Encuesta CB: Milei sube a 40,7% de imagen positiva y Kast baja a 31,6%. Bukele (71,3%) y Sheinbaum (70,2%) lideran entre 18 mandatarios de la región; solo cuatro superan el 50%."
-    },
-    {
-      "id": "3ee3ed699a",
-      "titulo": "¿Qué pasó con Cali y Armenia? El 42% de los seguros por terremoto se han desembolsado sólo en Risaralda",
-      "bajada": "Los desembolsos crecieron 14,7% entre el dos y el 10 de diciembre, con Risaralda y Valle del Cauca concentrando el grueso de los giros",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/que-paso-con-cali-y-armenia-el-42-de-los-seguros-por-terremoto-se-han-desembolsado-solo-en-risaralda/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T18:25:02-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "Aseguradoras colombianas han pagado unos COP$2,87 billones por el terremoto del 10 de agosto. Risaralda concentra el 42,2% y cuatro departamentos suman el 94,8% de los desembolsos."
-    },
-    {
-      "id": "14c6fa74c8",
-      "titulo": "Mientras la tecnología ruge de nuevo, esta acción de chips elegida por IA ya sube un +20% en el mes",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/con-el-resurgir-tecnologico-esta-nueva-accion-de-chips-elegida-por-ia-ya-sube-un-20-en-el-mes-3969466",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T18:32:46-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Rambus, fabricante de chips de memoria elegido por el modelo de IA de InvestingPro, sube más de 20% en diciembre tras ingresos récord y una mejora de recomendación, con precio objetivo de US$135."
-    },
-    {
-      "id": "c277e4b4cf",
-      "titulo": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
-      "bajada": "Los mercados de predicción le dan a Jensen Huang una probabilidad de 1 en 3 de dejar Nvidia nuevamente. Esto es lo que significa para los compradores de acciones de Nvidia. El post ¿Es demasiado…",
-      "url": "https://es.beincrypto.com/nvidia-acciones-probabilidades-salida-jensen-huang/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T19:00:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d99f5f3948",
-      "titulo": "¿Qué pasa si roban las criptomonedas que guardas en un banco?",
-      "bajada": "na licencia bancaria no basta para recuperar los fondos: importan el contrato, el seguro y la solvencia de la entidad. La nota ¿Qué pasa si roban las criptomonedas que guardas en un banco? se…",
-      "url": "https://www.criptonoticias.com/regulacion/que-pasa-si-roban-criptomonedas-guardas-banco/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T19:09:49-03:00",
-      "puntaje": 60,
+      "categoria": "cine",
+      "publicado": "2026-12-17T20:01:03-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -377,48 +390,48 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:19:16-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "d8827871f5",
-      "titulo": "Wall Street prolonga su recuperación y Nvidia se dispara casi 12% tras anuncios sobre IA",
-      "bajada": "Los anuncios de Apple, Micron y Samsung devolvieron la confianza en la demanda de semiconductores y extendieron la recuperación de Wall Street por segunda jornada consecutiva.",
-      "url": "https://www.bloomberglinea.com/mercados/sp-500-extiende-su-recuperacion-de-la-mano-de-nvidia-y-a-la-espera-de-los-resultados-de-micron/",
+      "id": "3ee3ed699a",
+      "titulo": "¿Qué pasó con Cali y Armenia? El 42% de los seguros por terremoto se han desembolsado sólo en Risaralda",
+      "bajada": "Los desembolsos crecieron 14,7% entre el dos y el 10 de diciembre, con Risaralda y Valle del Cauca concentrando el grueso de los giros",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/que-paso-con-cali-y-armenia-el-42-de-los-seguros-por-terremoto-se-han-desembolsado-solo-en-risaralda/",
       "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T18:03:04-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "El S&P 500 avanzó 3,19% y Nvidia casi 12% por anuncios de IA (Micron-Apple, Samsung, Anthropic). Persiste la cautela por alzas de tasas de la Fed en 2027, con el bono a 10 años en 4,98%."
-    },
-    {
-      "id": "7d92a32dd2",
-      "titulo": "Elliott intensifica la presión sobre PepsiCo y estudia candidatos para su consejo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/elliott-aumenta-la-presion-sobre-pepsico-y-estudia-nominaciones-al-consejo-3969363",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T17:54:54-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Elliott, con una participación de unos US$4.000 millones en PepsiCo, evalúa candidatos al directorio antes del 6 de enero. Pide simplificar el portafolio y estudiar la refranquicia del embotellado."
-    },
-    {
-      "id": "7e445eaa97",
-      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "bajada": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch…",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T17:32:00-03:00",
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T18:25:02-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
+      "resumen": "Aseguradoras colombianas han pagado unos COP$2,87 billones por el terremoto del 10 de agosto. Risaralda concentra el 42,2% y cuatro departamentos suman el 94,8% de los desembolsos."
+    },
+    {
+      "id": "d99f5f3948",
+      "titulo": "¿Qué pasa si roban las criptomonedas que guardas en un banco?",
+      "bajada": "Una licencia bancaria no basta para recuperar los fondos: importan el contrato, el seguro y la solvencia de la entidad. La nota ¿Qué pasa si roban las criptomonedas que guardas en un banco? se…",
+      "url": "https://www.criptonoticias.com/regulacion/que-pasa-si-roban-criptomonedas-guardas-banco/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T19:09:49-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Una licencia bancaria no asegura recuperar criptos robadas: la FDIC y la SIPC no las cubren y todo depende del contrato de custodia. En la UE, la responsabilidad puede llegar al valor de mercado."
+    },
+    {
+      "id": "c277e4b4cf",
+      "titulo": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
+      "bajada": "Los mercados de predicción le dan a Jensen Huang una probabilidad de 1 en 3 de dejar Nvidia nuevamente. Esto es lo que significa para los compradores de acciones de Nvidia. El post ¿Es demasiado…",
+      "url": "https://es.beincrypto.com/nvidia-acciones-probabilidades-salida-jensen-huang/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T19:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "8a0d9fa95d",
@@ -431,9 +444,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T12:33:50-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "7e445eaa97",
+      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
+      "bajada": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch…",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T17:32:00-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
     },
     {
       "id": "753ec257c8",
@@ -444,22 +470,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T18:03:55-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "2aa4aea3c1",
-      "titulo": "\"No necesitamos forzar un salto de generación\". Sony saca músculo y asegura que no hay ninguna prisa para estrenar PlayStation 6",
-      "bajada": "Esta seguramente haya sido la generación de consolas más accidentada de la historia de Sony. PS5 debutó en el mercado en medio de una crisis de semiconductores que limitó el stock durante más de un…",
-      "url": "https://www.3djuegos.com/ps5/noticias/no-necesitamos-forzar-salto-generacion-sony-saca-musculo-asegura-que-no-hay-ninguna-prisa-para-estrenar-playstation-6",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T18:01:05-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "El CEO de PlayStation, Hiroki Totoki, dice que la PS5 supera los 100 millones de unidades y que no hay apuro por lanzar PS6: Sony prefiere seguir monetizando su base actual de usuarios."
     },
     {
       "id": "180418294a",
@@ -472,7 +485,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T01:16:02-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Blizzard admite que actualizar cada ocho semanas afectó la calidad de World of Warcraft. Retrasa el parche Eclipse a mediados de febrero de 2027 y rebajará la dificultad de las nuevas bandas."
     },
@@ -487,9 +500,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:56:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "2aa4aea3c1",
+      "titulo": "\"No necesitamos forzar un salto de generación\". Sony saca músculo y asegura que no hay ninguna prisa para estrenar PlayStation 6",
+      "bajada": "Esta seguramente haya sido la generación de consolas más accidentada de la historia de Sony. PS5 debutó en el mercado en medio de una crisis de semiconductores que limitó el stock durante más de un…",
+      "url": "https://www.3djuegos.com/ps5/noticias/no-necesitamos-forzar-salto-generacion-sony-saca-musculo-asegura-que-no-hay-ninguna-prisa-para-estrenar-playstation-6",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T18:01:05-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "El CEO de PlayStation, Hiroki Totoki, dice que la PS5 supera los 100 millones de unidades y que no hay apuro por lanzar PS6: Sony prefiere seguir monetizando su base actual de usuarios."
     },
     {
       "id": "6d31c19118",
@@ -500,22 +526,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El Gobierno español da hasta octubre de 2029 a las plantas de biomasa de la subasta de 2022 por retrasos en la red. Si no cumplen, perderán su régimen económico."
-    },
-    {
-      "id": "7e998eaf0f",
-      "titulo": "La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos",
-      "bajada": "Agrandar los bloques para alojar las nuevas firmas obligaría a quien verifica la red a descargar y revisar mucho más. La nota La defensa cuántica de Bitcoin reabre la guerra de bloques, y la…",
-      "url": "https://www.criptonoticias.com/tecnologia/cuantica-bitcoin-guerra-bloques-nodos/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T17:28:20-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Las firmas resistentes a computación cuántica propuestas para Bitcoin podrían ocupar hasta 90 veces más espacio. Ampliar los bloques cargaría el costo a los nodos y divide al sector."
     },
     {
       "id": "9f77b2bee0",
@@ -526,22 +539,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T17:29:06-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El Dorado y Tala habilitaron en Bolivia préstamos en USDT sin garantía, solicitados desde la wallet y operados por la red Tempo. El acceso es gradual y apunta a la alta informalidad laboral."
-    },
-    {
-      "id": "e96ae8551a",
-      "titulo": "Shiloh, hija de Brad Pitt y Angelina Jolie, pide privacidad a a los medios: \"La fama no es algo que quiera ni que defienda\"",
-      "bajada": "Shiloh Jolie , hija de Angelina Jolie y Brad Pitt , ha decidido romper su silencio para hacer una petición muy clara: quiere vivir alejada de la atención mediática. A sus 20 años, y después de haber…",
-      "url": "https://www.espinof.com/actores-y-actrices/shiloh-hija-brad-pitt-angelina-jolie-pide-privacidad-a-a-medios-fama-no-algo-que-quiera-que-defienda",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T17:31:05-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Shiloh, hija de Angelina Jolie y Brad Pitt, pidió en Instagram respetar su privacidad, pues nunca quiso ser figura pública. Su mensaje llega tras el acuerdo de sus padres por Château Miraval."
     },
     {
       "id": "7777332c5b",
@@ -554,22 +554,37 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:15:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Brad Bird estrena en Netflix 'Ray Gunn', neo-noir futurista con Sam Rockwell y Scarlett Johansson. La crítica la ve ambiciosa y entretenida, pero con un misterio previsible."
     },
     {
-      "id": "334b1eb4bd",
-      "titulo": "El nuevo juego de Kojima para XBOX podría estar más cerca de lo que pensábamos, aunque el japonés sigue jugando al despiste",
-      "bajada": "A estas alturas, sabemos más de cómo quiere hacernos pasar miedo Hideo Kojima con OD que de cómo se juega a su próximo videojuego. Desde su presentación en los The Game Awards 2023 , el japonés ha…",
-      "url": "https://www.3djuegos.com/juegos/nuevo-videojuego-de-hideo-kojima/noticias/nuevo-juego-kojima-para-xbox-podria-estar-cerca-que-pensabamos-japones-sigue-jugando-al-despiste",
-      "fuente": "3DJuegos",
+      "id": "85a1bba297",
+      "titulo": "La actualización poscuántica de Binance está completada en un 80%, con un comodín estadounidense",
+      "bajada": "Binance dice que su renovación post-cuántica está terminada en un 80%. La única parte que cualquiera puede testear funciona en Amazon. Esto es lo que cambió. El post La actualización poscuántica de…",
+      "url": "https://es.beincrypto.com/binance-actualizaciones-poscuanticas-80-completadas/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 52,
+      "categoria": "cripto",
+      "publicado": "2026-12-17T16:54:05-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Kojima dijo a la revista anan que OD, su juego de terror para Xbox, entra en su fase más avanzada. Podría salir en 2027, sin fecha confirmada."
+      "resumen": ""
+    },
+    {
+      "id": "bd77dd67c5",
+      "titulo": "Las primeras reacciones a la serie de Harry Potter ya están aquí y el personaje más polémico de HBO se ha llevado la mayor ovación",
+      "bajada": "Apenas quedan unos días para que podamos volver a Hogwarts y comprobar qué es lo que HBO Max ha hecho con el universo de Harry Potter . Sin embargo, algunas personas y críticos ya han tenido la…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/primeras-reacciones-a-serie-harry-potter-estan-aqui-personaje-polemico-hbo-se-ha-llevado-mayor-ovacion",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [
+        "Vida Extra"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T08:00:02-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c1c67ca838",
@@ -580,7 +595,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T13:30:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El Senado despachó el reajuste del sector público sin los bonos tipo IFE. Vuelve a la Cámara, donde el gobierno teme faltar votos si no se reemplazan a tiempo las vacantes de Schalper y Ramírez."
     },
@@ -593,9 +608,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T13:30:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Ramírez y Schalper dejarán sus escaños al asumir como ministros de Kast y RN y la UDI aún no deciden reemplazos. Suenan Katherine Martorell y Luis Hadad en RN, y Pía Margarit en la UDI."
     },
     {
       "id": "8860ae5184",
@@ -606,7 +621,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T16:01:57-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
@@ -619,7 +634,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T15:01:54-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
     },
@@ -632,35 +647,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:35:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
-    },
-    {
-      "id": "38471fba52",
-      "titulo": "Wall Street crea una cadena de producción para las demandas por daños",
-      "bajada": "Los bufetes de abogados no pueden recurrir a las salidas a Bolsa para captar capital nuevo, pero la ‘start up’ de IA Atticor ha encontrado una solución intrigante. Leer",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/17/wall-street-crea-cadena-produccion-demandas-danos.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T14:50:10-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "954d976b62",
-      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
-      "bajada": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas . Pero en poco más de un año de vida de Switch 2 son ya varias…",
-      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T15:16:02-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
     },
     {
       "id": "7d1e66aa31",
@@ -671,22 +660,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:28:34-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
     },
     {
-      "id": "2fe626e106",
-      "titulo": "Allstate reconoce que su gran caída de noviembre fue por ciberataques «impulsados por IA»",
-      "bajada": "Allstate admite ante la SEC que la caída que dejó sin servicio a sus clientes en noviembre se debió a ciberataques que cree impulsados por IA. La noticia Allstate reconoce que su gran caída de…",
-      "url": "https://wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec/",
-      "fuente": "WWWhat's new",
+      "id": "954d976b62",
+      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
+      "bajada": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas . Pero en poco más de un año de vida de Switch 2 son ya varias…",
+      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T14:00:00-03:00",
-      "puntaje": 47,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T15:16:02-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": "Allstate informó a la SEC que la caída de noviembre se debió a ciberataques que cree impulsados por IA. Afectó atención al cliente y venta de pólizas; no está claro si hubo robo de datos."
+      "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
     },
     {
       "id": "a7b8d8c644",
@@ -697,20 +686,33 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T14:31:59-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Kiki, albañila con 20 años de oficio, lamenta la falta de relevo en la construcción. Sin embargo, los menores de 30 años en el sector suben 10,3% en un año, hasta 181.006 trabajadores."
     },
     {
-      "id": "d39603ee6a",
-      "titulo": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
-      "bajada": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces…",
-      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "id": "77b2d889b4",
+      "titulo": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
+      "bajada": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa . En mitad de este caos, el New York Times ha entrevistado a…",
+      "url": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-17T09:30:00-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-17T08:43:48-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "85fb73bb31",
+      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
+      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
+      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T09:01:59-03:00",
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     }
