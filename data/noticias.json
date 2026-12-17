@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T14:10:46-03:00",
+  "actualizado": "2026-12-17T14:21:45-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T02:38:00-03:00",
-      "puntaje": 96,
+      "puntaje": 95,
       "destacada": true,
       "resumen": ""
     },
@@ -37,7 +37,7 @@
       "publicado": "2026-12-16T14:40:25-03:00",
       "puntaje": 90,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Senado aprobó otros 30 días de estado de excepción en la Macrozona Sur (31 votos a favor, 5 en contra). Varios pidieron desescalar, pero el Gobierno descarta retirarlo a corto plazo."
     },
     {
       "id": "8f06bff7b6",
@@ -47,14 +47,14 @@
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Cooperativa",
-        "Ex-Ante",
-        "Diario Financiero"
+        "Diario Financiero",
+        "Ex-Ante"
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-16T14:31:12-03:00",
       "puntaje": 89,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Kast propone a Juan Andrés Fontaine, de 72 años, como consejero del Banco Central en lugar de Rosanna Costa, quien deja el cargo el 3 de febrero. Debe ser aprobado por el Senado."
     },
     {
       "id": "f1f1e2df67",
@@ -69,7 +69,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T08:01:29-03:00",
-      "puntaje": 81,
+      "puntaje": 80,
       "destacada": true,
       "resumen": ""
     },
@@ -102,7 +102,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T08:45:50-03:00",
-      "puntaje": 76,
+      "puntaje": 75,
       "destacada": true,
       "resumen": "Bruselas sancionó a TikTok por no mitigar los riesgos de su diseño adictivo en menores, en especial el scroll infinito. Debe presentar un plan de cambios antes de mayo de 2027 o habrá más multas."
     },
@@ -118,9 +118,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T11:13:04-03:00",
-      "puntaje": 76,
+      "puntaje": 75,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Antonio Walker, exministro y líder de la SNA, será presidente de la CPC en 2027-2028 y sucede a Susana Jiménez. Patricio Donoso, expresidente de la CChC, será el vicepresidente."
     },
     {
       "id": "09305f9317",
@@ -133,9 +133,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T06:36:46-03:00",
-      "puntaje": 74,
+      "puntaje": 72,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La SMA formulará cargos contra Anglo American por descargas al estero San Francisco, en Los Bronces. Además, su vicepresidente corporativo, Juan Pablo Schaeffer, pasará a Collahuasi en enero."
     },
     {
       "id": "d166456337",
@@ -148,7 +148,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T11:41:47-03:00",
-      "puntaje": 73,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -163,9 +163,24 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "5e674e58df",
+      "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
+      "bajada": "Apple parece estar dejando morir al Vision Pro, sin que por ahora exista un anuncio o despedida formal. Un nuevo reporte de Bloomberg indica que apenas un puñado tiendas de la empresa en Estados…",
+      "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [
+        "Xataka"
+      ],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-16T17:32:08-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": "Según Bloomberg, solo 3 de 269 tiendas de Apple en EE.UU. entregan el Vision Pro comprado en línea, con retiros en febrero de 2027. Apple se enfocaría en gafas inteligentes."
     },
     {
       "id": "840f6840d4",
@@ -180,37 +195,20 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-16T20:53:31-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 67,
+      "destacada": false,
       "resumen": "El acuerdo comercial de Colombia con EE.UU. elimina aranceles a flores, confecciones y otros productos. Unos US$2.100 millones dejarán de pagar la sobretasa; las flores serían lo más beneficiado."
     },
     {
-      "id": "5e674e58df",
-      "titulo": "¿Apple deja morir el Vision Pro? Ya es casi imposible de conseguir en sus tiendas",
-      "bajada": "Apple parece estar dejando morir al Vision Pro, sin que por ahora exista un anuncio o despedida formal. Un nuevo reporte de Bloomberg indica que apenas un puñado tiendas de la empresa en Estados…",
-      "url": "https://hipertextual.com/apple/apple-vision-pro-escasa-disponibilidad-posible-final/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-16T17:32:08-03:00",
+      "id": "427c19a87a",
+      "titulo": "Trasfondo: Kast paga el precio de no haber hecho a tiempo los cambios que el oficialismo pedía",
+      "bajada": "Los 15 diputados oficialistas que se sumaron al IFE del PC y FA lograron en 48 horas las medidas que su sector pedía hace meses.… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/politica/kast-paga-por-no-hacer-tiempo-cambios/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-16T21:28:58-03:00",
       "puntaje": 67,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "569ac9a97a",
-      "titulo": "La predicción de un analista después de GTA VI: \"Creo que el gasto en videojuegos 'premium' aumentará el año que viene\"",
-      "bajada": "El lanzamiento de GTA VI ha cumplido con creces las expectativas. El juego no solo triunfado entre la crítica, sino que también ha sido un éxito de ventas capaz incluso de impulsar el mercado de…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/prediccion-analista-despues-gta-vi-creo-que-gasto-videojuegos-premium-aumentara-ano-que-viene",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-16T14:45:58-03:00",
-      "puntaje": 65,
       "destacada": false,
       "resumen": ""
     },
@@ -225,7 +223,7 @@
       "publicado": "2026-12-17T13:30:00-03:00",
       "puntaje": 65,
       "destacada": false,
-      "resumen": ""
+      "resumen": "RN y la UDI dan por hecha la salida de Ramírez y Schalper de la Cámara al ser ministros. Suenan Martorell o Hadad por Schalper, y Pía Margarit por Ramírez; aún no hay decisión."
     },
     {
       "id": "515767763d",
@@ -238,7 +236,7 @@
       "publicado": "2026-12-17T13:30:00-03:00",
       "puntaje": 65,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los republicanos se molestaron porque el cambio de gabinete favoreció a Chile Vamos; solo conservan 2 de 25 carteras. Su secretario general anticipó que en el próximo cambio llegarían más militantes."
     },
     {
       "id": "c1c67ca838",
@@ -251,22 +249,22 @@
       "publicado": "2026-12-17T13:30:00-03:00",
       "puntaje": 65,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Senado despachó el reajuste del sector público sin los bonos tipo IFE. En la Cámara el oficialismo tiene unos 75 votos y necesita más, y las vacantes de Schalper y Ramírez lo complican."
     },
     {
-      "id": "4259b610b2",
-      "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
-      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
-      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-      "fuente": "Xataka",
+      "id": "569ac9a97a",
+      "titulo": "La predicción de un analista después de GTA VI: \"Creo que el gasto en videojuegos 'premium' aumentará el año que viene\"",
+      "bajada": "El lanzamiento de GTA VI ha cumplido con creces las expectativas. El juego no solo triunfado entre la crítica, sino que también ha sido un éxito de ventas capaz incluso de impulsar el mercado de…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/prediccion-analista-despues-gta-vi-creo-que-gasto-videojuegos-premium-aumentara-ano-que-viene",
+      "fuente": "3DJuegos",
       "otras_fuentes": [
-        "WWWhat's new"
+        "Diario Financiero"
       ],
-      "categoria": "ia",
-      "publicado": "2026-12-16T17:30:00-03:00",
+      "categoria": "gaming",
+      "publicado": "2026-12-16T14:45:58-03:00",
       "puntaje": 64,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un analista de Alinea Analytics prevé que GTA VI impulse en 2027 el gasto en juegos de pago en PS5, pues quienes compren consola por el título irán luego a otros exclusivos de la generación."
     },
     {
       "id": "b798d912c6",
@@ -297,7 +295,7 @@
       "publicado": "2026-12-17T08:00:02-03:00",
       "puntaje": 64,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los críticos valoran muy bien los dos primeros episodios de la serie de HBO, con ovación para el Snape de Paapa Essiedu. Estrenan el 25 de diciembre en HBO Max; el resto, semanal desde el 4 de enero."
     },
     {
       "id": "7ec97c4df3",
@@ -310,6 +308,34 @@
       "publicado": "2026-12-17T13:10:51-03:00",
       "puntaje": 64,
       "destacada": false,
+      "resumen": "La Comisión de Constitución del Senado no logró acuerdo sobre los verbos del delito de reclutar menores para delinquir. El Ejecutivo y la Fiscalía difieren; la votación quedó pendiente."
+    },
+    {
+      "id": "4259b610b2",
+      "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
+      "bajada": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las…",
+      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "WWWhat's new"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-16T17:30:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "Cuatro fiscales generales de EE.UU. demandaron a OpenAI, Anthropic, Google, Meta y SpaceX por IA que, dicen, podría eludir controles. Piden supervisión independiente y más cómputo para seguridad."
+    },
+    {
+      "id": "c9cbb64eab",
+      "titulo": "PASO: Gobierno de Milei logra suspender elecciones primarias de 2027 tras votación en Diputados",
+      "bajada": "El oficialismo en la Cámara baja obtuvo las voluntades que necesitaba para volver a suspender las primarias. La votación cosechó 139 votos afirmativos, 113 negativos y 1 abstención.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/paso-gobierno-de-milei-logra-suspender-elecciones-primarias-de-2027-tras-votacion-en-diputados/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-16T17:32:02-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -321,22 +347,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:03:37-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2fe626e106",
-      "titulo": "Allstate reconoce que su gran caída de noviembre fue por ciberataques «impulsados por IA»",
-      "bajada": "Allstate admite ante la SEC que la caída que dejó sin servicio a sus clientes en noviembre se debió a ciberataques que cree impulsados por IA. La noticia Allstate reconoce que su gran caída de…",
-      "url": "https://wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T14:00:00-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un estudio de Stanford indica que el sismo de magnitud 7,5 de junio en Venezuela movió el suelo casi el doble de lo previsto en las normas de construcción. Los resultados servirán para actualizarlas."
     },
     {
       "id": "b1ea1c2b9a",
@@ -347,6 +360,32 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T13:41:48-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Sheinbaum evalúa candidatas y candidatos para reemplazar a Jonathan Heath en la Junta de Banxico, que deja el cargo el 31 de diciembre. El nombramiento podría ir al Congreso este año o en 2027."
+    },
+    {
+      "id": "2fe626e106",
+      "titulo": "Allstate reconoce que su gran caída de noviembre fue por ciberataques «impulsados por IA»",
+      "bajada": "Allstate admite ante la SEC que la caída que dejó sin servicio a sus clientes en noviembre se debió a ciberataques que cree impulsados por IA. La noticia Allstate reconoce que su gran caída de…",
+      "url": "https://wwwhatsnew.com/2026/12/17/allstate-caida-ciberataques-ia-sec/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T14:00:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Allstate informó a la SEC que la caída de noviembre se debió a ciberataques que cree impulsados por IA. Afectó atención al cliente y venta de pólizas; no está claro si hubo robo de datos."
+    },
+    {
+      "id": "c347ed8ee3",
+      "titulo": "Los mejores sistemas de seguridad conectados para nunca olvidar al bebé en el coche",
+      "bajada": "A la hora de utilizar el coche es importante que lo acondicionemos si tenemos uno o más bebés, evitando, entre otras muchas cosas, que podamos olvidarnos en un descuido. Para ello, hay accesorios de…",
+      "url": "https://www.xataka.com/seguridad/mejores-sistemas-seguridad-conectados-para-nunca-olvidar-al-bebe-coche",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T14:15:59-03:00",
       "puntaje": 62,
       "destacada": false,
       "resumen": ""
@@ -360,7 +399,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T13:43:10-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -373,48 +412,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T12:23:06-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9732fa6a28",
-      "titulo": "Robo de criptomonedas alcanza récord de US$ 10 mil millones tras hackeo histórico a Binance",
-      "bajada": "El ataque al exchange sumó US$ 6.300 millones y disparó la cifra anual, Chainalysis advierte que la tendencia de fondo también va al alza.",
-      "url": "http://www.df.cl/internacional/multinacionales/robo-de-criptomonedas-alcanza-record-de-us-10-mil-millones-tras-hackeo",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T13:17:43-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ba7b556da9",
-      "titulo": "Broadcom recorta 122 empleos en su sede de Palo Alto",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/broadcom-recorta-122-empleos-en-su-sede-de-palo-alto-3969226",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T13:27:19-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b2dc2ead3c",
-      "titulo": "2021 to THRIVE 2026: seguimiento de la expansión de Zoomex en los mercados",
-      "bajada": "En noviembre de 2021, un equipo con experiencia en grandes exchanges globales lanzó Zoomex, una plataforma de trading centrada en derivados cripto. Un mes después obtuvo su registro MSB. Para enero…",
-      "url": "https://es.beincrypto.com/expansion-zoomex-2021-2026-varios-mercados/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T14:00:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Un investigador de Tsinghua creó un método creado con IA contra el logaritmo discreto en curvas elípticas, base de Bitcoin. Su verificación no tiene revisión externa ni prueba de que vulnere la red."
     },
     {
       "id": "7148f3caa7",
@@ -427,7 +427,7 @@
       "publicado": "2026-12-17T12:59:43-03:00",
       "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Brand Engagement Network subió cerca de 17,5% tras recibir una patente de EE.UU. para un sistema de control de datos con IA. Suma 31 patentes concedidas y 21 solicitudes pendientes."
     },
     {
       "id": "ac0cc13d8b",
@@ -439,6 +439,45 @@
       "categoria": "acciones",
       "publicado": "2026-12-17T13:08:17-03:00",
       "puntaje": 60,
+      "destacada": false,
+      "resumen": "Aebi Schmidt subió 2,9% tras lograr su tercer pedido seguido de Bane NOR, operador ferroviario de Noruega, por una máquina sopladora de nieve de más de US$ 10 millones, con entrega a fines de 2028."
+    },
+    {
+      "id": "ba7b556da9",
+      "titulo": "Broadcom recorta 122 empleos en su sede de Palo Alto",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/broadcom-recorta-122-empleos-en-su-sede-de-palo-alto-3969226",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T13:27:19-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Broadcom eliminará 122 puestos en Palo Alto desde el 12 de febrero de 2027, según una notificación WARN. Sigue al despido del equipo de ingeniería de Bitnami, adquirido por VMware en 2019."
+    },
+    {
+      "id": "b2dc2ead3c",
+      "titulo": "2021 to THRIVE 2026: seguimiento de la expansión de Zoomex en los mercados",
+      "bajada": "En noviembre de 2021, un equipo con experiencia en grandes exchanges globales lanzó Zoomex, una plataforma de trading centrada en derivados cripto. Un mes después obtuvo su registro MSB. Para enero…",
+      "url": "https://es.beincrypto.com/expansion-zoomex-2021-2026-varios-mercados/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T14:00:00-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "783f37e05c",
+      "titulo": "Todo lo que sabemos de 'Vengadores: Secret Wars': fecha de estreno, historia, reparto y conexión con 'Doomsday'",
+      "bajada": "Fecha de estreno, reparto y todo lo que sabemos sobre la película que cerrará la Saga del Multiverso y marcará el futuro del universo Marvel.",
+      "url": "https://www.fotogramas.es/noticias-cine/a40738557/vengadores-secret-wars-avengers-fecha-estreno-reparto-trailer-sinopsis/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-17T08:56:00-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -456,45 +495,6 @@
       "puntaje": 59,
       "destacada": false,
       "resumen": "Makoto Shinkai presenta 'Window between us', que Crunchyroll llevará a cines y se estrena en Japón en 2027. La protagonista será Kurumi Inagaki, de 15 años, elegida entre más de 1.400 candidatas."
-    },
-    {
-      "id": "387f8494df",
-      "titulo": "Rau tira el mantel y expone diferencias en el equipo económico al abandonar el gabinete",
-      "bajada": "El ministro Rau, un técnico sin militancia política, anunció este jueves su renuncia al gabinete, luego de la caída de Mara Sedini, Trinidad Steinert, Natalia… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/rau-renuncia-por-manejo-economico/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T11:29:20-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c39c368b2d",
-      "titulo": "El Banco de España invertirá 36 millones para convertir la Quinta de Torre Arias en un espacio para la educación financiera",
-      "bajada": "Las instalaciones del futuro Espacio Eureka abrirán sus puertas a comienzos de 2030",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-de-espana-invertira-36-millones-para-convertir-la-quinta-de-torre-arias-en-un-espacio-para-la-educacion-financiera.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T12:55:43-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a53dfbf32b",
-      "titulo": "Mercado más pequeño, dinero más activo: por qué la próxima prueba de las stablecoins es la infraestructura",
-      "bajada": "La oferta de stablecoins cayó un 7% en 2026 mientras que los pagos aumentaron un 46%. Un nuevo informe muestra por qué la infraestructura decidirá 2027. El post Mercado más pequeño, dinero más…",
-      "url": "https://es.beincrypto.com/stablecoins-mercado-mas-pequeno-dinero-mas-movido/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T13:37:49-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b001fb2092",
@@ -523,40 +523,14 @@
       "resumen": ""
     },
     {
-      "id": "b661314f93",
-      "titulo": "Esta serie de solo seis episodios convierte la muerte de un oso en un fascinante thriller criminal. Me cuesta creer que esté basada en un caso real",
-      "bajada": "La muerte de un oso puede parecer, a simple vista, un suceso bastante alejado de los grandes thrillers criminales. Sin embargo, lo que ocurrió en el Valle de Arán durante el confinamiento de 2020…",
-      "url": "https://www.espinof.com/criticas/esta-serie-solo-seis-episodios-convierte-muerte-oso-fascinante-thriller-criminal-me-cuesta-creer-que-este-basada-caso-real",
-      "fuente": "Espinof",
+      "id": "c39c368b2d",
+      "titulo": "El Banco de España invertirá 36 millones para convertir la Quinta de Torre Arias en un espacio para la educación financiera",
+      "bajada": "Las instalaciones del futuro Espacio Eureka abrirán sus puertas a comienzos de 2030",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-de-espana-invertira-36-millones-para-convertir-la-quinta-de-torre-arias-en-un-espacio-para-la-educacion-financiera.html",
+      "fuente": "Cinco Días",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T14:02:04-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b1069c019d",
-      "titulo": "Instinct, Dots y Muse, cara a cara: así son los agentes de IA que quieren hacer los recados por ti",
-      "bajada": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno de los…",
-      "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T13:01:58-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "91cb636d8c",
-      "titulo": "Manuel Manzano, veterinario: “La persona favorita de los gatos es siempre la que se muestra un poco más distante”",
-      "bajada": "Si en casa conviven varias personas con un gato, es posible que no sea quien le proporciona diariamente la comida quien más cariño recibe del animal. El veterinario Manuel Manzano explica que la…",
-      "url": "https://www.genbeta.com/actualidad/manuel-manzano-veterinario-persona-favorita-gatos-se-muestra-poco-distante",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T13:04:02-03:00",
+      "categoria": "acciones",
+      "publicado": "2026-12-17T12:55:43-03:00",
       "puntaje": 58,
       "destacada": false,
       "resumen": ""
@@ -575,27 +549,53 @@
       "resumen": ""
     },
     {
-      "id": "7dd3ee3e18",
-      "titulo": "Changpeng Zhao (CZ) envía una gran señal de BNB tras comprar la caída de Bitcoin",
-      "bajada": "El fundador de Binance, Changpeng Zhao (CZ), declaró el jueves que su portafolio personal de criptomonedas contiene mucho más BNB que Bitcoin en valor de dólares, mostrando dónde está su convicción…",
-      "url": "https://es.beincrypto.com/changpeng-zhao-tenencias-bnb-bitcoin-aster/",
+      "id": "a53dfbf32b",
+      "titulo": "Mercado más pequeño, dinero más activo: por qué la próxima prueba de las stablecoins es la infraestructura",
+      "bajada": "La oferta de stablecoins cayó un 7% en 2026 mientras que los pagos aumentaron un 46%. Un nuevo informe muestra por qué la infraestructura decidirá 2027. El post Mercado más pequeño, dinero más…",
+      "url": "https://es.beincrypto.com/stablecoins-mercado-mas-pequeno-dinero-mas-movido/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-17T13:00:00-03:00",
+      "publicado": "2026-12-17T13:37:49-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b661314f93",
+      "titulo": "Esta serie de solo seis episodios convierte la muerte de un oso en un fascinante thriller criminal. Me cuesta creer que esté basada en un caso real",
+      "bajada": "La muerte de un oso puede parecer, a simple vista, un suceso bastante alejado de los grandes thrillers criminales. Sin embargo, lo que ocurrió en el Valle de Arán durante el confinamiento de 2020…",
+      "url": "https://www.espinof.com/criticas/esta-serie-solo-seis-episodios-convierte-muerte-oso-fascinante-thriller-criminal-me-cuesta-creer-que-este-basada-caso-real",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-17T14:02:04-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b1069c019d",
+      "titulo": "Instinct, Dots y Muse, cara a cara: así son los agentes de IA que quieren hacer los recados por ti",
+      "bajada": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno de los…",
+      "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T13:01:58-03:00",
       "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4d00d96203",
-      "titulo": "Una de las promesas de Game Pass para principios de 2027 ya tiene fecha. Acción con toques de RPG que mezcla Gears of War y Hades",
-      "bajada": "Si hay un videojuego que muchos asociamos, lamentablemente, a los primeros meses de vida de PS5, ese es Godfall . El RPG de acción de Counterplay Games lo apostó todo a los graficazos, pero fue un…",
-      "url": "https://www.3djuegos.com/juegos/armatus/noticias/promesas-game-pass-para-principios-2027-tiene-fecha-accion-toques-rpg-que-mezcla-gears-of-war-hades",
-      "fuente": "3DJuegos",
+      "id": "91cb636d8c",
+      "titulo": "Manuel Manzano, veterinario: “La persona favorita de los gatos es siempre la que se muestra un poco más distante”",
+      "bajada": "Si en casa conviven varias personas con un gato, es posible que no sea quien le proporciona diariamente la comida quien más cariño recibe del animal. El veterinario Manuel Manzano explica que la…",
+      "url": "https://www.genbeta.com/actualidad/manuel-manzano-veterinario-persona-favorita-gatos-se-muestra-poco-distante",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T13:16:04-03:00",
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T13:04:02-03:00",
       "puntaje": 57,
       "destacada": false,
       "resumen": ""
@@ -614,19 +614,6 @@
       "resumen": ""
     },
     {
-      "id": "a3f2ff361a",
-      "titulo": "\"Echo de menos a los desconocidos de internet\", la tira de xkcd que ha tocado la fibra a los lectores nostálgicos",
-      "bajada": "En la tira, una amiga de internet del protagonista propone cocinar juntos delicias turcas si algún día se conocen en persona. Muchas viñetas después, quien insiste al protagonista con cocinarlas es…",
-      "url": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T12:32:05-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "fdf71dd067",
       "titulo": "El AVE Madrid-Andalucía reabre con una primera incidencia: un tren de Renfe para cerca de Adamuz por una avería",
       "bajada": "La alta velocidad entre Madrid y Andalucía ha registrado este jueves su primera incidencia, justo el día en el que la línea volvía a operar. Uno de los primeros trenes de Renfe que salieron de…",
@@ -635,6 +622,32 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T12:37:37-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7dd3ee3e18",
+      "titulo": "Changpeng Zhao (CZ) envía una gran señal de BNB tras comprar la caída de Bitcoin",
+      "bajada": "El fundador de Binance, Changpeng Zhao (CZ), declaró el jueves que su portafolio personal de criptomonedas contiene mucho más BNB que Bitcoin en valor de dólares, mostrando dónde está su convicción…",
+      "url": "https://es.beincrypto.com/changpeng-zhao-tenencias-bnb-bitcoin-aster/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T13:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4d00d96203",
+      "titulo": "Una de las promesas de Game Pass para principios de 2027 ya tiene fecha. Acción con toques de RPG que mezcla Gears of War y Hades",
+      "bajada": "Si hay un videojuego que muchos asociamos, lamentablemente, a los primeros meses de vida de PS5, ese es Godfall . El RPG de acción de Counterplay Games lo apostó todo a los graficazos, pero fue un…",
+      "url": "https://www.3djuegos.com/juegos/armatus/noticias/promesas-game-pass-para-principios-2027-tiene-fecha-accion-toques-rpg-que-mezcla-gears-of-war-hades",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T13:16:04-03:00",
       "puntaje": 56,
       "destacada": false,
       "resumen": ""
@@ -653,19 +666,6 @@
       "resumen": ""
     },
     {
-      "id": "fb224ea754",
-      "titulo": "Greta Fernández, hija de Eduard Fernández: \"Me hace gracia lo de nepo baby porque noto que no va nada conmigo. Cuando lo leo, no lo siento en absoluto un ataque\"",
-      "bajada": "La hija de Eduard Fernández ha conseguido labrarse una carrera por sí misma, pero tiene muy claro que el término \"nepo baby\" no va con ella. Al final, sobre todo en España, por mucho padre que…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237738/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T12:30:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "d39603ee6a",
       "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
       "bajada": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces…",
@@ -679,19 +679,6 @@
       "resumen": "Claude ya puede crear widgets personalizados para Android e iPhone desde una descripción en el chat. Requiere plan de pago; se actualizan cada 15 a 60 minutos y no se pueden compartir."
     },
     {
-      "id": "85fb73bb31",
-      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
-      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
-      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T09:01:59-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Según la nota, Levent Alpöge, de Anthropic, anunció una demostración de la hipótesis de Riemann lograda con ayuda de Claude. Lean FRO y Mathlib certificaron la prueba al día siguiente."
-    },
-    {
       "id": "77b2d889b4",
       "titulo": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
       "bajada": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa . En mitad de este caos, el New York Times ha entrevistado a…",
@@ -703,6 +690,19 @@
       "puntaje": 47,
       "destacada": false,
       "resumen": "El New York Times consultó a 21 grupos de hackers y 14 admitieron usar IA para programar, revisar datos robados y redactar extorsiones. Muchos prefieren modelos abiertos en sus propios servidores."
+    },
+    {
+      "id": "85fb73bb31",
+      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
+      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
+      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T09:01:59-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Según la nota, Levent Alpöge, de Anthropic, anunció una demostración de la hipótesis de Riemann lograda con ayuda de Claude. Lean FRO y Mathlib certificaron la prueba al día siguiente."
     }
   ]
 }
