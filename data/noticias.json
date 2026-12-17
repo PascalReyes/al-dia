@@ -1,9 +1,27 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T18:58:04-03:00",
+  "actualizado": "2026-12-17T19:21:38-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "48b04786e6",
+      "titulo": "El Congreso de EE. UU. desafía a Trump y anula su veto a la ley de transparencia sobre el caso Epstein",
+      "bajada": "Republicanos y demócratas del Senado y la Cámara de Representantes se unieron este jueves 17 de diciembre para revocar el veto del presidente Donald Trump a un proyecto de ley que permitiría la…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América",
+        "BBC Mundo",
+        "DW Español",
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T13:34:54-03:00",
+      "puntaje": 97,
+      "destacada": true,
+      "resumen": "Cámara y Senado anularon el veto de Trump a la ley que obliga a publicar más archivos del caso Epstein (415-5 y 98-1). La norma entra en vigor y permite cuestionar la retención de documentos."
+    },
     {
       "id": "f1f1e2df67",
       "titulo": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
@@ -17,23 +35,6 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T08:01:29-03:00",
-      "puntaje": 88,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "48b04786e6",
-      "titulo": "El Congreso de EE. UU. desafía a Trump y anula su veto a la ley de transparencia sobre el caso Epstein",
-      "bajada": "Republicanos y demócratas del Senado y la Cámara de Representantes se unieron este jueves 17 de diciembre para revocar el veto del presidente Donald Trump a un proyecto de ley que permitiría la…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América",
-        "BBC Mundo",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-17T13:34:54-03:00",
       "puntaje": 86,
       "destacada": true,
       "resumen": ""
@@ -51,25 +52,25 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T10:09:34-03:00",
-      "puntaje": 84,
+      "puntaje": 83,
       "destacada": true,
       "resumen": "Rau dejó el Trabajo por diferencias de política económica en plena crisis de desempleo. Su reemplazo se anunciará mañana a las 08:00."
     },
     {
-      "id": "dad2b63101",
-      "titulo": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
-      "bajada": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
-      "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
-      "fuente": "El País América",
+      "id": "65522fce40",
+      "titulo": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
+      "bajada": "La SMA aplicó un cargo gravísimo, otro grave y otro leve. El más relevante es por la \"entrega de información incompleta y fuera de plazo\" referente a las descargas al río San Francisco, por \"haber…",
+      "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
+      "fuente": "La Tercera",
       "otras_fuentes": [
-        "France 24",
-        "Diario Financiero"
+        "Diario Financiero",
+        "Ex-Ante"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-16T19:11:05-03:00",
-      "puntaje": 78,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T13:07:50-03:00",
+      "puntaje": 81,
       "destacada": true,
-      "resumen": ""
+      "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
       "id": "c765c1c534",
@@ -82,38 +83,71 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-16T21:01:33-03:00",
-      "puntaje": 74,
+      "puntaje": 75,
       "destacada": true,
       "resumen": "Kast prepara cambios por el desempleo cercano al 10%: Rau dejaría Trabajo y Mas se quedaría solo con Minería. También sumaría figuras políticas, como los diputados Schalper y Ramírez."
     },
     {
-      "id": "577f473d27",
-      "titulo": "Reforma histórica: Burnham propone abolir la Cámara de los Lores y crear un Senado electo",
-      "bajada": "El primer ministro británico, Andy Burnham, presentó este jueves un plan a diez años para transformar el país que incluye una reforma profunda del Parlamento: suprimir la actual Cámara de los Lores…",
-      "url": "https://www.france24.com/es/europa/20261217-el-primer-ministro-brit%C3%A1nico-propone-reemplazar-la-c%C3%A1mara-de-los-lores-por-un-senado-electo",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-17T10:48:19-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": "Burnham propone reemplazar los Lores por un Senado electo de naciones y regiones, que empezaría a funcionar tras las elecciones de 2029."
-    },
-    {
-      "id": "ddaceef8de",
-      "titulo": "Las razones que entregó Rosanna Costa al Senado para explicar el alza de la TPM",
-      "bajada": "La presidenta del Banco Central presentó por última vez en su mandato el Ipom ante la Comisión de Hacienda del Senado. Se refirió a la situación de la inflación y del tipo de cambio. \"Las fuerzas…",
-      "url": "https://www.latercera.com/pulso/noticia/las-razones-que-entrego-rosanna-costa-al-senado-para-explicar-el-alza-de-la-tpm/",
+      "id": "cabc30029d",
+      "titulo": "Banco Central confirma recesión para 2026, ajusta a la baja PIB 2027 y dice que mayores costos laborales y tecnología impactaron al empleo",
+      "bajada": "El Informe de Política Monetaria de diciembre no trajo buenas noticias sobre la economía. Ve una recesión para este año y un crecimiento bajo 3% para el próximo. Para la inflación también empeoró la…",
+      "url": "https://www.latercera.com/pulso/noticia/banco-central-confirma-recesion-para-la-economia-en-2026-explica-las-razones-del-alto-desempleo-y-ajusta-a-la-baja-pib-2027/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-16T20:56:00-03:00",
+      "publicado": "2026-12-16T20:40:00-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b1aac55ee3",
+      "titulo": "UE ratifica su respaldo a Ucrania y avanza hacia la apertura de capítulos pendientes de adhesión",
+      "bajada": "El presidente de Ucrania, Volodímir Zelenski, se reunió con los líderes de la Unión Europea en una cumbre en la que el bloque ratificó su apoyo a Ucrania, luego de que este no fuera invitado al G20…",
+      "url": "https://www.france24.com/es/video/20261217-ue-ratifica-su-respaldo-a-ucrania-y-avanza-hacia-la-apertura-de-cap%C3%ADtulos-pendientes-de-adhesi%C3%B3n",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T14:48:49-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "dee6b1c6a0",
+      "titulo": "Lista de todos los personajes que aparecen en 'Vengadores: Doomsday'",
+      "bajada": "Este jueves 17 de diciembre llega a los cines la nueva aventura de los superhéroes dirigida por los hermanos Russo",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237651/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "3DJuegos",
+        "Espinof"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-17T04:58:52-03:00",
       "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "902e7575ed",
+      "titulo": "Comisión Europea aplica multa por US$ 2.000 millones a TikTok por los riesgos de su diseño “adictivo”",
+      "bajada": "El organismo concluyó que la plataforma no evaluó ni mitigó los efectos que puede tener en sus usuarios, en particular en los menores. La compañía deberá modificar funciones como el desplazamiento…",
+      "url": "https://www.latercera.com/pulso/noticia/comision-europea-aplica-multa-por-us-2000-millones-a-tiktok-por-los-riesgos-de-su-diseno-adictivo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Xataka",
+        "DW Español",
+        "El País América",
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T08:45:50-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -129,22 +163,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T11:41:47-03:00",
-      "puntaje": 72,
+      "puntaje": 71,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "cb222e73e9",
-      "titulo": "Acciones mundiales suben con fuerza gracias a recuperación de firmas tecnológicas y de semiconductores",
-      "bajada": "En Chile, el IPSA cerró con un alza de 0,13%, la cual fue limitada por el retroceso que registró la acción de Latam, la más transada del mercado.",
-      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-nasdaq-ipsa-saltan-por-tecnologia/",
-      "fuente": "La Tercera",
+      "id": "b298806200",
+      "titulo": "Nvidia suma 300 mil millones de dólares después de que la audiencia de Lutnick disipa un temor clave sobre chips en China",
+      "bajada": "Las acciones de Nvidia subieron casi un 10% después de que Lutnick dijera a los senadores que sus chips probablemente llegaron a Megaspeed a través de revendedores como Dell. El post Nvidia suma 300…",
+      "url": "https://es.beincrypto.com/nvidia-lutnick-audiencia-china-chip-megavelocidad/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [
-        "Diario Financiero"
+        "Investing.com"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T16:44:49-03:00",
-      "puntaje": 71,
+      "categoria": "acciones",
+      "publicado": "2026-12-17T12:16:19-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -160,8 +194,8 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
+      "puntaje": 69,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -176,8 +210,8 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T01:30:01-03:00",
-      "puntaje": 69,
-      "destacada": true,
+      "puntaje": 68,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -191,7 +225,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T16:59:05-03:00",
-      "puntaje": 69,
+      "puntaje": 68,
       "destacada": false,
       "resumen": "Huenchumilla renunció a la DC tras meses de reflexión y ya tramitó su salida en el Servel. Dice irse en silencio, aunque critica el rumbo del partido."
     },
@@ -206,41 +240,51 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T07:41:35-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
       "destacada": false,
       "resumen": "Las tecnológicas extienden su repunte y el cobre sube más de 3% en Londres, a US$12.000 la tonelada, por anuncios de IA. Hoy el foco está en Micron."
     },
     {
-      "id": "65522fce40",
-      "titulo": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
-      "bajada": "La SMA aplicó un cargo gravísimo, otro grave y otro leve. El más relevante es por la \"entrega de información incompleta y fuera de plazo\" referente a las descargas al río San Francisco, por \"haber…",
-      "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Ex-Ante"
-      ],
+      "id": "77b08f5a36",
+      "titulo": "Chile y Bolivia firman hoja de ruta para impulsar una futura interconexión eléctrica entre ambos países",
+      "bajada": "El documento establece los primeros trazados donde podrían pasar las primeras líneas, lo que estará el primer semestre de 2027.",
+      "url": "http://www.df.cl/empresas/energia/chile-y-bolivia-firman-hoja-de-ruta-para-impulsar-una-futura-interconexion",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-17T13:07:50-03:00",
+      "publicado": "2026-12-17T19:20:06-03:00",
       "puntaje": 66,
       "destacada": false,
-      "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
+      "resumen": ""
     },
     {
-      "id": "80f391e238",
-      "titulo": "Antonio Walker confirmado como nuevo presidente de la CPC",
-      "bajada": "El exministro Antonio Walker Prieto fue elegido este jueves como nuevo presidente de la Confederación de la Producción y del Comercio (CPC) para el período 2027-2028, tras una votación de los…",
-      "url": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-confirmado-como-nuevo-presidente-de-la-cpc/2026-12-17/111304.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "La Tercera",
-        "Diario Financiero"
-      ],
+      "id": "ab7635553e",
+      "titulo": "Fuga de amoníaco en planta de AquaChile en Magallanes afecta a 24 trabajadores de la empresa",
+      "bajada": "Del total, 22 ya están de alta y dos de ellos fueron trasladados a Santiago para recibir atención médica especializada. La salmonera confirmó que las instalaciones permanecen paralizadas mientras se…",
+      "url": "http://www.df.cl/empresas/industria/fuga-de-amoniaco-en-planta-de-aquachile-en-magallanes-afecto-a-24",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-17T11:13:04-03:00",
+      "publicado": "2026-12-17T19:10:45-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d9d55f080e",
+      "titulo": "Final explicado de 'La bola negra': qué significa la escena de la nieve y cuál es su conexión con la obra de Federico García Lorca",
+      "bajada": "Javier Calvo y Javier Ambrossi explican el significado de una de las escenas más bellas y enigmáticas de ‘La bola negra’.",
+      "url": "https://www.fotogramas.es/noticias-cine/a73921450/la-bola-negra-pelicula-final-explicado-escena-nieve-significado-javis-conexion-obra-federico-garcia-lorca/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [
+        "Espinof",
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-17T05:01:00-03:00",
       "puntaje": 64,
       "destacada": false,
-      "resumen": "Antonio Walker, de la SNA, fue elegido presidente de la CPC para 2027-2028 y releva a Susana Jiménez. Dice que su prioridad será ayudar a recuperar el empleo."
+      "resumen": ""
     },
     {
       "id": "5c49ad0035",
@@ -253,7 +297,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T13:55:20-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -266,22 +310,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T18:44:58-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9ca29746f0",
-      "titulo": "¿Por qué las acciones de Agility Robotics se disparan hoy?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-agility-robotics-se-disparan-hoy-93CH-3969311",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T16:30:12-03:00",
       "puntaje": 62,
       "destacada": false,
-      "resumen": "Agility Robotics subió 21,7% tras reportar más de US$300 millones en pedidos condicionales de su robot Digit 5. Acceso anticipado en 2027."
+      "resumen": "Encuesta CB: Milei sube a 40,7% de imagen positiva y Kast baja a 31,6%. Bukele (71,3%) y Sheinbaum (70,2%) lideran entre 18 mandatarios de la región; solo cuatro superan el 50%."
     },
     {
       "id": "3ee3ed699a",
@@ -292,9 +323,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T18:25:02-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Aseguradoras colombianas han pagado unos COP$2,87 billones por el terremoto del 10 de agosto. Risaralda concentra el 42,2% y cuatro departamentos suman el 94,8% de los desembolsos."
     },
     {
       "id": "14c6fa74c8",
@@ -305,7 +336,33 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T18:32:46-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Rambus, fabricante de chips de memoria elegido por el modelo de IA de InvestingPro, sube más de 20% en diciembre tras ingresos récord y una mejora de recomendación, con precio objetivo de US$135."
+    },
+    {
+      "id": "c277e4b4cf",
+      "titulo": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
+      "bajada": "Los mercados de predicción le dan a Jensen Huang una probabilidad de 1 en 3 de dejar Nvidia nuevamente. Esto es lo que significa para los compradores de acciones de Nvidia. El post ¿Es demasiado…",
+      "url": "https://es.beincrypto.com/nvidia-acciones-probabilidades-salida-jensen-huang/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T19:00:00-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d99f5f3948",
+      "titulo": "¿Qué pasa si roban las criptomonedas que guardas en un banco?",
+      "bajada": "na licencia bancaria no basta para recuperar los fondos: importan el contrato, el seguro y la solvencia de la entidad. La nota ¿Qué pasa si roban las criptomonedas que guardas en un banco? se…",
+      "url": "https://www.criptonoticias.com/regulacion/que-pasa-si-roban-criptomonedas-guardas-banco/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T19:09:49-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -320,7 +377,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:19:16-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -333,9 +390,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T18:03:04-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El S&P 500 avanzó 3,19% y Nvidia casi 12% por anuncios de IA (Micron-Apple, Samsung, Anthropic). Persiste la cautela por alzas de tasas de la Fed en 2027, con el bono a 10 años en 4,98%."
     },
     {
       "id": "7d92a32dd2",
@@ -346,9 +403,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T17:54:54-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Elliott, con una participación de unos US$4.000 millones en PepsiCo, evalúa candidatos al directorio antes del 6 de enero. Pide simplificar el portafolio y estudiar la refranquicia del embotellado."
     },
     {
       "id": "7e445eaa97",
@@ -359,22 +416,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T17:32:00-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6172f83ffe",
-      "titulo": "Timothée Chalamet, a Matthew McConaughey: \"Nunca podré agradecerte lo suficiente tu cercanía cuando no tenías por qué tenerla; me cambió la vida\"",
-      "bajada": "Mañana, 18 de diciembre, es la fecha marcada por Warner Bros. para el estreno de 'Dune: Parte 3' , la tercera y última entrega de la saga dirigida magistralmente por Denis Villeneuve , que nos…",
-      "url": "https://www.espinof.com/actores-y-actrices/timothee-chalamet-a-matthew-mcconaughey-nunca-podre-agradecerte-suficiente-tu-cercania-cuando-no-tenias-que-tenerla-me-cambio-vida",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T18:31:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
     },
     {
       "id": "8a0d9fa95d",
@@ -387,7 +431,20 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T12:33:50-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "753ec257c8",
+      "titulo": "3 razones detrás del rally cripto de hoy mientras Bitcoin sube 8%",
+      "bajada": "¿Por qué sube el cripto hoy? La propuesta de Trump sobre chips en China impulsó las acciones, y un short squeeze de $422 millones hizo que Bitcoin subiera un 8%. El post 3 razones detrás del rally…",
+      "url": "https://es.beincrypto.com/por-que-sube-bitcoin-hoy-rally/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T18:03:55-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -400,35 +457,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-17T18:01:05-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7e998eaf0f",
-      "titulo": "La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos",
-      "bajada": "Agrandar los bloques para alojar las nuevas firmas obligaría a quien verifica la red a descargar y revisar mucho más. La nota La defensa cuántica de Bitcoin reabre la guerra de bloques, y la…",
-      "url": "https://www.criptonoticias.com/tecnologia/cuantica-bitcoin-guerra-bloques-nodos/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T17:28:20-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9f77b2bee0",
-      "titulo": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia",
-      "bajada": "La función se habilita de forma gradual y permite solicitar dinero desde el teléfono sin historial crediticio ni papeleo. La nota El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia…",
-      "url": "https://www.criptonoticias.com/mercados/dorado-tala-prestamos-usdt-sin-colateral-bolivia/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T17:29:06-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El CEO de PlayStation, Hiroki Totoki, dice que la PS5 supera los 100 millones de unidades y que no hay apuro por lanzar PS6: Sony prefiere seguir monetizando su base actual de usuarios."
     },
     {
       "id": "180418294a",
@@ -441,7 +472,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T01:16:02-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Blizzard admite que actualizar cada ocho semanas afectó la calidad de World of Warcraft. Retrasa el parche Eclipse a mediados de febrero de 2027 y rebajará la dificultad de las nuevas bandas."
     },
@@ -456,7 +487,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:56:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -469,48 +500,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El Gobierno español da hasta octubre de 2029 a las plantas de biomasa de la subasta de 2022 por retrasos en la red. Si no cumplen, perderán su régimen económico."
     },
     {
-      "id": "85a1bba297",
-      "titulo": "La actualización poscuántica de Binance está completada en un 80%, con un comodín estadounidense",
-      "bajada": "Binance dice que su renovación post-cuántica está terminada en un 80%. La única parte que cualquiera puede testear funciona en Amazon. Esto es lo que cambió. El post La actualización poscuántica de…",
-      "url": "https://es.beincrypto.com/binance-actualizaciones-poscuanticas-80-completadas/",
-      "fuente": "BeInCrypto",
+      "id": "7e998eaf0f",
+      "titulo": "La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos",
+      "bajada": "Agrandar los bloques para alojar las nuevas firmas obligaría a quien verifica la red a descargar y revisar mucho más. La nota La defensa cuántica de Bitcoin reabre la guerra de bloques, y la…",
+      "url": "https://www.criptonoticias.com/tecnologia/cuantica-bitcoin-guerra-bloques-nodos/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-17T16:54:05-03:00",
+      "publicado": "2026-12-17T17:28:20-03:00",
       "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Las firmas resistentes a computación cuántica propuestas para Bitcoin podrían ocupar hasta 90 veces más espacio. Ampliar los bloques cargaría el costo a los nodos y divide al sector."
     },
     {
-      "id": "d4c3c7398f",
-      "titulo": "La Ethereum Foundation detiene un ataque «más devastador» contra las matemáticas detrás de Bitcoin",
-      "bajada": "Justin Drake de la Ethereum Foundation afirma que existe un ataque peor contra la criptografía de Bitcoin y urge a retirar fondos de Tornado Cash en cuestión de días. El post La Ethereum Foundation…",
-      "url": "https://es.beincrypto.com/ataque-a-la-fundacion-ethereum-bitcoin-criptografia/",
-      "fuente": "BeInCrypto",
+      "id": "9f77b2bee0",
+      "titulo": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia",
+      "bajada": "La función se habilita de forma gradual y permite solicitar dinero desde el teléfono sin historial crediticio ni papeleo. La nota El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia…",
+      "url": "https://www.criptonoticias.com/mercados/dorado-tala-prestamos-usdt-sin-colateral-bolivia/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-17T17:00:00-03:00",
+      "publicado": "2026-12-17T17:29:06-03:00",
       "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "516ec8c5b8",
-      "titulo": "Resumen cripto del 17 de diciembre: jornada en verde, Ethena +17 %",
-      "bajada": "🆕 Jornada en verde: 10 de las 10 mayores criptomonedas suben en las últimas 24 horas. Ethena lidera las subidas (+16,78%) y Bitcoin gana un 4,32% hasta 42.772 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-17/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T17:00:30-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Las 10 mayores criptos subieron: Ethena lideró con 16,78% y Bitcoin avanzó 4,32%. Hubo liquidaciones por más de US$500 millones."
+      "resumen": "El Dorado y Tala habilitaron en Bolivia préstamos en USDT sin garantía, solicitados desde la wallet y operados por la red Tempo. El acceso es gradual y apunta a la alta informalidad laboral."
     },
     {
       "id": "e96ae8551a",
@@ -521,35 +539,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-17T17:31:05-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e09a5edc78",
-      "titulo": "El salto de Ximena Rincón a la primera línea del gabinete",
-      "bajada": "De no mediar cambios de última hora, Ximena Rincón, una de las ministras con mayor experiencia política del gabinete, asumirá la cartera de Economía en… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/salto-rincon-primera-linea-gabinete/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T14:01:47-03:00",
       "puntaje": 53,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "334b1eb4bd",
-      "titulo": "El nuevo juego de Kojima para XBOX podría estar más cerca de lo que pensábamos, aunque el japonés sigue jugando al despiste",
-      "bajada": "A estas alturas, sabemos más de cómo quiere hacernos pasar miedo Hideo Kojima con OD que de cómo se juega a su próximo videojuego. Desde su presentación en los The Game Awards 2023 , el japonés ha…",
-      "url": "https://www.3djuegos.com/juegos/nuevo-videojuego-de-hideo-kojima/noticias/nuevo-juego-kojima-para-xbox-podria-estar-cerca-que-pensabamos-japones-sigue-jugando-al-despiste",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Kojima dijo a la revista anan que OD, su juego de terror para Xbox, entra en su fase más avanzada. Podría salir en 2027, sin fecha confirmada."
+      "resumen": "Shiloh, hija de Angelina Jolie y Brad Pitt, pidió en Instagram respetar su privacidad, pues nunca quiso ser figura pública. Su mensaje llega tras el acuerdo de sus padres por Château Miraval."
     },
     {
       "id": "7777332c5b",
@@ -567,6 +559,19 @@
       "resumen": "Brad Bird estrena en Netflix 'Ray Gunn', neo-noir futurista con Sam Rockwell y Scarlett Johansson. La crítica la ve ambiciosa y entretenida, pero con un misterio previsible."
     },
     {
+      "id": "334b1eb4bd",
+      "titulo": "El nuevo juego de Kojima para XBOX podría estar más cerca de lo que pensábamos, aunque el japonés sigue jugando al despiste",
+      "bajada": "A estas alturas, sabemos más de cómo quiere hacernos pasar miedo Hideo Kojima con OD que de cómo se juega a su próximo videojuego. Desde su presentación en los The Game Awards 2023 , el japonés ha…",
+      "url": "https://www.3djuegos.com/juegos/nuevo-videojuego-de-hideo-kojima/noticias/nuevo-juego-kojima-para-xbox-podria-estar-cerca-que-pensabamos-japones-sigue-jugando-al-despiste",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T17:00:59-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Kojima dijo a la revista anan que OD, su juego de terror para Xbox, entra en su fase más avanzada. Podría salir en 2027, sin fecha confirmada."
+    },
+    {
       "id": "c1c67ca838",
       "titulo": "Vacantes de Ramírez y Schalper le enredan la recta final de Ley de Reajuste a Quiroz",
       "bajada": "En el Ejecutivo estaban conscientes de que la etapa que viene en la Cámara aún no está ganada, aun cuando el oficialismo esta vez sí actúe alineado para sepultar los bonos que logró incluir la…",
@@ -575,7 +580,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T13:30:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El Senado despachó el reajuste del sector público sin los bonos tipo IFE. Vuelve a la Cámara, donde el gobierno teme faltar votos si no se reemplazan a tiempo las vacantes de Schalper y Ramírez."
+    },
+    {
+      "id": "4c0b8250ec",
+      "titulo": "Quiénes serán los reemplazos de Guillermo Ramírez y Diego Schalper en la Cámara de Diputados",
+      "bajada": "En la antesala del cambio de gabinete, al interior de RN y la UDI se han desatado conversaciones para intentar definir quiénes sucederán a los diputados una vez que dejen sus escaños. En el primer…",
+      "url": "https://www.latercera.com/politica/noticia/quienes-seran-los-reemplazos-de-guillermo-ramirez-y-diego-schalper-en-la-camara-de-diputados/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T13:30:00-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -588,7 +606,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T16:01:57-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
@@ -601,7 +619,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T15:01:54-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
     },
@@ -614,22 +632,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:35:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
-    },
-    {
-      "id": "2b9cdedabe",
-      "titulo": "'Desmadre en la granja' lo dice todo con su título. El clásico de George Orwell no necesitaba una adaptación con chistes de pedos y su propia versión de Elon Musk",
-      "bajada": "Conocemos mucho mejor a Andy Serkis por su faceta de actor, aunque lleva ya más de una década trabajando como director. Se ha atrevido en el terreno de la animación en un par de ocasiones, primero…",
-      "url": "https://www.espinof.com/criticas/desmadre-granja-dice-todo-su-titulo-no-para-bien-ciertamente-clasico-george-orwell-no-necesitaba-adaptacion-chistes-pedos-su-propio-elon-musk",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T16:31:04-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Andy Serkis dirige esta animación basada en Orwell, que llega a cines el 18 de diciembre. La crítica la ve irregular: mezcla alegoría con humor infantil sin acierto."
     },
     {
       "id": "38471fba52",
@@ -640,7 +645,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T14:50:10-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -653,7 +658,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:16:02-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
     },
@@ -666,7 +671,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:28:34-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
     },
@@ -679,7 +684,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Allstate informó a la SEC que la caída de noviembre se debió a ciberataques que cree impulsados por IA. Afectó atención al cliente y venta de pólizas; no está claro si hubo robo de datos."
     },
@@ -692,19 +697,19 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T14:31:59-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Kiki, albañila con 20 años de oficio, lamenta la falta de relevo en la construcción. Sin embargo, los menores de 30 años en el sector suben 10,3% en un año, hasta 181.006 trabajadores."
     },
     {
-      "id": "85fb73bb31",
-      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
-      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
-      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
-      "fuente": "Genbeta",
+      "id": "d39603ee6a",
+      "titulo": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
+      "bajada": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces…",
+      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-17T09:01:59-03:00",
+      "publicado": "2026-12-17T09:30:00-03:00",
       "puntaje": 40,
       "destacada": false,
       "resumen": ""
