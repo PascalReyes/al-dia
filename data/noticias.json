@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T22:21:58-03:00",
+  "actualizado": "2026-12-17T22:24:26-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -21,22 +21,6 @@
       "puntaje": 92,
       "destacada": true,
       "resumen": "Cámara y Senado anularon el veto de Trump a la ley que obliga a publicar más archivos del caso Epstein (415-5 y 98-1). La norma entra en vigor y permite cuestionar la retención de documentos."
-    },
-    {
-      "id": "cb222e73e9",
-      "titulo": "Acciones mundiales suben con fuerza gracias a recuperación de firmas tecnológicas y de semiconductores",
-      "bajada": "En Chile, el IPSA cerró con un alza de 0,13%, la cual fue limitada por el retroceso que registró la acción de Latam, la más transada del mercado.",
-      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-nasdaq-ipsa-saltan-por-tecnologia/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Investing.com"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T16:44:49-03:00",
-      "puntaje": 79,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "57ef1e67fc",
@@ -72,6 +56,22 @@
       "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
+      "id": "cb222e73e9",
+      "titulo": "Acciones mundiales suben con fuerza gracias a recuperación de firmas tecnológicas y de semiconductores",
+      "bajada": "En Chile, el IPSA cerró con un alza de 0,13%, la cual fue limitada por el retroceso que registró la acción de Latam, la más transada del mercado.",
+      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-nasdaq-ipsa-saltan-por-tecnologia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T16:44:49-03:00",
+      "puntaje": 77,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "6f0e1f9037",
       "titulo": "Nicolás Maduro y Cilia Flores defienden su “inmunidad soberana” en la corte federal de Nueva York",
       "bajada": "Los abogados del exmandatario de Venezuela y su esposa han pedido que se les reconozca como jefes de Estado en funciones al momento de su detención y que se desestimen los cargos, pero la jueza se…",
@@ -83,7 +83,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T15:05:22-03:00",
-      "puntaje": 77,
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
     },
@@ -142,24 +142,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T21:52:00-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d66d94b66d",
-      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
-      "bajada": "El Banco Central Europeo (BCE) subió los tipos de interés a los depósitos de los bancos a un día. Es la tercera subida del precio del dinero este año, por \"presiones inflacionistas\".",
-      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T11:02:00-03:00",
       "puntaje": 64,
-      "destacada": true,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -190,7 +174,7 @@
       "categoria": "gaming",
       "publicado": "2026-12-17T16:08:00-03:00",
       "puntaje": 63,
-      "destacada": false,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -207,6 +191,22 @@
       "puntaje": 62,
       "destacada": false,
       "resumen": "La Cepal proyecta que Venezuela crecerá 6,5% en 2026 y 2027, sobre Colombia y Ecuador, por su industria petrolera. Parte de una base baja y arrastra inflación de 306,8% y racionamientos eléctricos."
+    },
+    {
+      "id": "d66d94b66d",
+      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
+      "bajada": "El Banco Central Europeo (BCE) subió los tipos de interés a los depósitos de los bancos a un día. Es la tercera subida del precio del dinero este año, por \"presiones inflacionistas\".",
+      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "La Tercera",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T11:02:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b95b70f70b",
@@ -342,6 +342,32 @@
       "resumen": ""
     },
     {
+      "id": "fc1d14fe57",
+      "titulo": "Personas en renegociación casi se duplican al cierre de noviembre y quiebras personales alcanzan nuevo máximo",
+      "bajada": "Entre enero y noviembre se registraron cifras récord de insolvencia con casi 8.000 renegociaciones (un alza de 92,9%) y 7.620 quiebras personales, debido al sobreendeudamiento de los hogares, sumado…",
+      "url": "https://www.latercera.com/pulso/noticia/personas-en-renegociacion-casi-se-duplican-al-cierre-de-noviembre-y-quiebras-personales-alcanzan-nuevo-maximo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T20:47:48-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Entre enero y noviembre hubo 7.938 renegociaciones (+92,9%) y 7.620 quiebras personales (+22,5%), la cifra más alta desde 2014. Las reorganizaciones de empresas también subieron 66%."
+    },
+    {
+      "id": "f7d7bbc926",
+      "titulo": "The Witcher 4 quiere aprender de Red Dead Redemption 2. CD Projekt RED se ha inspirado en lo mejor que tiene el western de Rockstar",
+      "bajada": "Una de las mayores virtudes de Red Dead Redemption 2 es que puedes subirte a un caballo y vivir una aventura digna de las películas del Lejano Oeste . Muchos recordarán que, al viajar por el mundo…",
+      "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-quiere-aprender-red-dead-redemption-2-cd-projekt-red-se-ha-inspirado-mejor-que-tiene-western-rockstar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T22:17:51-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "4d6ad20ca9",
       "titulo": "El plan Schalper: la propuesta en materia laboral que presentó esta semana el nuevo ministro del Trabajo",
       "bajada": "Entre las medidas, entregadas este lunes al gobierno por el actual diputado, se establece un subsidio a la contratación reforzado que debiese consistir en un beneficio fiscal a doce meses, con…",
@@ -350,7 +376,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T20:40:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Schalper, próximo ministro del Trabajo, propone un subsidio a la contratación de 12 meses, equivalente al 40% del sueldo mínimo, y subir los cupos de 100 mil a 300 mil, con desempleo en 10%."
     },
@@ -368,6 +394,22 @@
       "resumen": ""
     },
     {
+      "id": "80f391e238",
+      "titulo": "Antonio Walker confirmado como nuevo presidente de la CPC",
+      "bajada": "El exministro Antonio Walker Prieto fue elegido este jueves como nuevo presidente de la Confederación de la Producción y del Comercio (CPC) para el período 2027-2028, tras una votación de los…",
+      "url": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-confirmado-como-nuevo-presidente-de-la-cpc/2026-12-17/111304.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [
+        "La Tercera",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T11:13:04-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "d9d55f080e",
       "titulo": "Final explicado de 'La bola negra': qué significa la escena de la nieve y cuál es su conexión con la obra de Federico García Lorca",
       "bajada": "Javier Calvo y Javier Ambrossi explican el significado de una de las escenas más bellas y enigmáticas de ‘La bola negra’.",
@@ -379,20 +421,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T05:01:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "aa167b1c62",
-      "titulo": "¿Por qué sube hoy la acción de Electro Optic Systems?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-electro-optic-systems-93CH-3969561",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T20:57:04-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -405,7 +434,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T21:08:40-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -421,21 +450,6 @@
       "puntaje": 55,
       "destacada": false,
       "resumen": "Según la investigadora Stacy Muur, 111 protocolos de finanzas descentralizadas cerraron en 2026, 99 de ellos exchanges. La causa principal fue la falta de demanda real tras acabarse los incentivos."
-    },
-    {
-      "id": "5c49ad0035",
-      "titulo": "\"Han seguido comprándola incluso después de las subidas de precio\": el CEO de Sony asegura que PS5 sigue yendo bien y no hay prisa por lanzar PS6",
-      "bajada": "Hiroki Totoki, CEO de Sony, ha hablado en una entrevista con un representante de la firma de análisis Mizuho Securities sobre el estado de la compañía. Leer más",
-      "url": "https://www.eurogamer.es/han-seguido-comprandola-incluso-despues-de-las-subidas-de-precio-el-ceo-de-sony-asegura-que-ps5-sigue-yendo-bien-y-no-hay-prisa-por-lanzar-ps6",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "Hipertextual"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T13:55:20-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "e8d5f6da43",
@@ -464,16 +478,16 @@
       "resumen": "Los ETF de bitcoin llevan cinco jornadas de salidas hasta el 16 de diciembre: unos US$ 1.063 millones, sobre todo de Fidelity y BlackRock. En diciembre acumulan US$ 1.630 millones de salidas."
     },
     {
-      "id": "2ef1a11be5",
-      "titulo": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
-      "bajada": "La información sustraída entre el 4 y el 9 de diciembre se limita a la identidad, pero Hacienda alerta del posible uso de esos datos para cometer estafas mediante correos y SMS fraudulentos",
-      "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
-      "fuente": "El País",
+      "id": "5c49ad0035",
+      "titulo": "\"Han seguido comprándola incluso después de las subidas de precio\": el CEO de Sony asegura que PS5 sigue yendo bien y no hay prisa por lanzar PS6",
+      "bajada": "Hiroki Totoki, CEO de Sony, ha hablado en una entrevista con un representante de la firma de análisis Mizuho Securities sobre el estado de la compañía. Leer más",
+      "url": "https://www.eurogamer.es/han-seguido-comprandola-incluso-despues-de-las-subidas-de-precio-el-ceo-de-sony-asegura-que-ps5-sigue-yendo-bien-y-no-hay-prisa-por-lanzar-ps6",
+      "fuente": "Eurogamer",
       "otras_fuentes": [
-        "Xataka"
+        "Hipertextual"
       ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T14:19:16-03:00",
+      "categoria": "gaming",
+      "publicado": "2026-12-17T13:55:20-03:00",
       "puntaje": 53,
       "destacada": false,
       "resumen": ""
@@ -520,19 +534,6 @@
       "resumen": ""
     },
     {
-      "id": "7e445eaa97",
-      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "bajada": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch…",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T17:32:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
-    },
-    {
       "id": "180418294a",
       "titulo": "Blizzard admite que las prisas no le han sentado bien a World of Warcraft y anuncia un cambio de estrategia para el MMORPG",
       "bajada": "El gran desafío de Blizzard durante los últimos años ha sido mantener enganchados a los jugadores de World of Warcraft mediante un flujo constante de actualizaciones, evitando periodos de…",
@@ -563,17 +564,17 @@
       "resumen": ""
     },
     {
-      "id": "2aa4aea3c1",
-      "titulo": "\"No necesitamos forzar un salto de generación\". Sony saca músculo y asegura que no hay ninguna prisa para estrenar PlayStation 6",
-      "bajada": "Esta seguramente haya sido la generación de consolas más accidentada de la historia de Sony. PS5 debutó en el mercado en medio de una crisis de semiconductores que limitó el stock durante más de un…",
-      "url": "https://www.3djuegos.com/ps5/noticias/no-necesitamos-forzar-salto-generacion-sony-saca-musculo-asegura-que-no-hay-ninguna-prisa-para-estrenar-playstation-6",
-      "fuente": "3DJuegos",
+      "id": "7e445eaa97",
+      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
+      "bajada": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch…",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T18:01:05-03:00",
-      "puntaje": 47,
+      "categoria": "ia",
+      "publicado": "2026-12-17T17:32:00-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "El CEO de PlayStation, Hiroki Totoki, dice que la PS5 supera los 100 millones de unidades y que no hay apuro por lanzar PS6: Sony prefiere seguir monetizando su base actual de usuarios."
+      "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
     },
     {
       "id": "7777332c5b",
