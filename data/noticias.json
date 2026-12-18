@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T23:21:22-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-18T00:21:23-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -18,9 +18,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T15:21:53-03:00",
-      "puntaje": 96,
+      "puntaje": 97,
       "destacada": true,
-      "resumen": ""
+      "resumen": "La Cámara baja de EE. UU. anuló el veto de Trump a la ley que obliga a publicar unos tres millones de páginas sobre Epstein. El proyecto pasa ahora al Senado, que puede votarlo cuando quiera."
     },
     {
       "id": "57ef1e67fc",
@@ -35,41 +35,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T09:57:07-03:00",
-      "puntaje": 88,
+      "puntaje": 85,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "cb222e73e9",
-      "titulo": "Acciones mundiales suben con fuerza gracias a recuperación de firmas tecnológicas y de semiconductores",
-      "bajada": "En Chile, el IPSA cerró con un alza de 0,13%, la cual fue limitada por el retroceso que registró la acción de Latam, la más transada del mercado.",
-      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-wall-street-nasdaq-ipsa-saltan-por-tecnologia/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Investing.com"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T16:44:49-03:00",
-      "puntaje": 78,
-      "destacada": true,
-      "resumen": "Bolsas globales suben por segundo día: el Nasdaq avanza 3,84% con Nvidia al alza de 11%. El IPSA cierra con alza leve, frenado por la caída de Latam Airlines."
-    },
-    {
-      "id": "65522fce40",
-      "titulo": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
-      "bajada": "La SMA aplicó un cargo gravísimo, otro grave y otro leve. El más relevante es por la \"entrega de información incompleta y fuera de plazo\" referente a las descargas al río San Francisco, por \"haber…",
-      "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T13:07:50-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
       "id": "6f0e1f9037",
@@ -83,7 +51,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T15:05:22-03:00",
-      "puntaje": 73,
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -98,8 +66,36 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T22:08:47-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2f6e8f7395",
+      "titulo": "Las acciones de Micron caen 5% a pesar de un trimestre récord y recompra de 36 mil millones de dólares",
+      "bajada": "Las acciones de Micron cayeron después del cierre a pesar de un ingreso récord de $63.6 mil millones y un aumento en la recompra de $36 mil millones. Consulta las cifras. El post Las acciones de…",
+      "url": "https://es.beincrypto.com/resultados-de-micron-compra-de-acciones-por-36-mil-millones/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T18:13:33-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d6b079bdf8",
+      "titulo": "Descartan fallo de inteligencia en atentado antisemita en Australia",
+      "bajada": "El primer ministro australiano, Anthony Albanese, afirmó que el informe muestra \"magnitud del antisemitismo\" en el país y prometió adoptar sus recomendaciones.",
+      "url": "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T23:37:00-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -113,35 +109,61 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T09:47:37-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "Kast movió el cambio de gabinete al viernes a las 8:00 porque Rincón retrasó su vuelo desde Bolivia. Rincón pasaría a Economía, Schalper a Trabajo y Ramírez a Energía."
     },
     {
-      "id": "222aefb734",
-      "titulo": "Cientos de manifestantes salen a las calles de Israel para protestar contra Eisenkot",
-      "bajada": "Simpatizantes de Benjamin Netanyahu y opositores salieron a las calles de Israel para expresar su rechazo al gobierno de Gadi Eisenkot, a quien acusan de fraude. Los manifestantes protagonizaron…",
-      "url": "https://www.france24.com/es/video/20261218-cientos-de-manifestantes-salen-a-las-calles-de-israel-para-protestar-contra-eisenkot",
-      "fuente": "France 24",
+      "id": "a082b3920e",
+      "titulo": "Planifica 2027 como un experto: empieza con las selecciones de IA que superaron a Wall Street en 2026",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/planifica-2027-como-un-experto-empieza-con-las-selecciones-de-ia-que-superaron-a-wall-street-en-2026-3969609",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-17T22:52:21-03:00",
-      "puntaje": 65,
-      "destacada": false,
+      "categoria": "acciones",
+      "publicado": "2026-12-17T23:59:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
       "resumen": ""
     },
     {
-      "id": "17a2256cf1",
-      "titulo": "Gustavo Sanhueza afirma que revés judicial inhabilita a Pablo Longueira para elecciones UDI: “Se cae la lista entera y debería repetirse el proceso”",
-      "bajada": "El senador, quien junto a Constanza Hube depuso su candidatura este miércoles tras fracasar las negociaciones para conformar una nómina de unidad, sostuvo que corresponde al Tribunal Supremo del…",
-      "url": "https://www.latercera.com/politica/noticia/gustavo-sanhueza-afirma-que-reves-judicial-inhabilita-a-pablo-longueira-para-elecciones-udi-se-cae-la-lista-entera-y-deberia-repetirse-el-proceso-entero/",
-      "fuente": "La Tercera",
+      "id": "2a532a42f5",
+      "titulo": "Truist selecciona seis acciones energéticas para 2027 ante la volatilidad del petróleo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/truist-selecciona-seis-acciones-energeticas-para-2027-ante-la-volatilidad-del-petroleo-3969604",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T21:49:52-03:00",
-      "puntaje": 62,
+      "categoria": "acciones",
+      "publicado": "2026-12-17T23:42:42-03:00",
+      "puntaje": 61,
       "destacada": true,
-      "resumen": "Sanhueza y Hube se bajaron de la carrera por la secretaría general de la UDI tras fallar la lista de unidad. Dice que el revés judicial inhabilita a Longueira y pide repetir el proceso."
+      "resumen": ""
+    },
+    {
+      "id": "aa167b1c62",
+      "titulo": "¿Por qué sube hoy la acción de Electro Optic Systems?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-electro-optic-systems-93CH-3969561",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T20:57:04-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a65a50ae47",
+      "titulo": "Toomey de Morgan Stanley habla de pesimismo máximo mientras la Fed proyecta más subidas de tasas",
+      "bajada": "Chris Toomey de Morgan Stanley señala un pesimismo máximo en las acciones, pero las subidas proyectadas por la Fed para 2027 ponen a prueba su caso alcista. El post Toomey de Morgan Stanley habla de…",
+      "url": "https://es.beincrypto.com/toomey-pico-pesimismo-mercados-fed-alzas/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-18T00:02:00-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "dee6b1c6a0",
@@ -155,9 +177,35 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T04:58:52-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "La película de los hermanos Russo se estrena este jueves 17 de diciembre y marca el regreso de Robert Downey Jr. como Doom. Pese a críticas tibias, suma unos US$100 millones en taquilla internacional."
+    },
+    {
+      "id": "17a2256cf1",
+      "titulo": "Gustavo Sanhueza afirma que revés judicial inhabilita a Pablo Longueira para elecciones UDI: “Se cae la lista entera y debería repetirse el proceso”",
+      "bajada": "El senador, quien junto a Constanza Hube depuso su candidatura este miércoles tras fracasar las negociaciones para conformar una nómina de unidad, sostuvo que corresponde al Tribunal Supremo del…",
+      "url": "https://www.latercera.com/politica/noticia/gustavo-sanhueza-afirma-que-reves-judicial-inhabilita-a-pablo-longueira-para-elecciones-udi-se-cae-la-lista-entera-y-deberia-repetirse-el-proceso-entero/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T21:49:52-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Sanhueza y Hube se bajaron de la carrera por la secretaría general de la UDI tras fallar la lista de unidad. Dice que el revés judicial inhabilita a Longueira y pide repetir el proceso."
+    },
+    {
+      "id": "bc43274bcc",
+      "titulo": "+503% desde mayo: esta selección de IA siguió subiendo en diciembre. ¿Tienes lista tu cartera para 2027?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/503-desde-mayo-esta-seleccion-de-ia-siguio-subiendo-en-diciembre-esta-lista-tu-lista-para-2027-3969603",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T23:17:38-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "79156c1bbf",
@@ -171,38 +219,33 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T01:30:01-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d66d94b66d",
-      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
-      "bajada": "El Banco Central Europeo (BCE) subió los tipos de interés a los depósitos de los bancos a un día. Es la tercera subida del precio del dinero este año, por \"presiones inflacionistas\".",
-      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ff6f34e391",
-      "titulo": "\"Usar IA es obligatorio. Negarse tiene consecuencias\": Paradox amenaza a sus trabajadores que no quieren usar IA",
-      "bajada": "La directiva de Paradox Interactive ha amenazado con \"consecuencias\" a los trabajadores que se nieguen a emplear herramientas de IA generativa, según informa Vertical Slice . Leer más",
-      "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T16:08:00-03:00",
-      "puntaje": 60,
+      "id": "73622d299f",
+      "titulo": "La inflación subyacente de Japón llega a 2.6% antes de la subida de tasas del BOJ: ¿se recuperará el yen?",
+      "bajada": "La inflación subyacente de Japón alcanzó el 2.6% en noviembre, un máximo de un año, mientras el BOJ contempla un aumento del 1.5% que podría impulsar el yen. El post La inflación subyacente de Japón…",
+      "url": "https://es.beincrypto.com/inflacion-subyacente-japon-subida-tipos-boj/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T23:30:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f6112a5d92",
+      "titulo": "Yardeni dice que 1 subida más de la tasa de interés de la Fed podría ser suficiente, pero ¿está de acuerdo la Fed?",
+      "bajada": "Ed Yardeni dice que una subida de tasas de la Fed en enero podría devolver las tasas a un nivel neutral, pero las propias proyecciones de la Fed muestran dos más en 2027. El post Yardeni dice que 1…",
+      "url": "https://es.beincrypto.com/yardeni-optimista-2027-alza-tasas-fed/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T23:37:28-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -217,9 +260,24 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T04:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "La Cepal proyecta que Venezuela crecerá 6,5% en 2026 y 2027, sobre Colombia y Ecuador, por su industria petrolera. Parte de una base baja y arrastra inflación de 306,8% y racionamientos eléctricos."
+    },
+    {
+      "id": "ff6f34e391",
+      "titulo": "\"Usar IA es obligatorio. Negarse tiene consecuencias\": Paradox amenaza a sus trabajadores que no quieren usar IA",
+      "bajada": "La directiva de Paradox Interactive ha amenazado con \"consecuencias\" a los trabajadores que se nieguen a emplear herramientas de IA generativa, según informa Vertical Slice . Leer más",
+      "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [
+        "3DJuegos"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T16:08:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b95b70f70b",
@@ -230,7 +288,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T20:42:05-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Los secretarios generales de la Cámara y el Senado mantendrán el Consejo de Asignaciones Parlamentarias al menos un año. El Senado aprobó la indicación por 29 votos; la Cámara la votaría el lunes."
     },
@@ -243,9 +301,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T20:42:22-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Saavedra asumió la jefatura del comité PS-PPD-PL tras la renuncia de Castro. Rechaza las compensaciones que pide el PPD y pide respetar los acuerdos vigentes por el caso Firmas."
+    },
+    {
+      "id": "5c5cf10e9b",
+      "titulo": "El gestor de fondos de cobertura Mark Yusko llama al precio de Bitcoin “zona de compra imperdible”",
+      "bajada": "El gestor de fondos de cobertura Mark Yusko calificó a Bitcoin como una “zona de compra gritando” este jueves. También señaló que los 35.000 dólares serían una zona de compra “aún más gritando”…",
+      "url": "https://es.beincrypto.com/mark-yusko-bitcoin-zona-de-compra-gritando/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T23:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "356ded4d4a",
@@ -256,7 +327,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:07:48-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El Senado argentino vota el Presupuesto 2027 de Milei. Si ratifica los cambios de Diputados, vuelve a la Cámara baja. Sus supuestos de crecimiento e inflación son más optimistas que los del FMI."
     },
@@ -269,90 +340,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T20:29:17-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El senador republicano Ignacio Urrutia expresó desconfianza por la llegada de Schalper (RN) y Ramírez (UDI) al gabinete de Kast. Teme que Schalper trabaje solo para sí mismo."
-    },
-    {
-      "id": "bcfe0bd297",
-      "titulo": "¿Por qué las acciones de Pro Medicus se disparan hoy?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-pro-medicus-se-disparan-hoy-93CH-3969580",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T21:48:51-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Pro Medicus sube 7,7% hasta un máximo anual tras cerrar un contrato de 10 años por A$185 millones con Northwell Health para desplegar en la nube su software de imágenes Visage 7."
-    },
-    {
-      "id": "f572fca50d",
-      "titulo": "Lagarde aconseja a De Cos “dormir” antes de la tormenta",
-      "bajada": "Pablo Hernández de Cos recogerá en febrero el testigo de un Banco Central Europeo (BCE) que se encuentra en plena batalla por estabilizar la inflación, algo que no logra desde marzo por el estallido…",
-      "url": "https://www.expansion.com/mercados/2026/12/18/lagarde-aconseja-cos-dormir-tormenta.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T21:48:55-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c44f822539",
-      "titulo": "¿Por qué cae la acción de Reddit en el mercado fuera de hora?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-la-accion-de-reddit-en-el-mercado-fuera-de-hora-93CH-3969581",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T21:48:57-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Reddit cae 2,5% fuera de hora, a US$98, porque su acuerdo de datos con Google entra en un plazo final de 120 días sin renovación definida. Analistas recortan precios objetivo."
-    },
-    {
-      "id": "d3251253f7",
-      "titulo": "Pruebas poscuánticas de XRP Ledger avanzan con 4 esquemas ejecutándose en AlphaNet",
-      "bajada": "Validadores y cuentas en el AlphaNet de XRP Ledger ahora están usando los cuatro algoritmos poscuánticos, un paso que la XRP Ledger Foundation dice que busca reforzar la red ante futuros ordenadores…",
-      "url": "https://es.beincrypto.com/xrp-ledger-pruebas-poscuanticas-alphanet/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T22:35:44-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "80f391e238",
-      "titulo": "Antonio Walker confirmado como nuevo presidente de la CPC",
-      "bajada": "El exministro Antonio Walker Prieto fue elegido este jueves como nuevo presidente de la Confederación de la Producción y del Comercio (CPC) para el período 2027-2028, tras una votación de los…",
-      "url": "https://www.cooperativa.cl/noticias/economia/empresas/antonio-walker-confirmado-como-nuevo-presidente-de-la-cpc/2026-12-17/111304.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T11:13:04-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Antonio Walker, exministro y líder de la SNA, será presidente de la CPC en 2027-2028 y releva a Susana Jiménez. Patricio Donoso será vicepresidente. Walker prioriza recuperar el empleo."
-    },
-    {
-      "id": "fc1d14fe57",
-      "titulo": "Personas en renegociación casi se duplican al cierre de noviembre y quiebras personales alcanzan nuevo máximo",
-      "bajada": "Entre enero y noviembre se registraron cifras récord de insolvencia con casi 8.000 renegociaciones (un alza de 92,9%) y 7.620 quiebras personales, debido al sobreendeudamiento de los hogares, sumado…",
-      "url": "https://www.latercera.com/pulso/noticia/personas-en-renegociacion-casi-se-duplican-al-cierre-de-noviembre-y-quiebras-personales-alcanzan-nuevo-maximo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T20:47:48-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Entre enero y noviembre hubo 7.938 renegociaciones (+92,9%) y 7.620 quiebras personales (+22,5%), la cifra más alta desde 2014. Las reorganizaciones de empresas también subieron 66%."
     },
     {
       "id": "8fa06b52f1",
@@ -363,22 +353,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T21:01:37-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El fondo MIG Corporation, de Dubái, será socio minoritario de la inmobiliaria Fundamenta con US$ 280 millones, que incluyen capitalizar parte de su deuda. Antes cerró un acuerdo con Broom Group."
     },
     {
-      "id": "48657ca2a9",
-      "titulo": "Senadores demócratas cuestionan el trato a SpaceX en fondo de banda ancha de 42.500 millones de dólares",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/senadores-democratas-cuestionan-el-trato-a-spacex-en-fondo-de-banda-ancha-de-42500-millones-de-dolares-3969574",
-      "fuente": "Investing.com",
+      "id": "d3251253f7",
+      "titulo": "Pruebas poscuánticas de XRP Ledger avanzan con 4 esquemas ejecutándose en AlphaNet",
+      "bajada": "Validadores y cuentas en el AlphaNet de XRP Ledger ahora están usando los cuatro algoritmos poscuánticos, un paso que la XRP Ledger Foundation dice que busca reforzar la red ante futuros ordenadores…",
+      "url": "https://es.beincrypto.com/xrp-ledger-pruebas-poscuanticas-alphanet/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T21:38:42-03:00",
-      "puntaje": 57,
+      "categoria": "cripto",
+      "publicado": "2026-12-17T22:35:44-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": "Trece senadores demócratas piden explicaciones por cambios al programa de banda ancha BEAD (US$42.500 millones) que, según ellos, favorecen a SpaceX. La NTIA dice que agilizará el despliegue."
+      "resumen": ""
     },
     {
       "id": "d9d55f080e",
@@ -392,37 +382,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T05:01:00-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "902e7575ed",
-      "titulo": "Comisión Europea aplica multa por US$ 2.000 millones a TikTok por los riesgos de su diseño “adictivo”",
-      "bajada": "El organismo concluyó que la plataforma no evaluó ni mitigó los efectos que puede tener en sus usuarios, en particular en los menores. La compañía deberá modificar funciones como el desplazamiento…",
-      "url": "https://www.latercera.com/pulso/noticia/comision-europea-aplica-multa-por-us-2000-millones-a-tiktok-por-los-riesgos-de-su-diseno-adictivo/",
-      "fuente": "La Tercera",
+      "id": "6575698607",
+      "titulo": "Los Bronces: Los graves antecedentes que expuso la SMA contra Anglo American por la contaminación al río Mapocho",
+      "bajada": "La contaminación del río Mapocho por las descargas de Los Bronces escaló a una ofensiva sancionatoria contra Anglo American. La SMA formuló tres cargos contra… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/los-bronces-sma-anglo-american-ofensiva/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [
-        "Xataka",
-        "El País América",
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-17T08:45:50-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Bruselas multó a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Deberá cambiar funciones como el scroll infinito y presentar un plan antes de fines de mayo de 2027."
-    },
-    {
-      "id": "5ea2ac03ac",
-      "titulo": "La exchange de criptomonedas más grande de Brasil reanuda los retiros tras hack de 49 millones de dólares",
-      "bajada": "Mercado Bitcoin, el exchange de criptomonedas más grande de Brasil, ha reanudado los retiros de criptomonedas a wallets externas, 45 días después de que un hack por 49 millones de dólares detuviera…",
-      "url": "https://es.beincrypto.com/mercado-bitcoin-restablece-retiros-de-cripto-tras-hackeo-de-49m/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T22:00:00-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-17T14:00:00-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -435,48 +410,63 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-17T22:17:51-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "CD Projekt RED toma de Red Dead Redemption 2 su mundo abierto sin viaje rápido ni marcadores y formó un equipo para que el contenido secundario de Kovir y Cintra sea atractivo."
     },
     {
-      "id": "b6e08c7771",
-      "titulo": "Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas",
-      "bajada": "Los rendimientos de BTC después de cada halving se han reducido progresivamente. La institucionalización del mercado ha cambiado su dinámica. La nota Bitcoin ya no sube como antes y el mercado debe…",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-ya-no-sube-como-antes-mercado-debe/",
-      "fuente": "CriptoNoticias",
+      "id": "c43e0f5622",
+      "titulo": "Cómo AquaChile se transformó en la segunda productora de salmón del mundo",
+      "bajada": "La operación para adquirir Salmones Blumar, que podría alcanzar los US$540 millones, comenzó a negociarse en agosto y posicionaría a AquaChile como el segundo mayor… Lee la nota completa en Ex-Ante…",
+      "url": "https://www.ex-ante.cl/negocios/aquachile-segunda-productora-salmon-mundo/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T21:44:20-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Según Bitfinex, el alza máxima de bitcoin tras cada halving bajó de unas 31 veces en 2016 a 8 y luego a 1,9. El autor lo atribuye a la institucionalización del mercado."
-    },
-    {
-      "id": "da527bb134",
-      "titulo": "El Departamento de Estado de Estados Unidos desconecta sistemas tras posible brecha, semanas después de hack a plataforma de pagos",
-      "bajada": "El Departamento de Estado de Estados Unidos desconectó algunos de sus sistemas después de un posible incidente de seguridad, según un memo interno visto por Reuters este jueves. Esta medida se toma…",
-      "url": "https://es.beincrypto.com/departamento-de-estado-de-eeuu-sistemas-fuera-de-linea-incidente-de-seguridad/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T21:08:40-03:00",
-      "puntaje": 53,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T20:09:32-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "e95de167e0",
-      "titulo": "11 protocolos de criptomonedas cerraron en 2026: ¿qué salió mal?",
-      "bajada": "Los ataques aceleraron algunos cierres, pero el problema de fondo apunta a proyectos que nunca consiguieron generar ingresos suficientes. La nota 11 protocolos de criptomonedas cerraron en 2026…",
-      "url": "https://www.criptonoticias.com/mercados/11-protocolos-criptomonedas-cerraron-2026-que-salio-mal/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T20:42:16-03:00",
-      "puntaje": 52,
+      "id": "d66d94b66d",
+      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
+      "bajada": "El Banco Central Europeo (BCE) subió los tipos de interés a los depósitos de los bancos a un día. Es la tercera subida del precio del dinero este año, por \"presiones inflacionistas\".",
+      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T11:02:00-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Según la investigadora Stacy Muur, 111 protocolos de finanzas descentralizadas cerraron en 2026, 99 de ellos exchanges. La causa principal fue la falta de demanda real tras acabarse los incentivos."
+      "resumen": ""
+    },
+    {
+      "id": "2ce772596c",
+      "titulo": "Marcel: La ciudadanía no aguanta esperar hasta que llegue el largo plazo en la economía",
+      "bajada": "El exministro de Hacienda y expresidente del Banco Central, Mario Marcel , subrayó en Cooperativa la importancia de que el Gobierno implemente medidas de corto plazo para ayudar a quienes ya sufren…",
+      "url": "https://www.cooperativa.cl/noticias/economia/crisis-financiera/marcel-la-ciudadania-no-aguanta-esperar-hasta-que-llegue-el-largo-plazo/2026-12-17/194822.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T19:48:22-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ab7635553e",
+      "titulo": "Fuga de amoníaco en planta de AquaChile en Magallanes afecta a 24 trabajadores de la empresa",
+      "bajada": "Del total, 22 ya están de alta y dos de ellos fueron trasladados a Santiago para recibir atención médica especializada. La salmonera confirmó que las instalaciones permanecen paralizadas mientras se…",
+      "url": "http://www.df.cl/empresas/industria/fuga-de-amoniaco-en-planta-de-aquachile-en-magallanes-afecto-a-24",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T19:10:45-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "5c49ad0035",
@@ -489,7 +479,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T13:55:20-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -504,22 +494,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:19:16-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a7bc1f0dba",
-      "titulo": "58 años de carrera y 3 Óscar. Hoy cumple 80 años uno de los mejores directores de la historia, con obras maestras de ciencia ficción, terror, cine bélico y de aventuras",
-      "bajada": "El tiempo pasa igual para todos los humanos, ya seas alguien a quien no conoce nadie o uno de los directores más famosos de la historia del cine. Buena prueba de ello es que este 18 de diciembre de…",
-      "url": "https://www.espinof.com/directores-y-guionistas/58-anos-carrera-3-oscar-hoy-cumple-80-anos-uno-mejores-directores-historia-obras-maestras-ciencia-ficcion-terror-cine-belico-aventuras",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-17T20:01:03-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": "Steven Spielberg cumple 80 años tras 58 de carrera, con tres Óscar y unos 10.972 millones de dólares recaudados, el director más taquillero de la historia. Prepara su primer western."
+      "resumen": ""
     },
     {
       "id": "8a0d9fa95d",
@@ -532,9 +509,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T12:33:50-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "a7bc1f0dba",
+      "titulo": "58 años de carrera y 3 Óscar. Hoy cumple 80 años uno de los mejores directores de la historia, con obras maestras de ciencia ficción, terror, cine bélico y de aventuras",
+      "bajada": "El tiempo pasa igual para todos los humanos, ya seas alguien a quien no conoce nadie o uno de los directores más famosos de la historia del cine. Buena prueba de ello es que este 18 de diciembre de…",
+      "url": "https://www.espinof.com/directores-y-guionistas/58-anos-carrera-3-oscar-hoy-cumple-80-anos-uno-mejores-directores-historia-obras-maestras-ciencia-ficcion-terror-cine-belico-aventuras",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-17T20:01:03-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Steven Spielberg cumple 80 años tras 58 de carrera, con tres Óscar y unos 10.972 millones de dólares recaudados, el director más taquillero de la historia. Prepara su primer western."
     },
     {
       "id": "180418294a",
@@ -547,7 +537,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T01:16:02-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Blizzard admite que actualizar cada ocho semanas afectó la calidad de World of Warcraft. Retrasa el parche Eclipse a mediados de febrero de 2027 y rebajará la dificultad de las nuevas bandas."
     },
@@ -562,7 +552,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:56:00-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -575,7 +565,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T17:32:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
     },
@@ -590,9 +580,25 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:15:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Brad Bird estrena en Netflix 'Ray Gunn', neo-noir futurista con Sam Rockwell y Scarlett Johansson. La crítica la ve ambiciosa y entretenida, pero con un misterio previsible."
+    },
+    {
+      "id": "4886bf8489",
+      "titulo": "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo de su app",
+      "bajada": "La Comisión Europea ha multado este jueves a TikTok con 1.910 millones de euros por no haber tenido en cuenta, según la comisión , “el impacto perjudicial de su diseño adictivo”, en especial sobre…",
+      "url": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "El País América",
+        "Diario Financiero"
+      ],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T09:38:11-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6d31c19118",
@@ -603,35 +609,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El Gobierno español da hasta octubre de 2029 a las plantas de biomasa de la subasta de 2022 por retrasos en la red. Si no cumplen, perderán su régimen económico."
-    },
-    {
-      "id": "6a9d9fefbc",
-      "titulo": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
-      "bajada": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga…",
-      "url": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T15:01:54-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
-    },
-    {
-      "id": "8860ae5184",
-      "titulo": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una paguita\"",
-      "bajada": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los trabajadores…",
-      "url": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T16:01:57-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
     {
       "id": "7d1e66aa31",
@@ -642,22 +622,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:28:34-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
     },
     {
-      "id": "954d976b62",
-      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
-      "bajada": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas . Pero en poco más de un año de vida de Switch 2 son ya varias…",
-      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
-      "fuente": "Xataka",
+      "id": "6a9d9fefbc",
+      "titulo": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
+      "bajada": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga…",
+      "url": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T15:16:02-03:00",
-      "puntaje": 41,
+      "categoria": "ia",
+      "publicado": "2026-12-17T15:01:54-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
+      "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
     },
     {
       "id": "43b7ea4f39",
@@ -668,22 +648,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:35:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
     },
     {
-      "id": "a7b8d8c644",
-      "titulo": "Kiki, albañila con 20 años de experiencia: \"No hay jóvenes en la construcción porque no quieren estudiar ni trabajar\"",
-      "bajada": "Cristina Moya tenía unos 23 años cuando empezó a buscar trabajo en la construcción. No tenía familiares que se dedicaran a este oficio, pero había conseguido entrar en una escuela donde pasó dos…",
-      "url": "https://www.genbeta.com/actualidad/kiki-albanila-20-anos-experiencia-no-hay-jovenes-construccion-porque-no-quieren-estudiar-trabajar",
+      "id": "8860ae5184",
+      "titulo": "Maribel, pensionista: \"Los que hemos trabajado 42 años somos pensionistas porque nos lo hemos pagado, no es porque ahora lleguen y nos den una paguita\"",
+      "bajada": "En diciembre de 2024, el programa de televisión ‘laSexta Xplica’ abordó las declaraciones de algunos influencers que consideraban que las pensiones públicas suponían una carga para los trabajadores…",
+      "url": "https://www.genbeta.com/pensiones/maribel-pensionista-que-hemos-trabajado-42-anos-somos-pensionistas-porque-nos-hemos-pagado-no-porque-ahora-lleguen-nos-den-paguita",
       "fuente": "Genbeta",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-17T14:31:59-03:00",
+      "publicado": "2026-12-17T16:01:57-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Kiki, albañila con 20 años de oficio, lamenta la falta de relevo en la construcción. Sin embargo, los menores de 30 años en el sector suben 10,3% en un año, hasta 181.006 trabajadores."
+      "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
+    },
+    {
+      "id": "954d976b62",
+      "titulo": "Nueva Nintendo Switch 2 en camino: una edición limitada con diseño exclusivo que llega en marzo de 2027 y que ya puedes reservar",
+      "bajada": "Aún queda mucho para que Nintendo Switch 2 cuente con tantas ediciones especiales como llegaron a la anterior generación de híbridas . Pero en poco más de un año de vida de Switch 2 son ya varias…",
+      "url": "https://www.xataka.com/consolas-portatiles/nueva-nintendo-switch-2-camino-edicion-limitada-diseno-top-que-llega-marzo-2027-que-puedes-reservar",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T15:16:02-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
     },
     {
       "id": "d39603ee6a",
@@ -694,22 +687,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T09:30:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Claude puede crear widgets personalizados para iPhone y Android desde una descripción en el chat. Exige plan Pro, Max o Ultra; se actualizan cada 15 a 60 minutos y consumen el límite de uso."
     },
     {
-      "id": "77b2d889b4",
-      "titulo": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
-      "bajada": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa . En mitad de este caos, el New York Times ha entrevistado a…",
-      "url": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
+      "id": "d9a4a1c65d",
+      "titulo": "He probado el Plaud One y me ha convencido por lo que menos presume: graba, transcribe y resume mejor que ningún asistente de voz",
+      "bajada": "Plaud lleva un tiempo posicionándose de maravilla como una empresa orientada a un único fin: productos que graben conversaciones para convertirlas en texto útil. Plaud Note Pro y NotePin S (ambos…",
+      "url": "https://www.xataka.com/analisis/plaud-one-analisis-prometia-simplemente-habla-que-mejor-hace-grabar",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-17T08:43:48-03:00",
-      "puntaje": 35,
+      "publicado": "2026-12-17T08:02:01-03:00",
+      "puntaje": 34,
       "destacada": false,
-      "resumen": "El New York Times consultó a 21 grupos de hackers y 14 admitieron usar IA para programar, revisar datos robados o redactar extorsiones. Dicen que les ahorra tareas de días, pero no trabaja sola."
+      "resumen": ""
     }
   ]
 }
