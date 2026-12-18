@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-17T22:24:26-03:00",
+  "actualizado": "2026-12-17T23:21:22-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "48b04786e6",
-      "titulo": "El Congreso de EE. UU. desafía a Trump y anula su veto a la ley de transparencia sobre el caso Epstein",
-      "bajada": "Republicanos y demócratas del Senado y la Cámara de Representantes se unieron este jueves 17 de diciembre para revocar el veto del presidente Donald Trump a un proyecto de ley que permitiría la…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261217-proyecto-de-ley-sobre-el-caso-epstein-la-c%C3%A1mara-de-representantes-logra-anular-el-veto-de-trump",
+      "id": "8dfb0448a7",
+      "titulo": "Cámara Baja de EE. UU. anula veto de Trump a ley para revelar archivos Epstein",
+      "bajada": "La Cámara de Representantes de Estados Unidos votó a favor de anular el veto del presidente Donald Trump a una ley destinada a revelar los cerca de tres millones de folios restantes de los archivos…",
+      "url": "https://www.france24.com/es/video/20261217-c%C3%A1mara-baja-de-ee-uu-anula-veto-de-trump-a-ley-para-revelar-archivos-epstein",
       "fuente": "France 24",
       "otras_fuentes": [
         "El País América",
@@ -17,10 +17,10 @@
         "Diario Financiero"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-17T13:34:54-03:00",
-      "puntaje": 92,
+      "publicado": "2026-12-17T15:21:53-03:00",
+      "puntaje": 96,
       "destacada": true,
-      "resumen": "Cámara y Senado anularon el veto de Trump a la ley que obliga a publicar más archivos del caso Epstein (415-5 y 98-1). La norma entra en vigor y permite cuestionar la retención de documentos."
+      "resumen": ""
     },
     {
       "id": "57ef1e67fc",
@@ -29,31 +29,15 @@
       "url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "otras_fuentes": [
-        "France 24",
         "Bloomberg Línea",
-        "El País América"
+        "El País América",
+        "France 24"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T09:57:07-03:00",
-      "puntaje": 77,
+      "puntaje": 88,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "65522fce40",
-      "titulo": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
-      "bajada": "La SMA aplicó un cargo gravísimo, otro grave y otro leve. El más relevante es por la \"entrega de información incompleta y fuera de plazo\" referente a las descargas al río San Francisco, por \"haber…",
-      "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T13:07:50-03:00",
-      "puntaje": 77,
-      "destacada": true,
-      "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
       "id": "cb222e73e9",
@@ -67,9 +51,25 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-17T16:44:49-03:00",
-      "puntaje": 77,
+      "puntaje": 78,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Bolsas globales suben por segundo día: el Nasdaq avanza 3,84% con Nvidia al alza de 11%. El IPSA cierra con alza leve, frenado por la caída de Latam Airlines."
+    },
+    {
+      "id": "65522fce40",
+      "titulo": "Superintendencia formula cargos graves y gravísimos a Los Bronces por contaminación del río Mapocho: arriesga cierre o multa de hasta $14 mil millones",
+      "bajada": "La SMA aplicó un cargo gravísimo, otro grave y otro leve. El más relevante es por la \"entrega de información incompleta y fuera de plazo\" referente a las descargas al río San Francisco, por \"haber…",
+      "url": "https://www.latercera.com/pulso/noticia/superintendencia-formula-cargos-graves-y-gravisimos-a-los-bronces-por-contaminacion-del-rio-mapocho-arriesga-cierre-o-multa-de-hasta-14-mil-millones/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Ex-Ante",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T13:07:50-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "La SMA formuló cargos graves y gravísimos a Los Bronces por descargas de aguas ácidas que llegaron al Mapocho. Arriesga multa de hasta 16.000 UTA o clausura; hay antecedentes en la Fiscalía."
     },
     {
       "id": "6f0e1f9037",
@@ -83,7 +83,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-17T15:05:22-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9602cdff80",
+      "titulo": "La justicia argentina ordena retirar la tobillera electrónica a Cristina Kirchner",
+      "bajada": "La Cámara de Casación flexibiliza sus condiciones de detención y suspende las restricciones de su régimen de visitas",
+      "url": "https://elpais.com/argentina/2026-12-18/la-justicia-argentina-ordena-retirar-la-tobillera-electronica-a-cristina-kirchner.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-17T22:08:47-03:00",
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -98,27 +113,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T09:47:37-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Kast movió el cambio de gabinete al viernes a las 8:00 porque Rincón retrasó su vuelo desde Bolivia. Rincón pasaría a Economía, Schalper a Trabajo y Ramírez a Energía."
     },
     {
-      "id": "902e7575ed",
-      "titulo": "Comisión Europea aplica multa por US$ 2.000 millones a TikTok por los riesgos de su diseño “adictivo”",
-      "bajada": "El organismo concluyó que la plataforma no evaluó ni mitigó los efectos que puede tener en sus usuarios, en particular en los menores. La compañía deberá modificar funciones como el desplazamiento…",
-      "url": "https://www.latercera.com/pulso/noticia/comision-europea-aplica-multa-por-us-2000-millones-a-tiktok-por-los-riesgos-de-su-diseno-adictivo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Xataka",
-        "DW Español",
-        "El País América",
-        "Diario Financiero"
-      ],
+      "id": "222aefb734",
+      "titulo": "Cientos de manifestantes salen a las calles de Israel para protestar contra Eisenkot",
+      "bajada": "Simpatizantes de Benjamin Netanyahu y opositores salieron a las calles de Israel para expresar su rechazo al gobierno de Gadi Eisenkot, a quien acusan de fraude. Los manifestantes protagonizaron…",
+      "url": "https://www.france24.com/es/video/20261218-cientos-de-manifestantes-salen-a-las-calles-de-israel-para-protestar-contra-eisenkot",
+      "fuente": "France 24",
+      "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-17T08:45:50-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": "Bruselas multó a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Deberá cambiar funciones como el scroll infinito y presentar un plan antes de fines de mayo de 2027."
+      "publicado": "2026-12-17T22:52:21-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "17a2256cf1",
@@ -129,22 +139,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T21:49:52-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a9abb763d8",
-      "titulo": "Estados Unidos registra en 2026 más salidas de migrantes que llegadas",
-      "bajada": "El fenómeno comenzó en 2025, coincidiendo con el inicio del segundo mandato de Donald Trump y la aplicación de sus políticas antiinmigratorias.",
-      "url": "https://www.dw.com/es/estados-unidos-registra-en-2026-más-salidas-de-migrantes-que-llegadas/a-80260360?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-17T21:52:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Sanhueza y Hube se bajaron de la carrera por la secretaría general de la UDI tras fallar la lista de unidad. Dice que el revés judicial inhabilita a Longueira y pide repetir el proceso."
     },
     {
       "id": "dee6b1c6a0",
@@ -158,81 +155,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T04:58:52-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "La película de los hermanos Russo se estrena este jueves 17 de diciembre y marca el regreso de Robert Downey Jr. como Doom. Pese a críticas tibias, suma unos US$100 millones en taquilla internacional."
-    },
-    {
-      "id": "ff6f34e391",
-      "titulo": "\"Usar IA es obligatorio. Negarse tiene consecuencias\": Paradox amenaza a sus trabajadores que no quieren usar IA",
-      "bajada": "La directiva de Paradox Interactive ha amenazado con \"consecuencias\" a los trabajadores que se nieguen a emplear herramientas de IA generativa, según informa Vertical Slice . Leer más",
-      "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [
-        "3DJuegos"
-      ],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T16:08:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "fb0c8ee4ef",
-      "titulo": "Por qué Venezuela liderará el crecimiento en Sudamérica y superará a vecinos como Colombia en 2026",
-      "bajada": "Se estima que Venezuela crecerá por encima del promedio de Sudamérica tanto en 2026 como en 2027. El país sigue estando entre las economías “de mayor crecimiento de la región”, según la Cepal.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/por-que-venezuela-liderara-el-crecimiento-en-sudamerica-y-superara-a-vecinos-como-colombia-en-2026/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T04:00:00-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "La Cepal proyecta que Venezuela crecerá 6,5% en 2026 y 2027, sobre Colombia y Ecuador, por su industria petrolera. Parte de una base baja y arrastra inflación de 306,8% y racionamientos eléctricos."
-    },
-    {
-      "id": "d66d94b66d",
-      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
-      "bajada": "El Banco Central Europeo (BCE) subió los tipos de interés a los depósitos de los bancos a un día. Es la tercera subida del precio del dinero este año, por \"presiones inflacionistas\".",
-      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T11:02:00-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b95b70f70b",
-      "titulo": "Consejo de Asignaciones Parlamentarias: secretarios generales de las cámaras asumen misión de revisar los gastos parlamentarios",
-      "bajada": "Ahora, de acuerdo a los planes de ambos presidentes de las cámaras, la norma visada en el Senado deberá ser ratificada el próximo lunes, cuando el reajuste sea votado en tercer trámite…",
-      "url": "https://www.latercera.com/politica/noticia/consejo-de-asignaciones-parlamentarias-secretarios-generales-de-las-camaras-asumen-mision-de-revisar-los-gastos-parlamentarios/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T20:42:05-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Los secretarios generales de la Cámara y el Senado mantendrán el Consejo de Asignaciones Parlamentarias al menos un año. El Senado aprobó la indicación por 29 votos; la Cámara la votaría el lunes."
-    },
-    {
-      "id": "f968ba5e6c",
-      "titulo": "Senador Gastón Saavedra (PS) y petición del PPD: “¿Por qué compensaciones? ¿Quién compensa al PS por los hechos de Araya?\"",
-      "bajada": "El senador por la región del Biobío asumió esta semana la jefatura del comité que reúne a los representantes del Socialismo Democrático en la Cámara Alta. Hoy hay una tregua navideña entre los…",
-      "url": "https://www.latercera.com/politica/noticia/senador-gaston-saavedra-ps-y-peticion-del-ppd-por-que-compensaciones-quien-compensa-al-ps-por-los-hechos-de-araya/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-17T20:42:22-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "79156c1bbf",
@@ -246,9 +171,81 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T01:30:01-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d66d94b66d",
+      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
+      "bajada": "El Banco Central Europeo (BCE) subió los tipos de interés a los depósitos de los bancos a un día. Es la tercera subida del precio del dinero este año, por \"presiones inflacionistas\".",
+      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "La Tercera",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T11:02:00-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "ff6f34e391",
+      "titulo": "\"Usar IA es obligatorio. Negarse tiene consecuencias\": Paradox amenaza a sus trabajadores que no quieren usar IA",
+      "bajada": "La directiva de Paradox Interactive ha amenazado con \"consecuencias\" a los trabajadores que se nieguen a emplear herramientas de IA generativa, según informa Vertical Slice . Leer más",
+      "url": "https://www.eurogamer.es/usar-ia-es-obligatorio-negarse-tiene-consecuencias-paradox-amenaza-a-sus-trabajadores-que-no-quieren-usar-ia",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [
+        "3DJuegos"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T16:08:00-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fb0c8ee4ef",
+      "titulo": "Por qué Venezuela liderará el crecimiento en Sudamérica y superará a vecinos como Colombia en 2026",
+      "bajada": "Se estima que Venezuela crecerá por encima del promedio de Sudamérica tanto en 2026 como en 2027. El país sigue estando entre las economías “de mayor crecimiento de la región”, según la Cepal.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/por-que-venezuela-liderara-el-crecimiento-en-sudamerica-y-superara-a-vecinos-como-colombia-en-2026/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T04:00:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "La Cepal proyecta que Venezuela crecerá 6,5% en 2026 y 2027, sobre Colombia y Ecuador, por su industria petrolera. Parte de una base baja y arrastra inflación de 306,8% y racionamientos eléctricos."
+    },
+    {
+      "id": "b95b70f70b",
+      "titulo": "Consejo de Asignaciones Parlamentarias: secretarios generales de las cámaras asumen misión de revisar los gastos parlamentarios",
+      "bajada": "Ahora, de acuerdo a los planes de ambos presidentes de las cámaras, la norma visada en el Senado deberá ser ratificada el próximo lunes, cuando el reajuste sea votado en tercer trámite…",
+      "url": "https://www.latercera.com/politica/noticia/consejo-de-asignaciones-parlamentarias-secretarios-generales-de-las-camaras-asumen-mision-de-revisar-los-gastos-parlamentarios/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T20:42:05-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Los secretarios generales de la Cámara y el Senado mantendrán el Consejo de Asignaciones Parlamentarias al menos un año. El Senado aprobó la indicación por 29 votos; la Cámara la votaría el lunes."
+    },
+    {
+      "id": "f968ba5e6c",
+      "titulo": "Senador Gastón Saavedra (PS) y petición del PPD: “¿Por qué compensaciones? ¿Quién compensa al PS por los hechos de Araya?\"",
+      "bajada": "El senador por la región del Biobío asumió esta semana la jefatura del comité que reúne a los representantes del Socialismo Democrático en la Cámara Alta. Hoy hay una tregua navideña entre los…",
+      "url": "https://www.latercera.com/politica/noticia/senador-gaston-saavedra-ps-y-peticion-del-ppd-por-que-compensaciones-quien-compensa-al-ps-por-los-hechos-de-araya/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-17T20:42:22-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Saavedra asumió la jefatura del comité PS-PPD-PL tras la renuncia de Castro. Rechaza las compensaciones que pide el PPD y pide respetar los acuerdos vigentes por el caso Firmas."
     },
     {
       "id": "356ded4d4a",
@@ -259,9 +256,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-17T14:07:48-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Senado argentino vota el Presupuesto 2027 de Milei. Si ratifica los cambios de Diputados, vuelve a la Cámara baja. Sus supuestos de crecimiento e inflación son más optimistas que los del FMI."
     },
     {
       "id": "fcf9f3789a",
@@ -272,35 +269,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-17T20:29:17-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "El senador republicano Ignacio Urrutia expresó desconfianza por la llegada de Schalper (RN) y Ramírez (UDI) al gabinete de Kast. Teme que Schalper trabaje solo para sí mismo."
-    },
-    {
-      "id": "8fa06b52f1",
-      "titulo": "Fondo con sede en Dubái se suma como socio de inmobiliaria Fundamenta: aportará US$ 280 millones",
-      "bajada": "La firma chilena cuenta con más de 50 obras entregadas y varias otras en marcha, como el complejo habitacional, de oficinas y comercial próximo a debutar en Plaza Egaña, Ñuñoa.",
-      "url": "http://www.df.cl/empresas/construccion/fondo-con-sede-en-dubai-se-suma-como-socio-de-inmobiliaria-fundamenta",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T21:01:37-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "El fondo MIG Corporation, de Dubái, será socio minoritario de la inmobiliaria Fundamenta con US$ 280 millones, que incluyen capitalizar parte de su deuda. Antes cerró un acuerdo con Broom Group."
-    },
-    {
-      "id": "48657ca2a9",
-      "titulo": "Senadores demócratas cuestionan el trato a SpaceX en fondo de banda ancha de 42.500 millones de dólares",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/senadores-democratas-cuestionan-el-trato-a-spacex-en-fondo-de-banda-ancha-de-42500-millones-de-dolares-3969574",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-17T21:38:42-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "bcfe0bd297",
@@ -311,9 +282,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T21:48:51-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Pro Medicus sube 7,7% hasta un máximo anual tras cerrar un contrato de 10 años por A$185 millones con Northwell Health para desplegar en la nube su software de imágenes Visage 7."
     },
     {
       "id": "f572fca50d",
@@ -324,7 +295,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T21:48:55-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -337,59 +308,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-17T21:48:57-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Reddit cae 2,5% fuera de hora, a US$98, porque su acuerdo de datos con Google entra en un plazo final de 120 días sin renovación definida. Analistas recortan precios objetivo."
     },
     {
-      "id": "fc1d14fe57",
-      "titulo": "Personas en renegociación casi se duplican al cierre de noviembre y quiebras personales alcanzan nuevo máximo",
-      "bajada": "Entre enero y noviembre se registraron cifras récord de insolvencia con casi 8.000 renegociaciones (un alza de 92,9%) y 7.620 quiebras personales, debido al sobreendeudamiento de los hogares, sumado…",
-      "url": "https://www.latercera.com/pulso/noticia/personas-en-renegociacion-casi-se-duplican-al-cierre-de-noviembre-y-quiebras-personales-alcanzan-nuevo-maximo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T20:47:48-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Entre enero y noviembre hubo 7.938 renegociaciones (+92,9%) y 7.620 quiebras personales (+22,5%), la cifra más alta desde 2014. Las reorganizaciones de empresas también subieron 66%."
-    },
-    {
-      "id": "f7d7bbc926",
-      "titulo": "The Witcher 4 quiere aprender de Red Dead Redemption 2. CD Projekt RED se ha inspirado en lo mejor que tiene el western de Rockstar",
-      "bajada": "Una de las mayores virtudes de Red Dead Redemption 2 es que puedes subirte a un caballo y vivir una aventura digna de las películas del Lejano Oeste . Muchos recordarán que, al viajar por el mundo…",
-      "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-quiere-aprender-red-dead-redemption-2-cd-projekt-red-se-ha-inspirado-mejor-que-tiene-western-rockstar",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-17T22:17:51-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4d6ad20ca9",
-      "titulo": "El plan Schalper: la propuesta en materia laboral que presentó esta semana el nuevo ministro del Trabajo",
-      "bajada": "Entre las medidas, entregadas este lunes al gobierno por el actual diputado, se establece un subsidio a la contratación reforzado que debiese consistir en un beneficio fiscal a doce meses, con…",
-      "url": "https://www.latercera.com/pulso/noticia/el-plan-schalper-la-propuesta-en-materia-laboral-que-presento-la-principal-carta-para-asumir-en-trabajo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-17T20:40:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Schalper, próximo ministro del Trabajo, propone un subsidio a la contratación de 12 meses, equivalente al 40% del sueldo mínimo, y subir los cupos de 100 mil a 300 mil, con desempleo en 10%."
-    },
-    {
-      "id": "b6e08c7771",
-      "titulo": "Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas",
-      "bajada": "Los rendimientos de BTC después de cada halving se han reducido progresivamente. La institucionalización del mercado ha cambiado su dinámica. La nota Bitcoin ya no sube como antes y el mercado debe…",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-ya-no-sube-como-antes-mercado-debe/",
-      "fuente": "CriptoNoticias",
+      "id": "d3251253f7",
+      "titulo": "Pruebas poscuánticas de XRP Ledger avanzan con 4 esquemas ejecutándose en AlphaNet",
+      "bajada": "Validadores y cuentas en el AlphaNet de XRP Ledger ahora están usando los cuatro algoritmos poscuánticos, un paso que la XRP Ledger Foundation dice que busca reforzar la red ante futuros ordenadores…",
+      "url": "https://es.beincrypto.com/xrp-ledger-pruebas-poscuanticas-alphanet/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-17T21:44:20-03:00",
-      "puntaje": 59,
+      "publicado": "2026-12-17T22:35:44-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -405,9 +337,48 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-17T11:13:04-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Antonio Walker, exministro y líder de la SNA, será presidente de la CPC en 2027-2028 y releva a Susana Jiménez. Patricio Donoso será vicepresidente. Walker prioriza recuperar el empleo."
+    },
+    {
+      "id": "fc1d14fe57",
+      "titulo": "Personas en renegociación casi se duplican al cierre de noviembre y quiebras personales alcanzan nuevo máximo",
+      "bajada": "Entre enero y noviembre se registraron cifras récord de insolvencia con casi 8.000 renegociaciones (un alza de 92,9%) y 7.620 quiebras personales, debido al sobreendeudamiento de los hogares, sumado…",
+      "url": "https://www.latercera.com/pulso/noticia/personas-en-renegociacion-casi-se-duplican-al-cierre-de-noviembre-y-quiebras-personales-alcanzan-nuevo-maximo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T20:47:48-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Entre enero y noviembre hubo 7.938 renegociaciones (+92,9%) y 7.620 quiebras personales (+22,5%), la cifra más alta desde 2014. Las reorganizaciones de empresas también subieron 66%."
+    },
+    {
+      "id": "8fa06b52f1",
+      "titulo": "Fondo con sede en Dubái se suma como socio de inmobiliaria Fundamenta: aportará US$ 280 millones",
+      "bajada": "La firma chilena cuenta con más de 50 obras entregadas y varias otras en marcha, como el complejo habitacional, de oficinas y comercial próximo a debutar en Plaza Egaña, Ñuñoa.",
+      "url": "http://www.df.cl/empresas/construccion/fondo-con-sede-en-dubai-se-suma-como-socio-de-inmobiliaria-fundamenta",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T21:01:37-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El fondo MIG Corporation, de Dubái, será socio minoritario de la inmobiliaria Fundamenta con US$ 280 millones, que incluyen capitalizar parte de su deuda. Antes cerró un acuerdo con Broom Group."
+    },
+    {
+      "id": "48657ca2a9",
+      "titulo": "Senadores demócratas cuestionan el trato a SpaceX en fondo de banda ancha de 42.500 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/senadores-democratas-cuestionan-el-trato-a-spacex-en-fondo-de-banda-ancha-de-42500-millones-de-dolares-3969574",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-17T21:38:42-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Trece senadores demócratas piden explicaciones por cambios al programa de banda ancha BEAD (US$42.500 millones) que, según ellos, favorecen a SpaceX. La NTIA dice que agilizará el despliegue."
     },
     {
       "id": "d9d55f080e",
@@ -421,9 +392,65 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T05:01:00-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "902e7575ed",
+      "titulo": "Comisión Europea aplica multa por US$ 2.000 millones a TikTok por los riesgos de su diseño “adictivo”",
+      "bajada": "El organismo concluyó que la plataforma no evaluó ni mitigó los efectos que puede tener en sus usuarios, en particular en los menores. La compañía deberá modificar funciones como el desplazamiento…",
+      "url": "https://www.latercera.com/pulso/noticia/comision-europea-aplica-multa-por-us-2000-millones-a-tiktok-por-los-riesgos-de-su-diseno-adictivo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Xataka",
+        "El País América",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-17T08:45:50-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Bruselas multó a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Deberá cambiar funciones como el scroll infinito y presentar un plan antes de fines de mayo de 2027."
+    },
+    {
+      "id": "5ea2ac03ac",
+      "titulo": "La exchange de criptomonedas más grande de Brasil reanuda los retiros tras hack de 49 millones de dólares",
+      "bajada": "Mercado Bitcoin, el exchange de criptomonedas más grande de Brasil, ha reanudado los retiros de criptomonedas a wallets externas, 45 días después de que un hack por 49 millones de dólares detuviera…",
+      "url": "https://es.beincrypto.com/mercado-bitcoin-restablece-retiros-de-cripto-tras-hackeo-de-49m/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T22:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f7d7bbc926",
+      "titulo": "The Witcher 4 quiere aprender de Red Dead Redemption 2. CD Projekt RED se ha inspirado en lo mejor que tiene el western de Rockstar",
+      "bajada": "Una de las mayores virtudes de Red Dead Redemption 2 es que puedes subirte a un caballo y vivir una aventura digna de las películas del Lejano Oeste . Muchos recordarán que, al viajar por el mundo…",
+      "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/the-witcher-4-quiere-aprender-red-dead-redemption-2-cd-projekt-red-se-ha-inspirado-mejor-que-tiene-western-rockstar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-17T22:17:51-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "CD Projekt RED toma de Red Dead Redemption 2 su mundo abierto sin viaje rápido ni marcadores y formó un equipo para que el contenido secundario de Kovir y Cintra sea atractivo."
+    },
+    {
+      "id": "b6e08c7771",
+      "titulo": "Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas",
+      "bajada": "Los rendimientos de BTC después de cada halving se han reducido progresivamente. La institucionalización del mercado ha cambiado su dinámica. La nota Bitcoin ya no sube como antes y el mercado debe…",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-ya-no-sube-como-antes-mercado-debe/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-17T21:44:20-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Según Bitfinex, el alza máxima de bitcoin tras cada halving bajó de unas 31 veces en 2016 a 8 y luego a 1,9. El autor lo atribuye a la institucionalización del mercado."
     },
     {
       "id": "da527bb134",
@@ -434,7 +461,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T21:08:40-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -447,35 +474,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-17T20:42:16-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Según la investigadora Stacy Muur, 111 protocolos de finanzas descentralizadas cerraron en 2026, 99 de ellos exchanges. La causa principal fue la falta de demanda real tras acabarse los incentivos."
-    },
-    {
-      "id": "e8d5f6da43",
-      "titulo": "Moody’s rebaja perspectiva de Colombia a negativa y advierte que ajuste fiscal sería insuficiente",
-      "bajada": "La calificadora mantuvo la nota soberana del país en Baa3, el último escalón del grado de inversión, pero alertó sobre el creciente endeudamiento, los elevados costos de financiación y los riesgos…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/moodys-rebaja-perspectiva-de-colombia-a-negativa-y-advierte-que-ajuste-fiscal-seria-insuficiente/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-17T19:22:52-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Moody's cambió a negativa la perspectiva de Colombia y mantuvo la nota Baa3. Estima que la ley de rescate económico podría no bastar: la deuda pasaría de cerca de 63% del PIB en 2026 a 68% en 2030."
-    },
-    {
-      "id": "7ef2c32015",
-      "titulo": "Los ETF de bitcoin sufren otra ola de retiros institucionales",
-      "bajada": "El saldo mensual contrasta con las fuertes entradas que recibieron estos fondos durante el año y plantea dudas sobre la demanda para 2027. La nota Los ETF de bitcoin sufren otra ola de retiros…",
-      "url": "https://www.criptonoticias.com/mercados/etf-bitcoin-sufren-otra-ola-retiros-institucionales/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T20:30:29-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Los ETF de bitcoin llevan cinco jornadas de salidas hasta el 16 de diciembre: unos US$ 1.063 millones, sobre todo de Fidelity y BlackRock. En diciembre acumulan US$ 1.630 millones de salidas."
     },
     {
       "id": "5c49ad0035",
@@ -488,7 +489,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T13:55:20-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2ef1a11be5",
+      "titulo": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
+      "bajada": "La información sustraída entre el 4 y el 9 de diciembre se limita a la identidad, pero Hacienda alerta del posible uso de esos datos para cometer estafas mediante correos y SMS fraudulentos",
+      "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Xataka"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-17T14:19:16-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -501,22 +517,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-17T20:01:03-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Steven Spielberg cumple 80 años tras 58 de carrera, con tres Óscar y unos 10.972 millones de dólares recaudados, el director más taquillero de la historia. Prepara su primer western."
-    },
-    {
-      "id": "c277e4b4cf",
-      "titulo": "¿Es demasiado pronto para comprar acciones de Nvidia? Inversores apuestan por otra salida del CEO Jensen Huang",
-      "bajada": "Los mercados de predicción le dan a Jensen Huang una probabilidad de 1 en 3 de dejar Nvidia nuevamente. Esto es lo que significa para los compradores de acciones de Nvidia. El post ¿Es demasiado…",
-      "url": "https://es.beincrypto.com/nvidia-acciones-probabilidades-salida-jensen-huang/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-17T19:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "8a0d9fa95d",
@@ -529,7 +532,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T12:33:50-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -544,7 +547,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-17T01:16:02-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Blizzard admite que actualizar cada ocho semanas afectó la calidad de World of Warcraft. Retrasa el parche Eclipse a mediados de febrero de 2027 y rebajará la dificultad de las nuevas bandas."
     },
@@ -559,7 +562,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:56:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -572,7 +575,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T17:32:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Mistral lanzó con NVIDIA los modelos abiertos Mistral 5 Nano y Flash. Usan mezcla de expertos para ser eficientes; Nano corre en una sola GPU H100 y Flash apunta a programación y agentes."
     },
@@ -587,7 +590,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-17T08:15:00-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Brad Bird estrena en Netflix 'Ray Gunn', neo-noir futurista con Sam Rockwell y Scarlett Johansson. La crítica la ve ambiciosa y entretenida, pero con un misterio previsible."
     },
@@ -600,9 +603,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T17:00:59-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El Gobierno español da hasta octubre de 2029 a las plantas de biomasa de la subasta de 2022 por retrasos en la red. Si no cumplen, perderán su régimen económico."
+    },
+    {
+      "id": "6a9d9fefbc",
+      "titulo": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
+      "bajada": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga…",
+      "url": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T15:01:54-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
     },
     {
       "id": "8860ae5184",
@@ -613,7 +629,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T16:01:57-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Maribel, pensionista tras 42 años de trabajo, defiende que las pensiones salen de lo cotizado y pide que la Constitución las blinde como derecho fundamental."
     },
@@ -626,35 +642,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T14:28:34-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Merck y Moderna informaron resultados preliminares de una vacuna de ARNm personalizada con IA, junto a Keytruda, en cáncer de vejiga de alto riesgo. Las acciones de Moderna subieron cerca de 41%."
-    },
-    {
-      "id": "6a9d9fefbc",
-      "titulo": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
-      "bajada": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga…",
-      "url": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T15:01:54-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "El escritor Amin Maalouf, de la Academia Francesa, prefiere leer libros hechos por personas y duda que en 20 años importe si la IA escribió uno. Ve razonable avisar al lector de su uso."
-    },
-    {
-      "id": "43b7ea4f39",
-      "titulo": "Spotify cambia las reglas y ahora te deja subir tu música para escucharla donde quieras",
-      "bajada": "Spotify lanzó una actualización que te permitirá importar tus archivos de audio y escucharlos en cualquier dispositivo. La compañía resolvió una de las principales limitaciones de los archivos…",
-      "url": "https://hipertextual.com/tecnologia/spotify-subir-musica-propia-escuchar-cualquier-dispositivo/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-17T15:35:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
     },
     {
       "id": "954d976b62",
@@ -665,9 +655,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T15:16:02-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Nintendo lanzará en España una Switch 2 de edición limitada ligada a The Duskbloods, con diseño exclusivo, a 519 euros. Sale el 18 de marzo de 2027 y ya se reserva en tiendas."
+    },
+    {
+      "id": "43b7ea4f39",
+      "titulo": "Spotify cambia las reglas y ahora te deja subir tu música para escucharla donde quieras",
+      "bajada": "Spotify lanzó una actualización que te permitirá importar tus archivos de audio y escucharlos en cualquier dispositivo. La compañía resolvió una de las principales limitaciones de los archivos…",
+      "url": "https://hipertextual.com/tecnologia/spotify-subir-musica-propia-escuchar-cualquier-dispositivo/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-17T15:35:00-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": "Spotify permite subir tus propios audios, como música, podcasts y notas de voz, y oírlos en cualquier dispositivo. Se despliega en varios países, con límite de 10 horas gratis y 100 horas en Premium."
     },
     {
       "id": "a7b8d8c644",
@@ -678,9 +681,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-17T14:31:59-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Kiki, albañila con 20 años de oficio, lamenta la falta de relevo en la construcción. Sin embargo, los menores de 30 años en el sector suben 10,3% en un año, hasta 181.006 trabajadores."
+    },
+    {
+      "id": "d39603ee6a",
+      "titulo": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
+      "bajada": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces…",
+      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-17T09:30:00-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "77b2d889b4",
@@ -691,22 +707,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-17T08:43:48-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "El New York Times consultó a 21 grupos de hackers y 14 admitieron usar IA para programar, revisar datos robados o redactar extorsiones. Dicen que les ahorra tareas de días, pero no trabaja sola."
-    },
-    {
-      "id": "85fb73bb31",
-      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
-      "bajada": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el…",
-      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-17T09:01:59-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "Según el artículo, el matemático Levent Alpöge, de Anthropic, anunció con ayuda de Claude una demostración de la hipótesis de Riemann; Lean FRO y Mathlib certificaron la prueba al otro día."
     }
   ]
 }
