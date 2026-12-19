@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T12:48:46-03:00",
+  "actualizado": "2026-12-19T13:21:34-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -11,11 +11,12 @@
       "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
       "fuente": "La Tercera",
       "otras_fuentes": [
+        "Ex-Ante",
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T09:54:54-03:00",
-      "puntaje": 74,
+      "puntaje": 81,
       "destacada": true,
       "resumen": "Tras otra descarga ácida con metales y arsénico al estero San Francisco, la SMA pidió al Tribunal Ambiental suspender por 30 días las faenas de Los Bronces: la empresa no controla la contingencia."
     },
@@ -30,39 +31,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T13:30:07-03:00",
-      "puntaje": 70,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "El nuevo ministro del Trabajo, Diego Schalper, anticipa una oficina de seguimiento del empleo y unos US$ 500 millones para la emergencia laboral. Admite tensiones con Quiroz y verá a los sindicatos."
-    },
-    {
-      "id": "c57b7b03ef",
-      "titulo": "Espacios de resistencia en Sajonia-Anhalt ante el giro a la derecha",
-      "bajada": "Un partido de extrema derecha asume por primera vez el gobierno de un estado federado alemán. ¿Cómo pueden los medios de comunicación libres, las iglesias y las iniciativas hacer frente a una…",
-      "url": "https://www.dw.com/es/espacios-de-resistencia-en-sajonia-anhalt-ante-el-giro-a-la-derecha/a-80263815?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T14:52:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1d476c7760",
-      "titulo": "Eisenkot ratifica que Israel seguirá ocupando Gaza y no descarta desarmar \"a la fuerza\" a Hamás",
-      "bajada": "",
-      "url": "https://www.france24.com/es/medio-oriente/20261218-eisenkot-ratifica-que-israel-seguir%C3%A1-ocupando-gaza-y-no-descarta-desarmar-a-la-fuerza-a-ham%C3%A1s",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T15:59:07-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": "El primer ministro israelí, Gadi Eisenkot, dijo que Israel mantendrá su presencia militar en Gaza y no descarta usar la fuerza para desarmar a Hamás en 18 meses, tras dar una opción al plan de Trump."
     },
     {
       "id": "06399a7633",
@@ -76,7 +47,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-18T18:27:57-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "14c392c45f",
+      "titulo": "Francia se prepara para nuevas protestas: comercios cierran y despliegan 70.000 policías",
+      "bajada": "París se prepara para una nueva jornada de protestas de los chalecos amarillos, sindicatos y estudiantes contra el alto costo de vida y las condiciones educativas. En vísperas de Navidad, varios…",
+      "url": "https://www.france24.com/es/video/20261219-francia-se-prepara-para-nuevas-protestas-comercios-cierran-y-despliegan-70-000-polic%C3%ADas",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T11:37:33-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -89,9 +73,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T12:31:55-03:00",
-      "puntaje": 67,
+      "puntaje": 65,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
     },
     {
       "id": "88484edaec",
@@ -102,7 +86,33 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T12:18:00-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9409b22593",
+      "titulo": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T13:02:42-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ccf4c9b992",
+      "titulo": "El atractivo de la renta fija regresa en 2027",
+      "bajada": "Los principales bonos soberanos han alcanzado este año niveles no vistos desde hace décadas. Los expertos creen que los bonos volverán a desempeñar su función de refugio. Leer",
+      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T13:06:01-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -115,7 +125,20 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-18T20:37:54-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": "Se anunciaron hasta $550 mil millones más para subsidios al empleo. Especialistas estiman que, si todo se destina a ello, podrían crearse hasta 350 mil plazas."
+    },
+    {
+      "id": "3dfa59cbbe",
+      "titulo": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
+      "bajada": "¿Qué hay de malo en desayunar un bocadillo de jamón serrano? Para Borja Quiroga, nefrólogo del Hospital Universitario de La Princesa, en Madrid, la frecuencia con la que comemos este tipo de…",
+      "url": "https://www.genbeta.com/ciencia-1/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T10:01:12-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -128,7 +151,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T11:47:40-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Un tribunal de apelación francés mantuvo la agravante de racismo en el juicio por el asesinato de Thomas Perotto, de 16 años, pese a los reparos de la defensa."
+    },
+    {
+      "id": "26f4df4bb1",
+      "titulo": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
+      "bajada": "La restricción de las extracciones bancarias impuesta el 1 de diciembre de 2001 dejó a miles de argentinos sin acceso a sus ahorros y marcó uno de los episodios más traumáticos de la historia…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T11:49:32-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -141,9 +177,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T12:22:21-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
     },
     {
       "id": "b7c3730ad7",
@@ -154,9 +190,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
     },
     {
       "id": "65ad892ea6",
@@ -167,7 +203,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T12:31:12-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Una revisión en Mayo Clinic Proceedings sugiere que el sedentarismo pesa más que una mala dieta en el riesgo de muerte, aunque los estudios son mayormente observacionales."
+    },
+    {
+      "id": "0c7e445e69",
+      "titulo": "Una de cal y otra de arena para el anime de Jujutsu Kaisen: la cuarta temporada pinta brutal, pero habrá que ser pacientes para su estreno",
+      "bajada": "2027 estará plagado de grandes estrenos, pero pocos podrán hacer sombra al de la cuarta temporada de Jujutsu Kaisen . Tras una primera parte gloriosa, el arco del viaje de la extinción entrará en su…",
+      "url": "https://www.vidaextra.com/series/cal-otra-arena-para-anime-jujutsu-kaisen-cuarta-temporada-pinta-brutal-habra-que-ser-pacientes-para-su-estreno",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T13:01:11-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -180,9 +229,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T11:54:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un incendio en la planta de Safran Landing Systems, en Molsheim (Francia), dejó cuatro heridos leves. No se detectaron tóxicos en el humo y la causa se desconoce."
     },
     {
       "id": "7b6159a19f",
@@ -193,22 +242,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T12:01:10-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
     },
     {
-      "id": "b3750ea1fe",
-      "titulo": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\"",
-      "bajada": "El alcalde de Puerto Montt, Rodrigo Wainraihgt (RN), anunció en Cooperativa que el próximo lunes presentará una solicitud formal al Gobierno para que el país comience a elaborar una Política…",
-      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/alcalde-de-puerto-montt-solicitara-al-gobierno-una-politica-nacional-de/2026-12-19/101420.html",
-      "fuente": "Cooperativa",
+      "id": "4d0ee08b4e",
+      "titulo": "¿Podría Marco Rubio ser un mejor presidente pro-cripto que Trump en 2029?",
+      "bajada": "Marco Rubio está empatado en primer lugar en una carrera presidencial en la que quizás nunca participe. Una reciente encuesta de NBC News situó a Rubio y al vicepresidente JD Vance con 32% cada uno…",
+      "url": "https://es.beincrypto.com/marco-rubio-mejor-presidente-cripto-que-trump/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T10:14:20-03:00",
-      "puntaje": 59,
+      "categoria": "cripto",
+      "publicado": "2026-12-19T12:38:44-03:00",
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "Tras un tornado que afectó a 81 viviendas, el alcalde Rodrigo Wainraihgt pedirá una política nacional de tornados, con mejor educación y alerta temprana, pues ya no serían hechos aislados en Chile."
+      "resumen": ""
     },
     {
       "id": "34d5048472",
@@ -219,9 +268,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T12:01:11-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En Zamora, un propietario puso cadenas en sus plazas de garaje para impedir que otros aparcaran. La justicia le obligó a quitarlas, porque la comunidad solo permitía cepos."
     },
     {
       "id": "4a0671be97",
@@ -232,9 +281,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T11:45:17-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La UE prohibirá vender desde octubre de 2027 cosméticos de aclarado con ciertos microplásticos añadidos; las cremas tendrán plazo hasta 2029 y el maquillaje hasta 2035."
     },
     {
       "id": "d0a80461f1",
@@ -245,22 +294,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T12:15:11-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1f395072a0",
-      "titulo": "Danstar: las gestiones reservadas de Cancillería y su plan B ante el próximo zarpe del buque a las Malvinas",
-      "bajada": "Tras una serie de conversaciones entre los cancilleres Francisco Pérez Mackenna y Pablo Quirno, en el gobierno chileno confían en que Argentina se limitará a… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/danstar-plan-b-zarpe-malvinas/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T09:33:44-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Rare creó en 1988 la Playboy, una portátil a color para rivalizar con la Game Boy. Tras ver a Nintendo en el CES de 1989, abandonó el proyecto."
     },
     {
       "id": "fe7d25a509",
@@ -271,9 +307,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T11:31:10-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Prueba de la cámara del Huawei Mate 90 Pro Max: destaca su zoom 4x y 10x y el color diurno, pero critica la fotografía nocturna y el exceso de IA."
     },
     {
       "id": "0998a0f3b7",
@@ -284,9 +320,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T11:40:19-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según el físico Nicolás Bourbon, la cuántica no puede robar hoy bitcoins: las monedas antiguas expuestas siguen intactas. Recomienda no reutilizar direcciones y migrar voluntariamente."
     },
     {
       "id": "52060863fa",
@@ -297,9 +333,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T12:01:11-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La serie animada Avatar: Los siete refugios está renovada hasta la temporada 4. La segunda llega el 21 de mayo de 2027 y la tercera también en 2027."
     },
     {
       "id": "62701f0c27",
@@ -312,7 +348,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-18T14:30:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -325,22 +361,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T10:18:26-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
-    },
-    {
-      "id": "299b42147c",
-      "titulo": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
-      "bajada": "A la Estación Espacial Internacional (EEI) le quedan pocos años operativa . En principio, su encendido final de reentrada se llevará a cabo a finales de 2030, aunque ya se ha hablado de una posible…",
-      "url": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T11:01:14-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "La Estación Espacial Internacional reentraría hacia 2030. La estación privada Starlab, prevista quizá para 2029, ya vende espacio para experimentos y reservó un asiento para un astronauta."
     },
     {
       "id": "23b0e19a2b",
@@ -351,7 +374,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
     },
@@ -364,7 +387,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:51:43-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Lightning Labs lanzó LND v0.22-beta, con ofertas BOLT 12. Como la IA acelera el hallazgo de fallas, será la única versión con parches de seguridad; las 0.21 y 0.20 pierden soporte."
     },
@@ -377,7 +400,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -390,7 +413,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:52:29-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Entre enero y octubre llegaron 40.397 turistas chinos, 20,9% más que en 2025. Se proyectan unos 57 mil al cierre del año, sobre los 50 mil por primera vez, con gasto promedio de US$1.800."
     },
@@ -403,7 +426,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:39:33-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Bouygues, Free y Orange firmaron un acuerdo vinculante para comprar SFR por 20.350 millones de euros. Requiere aval de los reguladores, que podría tardar hasta fines de 2027."
     },
@@ -416,7 +439,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T10:01:12-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Pattinson y Matt Reeves producirán un remake de Hidden (Lo oculto), clásico de culto de 1987. No lo dirigirán ni protagonizarán, y aún no hay director ni fecha de estreno."
     },
@@ -429,9 +452,35 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T13:30:27-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Kast incorporó a figuras de Chile Vamos, puso fin al biministerio de Economía y Minería y flexibilizó el gasto: hasta $550 mil millones en subsidios al empleo y un bono de $50 mil por niño."
+    },
+    {
+      "id": "a52aac54ef",
+      "titulo": "Rodrigo Delgado: “El Partido Republicano tiene que madurar respecto a la experiencia de gobernar, que significa incluir a otros”",
+      "bajada": "El exsecretario de Estado considera que es un error que en la colectividad fundada por el Presidente Kast prevalezcan los resquemores hacia Chile Vamos y el \"piñerismo\". Afirma que el mandatario…",
+      "url": "https://www.latercera.com/politica/noticia/rodrigo-delgado-el-partido-republicano-tiene-que-madurar-respecto-a-la-experiencia-de-gobernar-que-significa-incluir-a-otros/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T06:00:01-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "495ddb92e8",
+      "titulo": "La tregua que acordaron Elizalde y Soto en Montevideo ante crisis PS-PPD",
+      "bajada": "El presidente del PPD y el candidato a dirigir al Partido Socialista coincidieron y conversaron en Uruguay sobre su apuesta por superar el quiebre entre las dos colectividades que históricamente han…",
+      "url": "https://www.latercera.com/politica/noticia/la-tregua-que-acordaron-elizalde-y-soto-en-montevideo-ante-crisis-ps-ppd/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T06:00:01-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "bcf8cb49fb",
@@ -442,7 +491,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Las causas por despido injustificado subieron de 28.507 en 2015 a 64.287 en 2025. Cerca del 70% de las demandas se acoge, lo que encarece los despidos y lleva al gobierno a evaluar reformas."
     },
@@ -455,35 +504,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Un análisis de Artool muestra que los chatbots usados en Chile se apoyan en el Sernac y pesan más los reclamos que los elogios. Mercado Libre, Paris y Chilexpress lideran en sus rubros."
-    },
-    {
-      "id": "66246c0256",
-      "titulo": "De Nu a Mercado Libre: las acciones de América Latina favoritas de los 100 mayores gestores de Wall Street",
-      "bajada": "Las plataformas digitales lideran las preferencias de los grandes inversionistas de Wall Street, mientras que las compañías latinoamericanas pierden peso en sus carteras frente a hace 13 años.",
-      "url": "https://www.bloomberglinea.com/mercados/de-nu-a-mercado-libre-las-acciones-de-america-latina-favoritas-de-los-100-mayores-gestores-de-wall-street/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "MercadoLibre y Nu Holdings son las acciones latinoamericanas más presentes en las carteras de los 100 mayores gestores de Wall Street, aunque el peso de la región bajó a 0,31% desde 0,8% en 2013."
-    },
-    {
-      "id": "e1e65499bc",
-      "titulo": "Globos con cigarrillos golpean un avión de Ryanair en el aeropuerto de Kaunas",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/globos-con-cigarrillos-golpean-un-avion-de-ryanair-en-el-aeropuerto-de-kaunas-3970748",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T08:08:08-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Globos con cajas de cigarrillos de contrabando chocaron contra un avión de Ryanair estacionado en Kaunas, Lituania, sin daños ni vuelos afectados. La policía incautó cerca de 3.000 paquetes."
     },
     {
       "id": "5b47d190ec",
@@ -494,7 +517,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T09:00:20-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Strive compró 99 bitcoins por unos US$5 millones, a US$50.327 promedio, y llegó a 44.310 BTC. Entre el 5 y el 11 de diciembre sumó 768 BTC, financiados con venta de acciones."
     },
@@ -507,7 +530,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Según MejorCDT, 79% de los colombianos se arrepiente de cómo gastó su prima de diciembre. Los expertos sugieren ahorrar entre 20% y 30%, pagar deudas y fijar un tope para regalos."
     },
@@ -520,7 +543,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T08:45:10-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Tom Hanks contó en un podcast de 2017 su visita a la Casa Blanca en 2004: George W. Bush, en ropa deportiva, conversó con su esposa y en el jardín lanzó un pájaro muerto a unos arbustos."
     },
@@ -533,7 +556,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T09:01:09-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "A 38 años de Jungla de Cristal, el artículo revisa un video navideño de John McTiernan para el AFI, donde habla del valor de cada plano, el trabajo colectivo del cine y la política."
     },
@@ -548,9 +571,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T19:51:45-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un juez de Miami desestimó la demanda de exreclusos estadounidenses contra Delcy Rodríguez, pues como mandataria interina de Venezuela goza de inmunidad soberana."
     },
     {
       "id": "c918ecc426",
@@ -561,7 +584,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Tras El increíble Hulk (2008), con Edward Norton, Marvel adoptó una política de no contratar a personas conflictivas, según el productor Craig Kyle, para evitar rodajes caóticos."
     },
@@ -574,7 +597,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T07:15:11-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El logo de Atari, apodado El Fuji, lo diseñó George Opperman en los setenta como una A estilizada inspirada en las paletas de PONG. Hoy lo usa una empresa distinta de la original."
     },
@@ -587,7 +610,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T07:15:11-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Maniac Mansion (Lucasfilm Games, 1987) estrenó el motor SCUMM, que cambió las aventuras gráficas. Ron Gilbert ha planteado un remake con la mitad de acertijos nuevos."
     },
@@ -600,7 +623,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T05:25:16-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
     },
@@ -613,35 +636,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T03:52:18-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
-    },
-    {
-      "id": "e0d2d7f50a",
-      "titulo": "ESMA pide evitar proveedores cripto sin licencia MiCA",
-      "bajada": "🆕 La ESMA insta a los usuarios europeos a verificar la licencia MiCA de sus plataformas cripto para no perder coberturas legales ante insolvencias o bloqueos.",
-      "url": "https://news.bit2me.com/esma-insta-evitar-proveedores-cripto-sin-licencia-mica/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T05:00:20-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "La ESMA recomienda verificar que la plataforma cripto tenga licencia MiCA: con un proveedor sin autorización, recuperar fondos tras hackeos o quiebras es casi imposible."
-    },
-    {
-      "id": "ccc17f2316",
-      "titulo": "\"Vamos a trabajar duro para hacerles justicia\". XBOX suelta la bomba y anuncia una película de Halo y una serie de Warcraft con un equipo de lujo detrás",
-      "bajada": "Si alguien tenía dudas Microsoft acaba de resolverlas con un gran golpe sobre la mesa. XBOX quiere que sus grandes marcas vuelvan a brillar como en el pasado, y como parte de ese plan, la compañía…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/vamos-a-trabajar-duro-para-hacerles-justicia-xbox-suelta-bomba-anuncia-pelicula-halo-serie-warcraft-equipo-lujo-detras",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T05:15:13-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Xbox anunció una película de Halo con Paramount Skydance y una serie de Warcraft con Jonathan Nolan y Lisa Joy. Aún no hay historia, fecha ni director."
     },
     {
       "id": "15afda3ab1",
@@ -652,19 +649,19 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T01:30:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ff82742880",
-      "titulo": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que apunta directamente a Claude Opus 5.5",
-      "bajada": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los…",
-      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
-      "fuente": "Xataka",
+      "id": "7377ae489c",
+      "titulo": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido",
+      "bajada": "Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no son capaces de respetar las normas de…",
+      "url": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/",
+      "fuente": "Hipertextual",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-18T18:28:00-03:00",
+      "publicado": "2026-12-18T19:00:00-03:00",
       "puntaje": 33,
       "destacada": false,
       "resumen": ""
