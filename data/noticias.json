@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-18T21:21:49-03:00",
+  "actualizado": "2026-12-18T22:22:05-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -13,12 +13,27 @@
       "otras_fuentes": [
         "La Tercera",
         "Ex-Ante",
-        "Cooperativa",
         "Diario Financiero"
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T08:29:18-03:00",
-      "puntaje": 99,
+      "puntaje": 89,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9b5f5e71ea",
+      "titulo": "Alemania: Bundesrat aprueba examinar una ilegalización de AfD",
+      "bajada": "Cámara Alta del Parlamento alemán aprueba la creación de un grupo de trabajo, con representantes federales y de los estados, para analizar un posible procedimiento de ilegalización del partido de…",
+      "url": "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "El País América",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-18T08:29:00-03:00",
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
@@ -34,22 +49,23 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-18T13:43:30-03:00",
-      "puntaje": 76,
+      "puntaje": 81,
       "destacada": true,
       "resumen": "Luigi Mangione será sentenciado por cargos federales de acoso ligados al asesinato del CEO de UnitedHealthcare, Brian Thompson, en 2024. La fiscalía pide cadena perpetua."
     },
     {
-      "id": "c31cbd703e",
-      "titulo": "Kast anuncia $ 550 mil millones adicionales para subsidios al empleo y apura a Schalper a presentar agenda laboral el lunes",
-      "bajada": "En la ceremonia de su cuarto cambio de gabinete, el Mandatario dijo que propondrá al Congreso un bono de $ 50.000 por niño, que subirá a $ 100.000 si el padre o la madre lleva más de seis meses…",
-      "url": "https://www.latercera.com/pulso/noticia/kast-anuncia-550-mil-millones-adicionales-para-subsidios-al-empleo-y-apura-a-schalper-a-presentar-agenda-laboral-el-lunes/",
-      "fuente": "La Tercera",
+      "id": "ccecec68b8",
+      "titulo": "La ONU aprueba retirada de cascos azules del Líbano",
+      "bajada": "La misión de ayuda y apoyo del organismo internacional se encuentra presente en el país árabe desde 1978.",
+      "url": "https://www.dw.com/es/la-onu-aprueba-retirada-de-cascos-azules-del-líbano/a-80265113?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "Ex-Ante"
+        "El País América",
+        "France 24"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-18T08:54:53-03:00",
-      "puntaje": 71,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-18T16:57:00-03:00",
+      "puntaje": 80,
       "destacada": true,
       "resumen": ""
     },
@@ -64,8 +80,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-18T17:36:41-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
+      "resumen": "Lecornu superó las últimas cuatro mociones de censura y cerró la aprobación de los presupuestos 2027 gracias a que la RN no votó a favor. El Gobierno busca bajar el déficit al 5%."
+    },
+    {
+      "id": "a001d31780",
+      "titulo": "Aumentan los asesinatos de 'influencers' en México en medio de la lucha contra el narcotráfico",
+      "bajada": "La guerra contra las drogas en México derivó en un fenómeno violento de ataques contra los creadores de contenido o 'influencers' en redes sociales. Unas 39 personas han sido asesinadas en la última…",
+      "url": "https://www.france24.com/es/video/20261219-aumentan-los-asesinatos-de-influencers-en-m%C3%A9xico-en-medio-de-la-lucha-contra-el-narcotr%C3%A1fico",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-18T21:59:28-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -79,7 +108,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-18T18:54:01-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -92,61 +121,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T20:33:47-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2c1bce0edd",
-      "titulo": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
-      "bajada": "El senador estadounidense Peter Welch le pidió al presidente colombiano, Abelardo de la Espriella, que repudie los insultos de Omar Bula contra el Partido Demócrata y cuestionó que el canciller se…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T20:55:14-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "70591eb959",
-      "titulo": "Francia abre investigación por ciberataque a empresa de inversiones",
-      "bajada": "Los piratas habrían sustraído casi 600 gigabytes de información de la firma Ardian, incluidos datos de inversores, correos electrónicos, expedientes de clientes y de empresas.",
-      "url": "https://www.dw.com/es/francia-abre-investigación-por-ciberataque-a-empresa-de-inversiones/a-80265404?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T20:51:00-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a39b7d0e26",
-      "titulo": "Tres vinos blancos chilenos entre los elegidos por el FT para esta Navidad",
-      "bajada": "Grecia aporta cuatro. Chile tiene tres, igual que Portugal, Austria y Alemania, y es el país sudamericano con más vinos en la lista.",
-      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/tres-vinos-blancos-chilenos-entre-los-elegidos-por-el-ft-para-esta-navidad",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-18T20:53:46-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1c2006932f",
-      "titulo": "El empoderado Schalper: asume el liderazgo de la agenda laboral en antesala de anuncio de nuevas medidas",
-      "bajada": "El nuevo secretario de Estado planteó la creación de una oficina para monitorear la contribución de los distintos ministerios a la generación de empleo y reconoció que habrá tensiones al interior…",
-      "url": "http://www.df.cl/senal-df/senales-financieras/el-empoderado-schalper-asume-el-liderazgo-de-la-agenda-laboral-en-antesala",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-18T20:57:28-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "Tras sumar a Schalper (RN) y Ramírez (UDI) al gabinete, Squella entiende el malestar en el Partido Republicano, pero niega que haya perdido peso frente a Chile Vamos."
     },
     {
       "id": "1a62eb08f9",
@@ -157,22 +134,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-18T21:02:45-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": "La guerra en Irán y el giro de la Fed frustraron las proyecciones bursátiles de 2026. Un repunte final tecnológico dejó al S&P 500 cerca de 7.200 puntos (+5% anual)."
     },
     {
-      "id": "7345ed7d91",
-      "titulo": "EE UU golpea al sector financiero cubano con 11 sanciones en medio de la tensión por una posible intervención en la isla",
-      "bajada": "Las medidas citan una orden ejecutiva de Trump contra los “responsables de la represión en Cuba y de amenazas a la seguridad nacional”",
-      "url": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html",
-      "fuente": "El País América",
+      "id": "a39b7d0e26",
+      "titulo": "Tres vinos blancos chilenos entre los elegidos por el FT para esta Navidad",
+      "bajada": "Grecia aporta cuatro. Chile tiene tres, igual que Portugal, Austria y Alemania, y es el país sudamericano con más vinos en la lista.",
+      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/tres-vinos-blancos-chilenos-entre-los-elegidos-por-el-ft-para-esta-navidad",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T20:33:06-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
+      "categoria": "economia_chile",
+      "publicado": "2026-12-18T20:53:46-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": "La lista navideña de vinos blancos del Financial Times incluye 74 etiquetas; tres son chilenas (dos de Maule y una de Malleco), más que cualquier otro país sudamericano."
+    },
+    {
+      "id": "1c2006932f",
+      "titulo": "El empoderado Schalper: asume el liderazgo de la agenda laboral en antesala de anuncio de nuevas medidas",
+      "bajada": "El nuevo secretario de Estado planteó la creación de una oficina para monitorear la contribución de los distintos ministerios a la generación de empleo y reconoció que habrá tensiones al interior…",
+      "url": "http://www.df.cl/senal-df/senales-financieras/el-empoderado-schalper-asume-el-liderazgo-de-la-agenda-laboral-en-antesala",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-18T20:57:28-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": "Schalper asumió como ministro del Trabajo en lugar de Tomás Rau. Plantea una oficina que mida el aporte de cada ministerio al empleo y anticipa tensiones con Hacienda."
     },
     {
       "id": "2a84ecd72c",
@@ -185,9 +175,22 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-18T10:48:36-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Este viernes vence el mayor monto de opciones de la historia, US$7,6 billones según Citigroup, con el S&P 500 bajando 2,2% en diciembre. Morgan Stanley alerta de más volatilidad."
+    },
+    {
+      "id": "e0ce648185",
+      "titulo": "Si haces staking en plataformas de EE. UU., podrías evitar una retención del 30%",
+      "bajada": "El IRS abrió una puerta para los inversores extranjeros, pero hay dos condiciones que pueden dejar fuera a algunos usuarios. La nota Si haces staking en plataformas de EE. UU., podrías evitar una…",
+      "url": "https://www.criptonoticias.com/regulacion/staking-plataformas-ee-uu-podrias-evitar-retencion-irs/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-18T21:42:33-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "81d798dd63",
@@ -200,9 +203,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-18T12:30:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "El cable Humboldt completó su tramo submarino y llegó a Chile. Las obras en tierra comenzarán a más tardar en febrero de 2027 y el servicio se espera para diciembre de ese año."
+    },
+    {
+      "id": "038806daed",
+      "titulo": "La SEC elimina una norma histórica de negociación de acciones en una gran reforma del mercado",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/la-sec-elimina-una-norma-historica-de-negociacion-de-acciones-en-una-gran-reforma-del-mercado-3970619",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-18T20:58:22-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "25d8de0837",
@@ -216,22 +232,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-18T03:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Jason Momoa dice que estaba más nervioso que su hijo Wolf, de 17 años, en la audición de 'Dune: Parte Tres'. Villeneuve lo eligió tras una larga búsqueda, sin saber de quién era hijo."
-    },
-    {
-      "id": "46d9504804",
-      "titulo": "Delcy Rodríguez obtiene inmunidad en la demanda presentada por antiguos reclusos",
-      "bajada": "El juez federal de distrito Darrin P. Gayles desestimó el jueves las demandas contra Rodríguez amparándose en la doctrina de la inmunidad soberana.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/delcy-rodriguez-obtiene-inmunidad-en-la-demanda-presentada-por-antiguos-reclusos/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-18T19:51:45-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "d9de0eebfb",
@@ -242,22 +245,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-18T20:52:37-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "aed75d4ae6",
-      "titulo": "Las malas críticas no importan. 'Vengadores: Doomsday' hace historia en taquilla y recauda 318 millones en su primer día en cines",
-      "bajada": "Todo el mundo sabía que 'Vengadores: Doomsday' va a arrasar durante su primer fin de semana de cines, pero existe la fuerte creencia de que las malas críticas van a afectar de alguna manera al…",
-      "url": "https://www.espinof.com/estrenos/malas-criticas-no-importan-vengadores-doomsday-hace-historia-taquilla-recauda-318-millones-su-primer-dia-cines",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-18T21:10:39-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Los exchanges suman acciones e índices tokenizados, desde unos 10 dólares y con operación 24 horas. El token no siempre equivale a ser dueño del título."
     },
     {
       "id": "a7e95e7bd0",
@@ -270,9 +260,50 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-18T07:18:00-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Anthropic lanzó en beta Quick Write, función de Claude que convierte la voz en texto en casi cualquier programa o sitio, en Mac, Windows y Linux, incluido el plan gratuito. Excluye Team y Enterprise."
+    },
+    {
+      "id": "46d9504804",
+      "titulo": "Delcy Rodríguez obtiene inmunidad en la demanda presentada por antiguos reclusos",
+      "bajada": "El juez federal de distrito Darrin P. Gayles desestimó el jueves las demandas contra Rodríguez amparándose en la doctrina de la inmunidad soberana.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/delcy-rodriguez-obtiene-inmunidad-en-la-demanda-presentada-por-antiguos-reclusos/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-18T19:51:45-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Un juez federal de Miami desestimó las demandas contra Delcy Rodríguez por su inmunidad soberana. Las presentaron tres estadounidenses detenidos en Venezuela en 2022 y liberados en 2023."
+    },
+    {
+      "id": "aed75d4ae6",
+      "titulo": "Las malas críticas no importan. 'Vengadores: Doomsday' hace historia en taquilla y recauda 318 millones en su primer día en cines",
+      "bajada": "Todo el mundo sabía que 'Vengadores: Doomsday' va a arrasar durante su primer fin de semana de cines, pero existe la fuerte creencia de que las malas críticas van a afectar de alguna manera al…",
+      "url": "https://www.espinof.com/estrenos/malas-criticas-no-importan-vengadores-doomsday-hace-historia-taquilla-recauda-318-millones-su-primer-dia-cines",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-18T21:10:39-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "La película recaudó unos 318 millones de dólares en su primer día, con 75 millones en previews en EE. UU., un récord, pese a las malas críticas."
+    },
+    {
+      "id": "8698194387",
+      "titulo": "Fontaine en ruta al Banco Central: sus posiciones sobre política monetaria y autonomía",
+      "bajada": "El exministro ha sido un férreo defensor de la autonomía del emisor y en 2024 pidió no adelantar la rebaja de tasas. En la última entrevista que dio previo a su nominación a Señal DF aseguró que el…",
+      "url": "http://www.df.cl/senal-df/factor-economico/fontaine-en-ruta-al-banco-central-sus-posiciones-sobre-politica-monetaria",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-18T14:44:08-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7f117d3e72",
@@ -283,9 +314,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-18T20:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "GLS Spain confirmó un acceso no autorizado a su extranet de envíos y Chollometro una intrusión por un proveedor externo. Se expusieron nombres, correos, teléfonos y hashes de contraseñas."
     },
     {
       "id": "0e8582c08d",
@@ -296,7 +327,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-18T20:21:24-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Seis de las siete empresas de la red de 220 kV de Paraguay operan centros de datos o minería cripto, según Mongabay Latam. Itaipú usó el 96,5% de su disponibilidad, lo que preocupa a expertos."
+    },
+    {
+      "id": "4190b830b4",
+      "titulo": "Kroger ficha a un exdirectivo de Walmart como director de compras",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/kroger-ficha-a-un-exdirectivo-de-walmart-como-director-de-compras-3970550",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-18T19:06:40-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -309,48 +353,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-18T19:18:40-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e15b4b5dfe",
-      "titulo": "Enviar y recibir bitcoin con más privacidad ya es posible en varias wallets",
-      "bajada": "La privacidad de Bitcoin ya no depende solo de cambios en su protocolo. El desafío ahora está en cómo funcionan los monederos. La nota Enviar y recibir bitcoin con más privacidad ya es posible en…",
-      "url": "https://www.criptonoticias.com/tecnologia/enviar-recibir-bitcoin-privacidad-ya-es-posible/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-18T19:56:36-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ea2daa936c",
-      "titulo": "Las mejores inversiones en Bolsa para 2027",
-      "bajada": "Una cuidada selección de compañías ligadas a la IA, bancos, empresas de Infraestructuras y Defensa, otras ligadas a la Salud y a la electrificación serán determinantes en la combinación bursátil…",
-      "url": "https://www.expansion.com/inversion/2026/12/18/mejores-inversiones-bolsa-2027.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-18T18:52:17-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "826134a96c",
-      "titulo": "Las acciones de LifeMD suben tras añadir Glemway de Novo a su plataforma",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-lifemd-suben-tras-anadir-glemway-de-novo-a-su-plataforma-3970535",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-18T18:56:05-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "LifeMD subió en bolsa tras habilitar en su plataforma Glemway, el fármaco de Novo para bajar de peso. Los envíos parten a fines de diciembre desde US$149 el primer mes."
+      "resumen": "Stellantis subiría al menos 2% sus precios en EE.UU. desde enero por el alza de los chips de memoria. Además frenará nueve plantas en Norteamérica en el primer trimestre de 2027."
     },
     {
       "id": "7377ae489c",
@@ -361,7 +366,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-18T19:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un estudio de Anaconda probó 24 chatbots con la regla de no dar consejos financieros: 30% de las respuestas la rompió, y 48% en charlas de más de cinco preguntas educadas."
     },
@@ -374,22 +379,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-18T18:28:00-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Google lanzó Gemini Helium, que reemplaza a Gemini 4 Hydrogen tras 36 días. Según Artificial Analysis iguala a Claude Opus 5.5 en inteligencia y usa 40% menos tokens de salida."
-    },
-    {
-      "id": "f4c4ae5a53",
-      "titulo": "Binance restringe operaciones con KuCoin: ¿cómo afecta a sus usuarios?",
-      "bajada": "Una transferencia habitual podría terminar bajo revisión si involucra a alguna de las entidades incluidas en la lista europea. La nota Binance restringe operaciones con KuCoin: ¿cómo afecta a sus…",
-      "url": "https://www.criptonoticias.com/regulacion/binance-restringe-operaciones-kucoin-como-afecta-a-sus/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-18T19:08:52-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Binance dejará de operar con KuCoin y otras 15 entidades por las sanciones de la UE contra Rusia. Los usuarios pueden cerrar operaciones pendientes hasta el 7 de enero de 2027."
     },
     {
       "id": "f68f97e31c",
@@ -400,7 +392,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-18T18:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Varias policías de EE. UU. usan la IA Revelen para cotejar casquillos en minutos, aunque críticos advierten del riesgo de aceptar sus coincidencias sin revisión humana."
     },
@@ -413,61 +405,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-18T19:01:09-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Poncle, creadora de Vampire Survivors, regala en Steam 'Vampire Party', un juego cooperativo para hasta cuatro personas. Quien lo reclame antes del 20 de diciembre lo conserva."
-    },
-    {
-      "id": "efc8ee3c05",
-      "titulo": "PPD trabaja propuesta por el empleo en medio de enfrentamiento de la oposición con La Moneda",
-      "bajada": "La iniciativa fue impulsada en la comisión política de la colectividad, con participación del exministro Álvaro García, Nicolás Navarrete y Gonzalo Pinto.",
-      "url": "https://www.latercera.com/politica/noticia/ppd-presenta-propuesta-por-el-empleo-en-medio-de-enfrentamiento-de-la-oposicion-con-la-moneda/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-18T15:06:22-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El PPD propone un acuerdo nacional por el empleo: reforzar el subsidio para mujeres y jóvenes, obras comunales de emergencia y destrabar inversión. El desempleo llegó a 10%."
-    },
-    {
-      "id": "79b4a5e798",
-      "titulo": "Usuarios de Binance en 4 países de la UE tienen 13 días antes de que cierren sus cuentas",
-      "bajada": "Binance cierra cuentas en Francia, España, Italia y Polonia el 31 de diciembre, con una tarifa adicional pendiente sobre las criptomonedas dejadas atrás. El post Usuarios de Binance en 4 países de…",
-      "url": "https://es.beincrypto.com/binance-cuentas-ue-cierran-31-diciembre/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-18T17:28:41-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7aa14290ca",
-      "titulo": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
-      "bajada": "Investigadores de la Universidad Rice, Texas, han desarrollado un método que regenera cemento ya endurecido aprovechando el calor generado por una corriente eléctrica durante unos 60 segundos. Según…",
-      "url": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-18T17:03:11-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Investigadores de la Universidad Rice regeneraron cemento endurecido con calentamiento eléctrico de 60 segundos, con resistencia similar al Portland. Solo se probó en laboratorio."
-    },
-    {
-      "id": "59bdce3118",
-      "titulo": "Demoras de Amazon en Colombia: qué dijo la empresa, qué pasa con SkyPostal y cómo reclamar si su pedido no llega",
-      "bajada": "Amazon confirmó dificultades con sus proveedores logísticos en Colombia y anunció que aumentará su capacidad operativa para atender los pedidos pendientes.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/demoras-de-amazon-en-colombia-que-dijo-la-empresa-que-pasa-con-skypostal-y-como-reclamar-si-su-pedido-no-llega/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-18T19:43:30-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Poncle, creadora de Vampire Survivors, regala en Steam 'Vampire Party', un juego cooperativo para hasta cuatro personas. Quien lo reclame antes del 20 de diciembre lo conserva."
     },
     {
       "id": "b4f1bda4db",
@@ -480,9 +420,35 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-18T11:01:11-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Un fanático de LEGO halló entre las piezas de su set de Rivendel una baldosa 'Memory Card' del set LEGO PlayStation aún no lanzado. Sería un error de fábrica por el mismo gris."
+    },
+    {
+      "id": "7aa14290ca",
+      "titulo": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
+      "bajada": "Investigadores de la Universidad Rice, Texas, han desarrollado un método que regenera cemento ya endurecido aprovechando el calor generado por una corriente eléctrica durante unos 60 segundos. Según…",
+      "url": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-18T17:03:11-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Investigadores de la Universidad Rice regeneraron cemento endurecido con calentamiento eléctrico de 60 segundos, con resistencia similar al Portland. Solo se probó en laboratorio."
+    },
+    {
+      "id": "79b4a5e798",
+      "titulo": "Usuarios de Binance en 4 países de la UE tienen 13 días antes de que cierren sus cuentas",
+      "bajada": "Binance cierra cuentas en Francia, España, Italia y Polonia el 31 de diciembre, con una tarifa adicional pendiente sobre las criptomonedas dejadas atrás. El post Usuarios de Binance en 4 países de…",
+      "url": "https://es.beincrypto.com/binance-cuentas-ue-cierran-31-diciembre/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-18T17:28:41-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "e94d52afa6",
@@ -493,48 +459,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-18T17:19:16-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Ace Combat 8: Wings of Theve tiene demo gratuita en todas las plataformas, con cuatro misiones de campaña y entrenamientos cuyo progreso pasa al juego completo."
     },
     {
-      "id": "033233fe75",
-      "titulo": "Microsoft cometió un grave error con Windows 10 y dejó sin antivirus a miles de ordenadores",
-      "bajada": "Microsoft dejó sin antivirus a muchos ordenadores con Windows 10 debido a un fallo en una actualización. El problema provocó que Microsoft Defender dejara de funcionar en equipos con procesadores…",
-      "url": "https://hipertextual.com/software/microsoft-defender-fallo-antivirus-windows-10-pc-antiguos/",
-      "fuente": "Hipertextual",
+      "id": "59bdce3118",
+      "titulo": "Demoras de Amazon en Colombia: qué dijo la empresa, qué pasa con SkyPostal y cómo reclamar si su pedido no llega",
+      "bajada": "Amazon confirmó dificultades con sus proveedores logísticos en Colombia y anunció que aumentará su capacidad operativa para atender los pedidos pendientes.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/demoras-de-amazon-en-colombia-que-dijo-la-empresa-que-pasa-con-skypostal-y-como-reclamar-si-su-pedido-no-llega/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-18T15:54:00-03:00",
-      "puntaje": 46,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-18T19:43:30-03:00",
+      "puntaje": 45,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3f1b298435",
-      "titulo": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-      "bajada": "Cuando hablamos de proteger nuestros datos en Internet , solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar reutilizarlas, activar la autenticación…",
-      "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-18T15:59:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Renfe confirmó que un ciberataque expuso correos, teléfonos, claves cifradas y números de la tarjeta Más Renfe. No se filtraron datos de tarjetas de crédito y pide cambiar la contraseña."
-    },
-    {
-      "id": "9a20fdd686",
-      "titulo": "Andy Serkis, director de 'Desmadre en la granja': \"Esta película ha causado un debate enorme y mucha gente la odia, pero Orwell no escribió el libro para ser amado\"",
-      "bajada": "Hablar con Andy Serkis es hacerlo con un auténtico obrero del cine. Aunque lleva desde 1989 metido en el mundo audiovisual, saltó a la fama gracias a su perfecta visión de Gollum, el personaje de…",
-      "url": "https://www.espinof.com/entrevistas/andy-serkis-director-desmadre-granja-esta-pelicula-ha-causado-debate-enorme-mucha-gente-odia-orwell-no-escribio-libro-para-ser-amado",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-18T17:01:09-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Andy Serkis defiende su versión animada de 'Rebelión en la granja', que considera vigente pese a las malas críticas. Afirma que no lee reseñas."
+      "resumen": "Amazon reconoció demoras en Colombia por fallas de sus operadores logísticos y dice que sumará capacidad y revisará plazos. No precisó cuántos pedidos afecta ni cuándo se normalizará."
     },
     {
       "id": "c4df44fc3b",
@@ -547,9 +487,48 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-18T11:14:40-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "033233fe75",
+      "titulo": "Microsoft cometió un grave error con Windows 10 y dejó sin antivirus a miles de ordenadores",
+      "bajada": "Microsoft dejó sin antivirus a muchos ordenadores con Windows 10 debido a un fallo en una actualización. El problema provocó que Microsoft Defender dejara de funcionar en equipos con procesadores…",
+      "url": "https://hipertextual.com/software/microsoft-defender-fallo-antivirus-windows-10-pc-antiguos/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-18T15:54:00-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Una actualización de Microsoft Defender dejó sin protección en tiempo real a PC con Windows 10 e Intel antiguos, por exigir instrucciones que no soportan. Ya se corrigió con el motor 1.1.26110.10."
+    },
+    {
+      "id": "3f1b298435",
+      "titulo": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
+      "bajada": "Cuando hablamos de proteger nuestros datos en Internet , solemos poner el foco en lo que podemos hacer nosotros mismos. Utilizar contraseñas robustas, evitar reutilizarlas, activar la autenticación…",
+      "url": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-18T15:59:00-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Renfe confirmó que un ciberataque expuso correos, teléfonos, claves cifradas y números de la tarjeta Más Renfe. No se filtraron datos de tarjetas de crédito y pide cambiar la contraseña."
+    },
+    {
+      "id": "9a20fdd686",
+      "titulo": "Andy Serkis, director de 'Desmadre en la granja': \"Esta película ha causado un debate enorme y mucha gente la odia, pero Orwell no escribió el libro para ser amado\"",
+      "bajada": "Hablar con Andy Serkis es hacerlo con un auténtico obrero del cine. Aunque lleva desde 1989 metido en el mundo audiovisual, saltó a la fama gracias a su perfecta visión de Gollum, el personaje de…",
+      "url": "https://www.espinof.com/entrevistas/andy-serkis-director-desmadre-granja-esta-pelicula-ha-causado-debate-enorme-mucha-gente-odia-orwell-no-escribio-libro-para-ser-amado",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-18T17:01:09-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Andy Serkis defiende su versión animada de 'Rebelión en la granja', que considera vigente pese a las malas críticas. Afirma que no lee reseñas."
     },
     {
       "id": "6d95c474a3",
@@ -562,7 +541,33 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-18T11:30:07-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Amazon confirmó una secuela de 007 First Light, otra vez a cargo de IO Interactive. El juego superó los cinco millones de copias y llegará a Switch el 18 de marzo de 2027."
+    },
+    {
+      "id": "9069387916",
+      "titulo": "Katherine Martorell se baja de la carrera por ocupar el escaño que Diego Schalper dejó vacante en la Cámara",
+      "bajada": "“Sé que mi nombre ha sonado bastante como posible reemplazo, pero quiero decirles que no hay nada más importante para mí que nuestro proyecto político\", fundamentó la actual secretaria general de la…",
+      "url": "https://www.latercera.com/politica/noticia/katherine-martorell-se-baja-de-la-carrera-por-ocupar-el-escano-que-diego-schalper-dejo-vacante-en-la-camara/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-18T11:41:18-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Katherine Martorell, secretaria general de RN, descartó postular al escaño que dejó Schalper al ser ministro del Trabajo. El concejal Luis Hadad suena como favorito."
+    },
+    {
+      "id": "7a3402f745",
+      "titulo": "Google Cloud cierra sus nodos blockchain para banca",
+      "bajada": "🆕 Google Cloud desmantela Blockchain Node Engine y reorienta su infraestructura hacia servicios institucionales para banca y mercados de capitales.",
+      "url": "https://news.bit2me.com/google-cloud-cierra-nodos-blockchain-impulso-institucional/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-18T16:00:22-03:00",
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -575,22 +580,24 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-18T16:31:14-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Brad Pitt, en su cumpleaños 63, elige como película favorita 'Hud', western con Paul Newman que se colaba a ver de niño; duda si ama la cinta o solo el recuerdo."
     },
     {
-      "id": "9069387916",
-      "titulo": "Katherine Martorell se baja de la carrera por ocupar el escaño que Diego Schalper dejó vacante en la Cámara",
-      "bajada": "“Sé que mi nombre ha sonado bastante como posible reemplazo, pero quiero decirles que no hay nada más importante para mí que nuestro proyecto político\", fundamentó la actual secretaria general de la…",
-      "url": "https://www.latercera.com/politica/noticia/katherine-martorell-se-baja-de-la-carrera-por-ocupar-el-escano-que-diego-schalper-dejo-vacante-en-la-camara/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-18T11:41:18-03:00",
-      "puntaje": 44,
+      "id": "65d8972252",
+      "titulo": "Robert Downey Jr. dio un volantazo a mitad del rodaje de 'Vengadores: Endgame' y cambió su versión del Doctor Muerte: \"Así es como debería sonar\"",
+      "bajada": "Tras unos años complicados, ' Vengadores: Doomsday ' quiere ser el gran regreso palomitero del Universo Cinematográfico de Marvel . En Marvel Studios han querido poner toda la carne en el asador…",
+      "url": "https://www.espinof.com/actores-y-actrices/robert-downey-jr-dio-volantazo-a-mitad-rodaje-vengadores-endgame-cambio-su-version-doctor-muerte-asi-como-deberia-sonar",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "Fotogramas"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-18T07:01:16-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "Katherine Martorell, secretaria general de RN, descartó postular al escaño que dejó Schalper al ser ministro del Trabajo. El concejal Luis Hadad suena como favorito."
+      "resumen": ""
     },
     {
       "id": "45a219e9d9",
@@ -601,22 +608,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-18T15:58:50-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El creador anónimo de Megabonk es el youtuber Dani Dev, que quiso hacer un juego viral tras un comentario. Vendió más de un millón de copias en dos semanas y retiró una nominación en The Game Awards."
-    },
-    {
-      "id": "ab814ed77d",
-      "titulo": "Miles de fans de 'Narnia' están escocidos porque Meryl Streep sea Aslan, pero Greta Gerwig defiende su fichaje: \"La lista no es tan larga\"",
-      "bajada": "Si tienes a Meryl Streep en tu película, da igual qué papel haga, que no puedes fallar. A menos que estés desarrollando una nueva versión de ' Las crónicas de Narnia ' y Streep sea la voz de Aslan…",
-      "url": "https://www.espinof.com/directores-y-guionistas/miles-fans-narnia-estan-escocidos-porque-meryl-streep-sea-aslan-nueva-pelicula-netflix-greta-gerwig-defiende-su-fichaje-lista-no-larga",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-18T16:01:09-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Fans piden en Change.org otro actor para Aslan en la película de Greta Gerwig, en lugar de Meryl Streep. Gerwig defiende su elección: buscaba a alguien mayor de 70 con sabiduría."
     },
     {
       "id": "caaafde082",
@@ -627,7 +621,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T18:25:58-03:00",
-      "puntaje": 44,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El desempleo en Argentina subió a 8,3% en el tercer trimestre de 2026, desde 7,9% del trimestre previo, según el Indec. Es la cuarta alza seguida y el máximo con Milei."
     },
@@ -640,9 +634,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T17:32:05-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Banco de la República de Colombia subió la tasa 25 puntos base a 12,5%, en decisión dividida, por la inflación de 6,6%. Un día antes Moody's había dejado la perspectiva del país en negativa."
     },
     {
       "id": "e7bc3806db",
@@ -653,20 +647,33 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T17:40:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "933c664264",
-      "titulo": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
-      "bajada": "Faltaba Google por llegar a la gran fiesta de los agentes de IA, y eso que ya tenía varios en el camino. Con el más reciente Gemini Agent , Google ha querido ponerse a la altura de Muse, Instinct y…",
-      "url": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
+      "id": "efc8ee3c05",
+      "titulo": "PPD trabaja propuesta por el empleo en medio de enfrentamiento de la oposición con La Moneda",
+      "bajada": "La iniciativa fue impulsada en la comisión política de la colectividad, con participación del exministro Álvaro García, Nicolás Navarrete y Gonzalo Pinto.",
+      "url": "https://www.latercera.com/politica/noticia/ppd-presenta-propuesta-por-el-empleo-en-medio-de-enfrentamiento-de-la-oposicion-con-la-moneda/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-18T15:06:22-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "El PPD propone un acuerdo nacional por el empleo: reforzar el subsidio para mujeres y jóvenes, obras comunales de emergencia y destrabar inversión. El desempleo llegó a 10%."
+    },
+    {
+      "id": "c2b2e8c5f9",
+      "titulo": "\"Inempleables\": un investigador de Anthropic alerta del riesgo para el mercado laboral que supone combinar IA y robótica",
+      "bajada": "El mensaje de una ingeniera de software en su perfil de X reflejaba el sentir de muchos empleados tecnológicos. En él reflexionaba sobre el que la IA pronto podría dejar obsoleto su trabajo como…",
+      "url": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-18T10:31:13-03:00",
-      "puntaje": 39,
+      "publicado": "2026-12-18T10:07:00-03:00",
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -679,9 +686,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T13:30:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Kast asistió discretamente a la titulación de Medicina de su hija. El senador Becker (RN) dijo que Irarrázaval, jefe del Segundo Piso, lo llamó integrante de una tribu; otros RN dicen haberlo oído."
     }
   ]
 }
