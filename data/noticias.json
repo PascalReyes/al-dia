@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T15:21:34-03:00",
+  "actualizado": "2026-12-19T16:21:32-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,7 +16,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T09:07:42-03:00",
-      "puntaje": 81,
+      "puntaje": 77,
       "destacada": true,
       "resumen": ""
     },
@@ -31,9 +31,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T12:31:55-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
+    },
+    {
+      "id": "b3750ea1fe",
+      "titulo": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\"",
+      "bajada": "El alcalde de Puerto Montt, Rodrigo Wainraihgt (RN), anunció en Cooperativa que el próximo lunes presentará una solicitud formal al Gobierno para que el país comience a elaborar una Política…",
+      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/alcalde-de-puerto-montt-solicitara-al-gobierno-una-politica-nacional-de/2026-12-19/101420.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T10:14:20-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "33b110b4c8",
@@ -44,7 +57,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -57,20 +70,59 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T15:09:07-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": "El primer ministro británico propone reemplazar la Cámara de los Lores por un Senado elegido que represente a las regiones. El plan genera rechazo político y una inusual intervención de Buckingham."
+    },
+    {
+      "id": "6b2cfaed8d",
+      "titulo": "Kast prepara segunda ronda del cambio de gabinete: Saldría Lincolao y el MOP tendrá ministro propio",
+      "bajada": "En el Gobierno afirman que el próximo ajuste será en enero, con dos movimientos prácticamente definidos: la salida de la ministra de Ciencia y un… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/politica/kast-nuevo-cambio-gabinete-lincolao-mop/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T11:03:31-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "9a11343fa3",
-      "titulo": "Pepe Auth: “El poder de Quiroz se ha debilitado básicamente porque sus pronósticos no han resultado hasta ahora”",
-      "bajada": "El exdiputado y analista político Pepe Auth sostiene, tras el cambio en las carteras de Economía, Energía y Trabajo, que el propósito del Presidente Kast… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/pepe-auth-el-poder-de-quiroz/",
-      "fuente": "Ex-Ante",
+      "id": "5314c988e6",
+      "titulo": "Analista presagia mayores problemas si nuevo gabinete de Kast no implica \"un giro real a la centroderecha\"",
+      "bajada": "La llegada del nuevo ministro del Trabajo y Previsión Social, Diego Schalper (RN) , ha generado especulaciones sobre la relación que tendrá con el resto del gabinete, especialmente debido a que…",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-presagia-mayores-problemas-si-nuevo-gabinete-de-kast-no-implica/2026-12-19/143220.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-19T14:33:48-03:00",
-      "puntaje": 65,
+      "publicado": "2026-12-19T14:32:20-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b8623746cb",
+      "titulo": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
+      "bajada": "Conforme pasa la noche de Halloween, los vídeos donde vemos a Mariah Carey descongelándose comienzan a circular por las redes, y a los pocos días ya estamos escuchando por todos lados villancicos…",
+      "url": "https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T16:01:08-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b3095cb4fb",
+      "titulo": "Emilio Monagas, fontanero: \"Para desatascar un fregadero en casa hay que usar el típico chupón y cinta americana\"",
+      "bajada": "Si tenemos un fregadero de dos cubetas y queremos desatascarlo con una ventosa, es importante que nos fijemos también en la pila que tenemos al lado. De poco sirve colocar el desatascador sobre uno…",
+      "url": "https://www.genbeta.com/actualidad/emilio-monagas-fontanero-para-desatascar-fregadero-casa-hay-que-usar-tipico-chupon-cinta-americana",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T16:01:08-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -85,9 +137,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-18T19:01:09-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Poncle lanzó gratis en Steam Vampire Party, juego cooperativo corto para hasta cuatro jugadores. Quien lo reclame antes del 20 de diciembre a las 17:00 (hora de España) lo conserva para siempre."
     },
     {
       "id": "137e3d2170",
@@ -98,8 +150,34 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T15:07:41-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Ucrania dice que atacó la refinería de Ilsky, en Krasnodar; Rusia reportó un incendio por drones. Es el noveno ataque a la planta este año, mientras caen las exportaciones rusas de diésel."
+    },
+    {
+      "id": "6cff91ecfc",
+      "titulo": "Mexicanos enfrentan mayor supervisión en exchanges tras evaluación del GAFI",
+      "bajada": "Los usuarios podrían tener que cumplir nuevos requisitos para operar en exchanges, mientras México busca combatir el lavado de dinero. La nota Mexicanos enfrentan mayor supervisión en exchanges tras…",
+      "url": "https://www.criptonoticias.com/regulacion/mexicanos-enfrentan-mayor-supervision-exchanges-tras-evaluacion-gafi/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T16:02:31-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0d08c4a846",
+      "titulo": "La versión de Red Dead Redemption que nos merecemos (y gratis). Un modder lleva 3 años mejorando el western de Rockstar y ha llevado su motor al límite",
+      "bajada": "Tuvieron que pasar 14 años para que Rockstar lanzara Red Dead Redemption en PC , y lo cierto es que la compañía introdujo algunas mejoras que le hacían falta, como la resolución nativa 4K y la…",
+      "url": "https://www.3djuegos.com/juegos/red-dead-redemption/noticias/version-red-dead-redemption-que-nos-merecemos-gratis-modder-lleva-3-anos-mejorando-western-rockstar-ha-llevado-su-motor-al-limite",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T16:13:53-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -111,8 +189,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T13:44:29-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "La SMA ordenó paralizar por 10 días la faena de Los Bronces tras un nuevo derrame de Anglo American al Mapocho. Parlamentarios critican al Gobierno y piden responsabilidades."
     },
     {
@@ -124,9 +202,63 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T14:25:01-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "Schalper anunció que el Comité Económico medirá también el impacto en empleo de las obras públicas. Con ello, US$ 550 millones en proyectos quedan bajo revisión."
+    },
+    {
+      "id": "21f03af8e9",
+      "titulo": "Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias",
+      "bajada": "El videojuego que fijó las reglas de la estrategia en tiempo real lleva el nombre de una de las franquicias más rentables del momento (con 'Dune: Parte tres' llegando a los cines este 18 de…",
+      "url": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T15:31:09-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "aaa4c2255c",
+      "titulo": "Como la rampa más famosa de todo GTA V ha dejado secuelas a los soldados de la base militar de GTA 6: \"Hay más combates allí que en el extranjero\"",
+      "bajada": "A lo largo de nuestro viaje por GTA VI , nos hemos encontrado con una enorme cantidad de referencias a juegos anteriores de la saga, así como con el regreso de algún personaje que ha dejado a más de…",
+      "url": "https://www.vidaextra.com/accion/como-rampa-famosa-todo-gta-v-ha-dejado-secuelas-a-soldados-base-militar-gta-6-hay-combates-alli-que-extranjero",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T16:01:08-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9a20fdd686",
+      "titulo": "Andy Serkis, director de 'Desmadre en la granja': \"Esta película ha causado un debate enorme y mucha gente la odia, pero Orwell no escribió el libro para ser amado\"",
+      "bajada": "Hablar con Andy Serkis es hacerlo con un auténtico obrero del cine. Aunque lleva desde 1989 metido en el mundo audiovisual, saltó a la fama gracias a su perfecta visión de Gollum, el personaje de…",
+      "url": "https://www.espinof.com/entrevistas/andy-serkis-director-desmadre-granja-esta-pelicula-ha-causado-debate-enorme-mucha-gente-odia-orwell-no-escribio-libro-para-ser-amado",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-18T17:01:09-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2dda2d3a04",
+      "titulo": "Informe desde Berlín: Bundesrat aprueba investigar prohibición al partido AfD",
+      "bajada": "La Cámara Alta del Parlamento alemán (Bundesrat) aprobó este viernes 18 de diciembre una iniciativa no vinculante de diez estados federados para crear, junto al Gobierno federal, un grupo de trabajo…",
+      "url": "https://www.france24.com/es/video/20261219-informe-desde-berl%C3%ADn-bundesrat-aprueba-investigar-prohibici%C3%B3n-al-partido-afd",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-18T22:00:42-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "44bf636b77",
@@ -137,8 +269,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T13:49:29-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "Cientos de personas protestaron en el aeropuerto de Los Ángeles para exigir que el ICE salga de las terminales y se frenen los vuelos de expulsión en plena temporada de fiestas."
     },
     {
@@ -150,22 +282,22 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T13:51:56-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "El Salvador mantiene su ofensiva contra pandillas en Haití tras la muerte de soldados suyos. Miles de civiles huyen y la ONU pide un corredor humanitario."
     },
     {
-      "id": "f6bb28f0d0",
-      "titulo": "De Colombia a Ucrania: mujeres se entrenan para combatir contra Rusia",
-      "bajada": "Un grupo de mujeres latinoamericanas se prepara para combatir en las filas del Ejército ucraniano. Entre ellas hay colombianas que llegaron al país por motivos económicos o con la intención de…",
-      "url": "https://www.france24.com/es/video/20261219-de-colombia-a-ucrania-mujeres-se-entrenan-para-combatir-en-ucrania",
-      "fuente": "France 24",
+      "id": "d7ceb4be8c",
+      "titulo": "Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta",
+      "bajada": "La película cuenta con un gran reparto formado por Idris Elba o Zazie Beetz",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237856/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T13:53:44-03:00",
-      "puntaje": 61,
+      "categoria": "cine",
+      "publicado": "2026-12-19T16:00:00-03:00",
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "Un grupo de latinoamericanas, entre ellas colombianas, se prepara para combatir por Ucrania contra Rusia, con formación en socorrismo de campo y uso de drones."
+      "resumen": ""
     },
     {
       "id": "2ec4faf90b",
@@ -176,9 +308,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:01:13-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "España amplió plazos de ciertos proyectos de rehabilitación. Las ayudas de hasta 21.400 euros son del programa de barrios y exigen ahorrar 60% de energía; no sirven directo para baños o cocinas."
     },
     {
       "id": "b0c6842990",
@@ -189,20 +321,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:01:14-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Se creía desde 1837 que la sala central de la pirámide de Sahura era su tumba. Un equipo egipcio-alemán halló que era una antesala y que la cámara funeraria, de unos 32 m², estaba detrás, saqueada."
     },
     {
-      "id": "6d7940018e",
-      "titulo": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
-      "bajada": "Con un déficit de más de 25.000 viviendas anuales , Madrid necesita construir casas con urgencia . No es algo a lo que sean ajenos los nuevos desarrollos urbanos del sur y este de la ciudad : entre…",
-      "url": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
-      "fuente": "Xataka",
+      "id": "e1dfc1f4c6",
+      "titulo": "China podría ganar la carrera de IA mientras las acciones de Estados Unidos enfrentan mayor riesgo en 2027",
+      "bajada": "Anthropic superó los 2 billones de dólares en capitalización de mercado por primera vez el viernes. Sin embargo, los desarrolladores están optando cada vez más por alternativas chinas que cuestan…",
+      "url": "https://es.beincrypto.com/china-carrera-ia-acciones-tecnologicas-eeuu-riesgo-2027/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T14:31:09-03:00",
-      "puntaje": 59,
+      "categoria": "cripto",
+      "publicado": "2026-12-19T15:20:49-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -215,7 +347,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
     },
@@ -228,22 +360,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T14:37:43-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tether dejará de emitir USDT en las redes Tezos y Kava y mantendrá los rescates hasta el 18 de diciembre de 2027. La medida afecta a unos 55,3 millones de dólares en circulación en ambas redes."
     },
     {
-      "id": "75056aac8e",
-      "titulo": "Ubuntu ya se prepara para una amenaza que todavía no existe, pero preocupa a toda la industria",
-      "bajada": "Canonical está trabajando para ofrecer soporte para criptografía poscuántica en Ubuntu. La compañía ha publicado un archivo PPA de prueba para que los usuarios comiencen a experimentar con la…",
-      "url": "https://hipertextual.com/seguridad/ubuntu-24-04-lts-criptografia-postcuantica/",
-      "fuente": "Hipertextual",
+      "id": "ccf4c9b992",
+      "titulo": "El atractivo de la renta fija regresa en 2027",
+      "bajada": "Los principales bonos soberanos han alcanzado este año niveles no vistos desde hace décadas. Los expertos creen que los bonos volverán a desempeñar su función de refugio. Leer",
+      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T14:00:00-03:00",
-      "puntaje": 57,
+      "categoria": "acciones",
+      "publicado": "2026-12-19T13:06:01-03:00",
+      "puntaje": 53,
       "destacada": false,
-      "resumen": "Canonical lanzó un PPA de prueba con OpenSSL 3.5 para Ubuntu 24.04 LTS, para preparar el sistema ante futuros ataques de computadores cuánticos."
+      "resumen": ""
     },
     {
       "id": "23b98f6062",
@@ -254,9 +386,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T14:20:22-03:00",
-      "puntaje": 57,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Epic Games Store regala 1000xRESIST, aventura narrativa de ciencia ficción, hasta el 20 de diciembre a las 17:00. Tiene 96% de reseñas positivas en Steam, pero no está en español de forma oficial."
     },
     {
       "id": "29ebc188fe",
@@ -267,9 +399,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Spielberg dijo en una entrevista de 2004 que rechazó dirigir Harry Potter y Spider-Man porque no lo desafiaban. Explicó que prefiere historias que mantengan su interés antes que competir en taquilla."
     },
     {
       "id": "3ca1236828",
@@ -280,7 +412,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-18T20:37:54-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Se anunciaron hasta $550 mil millones más para subsidios al empleo. Especialistas estiman que, si todo se destina a ello, podrían crearse hasta 350 mil plazas."
     },
@@ -293,35 +425,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T13:02:42-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Irak aprobó términos preliminares para que Chevron explote West Qurna 2 y Nasiriyah, y Exxon el campo Majnoon, con contratos ligados al precio del crudo, según Bloomberg."
-    },
-    {
-      "id": "ccf4c9b992",
-      "titulo": "El atractivo de la renta fija regresa en 2027",
-      "bajada": "Los principales bonos soberanos han alcanzado este año niveles no vistos desde hace décadas. Los expertos creen que los bonos volverán a desempeñar su función de refugio. Leer",
-      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T13:06:01-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9f647cead2",
-      "titulo": "Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el móvil de sus ciudadanos",
-      "bajada": "Hace más de medio siglo, Corea del Norte se proclamó el primer país del mundo libre de impuestos . Sin embargo, aquello nunca significó que sus ciudadanos dejaran de contribuir económicamente a las…",
-      "url": "https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T13:31:13-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "El régimen promueve la app Paekok para que los ciudadanos donen dinero a la construcción de buques de guerra, pese a que el país se declaró libre de impuestos en 1974."
     },
     {
       "id": "3d972d0789",
@@ -332,7 +438,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T13:39:30-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Luxor incorporó Stratum V2 a su software y pool para cifrar y autenticar conexiones. Responde a ataques del 20 de noviembre que desviaron hasta 1,9 EH/s por secuestro de rutas BGP."
     },
@@ -345,22 +451,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T14:01:11-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Skydance, junto con Xbox, prepara una película de Halo y una serie de Warcraft. La serie estará a cargo del equipo de Fallout y aún no hay nombres creativos confirmados."
-    },
-    {
-      "id": "6b2cfaed8d",
-      "titulo": "Kast prepara segunda ronda del cambio de gabinete: Saldría Lincolao y el MOP tendrá ministro propio",
-      "bajada": "En el Gobierno afirman que el próximo ajuste será en enero, con dos movimientos prácticamente definidos: la salida de la ministra de Ciencia y un… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/politica/kast-nuevo-cambio-gabinete-lincolao-mop/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T11:03:31-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b7c3730ad7",
@@ -371,22 +464,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
-    },
-    {
-      "id": "b96af9b779",
-      "titulo": "Incendio en planta aeroespacial de Safran en zona industrial de alto riesgo en Francia",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/incendio-en-planta-aeroespacial-de-safran-en-zona-industrial-de-alto-riesgo-en-francia-3970765",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T11:54:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Un incendio en la planta de Safran Landing Systems, en Molsheim (Francia), dejó cuatro heridos leves. No se detectaron tóxicos en el humo y la causa se desconoce."
     },
     {
       "id": "7b6159a19f",
@@ -397,9 +477,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T12:01:10-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
+    },
+    {
+      "id": "b96af9b779",
+      "titulo": "Incendio en planta aeroespacial de Safran en zona industrial de alto riesgo en Francia",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/incendio-en-planta-aeroespacial-de-safran-en-zona-industrial-de-alto-riesgo-en-francia-3970765",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T11:54:00-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Un incendio en la planta de Safran Landing Systems, en Molsheim (Francia), dejó cuatro heridos leves. No se detectaron tóxicos en el humo y la causa se desconoce."
     },
     {
       "id": "4d0ee08b4e",
@@ -410,7 +503,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T12:38:44-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -423,22 +516,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T13:01:11-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La cuarta temporada de Jujutsu Kaisen llegará en octubre de 2027, según el segundo tráiler presentado en la Jump Festa. MAPPA la animará, aunque el estreno podría demorarse más."
-    },
-    {
-      "id": "d0a80461f1",
-      "titulo": "Playboy, la consola portátil a color de Rare que estuvo a punto de competir con la Game Boy de Nintendo",
-      "bajada": "Mucho antes de que Rare se volviese famosa por sus Sea of Thieves , Perfect Dark o su revolución del personaje Donkey Kong , la compañía inglesa estuvo a punto de convertirse en una de las grandes…",
-      "url": "https://www.vidaextra.com/juegos-retro/playboy-consola-portatil-a-color-rare-que-estuvo-a-punto-competir-game-boy-nintendo-1",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T12:15:11-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Rare creó en 1988 la Playboy, una portátil a color para rivalizar con la Game Boy. Tras ver a Nintendo en el CES de 1989, abandonó el proyecto."
     },
     {
       "id": "7af49277f5",
@@ -449,35 +529,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T13:54:23-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "La serie documental de los gemelos Zegers parte con Javiera Mena y un capítulo sobre acoso virtual. Colaboran Runway y Rebolución."
-    },
-    {
-      "id": "0998a0f3b7",
-      "titulo": "SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica?",
-      "bajada": "Conversamos con Nicolás Bourbon, físico y cofundador de KamiPay, sobre si la computación cuántica puede robar tus bitcoins. La nota SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica? se publicó…",
-      "url": "https://www.criptonoticias.com/podcasts/sde-ep-60-pueden-robar-tu-bitcoin-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T11:40:19-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Según el físico Nicolás Bourbon, la cuántica no puede robar hoy bitcoins: las monedas antiguas expuestas siguen intactas. Recomienda no reutilizar direcciones y migrar voluntariamente."
-    },
-    {
-      "id": "52060863fa",
-      "titulo": "La nueva 'Avatar' aún no ha terminado. Todo lo que sabemos sobre las temporadas 2 y 3 de 'Seven Havens' y qué depara el futuro a Pavi y Nisha",
-      "bajada": "En 2026 la franquicia de ' Avatar: La leyenda de Aang ' regresó con fuerza y por partida doble . Por un lado tuvimos una película protagonizada por el propio Aang que servía de secuela a la serie…",
-      "url": "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T12:01:11-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "La serie animada Avatar: Los siete refugios está renovada hasta la temporada 4. La segunda llega el 21 de mayo de 2027 y la tercera también en 2027."
     },
     {
       "id": "264618ce7a",
@@ -488,22 +542,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T10:18:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
     },
     {
-      "id": "c066ed0a73",
-      "titulo": "Si está pensando en comprar o alquilar esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
-      "bajada": "Los expertos prevén subidas inferiores al 10% en un entorno donde el alza de los tipos retraerá la demanda, pero no provocará un cambio de ciclo",
-      "url": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
-      "fuente": "El País",
+      "id": "52060863fa",
+      "titulo": "La nueva 'Avatar' aún no ha terminado. Todo lo que sabemos sobre las temporadas 2 y 3 de 'Seven Havens' y qué depara el futuro a Pavi y Nisha",
+      "bajada": "En 2026 la franquicia de ' Avatar: La leyenda de Aang ' regresó con fuerza y por partida doble . Por un lado tuvimos una película protagonizada por el propio Aang que servía de secuela a la serie…",
+      "url": "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T13:45:00-03:00",
-      "puntaje": 48,
+      "categoria": "cine",
+      "publicado": "2026-12-19T12:01:11-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La serie animada Avatar: Los siete refugios está renovada hasta la temporada 4. La segunda llega el 21 de mayo de 2027 y la tercera también en 2027."
     },
     {
       "id": "23b0e19a2b",
@@ -514,22 +568,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
     },
     {
-      "id": "953f17f287",
-      "titulo": "Guillermo Ramírez formaliza su renuncia a la presidencia de la UDI tras asumir en Energía",
-      "bajada": "El ahora exdiputado explicó que es \"incompatible de mantener\" la conducción del partido tras su ingreso al gabinete.",
-      "url": "https://www.latercera.com/politica/noticia/guillermo-ramirez-formaliza-su-renuncia-a-la-presidencia-de-la-udi-tras-asumir-en-energia/",
-      "fuente": "La Tercera",
+      "id": "c066ed0a73",
+      "titulo": "Si está pensando en comprar o alquilar esto es lo que le espera a la vivienda en 2027 (y no, los precios no bajarán)",
+      "bajada": "Los expertos prevén subidas inferiores al 10% en un entorno donde el alza de los tipos retraerá la demanda, pero no provocará un cambio de ciclo",
+      "url": "https://elpais.com/economia/negocios/2026-12-19/si-esta-pensando-en-comprar-o-alquilar-esto-es-lo-que-le-espera-a-la-vivienda-en-2027-y-no-los-precios-no-bajaran.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-18T16:01:35-03:00",
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T13:45:00-03:00",
       "puntaje": 45,
       "destacada": false,
-      "resumen": "Ramírez dejó la presidencia de la UDI al asumir como ministro de Energía en el gobierno de Kast, por incompatibilidad de cargos. También renunció a su escaño de diputado."
+      "resumen": ""
     },
     {
       "id": "3a2f105d1b",
@@ -540,7 +594,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:52:29-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Entre enero y octubre llegaron 40.397 turistas chinos, 20,9% más que en 2025. Se proyectan unos 57 mil al cierre del año, sobre los 50 mil por primera vez, con gasto promedio de US$1.800."
     },
@@ -553,61 +607,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:39:33-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Bouygues, Free y Orange firmaron un acuerdo vinculante para comprar SFR por 20.350 millones de euros. Requiere aval de los reguladores, que podría tardar hasta fines de 2027."
-    },
-    {
-      "id": "81c31ca78f",
-      "titulo": "El soldado estadounidense es condenado tras apostar 400.000 dólares en Polymarket",
-      "bajada": "Un soldado estadounidense fue condenado después de apostar por la captura del presidente de Venezuela, Nicolás Maduro. Gannon Van Dyke supuestamente ganó 400.000 dólares en Polymarket al apostar por…",
-      "url": "https://es.beincrypto.com/soldado-estadounidense-polymarket-apuesta-maduro-condena/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "59afd78776",
-      "titulo": "Robert Pattinson y Matt Reeves anuncian su nueva película después de ‘The Batman 2’: el remake de un clásico de culto del cine de terror y ciencia ficción",
-      "bajada": "Puede que Matt Reeves tuviese que abandonar 'The Batman 2' en pleno rodaje y que la esperada película de DC vaya a ser completada por Steven Soderbergh , pero eso no supone que el cineasta se haya…",
-      "url": "https://www.espinof.com/proyectos/robert-pattinson-matt-reeves-anuncian-su-nueva-pelicula-despues-the-batman-2-remake-clasico-culto-cine-terror-ciencia-ficcion",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T10:01:12-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Pattinson y Matt Reeves producirán un remake de Hidden (Lo oculto), clásico de culto de 1987. No lo dirigirán ni protagonizarán, y aún no hay director ni fecha de estreno."
-    },
-    {
-      "id": "f736746b9b",
-      "titulo": "Nadie esperaba nada de una visita turística a la Casa Blanca, pero Tom Hanks salió de allí con su mejor anécdota presidencial",
-      "bajada": "Tom Hanks ha pisado la Casa Blanca unas cuantas veces, pero su recuerdo favorito lo protagonizan George W. Bush en ropa de gimnasio, la puerta de un baño y un pájaro muerto. Lo contó en 2017 en el…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/nadie-esperaba-nada-visita-turistica-a-casa-blanca-tom-hanks-salio-alli-su-mejor-anecdota-presidencial",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T08:45:10-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Tom Hanks contó en un podcast de 2017 su visita a la Casa Blanca en 2004: George W. Bush, en ropa deportiva, conversó con su esposa y en el jardín lanzó un pájaro muerto a unos arbustos."
-    },
-    {
-      "id": "37b380abbe",
-      "titulo": "Todo lo que tienes que saber para entender 'Dune: parte tres': Los Navegantes, la Cofradía y los nuevos personajes",
-      "bajada": "La película de Denis Villeneuve retoma la historia de Paul Atreides años después de su ascenso al trono. Estas son algunas claves para situarse en Arrakis.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74742689/dune-parte-tres-navegantes-cofradia-nuevos-personajes-explicacion/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T09:00:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "46d9504804",
@@ -620,7 +622,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T19:51:45-03:00",
-      "puntaje": 41,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Un juez de Miami desestimó la demanda de exreclusos estadounidenses contra Delcy Rodríguez, pues como mandataria interina de Venezuela goza de inmunidad soberana."
     },
@@ -633,7 +635,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T05:25:16-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
     },
@@ -646,22 +648,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T03:52:18-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
     },
     {
-      "id": "ff82742880",
-      "titulo": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que apunta directamente a Claude Opus 5.5",
-      "bajada": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los…",
-      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
-      "fuente": "Xataka",
+      "id": "9e0f580b6c",
+      "titulo": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
+      "bajada": "Claude quiere que dejes de escribir con el teclado y comiences a usar tu voz para redactar mensajes, correos y documentos. Anthropic lanzó una nueva función para la app de escritorio que permite…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
+      "fuente": "Hipertextual",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-18T18:28:00-03:00",
-      "puntaje": 32,
+      "publicado": "2026-12-18T16:55:00-03:00",
+      "puntaje": 31,
       "destacada": false,
-      "resumen": "Google presenta Gemini Helium, sucesor de Hydrogen, que iguala a Claude Opus 5.5 en Artificial Analysis y reduce costos, aunque aumentan sus errores en preguntas factuales."
+      "resumen": ""
     }
   ]
 }
