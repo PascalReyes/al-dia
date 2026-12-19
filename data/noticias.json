@@ -1,22 +1,32 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T17:21:11-03:00",
+  "actualizado": "2026-12-19T18:21:31-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "b127906ddb",
-      "titulo": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
-      "bajada": "“Es urgente que estas descargas cesen por completo y de forma definitiva. Cada día que continúan, siguen llegando al estero San Francisco, y por esa vía al río Mapocho, efluentes ácidos con altas…",
-      "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "Diario Financiero"
-      ],
+      "id": "462bf721cb",
+      "titulo": "Hutíes de Yemen apuntan a “todos los puertos sauditas del Mar Rojo” en respuesta a un ataque en Ras Isa",
+      "bajada": "El conflicto entre la milicia respaldada por Irán y la coalición encabezada por Arabia Saudita amenaza con escalar luego de una ofensiva de esta última contra tres buques que trasladaban suministros…",
+      "url": "https://www.france24.com/es/medio-oriente/20261219-hut%C3%ADes-de-yemen-apuntan-a-todos-los-puertos-sauditas-del-mar-rojo-en-respuesta-a-un-ataque-en-ras-isa",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T18:16:02-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6251c7aef9",
+      "titulo": "SMA ordena paralización de Los Bronces tras autorización judicial y gobierno declara alerta sanitaria en la Región Metropolitana",
+      "bajada": "El servicio fijó como plazo el 22 de diciembre para que Anglo American cumpla una serie de medidas correctivas, entre ellas detener definitivamente los vertimientos de soluciones al tranque Pérez…",
+      "url": "http://www.df.cl/empresas/mineria/nueva-descarga-de-solucion-con-metales-de-los-bronces-llega-al-rio-san",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-19T09:54:54-03:00",
-      "puntaje": 74,
+      "publicado": "2026-12-19T18:15:41-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -29,7 +39,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T16:42:18-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -44,22 +54,50 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T12:31:55-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
     },
     {
       "id": "30667f8fe2",
       "titulo": "“Que viva San Lázaro, que viva Cuba libre”: el pedido de los cubanos en medio de la crisis que cargan sobre sus hombros",
-      "bajada": "¿Cómo han podido el castrismo, y los cubanos, mantenerse mínimamente en pie en medio de la peor crisis de su historia?",
+      "bajada": "En medio de las tensiones entre La Habana y Washington, los cubanos del exilio en Florida aguardan un cambio en la isla",
       "url": "https://elpais.com/us/economia/2026-12-19/que-viva-san-lazaro-que-viva-cuba-libre-el-pedido-de-los-cubanos-en-medio-de-la-crisis-que-cargan-sobre-sus-hombros.html",
       "fuente": "El País América",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T16:20:20-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "f242760cee",
+      "titulo": "Los ETF de XRP registran su peor mes. ¿Bajará más el precio?",
+      "bajada": "Los ETF spot de XRP registraron sus mayores salidas mensuales en diciembre, incluso cuando el token repuntó hacia 0.80 dólares el 19 de diciembre. Esta divergencia genera dudas sobre la demanda…",
+      "url": "https://es.beincrypto.com/salidas-xrp-etf-repunte-precio/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T17:44:56-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b127906ddb",
+      "titulo": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
+      "bajada": "“Es urgente que estas descargas cesen por completo y de forma definitiva. Cada día que continúan, siguen llegando al estero San Francisco, y por esa vía al río Mapocho, efluentes ácidos con altas…",
+      "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Ex-Ante"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T09:54:54-03:00",
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": "Tras otra descarga de efluentes ácidos al estero San Francisco, afluente del Mapocho, la SMA pidió al Tribunal Ambiental paralizar por 30 días la faena de Los Bronces."
     },
     {
       "id": "118ad0aa8d",
@@ -70,7 +108,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T16:47:28-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": "Vietjet recibirá 14 aviones en dos semanas, entre ellos sus primeros A330neo, tras pagar al arrendador FW Aviation para resolver una disputa que bloqueaba las entregas."
+    },
+    {
+      "id": "a81d6436e6",
+      "titulo": "Las primeras reacciones a la serie de 'Harry Potter' de HBO entusiasman a la crítica: \"Los fans van a estar muy contentos\"",
+      "bajada": "El regreso al universo de 'Harry Potter' empieza a despejar las dudas. HBO ha presentado en Londres los dos primeros episodios de su esperada serie basada en los libros de J.K. Rowling y las…",
+      "url": "https://www.espinof.com/hbo/primeras-reacciones-a-serie-harry-potter-hbo-entusiasman-a-critica-fans-van-a-estar-muy-contentos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T18:01:11-03:00",
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
@@ -83,21 +134,21 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T17:01:10-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Al restaurar una Virgen en El Real de Gandía (Valencia) hallaron un décimo de lotería de 1960. El pueblo lo comprará para el sorteo de Navidad y así financiar la restauración."
     },
     {
-      "id": "32d73f2fc6",
-      "titulo": "Así se prepara internet para la llegada de la computación cuántica",
-      "bajada": "Navegadores, nubes, sistemas operativos, apps de mensajería, procesadores de pagos aceleraron su migración a la criptografía postcuántica. La nota Así se prepara internet para la llegada de la…",
-      "url": "https://www.criptonoticias.com/tecnologia/asi-se-prepara-internet-computacion-cuantica/",
-      "fuente": "CriptoNoticias",
+      "id": "200fb15947",
+      "titulo": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
+      "bajada": "Ha pasado un mes desde el lanzamiento de GTA 6 y los jugadores siguen descubriendo detalles por Leonida. Rockstar lo ha bordado con sus avances gráficos y tecnológicos, pero tampoco se ha olvidado…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T17:00:43-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "categoria": "gaming",
+      "publicado": "2026-12-19T17:31:11-03:00",
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -109,8 +160,21 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9a11343fa3",
+      "titulo": "Pepe Auth: “El poder de Quiroz se ha debilitado básicamente porque sus pronósticos no han resultado hasta ahora”",
+      "bajada": "El exdiputado y analista político Pepe Auth sostiene, tras el cambio en las carteras de Economía, Energía y Trabajo, que el propósito del Presidente Kast… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/politica/pepe-auth-el-poder-de-quiroz/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T14:33:48-03:00",
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -122,48 +186,35 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T15:09:07-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "El primer ministro británico propone reemplazar la Cámara de los Lores por un Senado elegido que represente a las regiones. El plan genera rechazo político y una inusual intervención de Buckingham."
     },
     {
-      "id": "5314c988e6",
-      "titulo": "Analista presagia mayores problemas si nuevo gabinete de Kast no implica \"un giro real a la centroderecha\"",
-      "bajada": "La llegada del nuevo ministro del Trabajo y Previsión Social, Diego Schalper (RN) , ha generado especulaciones sobre la relación que tendrá con el resto del gabinete, especialmente debido a que…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-presagia-mayores-problemas-si-nuevo-gabinete-de-kast-no-implica/2026-12-19/143220.html",
-      "fuente": "Cooperativa",
+      "id": "fd428bbdd4",
+      "titulo": "Resumen cripto del 19 de diciembre: jornada en verde, Bittensor +10 %",
+      "bajada": "🆕 Jornada en verde: 10 de las 10 mayores criptomonedas suben en las últimas 24 horas. Bittensor lidera las subidas (+9,96%) y Bitcoin gana un 3,43% hasta 44.045…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-19/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T14:32:20-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": "Un analista advierte riesgo de crisis de gobernabilidad si el gabinete de Kast no gira a la centroderecha. Se anota la coordinación entre Trabajo (Schalper) y Hacienda (Quiroz) por el desempleo."
-    },
-    {
-      "id": "9a11343fa3",
-      "titulo": "Pepe Auth: “El poder de Quiroz se ha debilitado básicamente porque sus pronósticos no han resultado hasta ahora”",
-      "bajada": "El exdiputado y analista político Pepe Auth sostiene, tras el cambio en las carteras de Economía, Energía y Trabajo, que el propósito del Presidente Kast… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/pepe-auth-el-poder-de-quiroz/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T14:33:48-03:00",
-      "puntaje": 58,
+      "categoria": "cripto",
+      "publicado": "2026-12-19T17:00:23-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "55e2075b6e",
-      "titulo": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
-      "bajada": "USDT ganó terreno en Venezuela para pagos internacionales y ahora la banca tradicional busca recuperar el espacio perdido. La nota Venezuela recupera conexión bancaria con EE. UU. y desafía el uso…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/",
+      "id": "32d73f2fc6",
+      "titulo": "Así se prepara internet para la llegada de la computación cuántica",
+      "bajada": "Navegadores, nubes, sistemas operativos, apps de mensajería, procesadores de pagos aceleraron su migración a la criptografía postcuántica. La nota Así se prepara internet para la llegada de la…",
+      "url": "https://www.criptonoticias.com/tecnologia/asi-se-prepara-internet-computacion-cuantica/",
       "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-19T16:27:28-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-19T17:00:43-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "El Banco del Tesoro de Venezuela se alió con Amerant Bank, de EE. UU., para restablecer su corresponsalía y facilitar pagos internacionales. Aún no hay comisiones, requisitos ni plazos."
+      "resumen": "Tras una recomendación de la NSA, las grandes tecnológicas aceleran su migración a criptografía postcuántica. Chrome dejará de confiar en certificados P-256 desde marzo de 2027."
     },
     {
       "id": "0b35644c96",
@@ -176,9 +227,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-18T19:01:09-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Poncle lanzó gratis en Steam Vampire Party, juego cooperativo corto para hasta cuatro jugadores. Quien lo reclame antes del 20 de diciembre a las 17:00 (hora de España) lo conserva para siempre."
+    },
+    {
+      "id": "fe3413b03c",
+      "titulo": "Nuevo derrame en Los Bronces desata críticas parlamentarias y motiva sesión especial en Comisión de Minería",
+      "bajada": "Parlamentarios cuestionaron la respuesta del Ejecutivo ante la nueva emergencia ambiental y acusaron falta de rapidez en la fiscalización. Además, exigieron responsabilidades a Anglo American y…",
+      "url": "https://www.latercera.com/politica/noticia/nuevo-derrame-en-los-bronces-desata-criticas-parlamentarias-y-motiva-sesion-especial-en-comision-de-mineria/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T13:44:29-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "La SMA ordenó paralizar por 10 días la faena de Los Bronces tras un nuevo derrame de Anglo American al Mapocho. Parlamentarios critican al Gobierno y piden responsabilidades."
     },
     {
       "id": "b8623746cb",
@@ -189,7 +253,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Aunque muchos dicen odiar los villancicos, Mariah Carey superó los 100 millones de oyentes en Spotify. Familiaridad, recompensa cerebral, nostalgia y música en tiendas explicarían la paradoja."
     },
@@ -202,9 +266,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un fontanero explica que, para desatascar un fregadero de dos senos con ventosa, hay que tapar el rebosadero y el otro desagüe con cinta. Si falla, conviene revisar el sifón."
+    },
+    {
+      "id": "55e2075b6e",
+      "titulo": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
+      "bajada": "USDT ganó terreno en Venezuela para pagos internacionales y ahora la banca tradicional busca recuperar el espacio perdido. La nota Venezuela recupera conexión bancaria con EE. UU. y desafía el uso…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T16:27:28-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "El Banco del Tesoro de Venezuela se alió con Amerant Bank, de EE. UU., para restablecer su corresponsalía y facilitar pagos internacionales. Aún no hay comisiones, requisitos ni plazos."
     },
     {
       "id": "1f395072a0",
@@ -215,22 +292,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T13:33:44-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "fe3413b03c",
-      "titulo": "Nuevo derrame en Los Bronces desata críticas parlamentarias y motiva sesión especial en Comisión de Minería",
-      "bajada": "Parlamentarios cuestionaron la respuesta del Ejecutivo ante la nueva emergencia ambiental y acusaron falta de rapidez en la fiscalización. Además, exigieron responsabilidades a Anglo American y…",
-      "url": "https://www.latercera.com/politica/noticia/nuevo-derrame-en-los-bronces-desata-criticas-parlamentarias-y-motiva-sesion-especial-en-comision-de-mineria/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T13:44:29-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "La SMA ordenó paralizar por 10 días la faena de Los Bronces tras un nuevo derrame de Anglo American al Mapocho. Parlamentarios critican al Gobierno y piden responsabilidades."
     },
     {
       "id": "0376be3d8d",
@@ -241,7 +305,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T14:25:01-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Schalper anunció que el Comité Económico medirá también el impacto en empleo de las obras públicas. Con ello, US$ 550 millones en proyectos quedan bajo revisión."
     },
@@ -254,22 +318,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T15:07:41-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Ucrania dice que atacó la refinería de Ilsky, en Krasnodar; Rusia reportó un incendio por drones. Es el noveno ataque a la planta este año, mientras caen las exportaciones rusas de diésel."
-    },
-    {
-      "id": "aaa4c2255c",
-      "titulo": "Como la rampa más famosa de todo GTA V ha dejado secuelas a los soldados de la base militar de GTA 6: \"Hay más combates allí que en el extranjero\"",
-      "bajada": "A lo largo de nuestro viaje por GTA VI , nos hemos encontrado con una enorme cantidad de referencias a juegos anteriores de la saga, así como con el regreso de algún personaje que ha dejado a más de…",
-      "url": "https://www.vidaextra.com/accion/como-rampa-famosa-todo-gta-v-ha-dejado-secuelas-a-soldados-base-militar-gta-6-hay-combates-alli-que-extranjero",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "En una misión de GTA VI en Fort Zancudo, dos soldados se quejan del caos que dejó la rampa de GTA V, usada para saltar y conseguir un caza. Es otro guiño de Rockstar a su comunidad."
     },
     {
       "id": "6cff91ecfc",
@@ -280,7 +331,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T16:02:31-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El GAFI halló fallas graves en la supervisión de exchanges cripto en México, que queda en seguimiento intensificado con tres años para cumplir. No entró en la lista gris."
     },
@@ -293,25 +344,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T16:13:53-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El modder BadassBaboon dedicó unos tres años a Reality Redemption, mod gratuito para Red Dead Redemption en PC que mejora gráficos, IA enemiga y diálogos. Solo seguirá corrigiendo errores."
-    },
-    {
-      "id": "06399a7633",
-      "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
-      "bajada": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente…",
-      "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "BBC Mundo",
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T18:27:57-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "21f03af8e9",
@@ -322,9 +357,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:31:09-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Dune II, juego de estrategia de 1992, no se vende hoy: EA tiene el código pero los derechos están repartidos entre varios dueños. Solo queda OpenDUNE, que pide los archivos originales."
+    },
+    {
+      "id": "aaa4c2255c",
+      "titulo": "Como la rampa más famosa de todo GTA V ha dejado secuelas a los soldados de la base militar de GTA 6: \"Hay más combates allí que en el extranjero\"",
+      "bajada": "A lo largo de nuestro viaje por GTA VI , nos hemos encontrado con una enorme cantidad de referencias a juegos anteriores de la saga, así como con el regreso de algún personaje que ha dejado a más de…",
+      "url": "https://www.vidaextra.com/accion/como-rampa-famosa-todo-gta-v-ha-dejado-secuelas-a-soldados-base-militar-gta-6-hay-combates-alli-que-extranjero",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T16:01:08-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "En una misión de GTA VI en Fort Zancudo, dos soldados se quejan del caos que dejó la rampa de GTA V, usada para saltar y conseguir un caza. Es otro guiño de Rockstar a su comunidad."
+    },
+    {
+      "id": "2ec4faf90b",
+      "titulo": "Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el baño o la cocina",
+      "bajada": "El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar excepcionalmente…",
+      "url": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T15:01:13-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "España amplió plazos de ciertos proyectos de rehabilitación. Las ayudas de hasta 21.400 euros son del programa de barrios y exigen ahorrar 60% de energía; no sirven directo para baños o cocinas."
     },
     {
       "id": "d7ceb4be8c",
@@ -335,7 +396,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "SensaCine recomienda Más dura será la caída (2021), western de venganza en Netflix: Nat Love reúne a su antigua banda para ir tras el forajido que mató a sus padres cuando sale de prisión."
     },
@@ -348,35 +409,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2ec4faf90b",
-      "titulo": "Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el baño o la cocina",
-      "bajada": "El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar excepcionalmente…",
-      "url": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T15:01:13-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "España amplió plazos de ciertos proyectos de rehabilitación. Las ayudas de hasta 21.400 euros son del programa de barrios y exigen ahorrar 60% de energía; no sirven directo para baños o cocinas."
-    },
-    {
-      "id": "e1dfc1f4c6",
-      "titulo": "China podría ganar la carrera de IA mientras las acciones de Estados Unidos enfrentan mayor riesgo en 2027",
-      "bajada": "Anthropic superó los 2 billones de dólares en capitalización de mercado por primera vez el viernes. Sin embargo, los desarrolladores están optando cada vez más por alternativas chinas que cuestan…",
-      "url": "https://es.beincrypto.com/china-carrera-ia-acciones-tecnologicas-eeuu-riesgo-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T15:20:49-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
     },
     {
       "id": "eab5eba6ed",
@@ -387,7 +422,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T13:06:43-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -400,22 +435,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
-    },
-    {
-      "id": "4bb59543f5",
-      "titulo": "Usuarios de Tezos y Kava tienen 12 meses para migrar sus USDT",
-      "bajada": "La salida se suma a otros cinco retiros de redes ejecutados por Tether y plantea interrogantes sobre el futuro de los ecosistemas con menor actividad. La nota Usuarios de Tezos y Kava tienen 12…",
-      "url": "https://www.criptonoticias.com/mercados/usuarios-tezos-kava-tienen-12-meses-migrar-usdt/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T14:37:43-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Tether dejará de emitir USDT en las redes Tezos y Kava y mantendrá los rescates hasta el 18 de diciembre de 2027. La medida afecta a unos 55,3 millones de dólares en circulación en ambas redes."
     },
     {
       "id": "3ca1236828",
@@ -426,22 +448,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-18T20:37:54-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Se anunciaron hasta $550 mil millones más para subsidios al empleo. Especialistas estiman que, si todo se destina a ello, podrían crearse hasta 350 mil plazas."
-    },
-    {
-      "id": "9409b22593",
-      "titulo": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T13:02:42-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Irak aprobó términos preliminares para que Chevron explote West Qurna 2 y Nasiriyah, y Exxon el campo Majnoon, con contratos ligados al precio del crudo, según Bloomberg."
     },
     {
       "id": "ccf4c9b992",
@@ -452,9 +461,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T13:06:01-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "dc1fec2b0d",
+      "titulo": "Puerto Montt: Gobierno apura tarjeta de 50 UF y bonos de hasta 1,5 millones para afectados por el tornado",
+      "bajada": "El ministro de Vivienda y Urbanismo, Guillermo Rolando , se reunió con el alcalde Rodrigo Wainraihgt (RN) y vecinos cuyas viviendas resultaron dañadas por el paso del tornado categoría EF1 ocurrido…",
+      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/puerto-montt-gobierno-apura-tarjeta-de-50-uf-y-bonos-de-hasta-1-5/2026-12-19/152130.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T15:21:30-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9409b22593",
+      "titulo": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T13:02:42-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Irak aprobó términos preliminares para que Chevron explote West Qurna 2 y Nasiriyah, y Exxon el campo Majnoon, con contratos ligados al precio del crudo, según Bloomberg."
     },
     {
       "id": "23b98f6062",
@@ -465,7 +500,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T14:20:22-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Epic Games Store regala 1000xRESIST, aventura narrativa de ciencia ficción, hasta el 20 de diciembre a las 17:00. Tiene 96% de reseñas positivas en Steam, pero no está en español de forma oficial."
     },
@@ -478,22 +513,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Spielberg dijo en una entrevista de 2004 que rechazó dirigir Harry Potter y Spider-Man porque no lo desafiaban. Explicó que prefiere historias que mantengan su interés antes que competir en taquilla."
-    },
-    {
-      "id": "7831e1f6c7",
-      "titulo": "Skydance apuesta por los videojuegos: en marcha las adaptaciones de 'Halo' y 'Warcraft' al cine y la televisión",
-      "bajada": "Aunque cueste creerlo, hay vida en Hollywood más allá de los superhéroes y las adaptaciones literarias. La santísima trinidad de bombazos comerciales en potencia la cierran unas traslaciones del…",
-      "url": "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T14:01:11-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Skydance, junto con Xbox, prepara una película de Halo y una serie de Warcraft. La serie estará a cargo del equipo de Fallout y aún no hay nombres creativos confirmados."
     },
     {
       "id": "b7c3730ad7",
@@ -504,9 +526,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
+    },
+    {
+      "id": "7831e1f6c7",
+      "titulo": "Skydance apuesta por los videojuegos: en marcha las adaptaciones de 'Halo' y 'Warcraft' al cine y la televisión",
+      "bajada": "Aunque cueste creerlo, hay vida en Hollywood más allá de los superhéroes y las adaptaciones literarias. La santísima trinidad de bombazos comerciales en potencia la cierran unas traslaciones del…",
+      "url": "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T14:01:11-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Skydance, junto con Xbox, prepara una película de Halo y una serie de Warcraft. La serie estará a cargo del equipo de Fallout y aún no hay nombres creativos confirmados."
     },
     {
       "id": "b96af9b779",
@@ -517,7 +552,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T11:54:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Un incendio en la planta de Safran Landing Systems, en Molsheim (Francia), dejó cuatro heridos leves. No se detectaron tóxicos en el humo y la causa se desconoce."
     },
@@ -530,61 +565,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T12:01:10-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
-    },
-    {
-      "id": "0c7e445e69",
-      "titulo": "Una de cal y otra de arena para el anime de Jujutsu Kaisen: la cuarta temporada pinta brutal, pero habrá que ser pacientes para su estreno",
-      "bajada": "2027 estará plagado de grandes estrenos, pero pocos podrán hacer sombra al de la cuarta temporada de Jujutsu Kaisen . Tras una primera parte gloriosa, el arco del viaje de la extinción entrará en su…",
-      "url": "https://www.vidaextra.com/series/cal-otra-arena-para-anime-jujutsu-kaisen-cuarta-temporada-pinta-brutal-habra-que-ser-pacientes-para-su-estreno",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T13:01:11-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "La cuarta temporada de Jujutsu Kaisen llegará en octubre de 2027, según el segundo tráiler presentado en la Jump Festa. MAPPA la animará, aunque el estreno podría demorarse más."
-    },
-    {
-      "id": "264618ce7a",
-      "titulo": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
-      "bajada": "El Senado y la Cámara deberán acordar el texto definitivo de la reforma, que amplía la base de contribuyentes de renta, eleva impuestos a las empresas y contempla recortes del gasto público.",
-      "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T10:18:26-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
-    },
-    {
-      "id": "52060863fa",
-      "titulo": "La nueva 'Avatar' aún no ha terminado. Todo lo que sabemos sobre las temporadas 2 y 3 de 'Seven Havens' y qué depara el futuro a Pavi y Nisha",
-      "bajada": "En 2026 la franquicia de ' Avatar: La leyenda de Aang ' regresó con fuerza y por partida doble . Por un lado tuvimos una película protagonizada por el propio Aang que servía de secuela a la serie…",
-      "url": "https://www.espinof.com/todo-lo-que-sabemos/nueva-avatar-no-ha-terminado-todo-que-sabemos-temporadas-2-3-seven-havens-que-depara-futuro-a-pavi-nisha",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T12:01:11-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "La serie animada Avatar: Los siete refugios está renovada hasta la temporada 4. La segunda llega el 21 de mayo de 2027 y la tercera también en 2027."
-    },
-    {
-      "id": "7af49277f5",
-      "titulo": "Tatuaje Mental: la serie documental de los gemelos Zegers que arranca con Javiera Mena y cuenta con la colaboración de Runway y Rebolucion",
-      "bajada": "“El 100% de las personas tiene algo para contar con valor para el resto. A todos nos toca enfrentar momentos difíciles”, dice el publicista Cristóbal Zegers para explicar la motivación detrás de…",
-      "url": "http://www.df.cl/df-mas/coffee-break/tatuaje-mental-la-serie-documental-de-los-mellizos-zegers-que-arranca-con",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-19T13:54:23-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "La serie documental de los gemelos Zegers parte con Javiera Mena y un capítulo sobre acoso virtual. Colaboran Runway y Rebolución."
     },
     {
       "id": "23b0e19a2b",
@@ -595,9 +578,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
+    },
+    {
+      "id": "264618ce7a",
+      "titulo": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
+      "bajada": "El Senado y la Cámara deberán acordar el texto definitivo de la reforma, que amplía la base de contribuyentes de renta, eleva impuestos a las empresas y contempla recortes del gasto público.",
+      "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T10:18:26-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
     },
     {
       "id": "c066ed0a73",
@@ -608,7 +604,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:45:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -623,7 +619,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T19:51:45-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Un juez de Miami desestimó la demanda de exreclusos estadounidenses contra Delcy Rodríguez, pues como mandataria interina de Venezuela goza de inmunidad soberana."
     },
@@ -636,7 +632,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T05:25:16-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
     },
@@ -649,7 +645,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T03:52:18-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
     },
@@ -664,7 +660,7 @@
       "publicado": "2026-12-18T18:28:00-03:00",
       "puntaje": 31,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Google lanzó Gemini Helium, sustituto de Gemini 4 Hydrogen, que iguala a Claude Opus 5.5 en el índice de Artificial Analysis y usa más de 40% menos de tokens de salida."
     }
   ]
 }
