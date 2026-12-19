@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T12:21:49-03:00",
+  "actualizado": "2026-12-19T12:48:46-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "b127906ddb",
+      "titulo": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
+      "bajada": "“Es urgente que estas descargas cesen por completo y de forma definitiva. Cada día que continúan, siguen llegando al estero San Francisco, y por esa vía al río Mapocho, efluentes ácidos con altas…",
+      "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T09:54:54-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "Tras otra descarga ácida con metales y arsénico al estero San Francisco, la SMA pidió al Tribunal Ambiental suspender por 30 días las faenas de Los Bronces: la empresa no controla la contingencia."
+    },
     {
       "id": "84d41e4270",
       "titulo": "Schalper anticipa creación de oficina de seguimiento al empleo y aborda su relación con Quiroz: “No tengo ninguna duda de que van a existir tensiones”",
@@ -15,7 +30,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T13:30:07-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": "El nuevo ministro del Trabajo, Diego Schalper, anticipa una oficina de seguimiento del empleo y unos US$ 500 millones para la emergencia laboral. Admite tensiones con Quiroz y verá a los sindicatos."
     },
@@ -30,7 +45,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-18T14:52:00-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -45,7 +60,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-18T15:59:07-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "El primer ministro israelí, Gadi Eisenkot, dijo que Israel mantendrá su presencia militar en Gaza y no descarta usar la fuerza para desarmar a Hamás en 18 meses, tras dar una opción al plan de Trump."
     },
@@ -61,24 +76,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-18T18:27:57-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "b127906ddb",
-      "titulo": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
-      "bajada": "“Es urgente que estas descargas cesen por completo y de forma definitiva. Cada día que continúan, siguen llegando al estero San Francisco, y por esa vía al río Mapocho, efluentes ácidos con altas…",
-      "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "id": "0ed3549fcb",
+      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
+      "bajada": "Cozzi fue convencional constituyente en 2021, representando al Distrito N°. 6 de Valparaíso. Además, integró la directiva del partido durante la administración de Rodrigo Galilea.",
+      "url": "https://www.latercera.com/politica/noticia/rn-nomina-al-exconvencional-ruggero-cozzi-como-reemplazo-de-diego-schalper-en-la-camara-de-diputados/",
       "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-19T09:54:54-03:00",
-      "puntaje": 68,
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T12:31:55-03:00",
+      "puntaje": 67,
       "destacada": true,
-      "resumen": "Tras otra descarga ácida con metales y arsénico al estero San Francisco, la SMA pidió al Tribunal Ambiental suspender por 30 días las faenas de Los Bronces: la empresa no controla la contingencia."
+      "resumen": ""
+    },
+    {
+      "id": "88484edaec",
+      "titulo": "China advierte a Japón sobre las líneas rojas en Taiwán",
+      "bajada": "Desde noviembre de 2025 China y Japón mantienen una disputa diplomática luego de que la primera ministra nipona, Sanae Takaichi, advirtiera sobre los peligros que implicaría un ataque chino contra…",
+      "url": "https://www.dw.com/es/china-advierte-a-japón-sobre-las-líneas-rojas-en-taiwán/a-80265952?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T12:18:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "3ca1236828",
@@ -89,34 +115,34 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-18T20:37:54-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "6defc4c298",
-      "titulo": "Trump anticipa que algo \"muy dramático y positivo\" ocurrirá en Cuba",
-      "bajada": "El presidente de Estados Unidos, Donald Trump, aseguró que en Cuba ocurrirá algo \"muy dramático y positivo\" en los próximos dos años, en un contexto de creciente presión económica y energética sobre…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
+      "id": "4b37835726",
+      "titulo": "Francia: la Justicia mantiene la agravante de racismo en el asesinato de Thomas Perotto",
+      "bajada": "El asesinato de Thomas Perotto, de 16 años, sigue generando controversia en Francia. Un tribunal de apelación confirmó que la agravante de racismo se mantendrá en el proceso judicial, pese a las…",
+      "url": "https://www.france24.com/es/video/20261219-francia-la-justicia-mantiene-la-agravante-de-racismo-en-el-asesinato-de-thomas-perotto",
       "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-19T10:46:02-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "publicado": "2026-12-19T11:47:40-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "fb5ff9b0a2",
-      "titulo": "Siria y Nepal: ONU debe investigar ataque israelí que dejó 4 muertos",
-      "bajada": "Un bombardeo con artillería alcanzó a un puesto de los cascos azules en el sur del territorio sirio el pasado miércoles, causando la muerte de cuatro soldados nepalíes.",
-      "url": "https://www.dw.com/es/siria-y-nepal-onu-debe-investigar-ataque-israelí-que-dejó-4-muertos/a-80266557?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "2ee366ed05",
+      "titulo": "Ecuador habilita bono para más de 57.000 familias afectadas por el fenómeno de El Niño",
+      "bajada": "El presidente Daniel Noboa anunció la activación de las ayudas económicas ante una emergencia que ha dejado 74 muertos, daños en viviendas y pérdidas en el sector agrícola de Ecuador.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-habilita-bono-para-mas-de-57000-familias-afectadas-por-el-fenomeno-de-el-nino/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T11:37:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T12:22:21-03:00",
+      "puntaje": 63,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -128,8 +154,21 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "65ad892ea6",
+      "titulo": "Comer mejor o 2.000 pasos más al día: si solo pudieras mejorar una cosa, la ciencia tiene una candidata",
+      "bajada": "Todos tenemos claro que el ejercicio físico y la dieta saludable son muy importantes para mejorar nuestra calidad de vida, combatir el envejecimiento y reducir el riesgo de muerte prematura. Ahora…",
+      "url": "https://www.xataka.com/medicina-y-salud/dieta-ejercicio-ciencia-sugiere-que-pesa-para-vivir-anos",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T12:31:12-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -141,8 +180,8 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T11:54:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -154,20 +193,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T12:01:10-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "34d5048472",
-      "titulo": "Un vecino coloca cadenas para evitar que otro aparque en su plaza de garaje: la Ley de Propiedad Horizontal confirma si es legal",
-      "bajada": "En 2016, el propietario de dos plazas de garaje en un edificio de Benavente (Zamora) decidió colocar unas cadenas metálicas alrededor de ambas. Según explicó posteriormente ante la Justicia, otros…",
-      "url": "https://www.genbeta.com/vivienda/vecino-coloca-cadenas-para-evitar-que-otro-aparque-su-plaza-garaje-ley-propiedad-horizontal-confirma-legal",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T12:01:11-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -180,9 +206,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T10:14:20-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Tras un tornado que afectó a 81 viviendas, el alcalde Rodrigo Wainraihgt pedirá una política nacional de tornados, con mejor educación y alerta temprana, pues ya no serían hechos aislados en Chile."
+    },
+    {
+      "id": "34d5048472",
+      "titulo": "Un vecino coloca cadenas para evitar que otro aparque en su plaza de garaje: la Ley de Propiedad Horizontal confirma si es legal",
+      "bajada": "En 2016, el propietario de dos plazas de garaje en un edificio de Benavente (Zamora) decidió colocar unas cadenas metálicas alrededor de ambas. Según explicó posteriormente ante la Justicia, otros…",
+      "url": "https://www.genbeta.com/vivienda/vecino-coloca-cadenas-para-evitar-que-otro-aparque-su-plaza-garaje-ley-propiedad-horizontal-confirma-legal",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T12:01:11-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "4a0671be97",
@@ -193,7 +232,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T11:45:17-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -206,33 +245,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T12:15:11-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fe7d25a509",
-      "titulo": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
-      "bajada": "¿Qué le exigimos a la cámara de un teléfono móvil? La pregunta parece sencilla de resolver: una serie de especificaciones, una serie de avances técnicos, una serie de soluciones de software que nos…",
-      "url": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T11:31:10-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0998a0f3b7",
-      "titulo": "SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica?",
-      "bajada": "Conversamos con Nicolás Bourbon, físico y cofundador de KamiPay, sobre si la computación cuántica puede robar tus bitcoins. La nota SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica? se publicó…",
-      "url": "https://www.criptonoticias.com/podcasts/sde-ep-60-pueden-robar-tu-bitcoin-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T11:40:19-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -245,7 +258,33 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T09:33:44-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fe7d25a509",
+      "titulo": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
+      "bajada": "¿Qué le exigimos a la cámara de un teléfono móvil? La pregunta parece sencilla de resolver: una serie de especificaciones, una serie de avances técnicos, una serie de soluciones de software que nos…",
+      "url": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T11:31:10-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0998a0f3b7",
+      "titulo": "SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica?",
+      "bajada": "Conversamos con Nicolás Bourbon, físico y cofundador de KamiPay, sobre si la computación cuántica puede robar tus bitcoins. La nota SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica? se publicó…",
+      "url": "https://www.criptonoticias.com/podcasts/sde-ep-60-pueden-robar-tu-bitcoin-cuantica/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T11:40:19-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -258,35 +297,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T12:01:11-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "299b42147c",
-      "titulo": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
-      "bajada": "A la Estación Espacial Internacional (EEI) le quedan pocos años operativa . En principio, su encendido final de reentrada se llevará a cabo a finales de 2030, aunque ya se ha hablado de una posible…",
-      "url": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T11:01:14-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "La Estación Espacial Internacional reentraría hacia 2030. La estación privada Starlab, prevista quizá para 2029, ya vende espacio para experimentos y reservó un asiento para un astronauta."
-    },
-    {
-      "id": "7eb6bb13b7",
-      "titulo": "Una joven de 23 años exigió una indemnización de 2.600 euros a su jefa por ponerla a preparar café, atender a proveedores y limpiar los baños sin darle de alta, pero un tribunal argentino solo le concedió 30 euros al rechazar su despido",
-      "bajada": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía…",
-      "url": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T11:01:14-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Una camarera de 23 años de Bariloche, sin contrato, reclamó unos 2.676 euros. El tribunal entendió que ella abandonó el empleo, le reconoció solo 31 euros y ordenó regularizar su situación laboral."
     },
     {
       "id": "62701f0c27",
@@ -299,7 +312,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-18T14:30:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -312,22 +325,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T10:18:26-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
     },
     {
-      "id": "8776fb2f21",
-      "titulo": "Lightning Labs actualiza las defensas de LND ante el avance de la IA",
-      "bajada": "La versión LND v0.22-beta será la única versión con soporte que recibirá los próximos parches de seguridad. La nota Lightning Labs actualiza las defensas de LND ante el avance de la IA se publicó…",
-      "url": "https://www.criptonoticias.com/tecnologia/lightning-labs-actualiza-defensas-lnd-ante-avance-ia/",
-      "fuente": "CriptoNoticias",
+      "id": "299b42147c",
+      "titulo": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
+      "bajada": "A la Estación Espacial Internacional (EEI) le quedan pocos años operativa . En principio, su encendido final de reentrada se llevará a cabo a finales de 2030, aunque ya se ha hablado de una posible…",
+      "url": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T10:51:43-03:00",
-      "puntaje": 56,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T11:01:14-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": "Lightning Labs lanzó LND v0.22-beta, con ofertas BOLT 12. Como la IA acelera el hallazgo de fallas, será la única versión con parches de seguridad; las 0.21 y 0.20 pierden soporte."
+      "resumen": "La Estación Espacial Internacional reentraría hacia 2030. La estación privada Starlab, prevista quizá para 2029, ya vende espacio para experimentos y reservó un asiento para un astronauta."
     },
     {
       "id": "23b0e19a2b",
@@ -338,9 +351,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
+    },
+    {
+      "id": "8776fb2f21",
+      "titulo": "Lightning Labs actualiza las defensas de LND ante el avance de la IA",
+      "bajada": "La versión LND v0.22-beta será la única versión con soporte que recibirá los próximos parches de seguridad. La nota Lightning Labs actualiza las defensas de LND ante el avance de la IA se publicó…",
+      "url": "https://www.criptonoticias.com/tecnologia/lightning-labs-actualiza-defensas-lnd-ante-avance-ia/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T10:51:43-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Lightning Labs lanzó LND v0.22-beta, con ofertas BOLT 12. Como la IA acelera el hallazgo de fallas, será la única versión con parches de seguridad; las 0.21 y 0.20 pierden soporte."
     },
     {
       "id": "81c31ca78f",
@@ -351,7 +377,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -364,22 +390,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:52:29-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Entre enero y octubre llegaron 40.397 turistas chinos, 20,9% más que en 2025. Se proyectan unos 57 mil al cierre del año, sobre los 50 mil por primera vez, con gasto promedio de US$1.800."
-    },
-    {
-      "id": "b7dd84c21a",
-      "titulo": "Hansa Biopharma obtiene validación de la EMA para aprobación completa de Idefirix",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/hansa-biopharma-obtiene-validacion-de-la-ema-para-aprobacion-completa-de-idefirix-93CH-3970752",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T08:21:47-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "La EMA validó la solicitud de Hansa para convertir en plena la aprobación condicional de Idefirix. La revisión parte el 28 de diciembre y activa un pago de 5 millones de euros de SERB."
+      "resumen": "Entre enero y octubre llegaron 40.397 turistas chinos, 20,9% más que en 2025. Se proyectan unos 57 mil al cierre del año, sobre los 50 mil por primera vez, con gasto promedio de US$1.800."
     },
     {
       "id": "5d77673577",
@@ -390,7 +403,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:39:33-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Bouygues, Free y Orange firmaron un acuerdo vinculante para comprar SFR por 20.350 millones de euros. Requiere aval de los reguladores, que podría tardar hasta fines de 2027."
     },
@@ -403,7 +416,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T10:01:12-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Pattinson y Matt Reeves producirán un remake de Hidden (Lo oculto), clásico de culto de 1987. No lo dirigirán ni protagonizarán, y aún no hay director ni fecha de estreno."
     },
@@ -416,22 +429,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T13:30:27-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Kast incorporó a figuras de Chile Vamos, puso fin al biministerio de Economía y Minería y flexibilizó el gasto: hasta $550 mil millones en subsidios al empleo y un bono de $50 mil por niño."
-    },
-    {
-      "id": "a52aac54ef",
-      "titulo": "Rodrigo Delgado: “El Partido Republicano tiene que madurar respecto a la experiencia de gobernar, que significa incluir a otros”",
-      "bajada": "El exsecretario de Estado considera que es un error que en la colectividad fundada por el Presidente Kast prevalezcan los resquemores hacia Chile Vamos y el \"piñerismo\". Afirma que el mandatario…",
-      "url": "https://www.latercera.com/politica/noticia/rodrigo-delgado-el-partido-republicano-tiene-que-madurar-respecto-a-la-experiencia-de-gobernar-que-significa-incluir-a-otros/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T06:00:01-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El exministro Delgado dice que el gobierno desaprovechó la experiencia de Chile Vamos y ve en el cambio de gabinete un nuevo ciclo. Afirma que el Partido Republicano debe madurar e incluir a otros."
     },
     {
       "id": "bcf8cb49fb",
@@ -442,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Las causas por despido injustificado subieron de 28.507 en 2015 a 64.287 en 2025. Cerca del 70% de las demandas se acoge, lo que encarece los despidos y lleva al gobierno a evaluar reformas."
     },
@@ -455,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Un análisis de Artool muestra que los chatbots usados en Chile se apoyan en el Sernac y pesan más los reclamos que los elogios. Mercado Libre, Paris y Chilexpress lideran en sus rubros."
     },
@@ -468,9 +468,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "MercadoLibre y Nu Holdings son las acciones latinoamericanas más presentes en las carteras de los 100 mayores gestores de Wall Street, aunque el peso de la región bajó a 0,31% desde 0,8% en 2013."
+    },
+    {
+      "id": "e1e65499bc",
+      "titulo": "Globos con cigarrillos golpean un avión de Ryanair en el aeropuerto de Kaunas",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/globos-con-cigarrillos-golpean-un-avion-de-ryanair-en-el-aeropuerto-de-kaunas-3970748",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T08:08:08-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Globos con cajas de cigarrillos de contrabando chocaron contra un avión de Ryanair estacionado en Kaunas, Lituania, sin daños ni vuelos afectados. La policía incautó cerca de 3.000 paquetes."
     },
     {
       "id": "5b47d190ec",
@@ -481,9 +494,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T09:00:20-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Strive compró 99 bitcoins por unos US$5 millones, a US$50.327 promedio, y llegó a 44.310 BTC. Entre el 5 y el 11 de diciembre sumó 768 BTC, financiados con venta de acciones."
+    },
+    {
+      "id": "4cefcfa9ac",
+      "titulo": "Prima de diciembre en Colombia: 79% se ha arrepentido de cómo la gastó y qué hacer para que no le pase este año",
+      "bajada": "Ahorrar primero, pagar deudas y fijar un tope para los regalos son las claves para que la prima no se vuelva plata de bolsillo, según MejorCDT",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/prima-de-diciembre-en-colombia-79-se-ha-arrepentido-de-como-la-gasto-y-que-hacer-para-que-no-le-pase-este-ano/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T07:00:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Según MejorCDT, 79% de los colombianos se arrepiente de cómo gastó su prima de diciembre. Los expertos sugieren ahorrar entre 20% y 30%, pagar deudas y fijar un tope para regalos."
     },
     {
       "id": "f736746b9b",
@@ -494,7 +520,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T08:45:10-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Tom Hanks contó en un podcast de 2017 su visita a la Casa Blanca en 2004: George W. Bush, en ropa deportiva, conversó con su esposa y en el jardín lanzó un pájaro muerto a unos arbustos."
     },
@@ -507,35 +533,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T09:01:09-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "A 38 años de Jungla de Cristal, el artículo revisa un video navideño de John McTiernan para el AFI, donde habla del valor de cada plano, el trabajo colectivo del cine y la política."
-    },
-    {
-      "id": "b329627afd",
-      "titulo": "El efectivo domina y el crédito no llega: las barreras financieras de los pequeños negocios en Bogotá",
-      "bajada": "Un estudio de ANIF revela que nueve de cada diez micronegocios analizados reciben sus ventas principalmente en efectivo y que casi la mitad de los tradicionales carece de historial crediticio.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/el-efectivo-domina-y-el-credito-no-llega-las-barreras-financieras-de-los-pequenos-negocios-en-bogota/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Un estudio de ANIF en 910 micronegocios de Bogotá halló que casi nueve de cada diez cobran sobre todo en efectivo. Casi la mitad de los tradicionales no tiene historial crediticio."
-    },
-    {
-      "id": "4cefcfa9ac",
-      "titulo": "Prima de diciembre en Colombia: 79% se ha arrepentido de cómo la gastó y qué hacer para que no le pase este año",
-      "bajada": "Ahorrar primero, pagar deudas y fijar un tope para los regalos son las claves para que la prima no se vuelva plata de bolsillo, según MejorCDT",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/prima-de-diciembre-en-colombia-79-se-ha-arrepentido-de-como-la-gasto-y-que-hacer-para-que-no-le-pase-este-ano/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Según MejorCDT, 79% de los colombianos se arrepiente de cómo gastó su prima de diciembre. Los expertos sugieren ahorrar entre 20% y 30%, pagar deudas y fijar un tope para regalos."
     },
     {
       "id": "46d9504804",
@@ -548,7 +548,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-18T19:51:45-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -561,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Tras El increíble Hulk (2008), con Edward Norton, Marvel adoptó una política de no contratar a personas conflictivas, según el productor Craig Kyle, para evitar rodajes caóticos."
     },
@@ -574,7 +574,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T07:15:11-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El logo de Atari, apodado El Fuji, lo diseñó George Opperman en los setenta como una A estilizada inspirada en las paletas de PONG. Hoy lo usa una empresa distinta de la original."
     },
@@ -587,7 +587,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T07:15:11-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Maniac Mansion (Lucasfilm Games, 1987) estrenó el motor SCUMM, que cambió las aventuras gráficas. Ron Gilbert ha planteado un remake con la mitad de acertijos nuevos."
     },
@@ -600,7 +600,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T05:25:16-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
     },
@@ -613,7 +613,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T03:52:18-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
     },
@@ -626,7 +626,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T05:00:20-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La ESMA recomienda verificar que la plataforma cripto tenga licencia MiCA: con un proveedor sin autorización, recuperar fondos tras hackeos o quiebras es casi imposible."
     },
@@ -639,20 +639,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T05:15:13-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Xbox anunció una película de Halo con Paramount Skydance y una serie de Warcraft con Jonathan Nolan y Lisa Joy. Aún no hay historia, fecha ni director."
     },
     {
-      "id": "0501faa4f3",
-      "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-      "bajada": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
-      "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+      "id": "15afda3ab1",
+      "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
+      "bajada": "La escalada de los precios obliga a retrasar divorcios y dificulta que el dinero obtenido con la venta de la casa familiar sea suficiente para vivir separados",
+      "url": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
       "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-19T01:45:01-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-19T01:30:00-03:00",
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
