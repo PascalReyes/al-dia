@@ -1,9 +1,39 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T19:56:14-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-19T20:21:21-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "33b110b4c8",
+      "titulo": "Rumania acusa a Rusia de ataques a tres buques en el mar Negro",
+      "bajada": "Las autoridades rumanas determinaron la responsabilidad rusa en los recientes incidentes después de analizar la trayectoria de las aeronaves no tripuladas que golpearon a los navíos.",
+      "url": "https://www.dw.com/es/rumania-acusa-a-rusia-de-ataques-a-tres-buques-en-el-mar-negro/a-80266793?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T14:30:00-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2ee366ed05",
+      "titulo": "Ecuador habilita bono para más de 57.000 familias afectadas por el fenómeno de El Niño",
+      "bajada": "El presidente Daniel Noboa anunció la activación de las ayudas económicas ante una emergencia que ha dejado 74 muertos, daños en viviendas y pérdidas en el sector agrícola de Ecuador.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-habilita-bono-para-mas-de-57000-familias-afectadas-por-el-fenomeno-de-el-nino/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T13:35:55-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
+    },
     {
       "id": "81c31ca78f",
       "titulo": "El soldado estadounidense es condenado tras apostar 400.000 dólares en Polymarket",
@@ -15,7 +45,20 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "581ebd0b9c",
+      "titulo": "Emergencia en Ecuador por el fenómeno de El Niño",
+      "bajada": "Los equipos de emergencia buscan este sábado a 17 personas desaparecidas en Ecuador como consecuencia de las intensas lluvias asociadas al fenómeno de El Niño, al tiempo que el Gobierno intensifica…",
+      "url": "https://www.france24.com/es/video/20261219-emergencia-en-ecuador-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T20:01:58-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -28,20 +71,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T19:32:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "6defc4c298",
-      "titulo": "Trump anticipa que algo \"muy dramático y positivo\" ocurrirá en Cuba",
-      "bajada": "El presidente de Estados Unidos, Donald Trump, aseguró que en Cuba ocurrirá algo \"muy dramático y positivo\" en los próximos dos años, en un contexto de creciente presión económica y energética sobre…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T10:46:02-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -54,20 +84,33 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T19:37:19-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "La SMA ordenó paralizar por diez días la faena Los Bronces de Anglo American tras una nueva descarga de metales al estero San Francisco. El gobierno declaró alerta sanitaria en la RM."
     },
     {
-      "id": "14c392c45f",
-      "titulo": "Francia se prepara para nuevas protestas: comercios cierran y despliegan 70.000 policías",
-      "bajada": "París se prepara para una nueva jornada de protestas de los chalecos amarillos, sindicatos y estudiantes contra el alto costo de vida y las condiciones educativas. En vísperas de Navidad, varios…",
-      "url": "https://www.france24.com/es/video/20261219-francia-se-prepara-para-nuevas-protestas-comercios-cierran-y-despliegan-70-000-polic%C3%ADas",
+      "id": "6defc4c298",
+      "titulo": "Trump anticipa que algo \"muy dramático y positivo\" ocurrirá en Cuba",
+      "bajada": "El presidente de Estados Unidos, Donald Trump, aseguró que en Cuba ocurrirá algo \"muy dramático y positivo\" en los próximos dos años, en un contexto de creciente presión económica y energética sobre…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-trump-anticipa-que-algo-muy-dram%C3%A1tico-y-positivo-ocurrir%C3%A1-en-cuba",
       "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-19T11:37:33-03:00",
+      "publicado": "2026-12-19T10:46:02-03:00",
       "puntaje": 62,
+      "destacada": true,
+      "resumen": "Trump dijo que en dos años pasará algo \"muy dramático y positivo\" en Cuba. CNN informa que el Pentágono evalúa opciones militares, sin objetivos ni fechas, y la Casa Blanca no anunció ataque."
+    },
+    {
+      "id": "2770ae5103",
+      "titulo": "Por qué 2027 es lo que realmente importa para las acciones de Airbus",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-2027-es-lo-que-realmente-importa-para-las-acciones-de-airbus-3970797",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T19:40:32-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -80,22 +123,9 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T18:33:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "462bf721cb",
-      "titulo": "Hutíes de Yemen apuntan a “todos los puertos sauditas del Mar Rojo” en respuesta a un ataque en Ras Isa",
-      "bajada": "El conflicto entre la milicia respaldada por Irán y la coalición encabezada por Arabia Saudita amenaza con escalar luego de una ofensiva de esta última contra tres buques que trasladaban suministros…",
-      "url": "https://www.france24.com/es/medio-oriente/20261219-hut%C3%ADes-de-yemen-apuntan-a-todos-los-puertos-sauditas-del-mar-rojo-en-respuesta-a-un-ataque-en-ras-isa",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T18:16:02-03:00",
       "puntaje": 60,
       "destacada": false,
-      "resumen": "La coalición saudita atacó buques con suministros hutíes rumbo a Ras Isa; los hutíes amenazaron con atacar todos los puertos sauditas del Mar Rojo y pidieron evacuarlos."
+      "resumen": ""
     },
     {
       "id": "5d47922758",
@@ -106,19 +136,6 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T19:38:26-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2ad4d209bb",
-      "titulo": "Valve canceló su gran festival de demos de Steam y no permitirá que otras compañías organicen el suyo. Hay un principal sospechoso detrás de todo esto",
-      "bajada": "A finales de noviembre, Valve tomó una decisión que alteró los planes de muchos estudios indie: cancelar el Steam Next Fest de febrero de 2027 . Para quien no lo sepa, el Next Fest es un gran evento…",
-      "url": "https://www.3djuegos.com/pc/noticias/valve-cancelo-su-gran-festival-demos-steam-no-permitira-que-otras-companias-organicen-suyo-hay-principal-sospechoso-detras-todo-esto",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T19:11:35-03:00",
       "puntaje": 58,
       "destacada": true,
       "resumen": ""
@@ -134,9 +151,48 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T12:31:55-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": true,
       "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
+    },
+    {
+      "id": "2ad4d209bb",
+      "titulo": "Valve canceló su gran festival de demos de Steam y no permitirá que otras compañías organicen el suyo. Hay un principal sospechoso detrás de todo esto",
+      "bajada": "A finales de noviembre, Valve tomó una decisión que alteró los planes de muchos estudios indie: cancelar el Steam Next Fest de febrero de 2027 . Para quien no lo sepa, el Next Fest es un gran evento…",
+      "url": "https://www.3djuegos.com/pc/noticias/valve-cancelo-su-gran-festival-demos-steam-no-permitira-que-otras-companias-organicen-suyo-hay-principal-sospechoso-detras-todo-esto",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T19:11:35-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Valve canceló el Next Fest de febrero 2027 por la carga de trabajo y no aceptará festivales de terceros. Planea retomarlo en junio de 2027 con más personal; las revisiones llegaron a tardar 12 días."
+    },
+    {
+      "id": "ac09b506c2",
+      "titulo": "La creciente apuesta veterinaria de Stars Companies, de la familia Ibáñez Atkinson",
+      "bajada": "A través de la sociedad Wivet, en cuyo directorio participa Roberto Ibáñez, ya han ingresado como socios mayoritarios a seis complejos veterinarios en Chile, incluido un proyecto específico para…",
+      "url": "http://www.df.cl/df-mas/por-dentro/la-creciente-apuesta-veterinaria-de-stars-companies-de-la-familia-ibanez",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T20:11:30-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "96f2f0fdef",
+      "titulo": "SII irrumpe en caso hermanos Hites: pide a Pamela y Marcos Hites que declaren el impuesto a la herencia",
+      "bajada": "La acción del organismo se da tras haberse cumplido largamente los dos años de plazo legal desde la muerte del padre de ambos, Alex Hites. ¿El problema? En medio del fiero conflicto que desde hace…",
+      "url": "http://www.df.cl/df-mas/por-dentro/sii-irrumpe-en-caso-hermanos-hites-pide-a-pamela-y-marcos-hites-que",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T20:13:47-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b127906ddb",
@@ -149,8 +205,8 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T09:54:54-03:00",
-      "puntaje": 55,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "Tras otra descarga de efluentes ácidos al estero San Francisco, afluente del Mapocho, la SMA pidió al Tribunal Ambiental paralizar por 30 días la faena de Los Bronces."
     },
     {
@@ -162,9 +218,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T18:28:08-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En una entrevista con GQ, Gosling recordó su relación con Eva Mendes, que partió en 2011 tras filmar juntos Cruce de caminos. Tienen dos hijas y siguen juntos."
     },
     {
       "id": "118ad0aa8d",
@@ -175,7 +231,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T16:47:28-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Vietjet recibirá 14 aviones en dos semanas, entre ellos sus primeros A330neo, tras pagar al arrendador FW Aviation para resolver una disputa que bloqueaba las entregas."
     },
@@ -188,22 +244,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:44:56-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "a81d6436e6",
-      "titulo": "Las primeras reacciones a la serie de 'Harry Potter' de HBO entusiasman a la crítica: \"Los fans van a estar muy contentos\"",
-      "bajada": "El regreso al universo de 'Harry Potter' empieza a despejar las dudas. HBO ha presentado en Londres los dos primeros episodios de su esperada serie basada en los libros de J.K. Rowling y las…",
-      "url": "https://www.espinof.com/hbo/primeras-reacciones-a-serie-harry-potter-hbo-entusiasman-a-critica-fans-van-a-estar-muy-contentos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T18:01:11-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "HBO exhibió en Londres los dos primeros episodios de su serie de Harry Potter y la prensa reaccionó bien, con elogios a Dominic McLaughlin como Harry. Se estrena en HBO Max el 25 de diciembre."
     },
     {
       "id": "9a11343fa3",
@@ -214,7 +257,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T14:33:48-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -227,7 +270,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T17:01:10-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Al restaurar una Virgen en El Real de Gandía (Valencia) hallaron un décimo de lotería de 1960. El pueblo lo comprará para el sorteo de Navidad y así financiar la restauración."
     },
@@ -240,9 +283,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T17:31:11-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "En una misión secundaria de GTA 6 el protagonista se convierte en rana y, al morir así, aparece una pantalla propia con el mensaje 'Croando malvas' en castellano. La comunidad lo descubrió."
+    },
+    {
+      "id": "a81d6436e6",
+      "titulo": "Las primeras reacciones a la serie de 'Harry Potter' de HBO entusiasman a la crítica: \"Los fans van a estar muy contentos\"",
+      "bajada": "El regreso al universo de 'Harry Potter' empieza a despejar las dudas. HBO ha presentado en Londres los dos primeros episodios de su esperada serie basada en los libros de J.K. Rowling y las…",
+      "url": "https://www.espinof.com/hbo/primeras-reacciones-a-serie-harry-potter-hbo-entusiasman-a-critica-fans-van-a-estar-muy-contentos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T18:01:11-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "HBO exhibió en Londres los dos primeros episodios de su serie de Harry Potter y la prensa reaccionó bien, con elogios a Dominic McLaughlin como Harry. Se estrena en HBO Max el 25 de diciembre."
     },
     {
       "id": "fd428bbdd4",
@@ -253,7 +309,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:00:23-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Las diez mayores criptomonedas subieron este 19 de diciembre: Bitcoin avanzó 3,43 % hasta unos 44.045 euros y Bittensor lideró con casi 10 % por una actualización poscuántica."
     },
@@ -266,7 +322,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:00:43-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Tras una recomendación de la NSA, las grandes tecnológicas aceleran su migración a criptografía postcuántica. Chrome dejará de confiar en certificados P-256 desde marzo de 2027."
     },
@@ -279,7 +335,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T13:33:44-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -292,7 +348,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T13:44:29-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La SMA ordenó paralizar por 10 días la faena de Los Bronces tras un nuevo derrame de Anglo American al Mapocho. Parlamentarios critican al Gobierno y piden responsabilidades."
     },
@@ -305,7 +361,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T14:25:01-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Schalper anunció que el Comité Económico medirá también el impacto en empleo de las obras públicas. Con ello, US$ 550 millones en proyectos quedan bajo revisión."
     },
@@ -318,7 +374,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T15:07:41-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Ucrania dice que atacó la refinería de Ilsky, en Krasnodar; Rusia reportó un incendio por drones. Es el noveno ataque a la planta este año, mientras caen las exportaciones rusas de diésel."
     },
@@ -331,7 +387,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Aunque muchos dicen odiar los villancicos, Mariah Carey superó los 100 millones de oyentes en Spotify. Familiaridad, recompensa cerebral, nostalgia y música en tiendas explicarían la paradoja."
     },
@@ -344,7 +400,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Un fontanero explica que, para desatascar un fregadero de dos senos con ventosa, hay que tapar el rebosadero y el otro desagüe con cinta. Si falla, conviene revisar el sifón."
     },
@@ -357,7 +413,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:31:09-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Dune II, juego de estrategia de 1992, no se vende hoy: EA tiene el código pero los derechos están repartidos entre varios dueños. Solo queda OpenDUNE, que pide los archivos originales."
     },
@@ -370,7 +426,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "En una misión de GTA VI en Fort Zancudo, dos soldados se quejan del caos que dejó la rampa de GTA V, usada para saltar y conseguir un caza. Es otro guiño de Rockstar a su comunidad."
     },
@@ -383,7 +439,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T16:13:53-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El modder BadassBaboon dedicó unos tres años a Reality Redemption, mod gratuito para Red Dead Redemption en PC que mejora gráficos, IA enemiga y diálogos. Solo seguirá corrigiendo errores."
     },
@@ -396,9 +452,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:01:13-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "España amplió plazos de ciertos proyectos de rehabilitación. Las ayudas de hasta 21.400 euros son del programa de barrios y exigen ahorrar 60% de energía; no sirven directo para baños o cocinas."
+    },
+    {
+      "id": "d7ceb4be8c",
+      "titulo": "Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta",
+      "bajada": "La película cuenta con un gran reparto formado por Idris Elba o Zazie Beetz",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237856/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T16:00:00-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "22e7819eec",
@@ -409,35 +478,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
-    },
-    {
-      "id": "2ee366ed05",
-      "titulo": "Ecuador habilita bono para más de 57.000 familias afectadas por el fenómeno de El Niño",
-      "bajada": "El presidente Daniel Noboa anunció la activación de las ayudas económicas ante una emergencia que ha dejado 74 muertos, daños en viviendas y pérdidas en el sector agrícola de Ecuador.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-habilita-bono-para-mas-de-57000-familias-afectadas-por-el-fenomeno-de-el-nino/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T13:35:55-03:00",
       "puntaje": 46,
       "destacada": false,
-      "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
-    },
-    {
-      "id": "3ca1236828",
-      "titulo": "Expertos calculan efectos de plan por $ 550 mil millones para enfrentar el desempleo",
-      "bajada": "Presidente ordenó a Hacienda destinar más recursos a subsidios y anunció esta mañana $ 550 mil millones extras para subsidios, aunque el gobierno no ha entregado más detalles. Diego Schalper se…",
-      "url": "https://www.latercera.com/pulso/noticia/expertos-calculan-efectos-de-plan-por-550-mil-millones-para-enfrentar-el-desempleo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-18T20:37:54-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Se anunciaron hasta $550 mil millones más para subsidios al empleo. Especialistas estiman que, si todo se destina a ello, podrían crearse hasta 350 mil plazas."
+      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
     },
     {
       "id": "9409b22593",
@@ -474,48 +517,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T14:20:22-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Epic Games Store regala 1000xRESIST, aventura narrativa de ciencia ficción, hasta el 20 de diciembre a las 17:00. Tiene 96% de reseñas positivas en Steam, pero no está en español de forma oficial."
-    },
-    {
-      "id": "dc1fec2b0d",
-      "titulo": "Puerto Montt: Gobierno apura tarjeta de 50 UF y bonos de hasta 1,5 millones para afectados por el tornado",
-      "bajada": "El ministro de Vivienda y Urbanismo, Guillermo Rolando , se reunió con el alcalde Rodrigo Wainraihgt (RN) y vecinos cuyas viviendas resultaron dañadas por el paso del tornado categoría EF1 ocurrido…",
-      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/puerto-montt-gobierno-apura-tarjeta-de-50-uf-y-bonos-de-hasta-1-5/2026-12-19/152130.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T15:21:30-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Tras el tornado en Puerto Montt, el Minvu anunció una tarjeta de materiales de 50 UF y bonos de 350 mil a 1,5 millones de pesos. Los recursos regionales requieren un decreto de Senapred."
-    },
-    {
-      "id": "b7c3730ad7",
-      "titulo": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
-      "bajada": "El canciller chino, Wang Yi, propuso reforzar la supervisión tecnológica y establecer mecanismos de alerta temprana ante los riesgos de la inteligencia artificial.",
-      "url": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
-    },
-    {
-      "id": "7b6159a19f",
-      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
-      "bajada": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la…",
-      "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-19T12:01:10-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
     },
     {
       "id": "29ebc188fe",
@@ -531,6 +535,32 @@
       "resumen": "Spielberg dijo en una entrevista de 2004 que rechazó dirigir Harry Potter y Spider-Man porque no lo desafiaban. Explicó que prefiere historias que mantengan su interés antes que competir en taquilla."
     },
     {
+      "id": "dc1fec2b0d",
+      "titulo": "Puerto Montt: Gobierno apura tarjeta de 50 UF y bonos de hasta 1,5 millones para afectados por el tornado",
+      "bajada": "El ministro de Vivienda y Urbanismo, Guillermo Rolando , se reunió con el alcalde Rodrigo Wainraihgt (RN) y vecinos cuyas viviendas resultaron dañadas por el paso del tornado categoría EF1 ocurrido…",
+      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/puerto-montt-gobierno-apura-tarjeta-de-50-uf-y-bonos-de-hasta-1-5/2026-12-19/152130.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T15:21:30-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Tras el tornado en Puerto Montt, el Minvu anunció una tarjeta de materiales de 50 UF y bonos de 350 mil a 1,5 millones de pesos. Los recursos regionales requieren un decreto de Senapred."
+    },
+    {
+      "id": "b7c3730ad7",
+      "titulo": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
+      "bajada": "El canciller chino, Wang Yi, propuso reforzar la supervisión tecnológica y establecer mecanismos de alerta temprana ante los riesgos de la inteligencia artificial.",
+      "url": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T11:53:42-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
+    },
+    {
       "id": "b96af9b779",
       "titulo": "Incendio en planta aeroespacial de Safran en zona industrial de alto riesgo en Francia",
       "bajada": "",
@@ -544,56 +574,17 @@
       "resumen": "Un incendio en la planta de Safran Landing Systems, en Molsheim (Francia), dejó cuatro heridos leves. No se detectaron tóxicos en el humo y la causa se desconoce."
     },
     {
-      "id": "7831e1f6c7",
-      "titulo": "Skydance apuesta por los videojuegos: en marcha las adaptaciones de 'Halo' y 'Warcraft' al cine y la televisión",
-      "bajada": "Aunque cueste creerlo, hay vida en Hollywood más allá de los superhéroes y las adaptaciones literarias. La santísima trinidad de bombazos comerciales en potencia la cierran unas traslaciones del…",
-      "url": "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T14:01:11-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Skydance, junto con Xbox, prepara una película de Halo y una serie de Warcraft. La serie estará a cargo del equipo de Fallout y aún no hay nombres creativos confirmados."
-    },
-    {
-      "id": "23b0e19a2b",
-      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
-      "bajada": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio. La noticia Una familia demanda a la empresa de Grok…",
-      "url": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
-      "fuente": "WWWhat's new",
+      "id": "7b6159a19f",
+      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+      "bajada": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la…",
+      "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+      "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-19T12:01:10-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
-    },
-    {
-      "id": "264618ce7a",
-      "titulo": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
-      "bajada": "El Senado y la Cámara deberán acordar el texto definitivo de la reforma, que amplía la base de contribuyentes de renta, eleva impuestos a las empresas y contempla recortes del gasto público.",
-      "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T10:18:26-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
-    },
-    {
-      "id": "bcf8cb49fb",
-      "titulo": "El aumento de la judicialización de los despidos que inquieta al gobierno y a las empresas",
-      "bajada": "Causas laborales en tribunales por despido injustificado más que se duplican en la última década y hoy superan las 64 mil al año, lo que eleva los costos de las empresas. “Hay más juicios que antes…",
-      "url": "https://www.latercera.com/pulso/noticia/el-aumento-de-la-judicializacion-de-los-despidos-que-inquieta-al-gobierno-y-a-las-empresas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
     },
     {
       "id": "c066ed0a73",
@@ -622,19 +613,6 @@
       "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
     },
     {
-      "id": "0501faa4f3",
-      "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-      "bajada": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
-      "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T01:45:01-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "7a614c218c",
       "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
       "bajada": "\"Buen dentista Pamplona\". No hace falta que te explique cómo buscar en Google porque imagino que ya lo has hecho. Al fin y al cabo, ha sido el pilar maestro de internet desde 1998. En teoría, lo que…",
@@ -646,6 +624,32 @@
       "puntaje": 34,
       "destacada": false,
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
+    },
+    {
+      "id": "15afda3ab1",
+      "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
+      "bajada": "La escalada de los precios obliga a retrasar divorcios y dificulta que el dinero obtenido con la venta de la casa familiar sea suficiente para vivir separados",
+      "url": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T01:30:00-03:00",
+      "puntaje": 33,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "23b0e19a2b",
+      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
+      "bajada": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio. La noticia Una familia demanda a la empresa de Grok…",
+      "url": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-19T10:00:00-03:00",
+      "puntaje": 29,
+      "destacada": false,
+      "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
     }
   ]
 }
