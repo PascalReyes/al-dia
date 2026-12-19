@@ -1,39 +1,92 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T10:21:59-03:00",
+  "actualizado": "2026-12-19T11:21:32-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "49c77c89d7",
-      "titulo": "Ministro Schalper por meta de desempleo de Quiroz: “Tengo que investigarla bien”",
-      "bajada": "El nuevo ministro del Trabajo, Diego Schalper, asumió el cargo planteando que el rol del Estado es generar condiciones para generar empleo.",
-      "url": "https://www.latercera.com/pulso/noticia/ministro-schalper-por-meta-de-desempleo-de-quiroz-tengo-que-investigarla-bien/",
-      "fuente": "La Tercera",
+      "id": "84d41e4270",
+      "titulo": "Schalper anticipa creación de oficina de seguimiento al empleo y aborda su relación con Quiroz: “No tengo ninguna duda de que van a existir tensiones”",
+      "bajada": "El nuevo ministro del Trabajo comprometió un acercamiento con el mundo sindical y evitó hacer suya, por ahora, la meta de reducir el desempleo a 6,5% al término del gobierno.",
+      "url": "http://www.df.cl/economia-y-politica/macro/schalper-anticipa-creacion-de-oficina-de-seguimiento-al-empleo-y-aborda-su",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [
-        "Diario Financiero",
         "Ex-Ante"
       ],
       "categoria": "politica_chile",
-      "publicado": "2026-12-18T11:13:25-03:00",
-      "puntaje": 78,
+      "publicado": "2026-12-18T13:30:07-03:00",
+      "puntaje": 75,
       "destacada": true,
-      "resumen": "El nuevo ministro del Trabajo dice que estudiará la meta del gobierno de bajar el desempleo a 6,5% al final del mandato; hoy está en 10%, cerca de un millón de personas."
+      "resumen": ""
     },
     {
-      "id": "6251c7aef9",
-      "titulo": "Nueva descarga de solución con metales de Los Bronces llega al río San Francisco en Lo Barnechea",
-      "bajada": "Sernageomin adelantó una fiscalización en terreno y, hasta la publicación del reporte preliminar, no se había confirmado el término de la descarga ni su volumen total.",
-      "url": "http://www.df.cl/empresas/mineria/nueva-descarga-de-solucion-con-metales-de-los-bronces-llega-al-rio-san",
-      "fuente": "Diario Financiero",
+      "id": "1d476c7760",
+      "titulo": "Eisenkot ratifica que Israel seguirá ocupando Gaza y no descarta desarmar \"a la fuerza\" a Hamás",
+      "bajada": "En su primera visita a la frontera con Gaza, el primer ministro israelí afirmó que la presencia militar de Israel en la franja palestina no terminará \"en un futuro próximo\" hasta \"desmantelar el…",
+      "url": "https://www.france24.com/es/medio-oriente/20261218-eisenkot-ratifica-que-israel-seguir%C3%A1-ocupando-gaza-y-no-descarta-desarmar-a-la-fuerza-a-ham%C3%A1s",
+      "fuente": "France 24",
       "otras_fuentes": [
-        "La Tercera"
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-18T15:54:09-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b127906ddb",
+      "titulo": "Tras nueva descarga al río Mapocho SMA solicita autorización para paralizar faenas en mina Los Bronces",
+      "bajada": "“Es urgente que estas descargas cesen por completo y de forma definitiva. Cada día que continúan, siguen llegando al estero San Francisco, y por esa vía al río Mapocho, efluentes ácidos con altas…",
+      "url": "https://www.latercera.com/pulso/noticia/tras-nueva-descarga-al-rio-mapocho-sma-solicita-autorizacion-para-paralizar-faneas-en-mina-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-19T08:58:45-03:00",
-      "puntaje": 72,
+      "publicado": "2026-12-19T09:54:54-03:00",
+      "puntaje": 71,
       "destacada": true,
-      "resumen": "Según Senapred, una falla en la planta de neutralización de Los Bronces (Anglo American) derramó solución con metales, a unos 340 litros por segundo. Sernageomin inspeccionará el 21 de diciembre."
+      "resumen": ""
+    },
+    {
+      "id": "979c46c03e",
+      "titulo": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
+      "bajada": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión.",
+      "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T11:01:56-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "521bb43708",
+      "titulo": "Ernesto Castañeda: “Hay menos migrantes de los que necesita el mercado laboral de EE. UU.”",
+      "bajada": "En el marco del Día Internacional del Migrante, el endurecimiento de las políticas migratorias marca el panorama mundial. Estados Unidos asegura haber batido récords de arrestos y deportaciones en…",
+      "url": "https://www.france24.com/es/video/20261218-ernesto-casta%C3%B1eda-hay-menos-migrantes-de-los-que-necesita-el-mercado-laboral-de-ee-uu",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-18T14:26:10-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b3750ea1fe",
+      "titulo": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\"",
+      "bajada": "El alcalde de Puerto Montt, Rodrigo Wainraihgt (RN), anunció en Cooperativa que el próximo lunes presentará una solicitud formal al Gobierno para que el país comience a elaborar una Política…",
+      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/alcalde-de-puerto-montt-solicitara-al-gobierno-una-politica-nacional-de/2026-12-19/101420.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T10:14:20-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "1f395072a0",
@@ -44,20 +97,33 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T09:33:44-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "264618ce7a",
-      "titulo": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
-      "bajada": "El Senado y la Cámara deberán acordar el texto definitivo de la reforma, que amplía la base de contribuyentes de renta, eleva impuestos a las empresas y contempla recortes del gasto público.",
-      "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/",
-      "fuente": "Bloomberg Línea",
+      "id": "299b42147c",
+      "titulo": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
+      "bajada": "A la Estación Espacial Internacional (EEI) le quedan pocos años operativa . En principio, su encendido final de reentrada se llevará a cabo a finales de 2030, aunque ya se ha hablado de una posible…",
+      "url": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T10:18:26-03:00",
-      "puntaje": 64,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T11:01:14-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7eb6bb13b7",
+      "titulo": "Una joven de 23 años exigió una indemnización de 2.600 euros a su jefa por ponerla a preparar café, atender a proveedores y limpiar los baños sin darle de alta, pero un tribunal argentino solo le concedió 30 euros al rechazar su despido",
+      "bajada": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía…",
+      "url": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T11:01:14-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -72,7 +138,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-18T14:30:00-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -85,21 +151,47 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T09:08:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "23b0e19a2b",
-      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
-      "bajada": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio. La noticia Una familia demanda a la empresa de Grok…",
-      "url": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
-      "fuente": "WWWhat's new",
+      "id": "264618ce7a",
+      "titulo": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
+      "bajada": "El Senado y la Cámara deberán acordar el texto definitivo de la reforma, que amplía la base de contribuyentes de renta, eleva impuestos a las empresas y contempla recortes del gasto público.",
+      "url": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "categoria": "acciones",
+      "publicado": "2026-12-19T10:18:26-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "El Congreso colombiano aprobó la reforma tributaria, pero la Cámara revivió un impuesto a la riqueza. Ambas cámaras deben conciliar el texto antes del 21 de diciembre."
+    },
+    {
+      "id": "1d86a74314",
+      "titulo": "León quiere fabricar 140.000 toneladas de metanol verde al año. Para conseguirlo ha fichado a una empresa de Bill Gates",
+      "bajada": "El hidrógeno verde tiene un gran potencial a la hora de descarbonizar sectores industriales y esos medios de transporte que son más difíciles de electrificar. Sin embargo, también presenta un…",
+      "url": "https://www.xataka.com/energia/leon-quiere-fabricar-140-000-toneladas-metanol-verde-al-ano-para-conseguirlo-ha-fichado-a-empresa-bill-gates",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T10:33:10-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8776fb2f21",
+      "titulo": "Lightning Labs actualiza las defensas de LND ante el avance de la IA",
+      "bajada": "La versión LND v0.22-beta será la única versión con soporte que recibirá los próximos parches de seguridad. La nota Lightning Labs actualiza las defensas de LND ante el avance de la IA se publicó…",
+      "url": "https://www.criptonoticias.com/tecnologia/lightning-labs-actualiza-defensas-lnd-ante-avance-ia/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T10:51:43-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -111,9 +203,22 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T08:53:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "23b0e19a2b",
+      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
+      "bajada": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio. La noticia Una familia demanda a la empresa de Grok…",
+      "url": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-19T10:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
     },
     {
       "id": "3dfa59cbbe",
@@ -124,9 +229,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T10:01:12-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Un nefrólogo advierte que comer a diario bocadillos de fuet o jamón es dañino por la sal y los aditivos con fósforo; de forma ocasional no sería problema en personas sanas."
     },
     {
       "id": "b3a6dbca9a",
@@ -137,9 +242,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T10:03:09-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Geólogos chinos afirman que el país tiene cerca del 90% de las tierras raras. El USGS le asigna 59% de las reservas; su ventaja real está en el procesamiento y los imanes."
     },
     {
       "id": "81c31ca78f",
@@ -150,20 +255,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6929bf1229",
-      "titulo": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
-      "bajada": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?",
-      "url": "https://www.bbc.com/mundo/articles/c6wy9053g2wyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T07:59:08-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -176,9 +268,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T10:01:12-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Pattinson y Matt Reeves producirán un remake de Hidden (Lo oculto), clásico de culto de 1987. No lo dirigirán ni protagonizarán, y aún no hay director ni fecha de estreno."
     },
     {
       "id": "3a2f105d1b",
@@ -189,7 +281,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:52:29-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Entre enero y octubre llegaron 40.397 turistas chinos, 20,9% más que en 2025. Se proyectan unos 57 mil al cierre del año, sobre los 50 mil por primera vez, con gasto promedio de US$1.800."
     },
@@ -202,64 +294,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:39:33-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Bouygues, Free y Orange firmaron un acuerdo vinculante para comprar SFR por 20.350 millones de euros. Requiere aval de los reguladores, que podría tardar hasta fines de 2027."
-    },
-    {
-      "id": "6f347b3d52",
-      "titulo": "Todo el metro de Valencia pasa inevitablemente por el centro: su solución es una línea circular para 2050",
-      "bajada": "La Generalitat Valenciana quiere que ir en metro de un barrio a otro de Valencia deje de exigir pasar por el centro. Para ello ha presentado una línea circular de 17 kilómetros como pieza principal…",
-      "url": "https://www.xataka.com/movilidad/valencia-tiene-problema-su-metro-todo-pasa-centro-su-solucion-linea-circular-para-2050",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T09:01:09-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "La Generalitat Valenciana propone una línea circular de 17 km y 13 estaciones dentro de un plan de 9.000 millones de euros a 2050. Aún no hay fechas ni financiamiento cerrado."
-    },
-    {
-      "id": "834dbd9d8b",
-      "titulo": "Un propietario quiere usar el ascensor de su comunidad, pero la junta se niega a darle la llave: la Ley de Propiedad Horizontal resuelve la discusión",
-      "bajada": "En septiembre de 2008, una comunidad de propietarios de Las Palmas de Gran Canaria aprobó por unanimidad que el nuevo ascensor del edificio tuviera una parada más. En la primera planta había una…",
-      "url": "https://www.genbeta.com/actualidad/propietario-quiere-usar-ascensor-su-comunidad-junta-se-niega-a-darle-llave-ley-propiedad-horizontal-resuelve-discusion",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T09:01:09-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Un tribunal de Las Palmas resolvió en 2016 que una comunidad debía habilitar la parada del ascensor y dar la llave a un propietario, aunque las reformas acordadas no se hubieran pagado."
-    },
-    {
-      "id": "c70f18fece",
-      "titulo": "Mangione enfrenta sentencia por el presunto asesinato del CEO de UnitedHealthcare en EE. UU.",
-      "bajada": "Luigi Mangione será sentenciado este 18 de diciembre por cargos federales de acoso relacionados con el asesinato en 2024 de Brian Thompson, director ejecutivo de UnitedHealthcare, en Estados Unidos…",
-      "url": "https://www.france24.com/es/video/20261218-mangione-enfrenta-sentencia-por-el-presunto-asesinato-del-ceo-de-unitedhealthcare-en-ee-uu",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América",
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-18T13:43:30-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "53c349f314",
-      "titulo": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
-      "bajada": "El presidente de Estados Unidos dijo que tiene una “muy buena relación” con el líder norcoreano. Las declaraciones las hizo durante un encuentro con el mandatario surcoreano Lee Jae-myung.",
-      "url": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T07:07:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "e1e65499bc",
@@ -270,7 +307,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:08:08-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Globos con cajas de cigarrillos de contrabando chocaron contra un avión de Ryanair estacionado en Kaunas, Lituania, sin daños ni vuelos afectados. La policía incautó cerca de 3.000 paquetes."
     },
@@ -283,7 +320,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T08:21:47-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La EMA validó la solicitud de Hansa para convertir en plena la aprobación condicional de Idefirix. La revisión parte el 28 de diciembre y activa un pago de 5 millones de euros de SERB."
     },
@@ -296,61 +333,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T09:00:20-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Strive compró 99 bitcoins por unos US$5 millones, a US$50.327 promedio, y llegó a 44.310 BTC. Entre el 5 y el 11 de diciembre sumó 768 BTC, financiados con venta de acciones."
-    },
-    {
-      "id": "66246c0256",
-      "titulo": "De Nu a Mercado Libre: las acciones de América Latina favoritas de los 100 mayores gestores de Wall Street",
-      "bajada": "Las plataformas digitales lideran las preferencias de los grandes inversionistas de Wall Street, mientras que las compañías latinoamericanas pierden peso en sus carteras frente a hace 13 años.",
-      "url": "https://www.bloomberglinea.com/mercados/de-nu-a-mercado-libre-las-acciones-de-america-latina-favoritas-de-los-100-mayores-gestores-de-wall-street/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "MercadoLibre y Nu Holdings son las acciones latinoamericanas más presentes en las carteras de los 100 mayores gestores de Wall Street, aunque el peso de la región bajó a 0,31% desde 0,8% en 2013."
-    },
-    {
-      "id": "82b20ef161",
-      "titulo": "El pueblo de Aragón de 271 habitantes donde el Gordo de Navidad tocó a todos menos a un vecino",
-      "bajada": "Con un décimo, la probabilidad de que te toque el Gordo es de 1 entre 100.000. En Sodeto, un pueblo de Los Monegros (Huesca) con 181 habitantes , tocó en casi todas las casas a la vez. Fue el 22 de…",
-      "url": "https://www.xataka.com/magnet/pueblo-aragon-271-habitantes-donde-gordo-navidad-toco-a-todos-a-vecino",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T08:31:07-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "En 2011 el Gordo de Navidad premió a casi todo Sodeto, un pueblo de Huesca. Solo un vecino, un cineasta griego, se quedó sin premio y grabó la fiesta para un documental."
-    },
-    {
-      "id": "f736746b9b",
-      "titulo": "Nadie esperaba nada de una visita turística a la Casa Blanca, pero Tom Hanks salió de allí con su mejor anécdota presidencial",
-      "bajada": "Tom Hanks ha pisado la Casa Blanca unas cuantas veces, pero su recuerdo favorito lo protagonizan George W. Bush en ropa de gimnasio, la puerta de un baño y un pájaro muerto. Lo contó en 2017 en el…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/nadie-esperaba-nada-visita-turistica-a-casa-blanca-tom-hanks-salio-alli-su-mejor-anecdota-presidencial",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T08:45:10-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Tom Hanks contó en un podcast de 2017 su visita a la Casa Blanca en 2004: George W. Bush, en ropa deportiva, conversó con su esposa y en el jardín lanzó un pájaro muerto a unos arbustos."
-    },
-    {
-      "id": "6fc7bd5f19",
-      "titulo": "38 años de la película de acción que siempre nos alegra las Navidades: sencillamente 'Jungla de Cristal' (Die Hard) es el plan cinéfilo perfecto en estas fechas",
-      "bajada": "Cada vez soy más consciente de que los grandes, los grandes de cualquier campo que podamos imaginar, solo necesitan el tiempo de una mirada para llenar con ella un infinito . Es un aura intangible…",
-      "url": "https://www.espinof.com/cine-clasico/esta-pelicula-accion-siempre-nos-alegra-navidades-sencillamente-jungla-cristal-die-hard-mi-cita-cinefila-favorita-para-estas-fechas",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T09:01:09-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "A 38 años de Jungla de Cristal, el artículo revisa un video navideño de John McTiernan para el AFI, donde habla del valor de cada plano, el trabajo colectivo del cine y la política."
     },
     {
       "id": "7737515119",
@@ -361,7 +346,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-18T13:30:27-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Kast incorporó a figuras de Chile Vamos, puso fin al biministerio de Economía y Minería y flexibilizó el gasto: hasta $550 mil millones en subsidios al empleo y un bono de $50 mil por niño."
     },
@@ -374,22 +359,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T06:00:01-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El exministro Delgado dice que el gobierno desaprovechó la experiencia de Chile Vamos y ve en el cambio de gabinete un nuevo ciclo. Afirma que el Partido Republicano debe madurar e incluir a otros."
-    },
-    {
-      "id": "495ddb92e8",
-      "titulo": "La tregua que acordaron Elizalde y Soto en Montevideo ante crisis PS-PPD",
-      "bajada": "El presidente del PPD y el candidato a dirigir al Partido Socialista coincidieron y conversaron en Uruguay sobre su apuesta por superar el quiebre entre las dos colectividades que históricamente han…",
-      "url": "https://www.latercera.com/politica/noticia/la-tregua-que-acordaron-elizalde-y-soto-en-montevideo-ante-crisis-ps-ppd/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T06:00:01-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Soto (PPD) y Elizalde, aspirante a presidir el PS, acordaron en Montevideo normalizar la relación tras el caso Firmas. La tregua se tensó cuando Saavedra cuestionó las compensaciones del PPD."
     },
     {
       "id": "bcf8cb49fb",
@@ -400,7 +372,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Las causas por despido injustificado subieron de 28.507 en 2015 a 64.287 en 2025. Cerca del 70% de las demandas se acoge, lo que encarece los despidos y lleva al gobierno a evaluar reformas."
     },
@@ -413,7 +385,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un análisis de Artool muestra que los chatbots usados en Chile se apoyan en el Sernac y pesan más los reclamos que los elogios. Mercado Libre, Paris y Chilexpress lideran en sus rubros."
     },
@@ -426,22 +398,48 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El gerente general de Chilquinta, controlada por State Grid, prevé invertir unos US$100 millones anuales por cinco años y pide una reforma profunda a la distribución eléctrica, postergada por años."
     },
     {
-      "id": "4cefcfa9ac",
-      "titulo": "Prima de diciembre en Colombia: 79% se ha arrepentido de cómo la gastó y qué hacer para que no le pase este año",
-      "bajada": "Ahorrar primero, pagar deudas y fijar un tope para los regalos son las claves para que la prima no se vuelva plata de bolsillo, según MejorCDT",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/prima-de-diciembre-en-colombia-79-se-ha-arrepentido-de-como-la-gasto-y-que-hacer-para-que-no-le-pase-este-ano/",
+      "id": "66246c0256",
+      "titulo": "De Nu a Mercado Libre: las acciones de América Latina favoritas de los 100 mayores gestores de Wall Street",
+      "bajada": "Las plataformas digitales lideran las preferencias de los grandes inversionistas de Wall Street, mientras que las compañías latinoamericanas pierden peso en sus carteras frente a hace 13 años.",
+      "url": "https://www.bloomberglinea.com/mercados/de-nu-a-mercado-libre-las-acciones-de-america-latina-favoritas-de-los-100-mayores-gestores-de-wall-street/",
       "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 53,
+      "categoria": "acciones",
+      "publicado": "2026-12-19T08:00:00-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Según MejorCDT, 79% de los colombianos se arrepiente de cómo gastó su prima de diciembre. Los expertos sugieren ahorrar entre 20% y 30%, pagar deudas y fijar un tope para regalos."
+      "resumen": "MercadoLibre y Nu Holdings son las acciones latinoamericanas más presentes en las carteras de los 100 mayores gestores de Wall Street, aunque el peso de la región bajó a 0,31% desde 0,8% en 2013."
+    },
+    {
+      "id": "f736746b9b",
+      "titulo": "Nadie esperaba nada de una visita turística a la Casa Blanca, pero Tom Hanks salió de allí con su mejor anécdota presidencial",
+      "bajada": "Tom Hanks ha pisado la Casa Blanca unas cuantas veces, pero su recuerdo favorito lo protagonizan George W. Bush en ropa de gimnasio, la puerta de un baño y un pájaro muerto. Lo contó en 2017 en el…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/nadie-esperaba-nada-visita-turistica-a-casa-blanca-tom-hanks-salio-alli-su-mejor-anecdota-presidencial",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T08:45:10-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Tom Hanks contó en un podcast de 2017 su visita a la Casa Blanca en 2004: George W. Bush, en ropa deportiva, conversó con su esposa y en el jardín lanzó un pájaro muerto a unos arbustos."
+    },
+    {
+      "id": "6fc7bd5f19",
+      "titulo": "38 años de la película de acción que siempre nos alegra las Navidades: sencillamente 'Jungla de Cristal' (Die Hard) es el plan cinéfilo perfecto en estas fechas",
+      "bajada": "Cada vez soy más consciente de que los grandes, los grandes de cualquier campo que podamos imaginar, solo necesitan el tiempo de una mirada para llenar con ella un infinito . Es un aura intangible…",
+      "url": "https://www.espinof.com/cine-clasico/esta-pelicula-accion-siempre-nos-alegra-navidades-sencillamente-jungla-cristal-die-hard-mi-cita-cinefila-favorita-para-estas-fechas",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T09:01:09-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "A 38 años de Jungla de Cristal, el artículo revisa un video navideño de John McTiernan para el AFI, donde habla del valor de cada plano, el trabajo colectivo del cine y la política."
     },
     {
       "id": "b329627afd",
@@ -452,33 +450,33 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T07:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Un estudio de ANIF en 910 micronegocios de Bogotá halló que casi nueve de cada diez cobran sobre todo en efectivo. Casi la mitad de los tradicionales no tiene historial crediticio."
     },
     {
-      "id": "c918ecc426",
-      "titulo": "\"Tenemos una política de cero gilipollas en nuestras películas\": la película de Marvel que puso en vilo el futuro del estudio",
-      "bajada": "Pudo torcerse todo antes de empezar",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237896/",
-      "fuente": "SensaCine",
+      "id": "4cefcfa9ac",
+      "titulo": "Prima de diciembre en Colombia: 79% se ha arrepentido de cómo la gastó y qué hacer para que no le pase este año",
+      "bajada": "Ahorrar primero, pagar deudas y fijar un tope para los regalos son las claves para que la prima no se vuelva plata de bolsillo, según MejorCDT",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/prima-de-diciembre-en-colombia-79-se-ha-arrepentido-de-como-la-gasto-y-que-hacer-para-que-no-le-pase-este-ano/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 51,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T07:00:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según MejorCDT, 79% de los colombianos se arrepiente de cómo gastó su prima de diciembre. Los expertos sugieren ahorrar entre 20% y 30%, pagar deudas y fijar un tope para regalos."
     },
     {
-      "id": "a9720ed05a",
-      "titulo": "La historia de película de Michael Caine y su esposa: \"Vi a esa mujer en un anuncio y me enamoré de ella al instante\"",
-      "bajada": "El actor británico, fallecido recientemente a los 93 años de edad, estuvo casado durante más de cinco décadas con la modelo de origen indio Shakira Baksh.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74707920/la-historia-de-pelicula-de-michael-caine-y-su-esposa-vi-a-esa-mujer-en-un-anuncio-y-me-enamore-de-ella-al-instante/",
-      "fuente": "Fotogramas",
+      "id": "26d3ec79b7",
+      "titulo": "Hace 43 años, Rusia no podía soportar a la Mary Poppins de Disney así que hizo su propia versión y es pura fantasía soviética",
+      "bajada": "La niñera mágica Mary Poppins es un personaje arraigado en la cultura popular casi como una arteria aorta de Disney . La casa de los sueños ha perpetuado su legado al extremo de que ahora es casi…",
+      "url": "https://www.espinof.com/divulgacion/rusia-no-podia-soportar-a-mary-poppins-disney-asi-que-hizo-su-propia-version-pura-fantasia-sovietica",
+      "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-19T08:00:00-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-19T08:01:11-03:00",
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -491,9 +489,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Delcy Rodríguez anunció un indulto que el Gobierno dice alcanza a más de 1.000 personas; el Foro Penal confirmó 232 excarcelaciones. Varios liberados denuncian torturas."
+    },
+    {
+      "id": "c918ecc426",
+      "titulo": "\"Tenemos una política de cero gilipollas en nuestras películas\": la película de Marvel que puso en vilo el futuro del estudio",
+      "bajada": "Pudo torcerse todo antes de empezar",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237896/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T08:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Tras El increíble Hulk (2008), con Edward Norton, Marvel adoptó una política de no contratar a personas conflictivas, según el productor Craig Kyle, para evitar rodajes caóticos."
     },
     {
       "id": "e41f786411",
@@ -504,7 +515,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T07:15:11-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El logo de Atari, apodado El Fuji, lo diseñó George Opperman en los setenta como una A estilizada inspirada en las paletas de PONG. Hoy lo usa una empresa distinta de la original."
     },
@@ -517,7 +528,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T07:15:11-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Maniac Mansion (Lucasfilm Games, 1987) estrenó el motor SCUMM, que cambió las aventuras gráficas. Ron Gilbert ha planteado un remake con la mitad de acertijos nuevos."
     },
@@ -530,22 +541,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T05:25:16-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
-    },
-    {
-      "id": "7dc1bb815f",
-      "titulo": "Potencial de ingresos y beneficios de Tesla con FSD en la UE",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/potencial-de-ingresos-y-beneficios-de-tesla-con-fsd-en-la-ue-3970719",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T04:49:18-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Goldman Sachs estima que Tesla podría ganar entre US$100 millones y US$1.400 millones en 2027 con FSD en la UE, tras el voto favorable de la Comisión. La aprobación formal sería a fines de enero."
     },
     {
       "id": "7a614c218c",
@@ -556,7 +554,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T03:52:18-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
     },
@@ -569,7 +567,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T05:00:20-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La ESMA recomienda verificar que la plataforma cripto tenga licencia MiCA: con un proveedor sin autorización, recuperar fondos tras hackeos o quiebras es casi imposible."
     },
@@ -582,9 +580,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T05:15:13-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Xbox anunció una película de Halo con Paramount Skydance y una serie de Warcraft con Jonathan Nolan y Lisa Joy. Aún no hay historia, fecha ni director."
+    },
+    {
+      "id": "0501faa4f3",
+      "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+      "bajada": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
+      "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T01:45:01-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "052dc380c8",
+      "titulo": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
+      "bajada": "El Gobierno renuncia a subir las tarifas ante la falta de apoyos para hacerlo, pese a que patronales, sindicatos y casi todas las fuerzas parlamentarias acordaron llegar a la cotización por ingresos…",
+      "url": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T01:45:01-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "5d5e86537f",
@@ -595,22 +619,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T04:15:17-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "15afda3ab1",
-      "titulo": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
-      "bajada": "La escalada de los precios obliga a retrasar divorcios y dificulta que el dinero obtenido con la venta de la casa familiar sea suficiente para vivir separados",
-      "url": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T01:30:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Guillermo del Toro y James Cameron compartieron maratones de anime. Cameron le mostró Patlabor, que influyó en Pacific Rim, y Del Toro le recomendó Alita, que Cameron acabó produciendo."
     },
     {
       "id": "5926f4d33b",
@@ -621,22 +632,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T01:56:31-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Desarrolladores de Bitcoin cambiaron su propuesta postcuántica: priorizan una firma de curva elíptica mayor, también vulnerable a la computación cuántica, lo que complicaría una migración futura."
-    },
-    {
-      "id": "ff82742880",
-      "titulo": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que apunta directamente a Claude Opus 5.5",
-      "bajada": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los…",
-      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-18T18:28:00-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": "Google lanzó Gemini Helium, que reemplaza a Gemini 4 Hydrogen tras 36 días. Según Artificial Analysis iguala a Claude Opus 5.5 en inteligencia y usa 40% menos tokens de salida."
     },
     {
       "id": "7377ae489c",
@@ -652,17 +650,17 @@
       "resumen": "Un estudio de Anaconda probó 24 chatbots con la regla de no dar consejos financieros: 30% de las respuestas la rompió, y 48% en charlas de más de cinco preguntas educadas."
     },
     {
-      "id": "d9de0eebfb",
-      "titulo": "Los exchanges quieren que comprar acciones sea tan fácil como comprar bitcoin",
-      "bajada": "Las acciones están llegando a las aplicaciones de criptomonedas, pero operar fuera de los horarios bursátiles también tiene sus particularidades. La nota Los exchanges quieren que comprar acciones…",
-      "url": "https://www.criptonoticias.com/mercados/exchanges-quieren-comprar-acciones-bitcoin/",
-      "fuente": "CriptoNoticias",
+      "id": "9e0f580b6c",
+      "titulo": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
+      "bajada": "Claude quiere que dejes de escribir con el teclado y comiences a usar tu voz para redactar mensajes, correos y documentos. Anthropic lanzó una nueva función para la app de escritorio que permite…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
+      "fuente": "Hipertextual",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-18T20:52:37-03:00",
-      "puntaje": 34,
+      "categoria": "ia",
+      "publicado": "2026-12-18T16:55:00-03:00",
+      "puntaje": 33,
       "destacada": false,
-      "resumen": "Los exchanges suman acciones e índices tokenizados, desde unos 10 dólares y con operación 24 horas. El token no siempre equivale a ser dueño del título."
+      "resumen": ""
     }
   ]
 }
