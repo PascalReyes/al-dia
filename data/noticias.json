@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T12:21:43-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-20T13:03:33-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -17,7 +17,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T21:58:00-03:00",
-      "puntaje": 90,
+      "puntaje": 87,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f4ab7a1357",
+      "titulo": "Yeomans responsabiliza a Quiroz por las cifras económicas y asegura que “no debería seguir en su cargo”",
+      "bajada": "La presidenta del Frente Amplio cuestionó el manejo económico del Gobierno y puso en duda que el último cambio de gabinete implique un giro en la conducción del Ejecutivo. Además, manifestó sus…",
+      "url": "https://www.latercera.com/politica/noticia/yeomans-responsabiliza-a-quiroz-por-las-cifras-economicas-y-asegura-que-no-deberia-seguir-en-su-cargo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T12:58:09-03:00",
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
     },
@@ -32,7 +47,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T15:18:11-03:00",
-      "puntaje": 74,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "A 25 años del corralito, la desconfianza en los bancos persiste en Argentina: unos US$268.824 millones están fuera del sistema local, frente a US$44.790 millones en depósitos privados en dólares."
     },
@@ -47,7 +62,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T15:47:47-03:00",
-      "puntaje": 74,
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f07773d464",
+      "titulo": "El auge de las OPV en Hong Kong se frena con más de 600 empresas en espera",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/el-boom-de-opv-en-hong-kong-se-frena-con-mas-de-600-empresas-en-espera-3970815",
+      "fuente": "Investing.com",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T23:32:32-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -62,7 +92,35 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T11:45:58-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "aa02b24cd3",
+      "titulo": "10 estrenos en Netflix: esta semana, uno de los grandes estrenos del año y el regreso de una de sus series más queridas",
+      "bajada": "Todas las series y películas que se estrenan en Netflix en la semana del 21 al 27 de diciembre",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237952/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-20T03:00:00-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0e68470d5f",
+      "titulo": "Parlamentarios intensifican acciones tras nuevo derrame de Los Bronces en el estero San Francisco",
+      "bajada": "El diputado Daniel Manouchehri (PS) recurrió a la Fiscalía Nacional, mientras que el PC anunció que hará lo propio. A las gestiones de la oposición se sumaron los diputados libertarios, quienes…",
+      "url": "https://www.latercera.com/politica/noticia/parlamentarios-intensifican-acciones-tras-nuevo-derrame-de-los-bronces-en-el-estero-san-francisco/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T12:55:33-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -75,47 +133,34 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:04:42-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "d9b49608f2",
-      "titulo": "Senador Juan Luis Castro y caso Firmas: “Yo hice uso en su minuto de un instrumento legítimo”",
-      "bajada": "“Esa suspensión de permiso no afectó en nada ninguna votación”, manifestó el legislador PS, asegurando que lo que hizo fue poner en práctica un procedimiento habitual.",
-      "url": "https://www.latercera.com/politica/noticia/senador-juan-luis-castro-y-caso-firmas-yo-hice-uso-en-su-minuto-de-un-instrumento-legitimo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T11:46:26-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "0e68470d5f",
-      "titulo": "Parlamentarios intensifican acciones tras nuevo derrame de Los Bronces en el estero San Francisco",
-      "bajada": "El diputado Daniel Manouchehri (PS) recurrió a la Fiscalía Nacional, mientras que el PC anunció que hará lo propio. A las gestiones de la oposición se sumaron los diputados libertarios, quienes…",
-      "url": "https://www.latercera.com/politica/noticia/parlamentarios-intensifican-acciones-tras-nuevo-derrame-de-los-bronces-en-el-estero-san-francisco/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T11:51:11-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "da7338e1dc",
-      "titulo": "Daniel Lutzky: \"Las promesas de Milei de que íbamos a estar mejor no se están cumpliendo\"",
-      "bajada": "El 1 de diciembre de 2001, el Gobierno de Fernando de la Rua le prohibió a los argentinos retirar sus ahorros de los bancos, desencadenando una violenta crisis bancaria y económica que acabó con la…",
-      "url": "https://www.france24.com/es/video/20261220-daniel-lutzky-las-promesas-de-milei-de-que-%C3%ADbamos-a-estar-mejor-no-se-est%C3%A1n-cumpliendo",
-      "fuente": "France 24",
+      "id": "74c1b32d83",
+      "titulo": "Sudafricanos refugiados en EE.UU.: esperanza y arrepentimiento",
+      "bajada": "El Programa de Admisión de Refugiados de Estados Unidos generó gran controversia debido a su decisión de recibir a afrikáneres procedentes de Sudáfrica. Las experiencias de estos han sido disímiles.",
+      "url": "https://www.dw.com/es/sudafricanos-refugiados-en-ee-uu-esperanza-y-arrepentimiento/a-80267826?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-20T12:14:05-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-20T12:32:00-03:00",
+      "puntaje": 64,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2691613b50",
+      "titulo": "Quién es la directora ejecutiva del Citi, la primera mujer al mando de un gran banco de Wall Street, que se reunió con Kast en La Moneda",
+      "bajada": "Jane Fraser, directora ejecutiva de Citigroup, marcó un hito en 2021 al convertirse en la primera mujer en liderar uno de los grandes bancos de… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/negocios/jane-fraser-citi-banco-kast-estados-unidos/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T12:33:59-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -127,33 +172,46 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T11:42:27-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "dd3dbcc0f1",
-      "titulo": "Cómo el Teleférico Bicentenario potenciaría a Ciudad Empresarial como polo de oficinas en Santiago",
-      "bajada": "De acuerdo con un estudio de GPS Property, la nueva conexión podría reducir a 13 minutos la ruta entre Tobalaba y Ciudad Empresarial, viaje que… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/negocios/efecto-nuevo-teleferico-ciudad-empresarial/",
-      "fuente": "Ex-Ante",
+      "id": "d9b49608f2",
+      "titulo": "Senador Juan Luis Castro y caso Firmas: “Yo hice uso en su minuto de un instrumento legítimo”",
+      "bajada": "“Esa suspensión de permiso no afectó en nada ninguna votación”, manifestó el legislador PS, asegurando que lo que hizo fue poner en práctica un procedimiento habitual.",
+      "url": "https://www.latercera.com/politica/noticia/senador-juan-luis-castro-y-caso-firmas-yo-hice-uso-en-su-minuto-de-un-instrumento-legitimo/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T12:03:51-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T11:46:26-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "faf7010974",
-      "titulo": "Explosión de vehículo deja dos muertos en las afueras de Teherán",
-      "bajada": "En la acción perdieron la vida el director de una empresa no identificada y su chofer. Fuentes aseguraron que el incidente fue un asesinato con implicaciones en la seguridad del país.",
-      "url": "https://www.dw.com/es/explosión-de-vehículo-deja-dos-muertos-en-las-afueras-de-teherán/a-80268096?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "da7338e1dc",
+      "titulo": "Daniel Lutzky: \"Las promesas de Milei de que íbamos a estar mejor no se están cumpliendo\"",
+      "bajada": "El 1 de diciembre de 2001, el Gobierno de Fernando de la Rua le prohibió a los argentinos retirar sus ahorros de los bancos, desencadenando una violenta crisis bancaria y económica que acabó con la…",
+      "url": "https://www.france24.com/es/video/20261220-daniel-lutzky-las-promesas-de-milei-de-que-%C3%ADbamos-a-estar-mejor-no-se-est%C3%A1n-cumpliendo",
+      "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-20T11:45:00-03:00",
-      "puntaje": 64,
+      "publicado": "2026-12-20T12:14:05-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "97748f199b",
+      "titulo": "Héctor Payá, arquitecto: “Las antiguas casas de piedra eran frescas en verano, pero hoy podemos mejorar algo que nuestros abuelos habrían agradecido en invierno”",
+      "bajada": "En la calle de ses Monges, en el municipio mallorquín de Santa Eugènia, había un antiguo garaje del que se han aprovechado las piedras, las tejas y las persianas para construir seis viviendas de…",
+      "url": "https://www.genbeta.com/actualidad/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T13:01:09-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -168,24 +226,61 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": false,
       "resumen": "José De Gregorio atribuye la recesión y el desempleo cercano al 10% a la gestión del gobierno y apunta al ministro Quiroz. Valora el subsidio al empleo y cree que la alza de tasas pudo esperar."
     },
     {
-      "id": "0c7e445e69",
-      "titulo": "Una de cal y otra de arena para el anime de Jujutsu Kaisen: la cuarta temporada pinta brutal, pero habrá que ser pacientes para su estreno",
-      "bajada": "2027 estará plagado de grandes estrenos, pero pocos podrán hacer sombra al de la cuarta temporada de Jujutsu Kaisen . Tras una primera parte gloriosa, el arco del viaje de la extinción entrará en su…",
-      "url": "https://www.vidaextra.com/series/cal-otra-arena-para-anime-jujutsu-kaisen-cuarta-temporada-pinta-brutal-habra-que-ser-pacientes-para-su-estreno",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [
-        "Espinof"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-19T13:01:11-03:00",
+      "id": "56effc0001",
+      "titulo": "Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
+      "bajada": "Cuando estaba en la universidad hubo algo que se interpuso muy fuertemente entre mis objetivos académicos y yo: el Civilization V. Esas partidas seguidas de más de 12 horas causaron estragos en mis…",
+      "url": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-20T12:31:13-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": "El anime de Jujutsu Kaisen presentó el segundo tráiler de su cuarta temporada, a cargo del estudio MAPPA. El estreno se espera recién para octubre de 2027."
+      "resumen": ""
+    },
+    {
+      "id": "a62152756d",
+      "titulo": "Proponen frases de recuperación de hasta 48 palabras para wallets de Bitcoin",
+      "bajada": "En una prueba, la lista completa y cada una de sus dos mitades generaron tres wallets distintas. El desafío está en recuperar la correcta. La nota Proponen frases de recuperación de hasta 48…",
+      "url": "https://www.criptonoticias.com/tecnologia/proponen-frases-recuperacion-hasta-48-palabras-wallets-bitcoin/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-20T12:55:31-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ad2ab44232",
+      "titulo": "Ethereum debate su soporte cuántico ante peticiones de firmas",
+      "bajada": "🆕 Empresas del ecosistema piden a Ethereum flexibilidad en firmas postcuánticas por costes de gas y cumplimiento regulatorio frente a la futura computación cuántica.",
+      "url": "https://news.bit2me.com/ethereum-debate-soporte-cuantico-firmas-postcuanticas/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-20T13:00:20-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f728b133ff",
+      "titulo": "El capítulo 1202 del manga de One Piece resuelve un flashback pasado e indaga un poco más en el poder de Imu",
+      "bajada": "Tras una semana de descanso, el manga de One Piece ha regresado con un giro de lo más interesante. Después de ver los nuevos poderes de Luffy tras despertar la fruta y las intenciones de Imu de…",
+      "url": "https://www.vidaextra.com/industria/capitulo-1202-manga-one-piece-resuelve-flashback-pasado-e-indaga-poco-poder-imu",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T13:01:09-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "8e7f49dfc6",
@@ -196,7 +291,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T12:01:15-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -209,7 +304,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T12:19:00-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -222,7 +317,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T11:59:20-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -235,7 +330,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T12:15:13-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -248,7 +343,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T22:45:52-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Pese a que el MSCI China cayó 23% en 2026 frente a alzas previstas de hasta 20%, grandes bancos de Wall Street proyectan una recuperación en 2027, con objetivos más bajos que los anteriores."
     },
@@ -261,7 +356,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T11:31:08-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -274,7 +369,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T11:45:07-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -287,7 +382,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T11:01:11-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "EE. UU. licita un complejo espacial militar en la base de Al Udeid, Qatar, con diseño de hasta US$150 millones. Las empresas postulan hasta enero de 2027 y el ganador se sabría en diciembre de 2027."
     },
@@ -300,7 +395,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T11:01:11-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "En laSexta Columna, el humorista reconoce tener 20 pisos en Madrid y dice estar conforme con sus inquilinos, la mayoría conocidos o familiares. Se define como gran tenedor de vivienda."
     },
@@ -313,20 +408,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T11:31:08-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c8ebddbf88",
-      "titulo": "Diego Schalper: “Creo que las 40 horas las tenemos que revisar”",
-      "bajada": "En torno a su futura relación con Jorge Quiroz, el nuevo titular del Trabajo señaló, en entrevista con El Mercurio que “entiendo mi relación con… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/politica/schalper-creo-40-horas-tenemos-que-revisar/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T08:18:23-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -339,22 +421,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Muse, la herramienta de Meta, permite crear felicitaciones navideñas en video o imagen desde WhatsApp. La cuenta gratuita tendría un límite semanal de unas 16 piezas de video o 200 de imagen."
     },
     {
-      "id": "46148f9a8f",
-      "titulo": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
-      "bajada": "A los perros les flipa una serie de Netflix . Puede que últimamente hayas escuchado esta afirmación sobre una serie coreana llamada “Sealook” en la que vemos las aventuras sobre el hielo de una…",
-      "url": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
-      "fuente": "Xataka",
+      "id": "fa97ac3225",
+      "titulo": "La temporada 4 de 'Jujutsu Kaisen' desvela un nuevo vistazo explosivo. La Parte 2 de 'Culling Game' será uno de los mayores eventos de anime de 2027",
+      "bajada": "Este fin de semana se está celebrando en Japón la JUMP Festa 2027 , el gran evento anual en el que la revista Weekly Shonen Jump pone toda la carne en el asador para desvelar sus grandes anuncios…",
+      "url": "https://www.espinof.com/anime/temporada-4-jujutsu-kaisen-desvela-nuevo-vistazo-explosivo-parte-2-culling-game-sera-uno-mayores-eventos-anime-2027",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T10:31:11-03:00",
-      "puntaje": 55,
+      "categoria": "cine",
+      "publicado": "2026-12-20T09:36:55-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Se viralizó que los perros se quedan pegados a la serie coreana de Netflix sobre focas. La ciencia indica que miran más pantallas con animales y movimiento, y que ciertos colores y sonidos los atraen."
+      "resumen": ""
     },
     {
       "id": "4d60091cb4",
@@ -365,7 +447,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T10:15:13-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El CEO de Sony, Hiroki Totoki, reconoce que la IA ayuda a los equipos y puede abaratar costos, pero cree que no hará juegos más distintivos: ese valor seguirá en las personas."
     },
@@ -378,35 +460,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T09:42:44-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a86d0e925d",
-      "titulo": "Rosanna Costa: “Una inflación alta agrava las dificultades económicas de las familias. por eso es tan importante actuar a tiempo”",
-      "bajada": "La presidenta del Banco Central profundiza en los ejes del último Informe de Política Monetaria (IPoM) que le tocó exponer ante el Senado, de cara a su salida del instituto emisor en febrero próximo.",
-      "url": "http://www.df.cl/df-mas/personaje/rosanna-costa-una-inflacion-alta-agrava-las-dificultades-economicas-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T07:45:16-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "La presidenta del Banco Central defendió la primera alza de tasa desde 2022: la inflación ronda el 5% y se espera que la economía caiga cerca de 0,5% en 2026. Prevé recuperación en 2027–2028."
-    },
-    {
-      "id": "9351ba16dc",
-      "titulo": "Rodrigo Valdés: “Es muy importante que en la sociedad los ajustes fiscales sean percibidos como justos”",
-      "bajada": "El director del Departamento de Asuntos Fiscales del FMI y exministro de Hacienda de Chile señala que “el cómo y el cuándo importan” a la hora de diseñar cambios fiscales para reducir los déficit…",
-      "url": "https://www.latercera.com/pulso/noticia/rodrigo-valdes-es-muy-importante-que-en-la-sociedad-los-ajustes-fiscales-sean-percibidos-como-justos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T07:00:00-03:00",
       "puntaje": 50,
       "destacada": false,
-      "resumen": "Rodrigo Valdés, del FMI, advierte que la situación fiscal global empeora por tasas más altas y envejecimiento. Dice que los ajustes deben verse como justos y que la IA puede presionar las cuentas."
+      "resumen": ""
     },
     {
       "id": "49bdeeb39d",
@@ -417,9 +473,35 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
+    },
+    {
+      "id": "9351ba16dc",
+      "titulo": "Rodrigo Valdés: “Es muy importante que en la sociedad los ajustes fiscales sean percibidos como justos”",
+      "bajada": "El director del Departamento de Asuntos Fiscales del FMI y exministro de Hacienda de Chile señala que “el cómo y el cuándo importan” a la hora de diseñar cambios fiscales para reducir los déficit…",
+      "url": "https://www.latercera.com/pulso/noticia/rodrigo-valdes-es-muy-importante-que-en-la-sociedad-los-ajustes-fiscales-sean-percibidos-como-justos/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T07:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Rodrigo Valdés, del FMI, advierte que la situación fiscal global empeora por tasas más altas y envejecimiento. Dice que los ajustes deben verse como justos y que la IA puede presionar las cuentas."
+    },
+    {
+      "id": "401006b3ac",
+      "titulo": "Los proyectos más relevantes en el plan de rescate de Socovesa",
+      "bajada": "Socovesa comenzó a construir 12 proyectos en 2026 y sumará otros 23 el próximo año. Los proyectos lanzados en este bienio recaudarán, estiman, US$ 776 millones y los cinco más relevantes en ventas…",
+      "url": "https://www.latercera.com/pulso/noticia/los-proyectos-mas-relevantes-en-el-plan-de-rescate-de-socovesa/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T07:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Socovesa, con pérdidas desde 2023, busca recuperarse con un aumento de capital de $32.800 millones. Iniciará 23 obras en 2027 y apuesta a cinco proyectos clave en Antofagasta, Las Condes y La Florida."
     },
     {
       "id": "73de3d9750",
@@ -430,22 +512,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T08:01:29-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Según el WSJ, la herramienta china de hackeo con IA Artex, de código abierto, fue adoptada por grupos criminales. CrowdStrike registró 457 ataques asistidos por IA en noviembre, frente a 5 en julio."
-    },
-    {
-      "id": "81a00dca3f",
-      "titulo": "BCE eleva tipos al 2,75% y BoE mantiene el 4%",
-      "bajada": "🆕 El BCE incrementa tipos al 2,75% mientras el Banco de Inglaterra frena en el 4%, intensificando el entorno restrictivo para Bitcoin y los mercados.",
-      "url": "https://news.bit2me.com/bce-sube-tipos-banco-inglaterra-bitcoin/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T09:00:18-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El BCE subió 25 puntos base su tasa de depósito a 2,75%, y el Banco de Inglaterra mantuvo 4% con votación 5 a 4. Ambas decisiones presionan al bitcoin, según el medio."
     },
     {
       "id": "e4de6c4b39",
@@ -456,7 +525,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T09:15:13-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Oda confirma que el arco de Elbaf terminará pronto y dará paso a la fase final de One Piece, planeada hace más de 25 años. El medio señala que la serie seguiría al menos cinco años más."
     },
@@ -469,22 +538,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T07:01:10-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Adobe se apoyó en la dificultad de Photoshop, pero la IA permite editar imágenes con una instrucción de texto. La acción de Adobe cayó en cinco años y su CEO dejó el cargo en marzo."
-    },
-    {
-      "id": "58e27aca69",
-      "titulo": "Si Minecraft es uno de los mejores juegos de la historia es por detalles como este. Incluso cuando sufre fallos de programación es genial",
-      "bajada": "Mientras disfrutaba de una de mis tradicionales partidas a Dwarf Fortress , un título que bien podría ser considerado como infinito, me acordé de Minecraft por la misma razón; siempre se ha hablado…",
-      "url": "https://www.3djuegos.com/juegos/minecraft/noticias/minecraft-uno-mejores-juegos-historia-detalles-como-este-incluso-cuando-sufre-fallos-programacion-genial",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T08:01:14-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Las Far Lands de Minecraft, a 12,5 millones de bloques del origen, son zonas donde el generador de terreno falla. Un jugador llegó en 2025; hoy una barrera azul frena el avance a 30 millones."
     },
     {
       "id": "22e7819eec",
@@ -495,22 +551,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Andy Serkis dice que el equipo de La caza de Gollum trabaja de cerca con el Tolkien Estate y que adaptar una obra literaria implica cierto toma y daca. La película se estrena en diciembre de 2027."
-    },
-    {
-      "id": "19c8bb5dc3",
-      "titulo": "Bitcoin registra la mayor migración cuántica, exposición cae por debajo del 30%",
-      "bajada": "La proporción de Bitcoin expuesta a posibles ataques cuánticos ha caído por debajo del 30%, tras la mayor migración de su tipo en la historia de Bitcoin. En poco más de dos semanas, unos 77 mil…",
-      "url": "https://es.beincrypto.com/exposicion-cuantica-de-bitcoin-registra-migracion-por-debajo-de-30/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T07:16:14-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "434f9b5ee1",
@@ -521,7 +564,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Riley Walz usó una IA para cursar su carrera en una universidad de Utah, con clases y videollamadas. Aprobó 22 asignaturas y obtuvo el título en septiembre."
     },
@@ -534,7 +577,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T06:00:10-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Morgan Stanley prefiere a Anthropic (objetivo 175 US$) y JPMorgan ve a Microsoft como oportunidad de compra (625 US$). Citi sube a 400 US$ su objetivo para Apple."
     },
@@ -547,7 +590,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T07:11:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -560,22 +603,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T04:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Ashok Varadhan, de Goldman Sachs, prevé buen desempeño de bonos y acciones en 2027, un dólar fuerte y un petróleo que volvería a niveles previos al conflicto en Irán si este se resuelve."
-    },
-    {
-      "id": "b81b59f92e",
-      "titulo": "El actor Owen Wilson, sobre Jackie Chan: \"Me hizo sentir un poco incómodo. Pensé que yo también debería levantarme y echar una mano\"",
-      "bajada": "El actor de 'Midnight in Paris' habló de su experiencia junto al legendario intérprete y artista marcial chino durante el rodaje del wéstern 'Shanghai Kid'.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74707960/owen-wilson-jackie-chan-actor-incomodo-pelicula/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-20T06:01:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "3aafc7a077",
@@ -586,7 +616,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -599,7 +629,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -612,19 +642,6 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f282176c04",
-      "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
-      "bajada": "Es la mejor compañía del Ibex este año con una subida del 71%. Los analistas valoran que el conflicto en Irán se ha traducido en fortaleza financiera y en una mayor retribución al accionista",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T01:25:00-03:00",
       "puntaje": 38,
       "destacada": false,
       "resumen": ""
@@ -640,7 +657,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
     }
