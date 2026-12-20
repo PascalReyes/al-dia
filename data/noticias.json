@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T19:22:05-03:00",
+  "actualizado": "2026-12-20T20:21:46-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,9 +16,39 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T16:58:33-03:00",
-      "puntaje": 80,
+      "puntaje": 76,
       "destacada": true,
       "resumen": "El Senado de EEUU aprobó por unanimidad controles a la exportación de chips de IA hacia China, tras la polémica por el testimonio del CEO de Nvidia. La Cámara lo votaría el lunes."
+    },
+    {
+      "id": "2ca12a3c22",
+      "titulo": "Ximena Rincón: “Mi jefe es el presidente y Quiroz es mi compañero de trabajo. Ambos sabemos lo que pesa cada uno”",
+      "bajada": "La nueva ministra de Economía valora que el mandatario haya optado por incorporar figuras con mayor experiencia política a la primera línea de su equipo económico. Dice que no siempre ha estado de…",
+      "url": "https://www.latercera.com/politica/noticia/ximena-rincon-mi-jefe-es-el-presidente-y-quiroz-es-mi-companero-de-trabajo-ambos-sabemos-lo-que-pesa-cada-uno/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T06:00:00-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8496201746",
+      "titulo": "Anthropic llega al Nasdaq 100 con un alza de casi el 90% y Técnicas Reunidas vuelve al Ibex",
+      "bajada": "El laboratorio de inteligencia artificial se estrena el lunes en el índice tecnológico tras su debut en Bolsa hace un mes. La firma española de ingeniería sustituye a la filial de renovables de…",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/anthropic-llega-al-nasdaq-100-con-un-alza-de-casi-el-90-y-tecnicas-reunidas-vuelve-al-ibex.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Expansión"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T01:30:01-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "f4ab7a1357",
@@ -31,7 +61,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:58:09-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Gael Yeomans (FA) culpa a Quiroz del deterioro económico y pide su salida, y duda que el cambio de gabinete de Kast corrija el rumbo. Importa por el alza del desempleo."
     },
@@ -46,24 +76,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T21:36:46-03:00",
-      "puntaje": 71,
+      "puntaje": 67,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "662e1c10f9",
-      "titulo": "Abucheos al vicepresidente estadounidense JD Vance en una conferencia conservadora",
-      "bajada": "El político conservador desestima las críticas de “unos mocosos” en medio de la frustración por la debacle republicana en las elecciones de medio mandato",
-      "url": "https://elpais.com/us/2026-12-19/abucheos-al-vicepresidente-jd-vance-en-una-conferencia-conservadora.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T19:34:51-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "El Comando Sur informó de un ataque a una lancha en el Pacífico oriental con tres sobrevivientes, que serán enviados a Colombia. Es el quinto en tres semanas; suman al menos 253 muertos desde 2025."
     },
     {
       "id": "397b3fff33",
@@ -76,9 +91,61 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T12:10:35-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "El ministro del Trabajo, Diego Schalper, creará una mesa con Justicia por los despidos judicializados, que subieron de 28.507 causas en 2015 a 64.287 en 2025. Abrió revisar la ley de 40 horas."
+    },
+    {
+      "id": "3c4e78382a",
+      "titulo": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
+      "bajada": "La campaña militar de Estados Unidos contra supuestas narcolanchas, conocida como Operación Lanza del Sur, suma más de 250 muertos en 73 bombardeos en el Caribe y el Pacífico desde septiembre de…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T19:56:19-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "492febb731",
+      "titulo": "SpaceX aplaza recuperación de cohete Starship",
+      "bajada": "La compañía a cargo espera completar la histórica misión en los días siguientes, luego de reparar una fuga de propelentes.",
+      "url": "https://www.dw.com/es/spacex-aplaza-recuperación-de-cohete-starship/a-80268615?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T19:27:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d747b82cda",
+      "titulo": "Antón Díez (N26): “No buscamos guerra de remuneración, sino crear lealtad”",
+      "bajada": "A menudo se asocia a los neobancos con las generaciones más jóvenes y con la búsqueda rápida de la última oferta de rentabilidad para el ahorro. Leer",
+      "url": "https://www.expansion.com/podcasts/en-accion/2026/12/21/anton-diez-n26-buscamos-guerra-remuneracion-crear-lealtad.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T20:01:59-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6ad182eff3",
+      "titulo": "De Al Pacino a Rafa Nadal, cinco lecciones para gestionar el ahorro",
+      "bajada": "¿Qué tienen en común un icono de Hollywood, un escritor inmortal, una actriz de éxito, una leyenda del tenis y uno de los músicos más influyentes de la historia? Más allá de la fama y el éxito…",
+      "url": "https://www.expansion.com/inversion/2026/12/21/pacino-rafa-nadal-cinco-lecciones-gestionar-ahorro.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T20:05:41-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "9067889636",
@@ -89,22 +156,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T18:22:13-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "62de74fb7f",
-      "titulo": "En directo | Ucrania: cinco muertos en Zaporizhia por ataques rusos a cuatro días de la tregua navideña",
-      "bajada": "Los ataques rusos contra la ciudad ucraniana de Zaporizhia dejaron este domingo 20 de diciembre al menos cinco muertos y diez heridos, según el último balance de las autoridades locales. Por su…",
-      "url": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-20T10:48:27-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": "Ataques rusos dejaron al menos cinco muertos y diez heridos en Zaporizhia, a cuatro días de la tregua navideña. Zelenski dijo que Ucrania recibirá 9.850 millones de euros de la UE la próxima semana."
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Anglo American sigue sin fecha para frenar las descargas de solución de proceso al estero San Francisco, en Los Bronces. La faena sigue paralizada y el ministro de Minería criticó el poco avance."
     },
     {
       "id": "40e3e4ca63",
@@ -115,21 +169,21 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T18:01:00-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "9c4c5063ef",
-      "titulo": "\"Desperdiciaste 5 años de tu vida y yo lo hice en 20 minutos con ChatGPT\": el mayor miedo de cualquier desarrollador en Steam se ha cumplido y es una lástima",
-      "bajada": "El temor a que un cualquiera clone un videojuego en el que lleves trabajando mucho tiempo es absolutamente real, hasta el punto de que Steam ha decidido cancelar el próximo Steam Next Fest. El…",
-      "url": "https://www.vidaextra.com/conduccion/desperdiciaste-5-anos-tu-vida-yo-hice-20-minutos-chatgpt-mayor-miedo-cualquier-desarrollador-steam-se-ha-cumplido-lastima",
-      "fuente": "Vida Extra",
+      "id": "61023adab5",
+      "titulo": "Desciframos la publicación críptica de Robert Kiyosaki tras su salida de las criptomonedas",
+      "bajada": "Dos semanas después de anunciar que había vendido todas sus criptomonedas por miedo a la IA, Robert Kiyosaki publicó un mensaje extraño en X que dejó a miles de seguidores preguntándose qué quería…",
+      "url": "https://es.beincrypto.com/robert-kiyosaki-mensaje-cifrado-x-post-decodificado-salida-cripto/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T19:16:33-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "categoria": "cripto",
+      "publicado": "2026-12-20T19:09:08-03:00",
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -141,8 +195,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T17:29:19-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "Cuarenta alcaldes de la RM piden revisar los permisos ambientales y la RCA de Los Bronces tras otro derrame. Piden extender la paralización, autorizada por 10 días, hasta tener garantías técnicas."
     },
     {
@@ -154,9 +208,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T17:36:26-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "La SNA pide restablecer con urgencia el riego en el Mapocho tras el derrame de Los Bronces y exige que Anglo American asuma responsabilidades. Descarta riesgo por consumir frutas y hortalizas."
+    },
+    {
+      "id": "9c4c5063ef",
+      "titulo": "\"Desperdiciaste 5 años de tu vida y yo lo hice en 20 minutos con ChatGPT\": el mayor miedo de cualquier desarrollador en Steam se ha cumplido y es una lástima",
+      "bajada": "El temor a que un cualquiera clone un videojuego en el que lleves trabajando mucho tiempo es absolutamente real, hasta el punto de que Steam ha decidido cancelar el próximo Steam Next Fest. El…",
+      "url": "https://www.vidaextra.com/conduccion/desperdiciaste-5-anos-tu-vida-yo-hice-20-minutos-chatgpt-mayor-miedo-cualquier-desarrollador-steam-se-ha-cumplido-lastima",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T19:16:33-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El estudio Rozz Games denuncia que una copia gratis de su juego SPGP, hecha con ChatGPT en 20 minutos, apareció tras cinco años de desarrollo. Lanzará la versión 1.0 en enero y dejará la industria."
     },
     {
       "id": "7f25014350",
@@ -167,22 +234,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T16:16:41-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "En entrevista con Corriere della Sera, Bachelet admite que el progresismo no resolvió desigualdad ni inseguridad y advierte que la democracia está en crisis; llama a articular a la centroizquierda."
-    },
-    {
-      "id": "59876ea9b6",
-      "titulo": "Steam necesitaba Internet para algo que no tenía ningún sentido. Valve lo ha solucionado y trae más buenas noticias para los PC consolizados portátiles",
-      "bajada": "Uno de los grandes ventajas de Steam Deck es la posibilidad de llevarnos nuestra biblioteca de juegos de PC a cualquier parte para jugar donde queramos, aunque hay algunas situaciones en las que la…",
-      "url": "https://www.3djuegos.com/pc/noticias/steam-necesitaba-internet-para-algo-que-no-tenia-ningun-sentido-valve-ha-solucionado-trae-buenas-noticias-para-pc-consolizados-portatiles",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T18:24:19-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "0b7e2b82f3",
@@ -195,7 +249,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-20T08:01:13-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Jackson quitó de El retorno del rey el epílogo del libro (El Saneamiento de la Comarca) por anticlimático; la muerte de Saruman solo quedó en la versión extendida, lo que molestó a Christopher Lee."
     },
@@ -208,22 +262,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T15:37:31-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un nuevo derrame de Anglo American en Los Bronces contamina el Mapocho. Parlamentarios presentan denuncias penales y exigen responsabilidades por el riesgo sanitario."
     },
     {
-      "id": "8ff9f5b31b",
-      "titulo": "'Vengadores: Doomsday' es tan caótica como su modelo de producción marcado por la improvisación, los parones y las luchas entre actores",
-      "bajada": "A pesar de que tiene sus férreos defensores, escudados con fuerza tras argumentos como \"está hecha para fans\", \"se ha creado así para que parezca un cómic\" o \"no está hecha para ser Ciudadano Kane\"…",
-      "url": "https://www.espinof.com/divulgacion/vengadores-doomsday-caotica-como-su-modelo-produccion-marcado-improvisacion-parones-luchas-actores",
-      "fuente": "Espinof",
+      "id": "59876ea9b6",
+      "titulo": "Steam necesitaba Internet para algo que no tenía ningún sentido. Valve lo ha solucionado y trae más buenas noticias para los PC consolizados portátiles",
+      "bajada": "Uno de los grandes ventajas de Steam Deck es la posibilidad de llevarnos nuestra biblioteca de juegos de PC a cualquier parte para jugar donde queramos, aunque hay algunas situaciones en las que la…",
+      "url": "https://www.3djuegos.com/pc/noticias/steam-necesitaba-internet-para-algo-que-no-tenia-ningun-sentido-valve-ha-solucionado-trae-buenas-noticias-para-pc-consolizados-portatiles",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-20T18:01:10-03:00",
-      "puntaje": 55,
+      "categoria": "gaming",
+      "publicado": "2026-12-20T18:24:19-03:00",
+      "puntaje": 53,
       "destacada": false,
-      "resumen": "Según Vulture, el rodaje de Vengadores: Doomsday se basó en la improvisación, con escenas escritas a último minuto y actores en espera mientras se reescribía. Su estreno recaudó unos US$365 millones."
+      "resumen": "Desde la actualización del 16 de diciembre, Steam permite activar el modo sin conexión aunque no haya Internet, en PC y Steam Deck. SteamOS 3.10.3 Preview mejora el rendimiento en portátiles AMD."
     },
     {
       "id": "f661cc4d2d",
@@ -236,7 +290,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-20T05:30:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -249,7 +303,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T15:42:32-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El ministro de Minería, Daniel Mas, visitó Los Bronces tras la paralización por vertidos al Mapocho, criticó el poco avance de Anglo American y anunció un comité de expertos para la emergencia."
     },
@@ -262,9 +316,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T17:01:12-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Tras una filtración en Creditilia con DNI e IBAN de solicitantes, la AEPD aconseja denunciar, ejercer el derecho de acceso, revisar CIRBE y registros de morosos y pedir suprimir datos indebidos."
+    },
+    {
+      "id": "8ff9f5b31b",
+      "titulo": "'Vengadores: Doomsday' es tan caótica como su modelo de producción marcado por la improvisación, los parones y las luchas entre actores",
+      "bajada": "A pesar de que tiene sus férreos defensores, escudados con fuerza tras argumentos como \"está hecha para fans\", \"se ha creado así para que parezca un cómic\" o \"no está hecha para ser Ciudadano Kane\"…",
+      "url": "https://www.espinof.com/divulgacion/vengadores-doomsday-caotica-como-su-modelo-produccion-marcado-improvisacion-parones-luchas-actores",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-20T18:01:10-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Según Vulture, el rodaje de Vengadores: Doomsday se basó en la improvisación, con escenas escritas a último minuto y actores en espera mientras se reescribía. Su estreno recaudó unos US$365 millones."
     },
     {
       "id": "b59695189e",
@@ -275,7 +342,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T17:00:19-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El mercado cripto cerró mixto: seis de las diez mayores subieron. Venice Token lideró con +11,84 %, Bitcoin cedió 0,17 % y Bittensor cayó 2,48 %."
     },
@@ -288,9 +355,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T17:07:29-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El estudio Rozz Games dice que alguien copió su juego de carreras con ChatGPT en 20 minutos y lo difundió gratis. Lanzará la versión 1.0 en enero de 2027 y dejará la industria en febrero."
+    },
+    {
+      "id": "d699e31474",
+      "titulo": "Scarlett Johansson confiesa el motivo que le llevó a fichar por 'The Batman: Parte II': \"Llevaba mucho tiempo intentándolo\"",
+      "bajada": "Después de que su Natasha Romanov pasara a mejor vida en el Universo Cinematográfico de Marvel , muchos pensamos que no volveríamos a ver a Scarlett Johansson sumergiéndose de nuevo en los…",
+      "url": "https://www.espinof.com/actores-y-actrices/scarlett-johansson-confiesa-motivo-que-le-llevo-a-fichar-the-batman-parte-ii-llevaba-mucho-tiempo-intentandolo",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-20T17:01:12-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Johansson se une a The Batman: Parte II sobre todo para trabajar con Robert Pattinson, algo que buscaba hace tiempo. La película, dirigida por Matt Reeves, se estrenaría el 18 de febrero de 2028."
     },
     {
       "id": "197e7219d3",
@@ -301,7 +381,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Los calambres nocturnos del gemelo se deben más a fatiga muscular y falla nerviosa pasajera que a falta de electrolitos. Los estudios no ven beneficio claro del magnesio; estirar a diario es lo mejor."
     },
@@ -314,7 +394,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Elle Fanning y Gus Wenner, presidente ejecutivo de la empresa de Rolling Stone, anunciaron su compromiso en Instagram tras unos tres años de relación. Ella estrenará The Nightingale en marzo de 2027."
     },
@@ -327,22 +407,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T17:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Beyond White Space (2018), en Prime Video, es un Moby Dick espacial: dos hermanos en 2150 intentan cazar una criatura gigante. El crítico la ve entretenida, con buena premisa pero mal ejecutada."
-    },
-    {
-      "id": "d699e31474",
-      "titulo": "Scarlett Johansson confiesa el motivo que le llevó a fichar por 'The Batman: Parte II': \"Llevaba mucho tiempo intentándolo\"",
-      "bajada": "Después de que su Natasha Romanov pasara a mejor vida en el Universo Cinematográfico de Marvel , muchos pensamos que no volveríamos a ver a Scarlett Johansson sumergiéndose de nuevo en los…",
-      "url": "https://www.espinof.com/actores-y-actrices/scarlett-johansson-confiesa-motivo-que-le-llevo-a-fichar-the-batman-parte-ii-llevaba-mucho-tiempo-intentandolo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-20T17:01:12-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Johansson se une a The Batman: Parte II sobre todo para trabajar con Robert Pattinson, algo que buscaba hace tiempo. La película, dirigida por Matt Reeves, se estrenaría el 18 de febrero de 2028."
     },
     {
       "id": "5094be4440",
@@ -353,22 +420,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T15:31:10-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "En una tumba japonesa del siglo V se halló un plato de vidrio azul con composición casi idéntica al vidrio romano. Sugiere comercio de larga distancia, probablemente por la Ruta de la Seda."
-    },
-    {
-      "id": "9f9dbfda3b",
-      "titulo": "Nintendo tiene una idea para que los juegos ocupen menos, y podría ser una gran noticia para los fans del formato físico de Switch 2",
-      "bajada": "Uno de los grandes problemas a los que se enfrenta la Nintendo Switch 2 tiene que ver con el almacenamiento de los videojuegos . Los cartuchos de mayor capacidad están limitados a 64 GB , y en los…",
-      "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/nintendo-tiene-idea-juegos-ocupen-podria-ser-gran-noticia-para-fans-formato-fisico-switch-2",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T15:45:12-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Una patente de Nintendo describe compresión sin pérdida con redes neuronales para que más datos quepan en cartuchos de Switch 2, hoy limitados a 64 GB. Es solo una patente y no hay certeza de uso."
     },
     {
       "id": "d9b49608f2",
@@ -379,22 +433,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T11:46:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Juan Luis Castro (PS) dejó la jefatura de su comité tras anular, sin consultar, permisos de dos senadores en una votación clave. Él lo considera legítimo; Fiscalía investiga."
-    },
-    {
-      "id": "b23e0b0474",
-      "titulo": "Criteria: aprobación del Presidente Kast marca un 19% y desaprobación se ubica en 72%",
-      "bajada": "En tanto, los niveles de decepción y la percepción de improvisación del gobierno aumentaron, mientras el desempleo se posiciona como la principal prioridad de los chilenos y hay un retroceso…",
-      "url": "https://www.latercera.com/politica/noticia/criteria-aprobacion-del-presidente-kast-marca-un-19-y-desaprobacion-se-ubica-en-72/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T12:04:42-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Encuesta Criteria: Kast tiene 19% de aprobación y 72% de desaprobación. El desempleo es la mayor preocupación y las expectativas para 2027 bajan, lo que refleja malestar."
     },
     {
       "id": "c7ac172ba5",
@@ -405,7 +446,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T15:01:10-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Danone Nutricia y ARTIS Development quieren usar IA en TAC de pacientes con cáncer para detectar antes la desnutrición. El software aún requiere marcado CE para llegar a hospitales españoles."
     },
@@ -418,7 +459,33 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T15:26:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9f9dbfda3b",
+      "titulo": "Nintendo tiene una idea para que los juegos ocupen menos, y podría ser una gran noticia para los fans del formato físico de Switch 2",
+      "bajada": "Uno de los grandes problemas a los que se enfrenta la Nintendo Switch 2 tiene que ver con el almacenamiento de los videojuegos . Los cartuchos de mayor capacidad están limitados a 64 GB , y en los…",
+      "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/nintendo-tiene-idea-juegos-ocupen-podria-ser-gran-noticia-para-fans-formato-fisico-switch-2",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T15:45:12-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Una patente de Nintendo describe compresión sin pérdida con redes neuronales para que más datos quepan en cartuchos de Switch 2, hoy limitados a 64 GB. Es solo una patente y no hay certeza de uso."
+    },
+    {
+      "id": "d4ef2839bc",
+      "titulo": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
+      "bajada": "El banco incorpora una nueva cláusula en los contratos en la que afirma que no será responsable de las actuaciones o errores de los agentes de inteligencia artificial",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T13:35:16-03:00",
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -431,7 +498,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T14:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Investigadores de Sungkyunkwan y Caltech crearon FOOD, un parche sensor que con aprendizaje automático estima la calidad de un alimento al tocarlo. Es un prototipo publicado en Nature Food."
     },
@@ -444,22 +511,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T15:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Los editores de 3DJuegos listan los 25 mejores juegos de 2026, encabezados por GTA VI y el remake de Zelda: Ocarina of Time, en un año con tantos lanzamientos que cuesta ponerse al día."
-    },
-    {
-      "id": "d4ef2839bc",
-      "titulo": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
-      "bajada": "El banco incorpora una nueva cláusula en los contratos en la que afirma que no será responsable de las actuaciones o errores de los agentes de inteligencia artificial",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T13:35:16-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "7b021a89b3",
@@ -470,7 +524,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T11:59:20-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "OpenAI publicó un trabajo de 896 páginas que afirma probar una conjetura sobre curvas elípticas, un Problema del Milenio. No afecta a Bitcoin: su criptografía usa otro tipo de curva."
     },
@@ -483,7 +537,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T12:31:13-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Siete IAs auditaron un entorno AWS vulnerable con señuelos de juegos clásicos. Se distrajeron, tardaron más y gastaron más, lo que podría frenar ataques automatizados."
     },
@@ -496,22 +550,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T12:55:31-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Giuseppe Crescimanno propone frases de 36 o 48 palabras para wallets de Bitcoin. Usar solo una mitad podría mostrar saldo cero, aunque los fondos sigan ahí. Sigue en debate."
-    },
-    {
-      "id": "ad2ab44232",
-      "titulo": "Ethereum debate su soporte cuántico ante peticiones de firmas",
-      "bajada": "🆕 Empresas del ecosistema piden a Ethereum flexibilidad en firmas postcuánticas por costes de gas y cumplimiento regulatorio frente a la futura computación cuántica.",
-      "url": "https://news.bit2me.com/ethereum-debate-soporte-cuantico-firmas-postcuanticas/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T13:00:20-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Empresas cripto piden a Ethereum más margen para algoritmos resistentes a ordenadores cuánticos, por motivos de gas y normativa. Se discute leanSPHINCS frente a ML-DSA."
     },
     {
       "id": "feda09b717",
@@ -522,7 +563,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T22:45:52-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Pese a que el MSCI China cayó 23% en 2026 frente a alzas previstas de hasta 20%, grandes bancos de Wall Street proyectan una recuperación en 2027, con objetivos más bajos que los anteriores."
     },
@@ -535,7 +576,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Muse, la herramienta de Meta, permite crear felicitaciones navideñas en video o imagen desde WhatsApp. La cuenta gratuita tendría un límite semanal de unas 16 piezas de video o 200 de imagen."
     },
@@ -548,22 +589,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
-    },
-    {
-      "id": "73de3d9750",
-      "titulo": "Herramienta de hackeo con IA china dispara los ciberataques a bancos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/herramienta-china-de-hackeo-con-ia-dispara-los-ciberataques-a-bancos-globales-3970867",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T08:01:29-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": "Según el WSJ, la herramienta china de hackeo con IA Artex, de código abierto, fue adoptada por grupos criminales. CrowdStrike registró 457 ataques asistidos por IA en noviembre, frente a 5 en julio."
+      "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
     },
     {
       "id": "4e97487453",
@@ -574,7 +602,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T07:01:10-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Adobe se apoyó en la dificultad de Photoshop, pero la IA permite editar imágenes con una instrucción de texto. La acción de Adobe cayó en cinco años y su CEO dejó el cargo en marzo."
     },
@@ -587,22 +615,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Riley Walz usó una IA para cursar su carrera en una universidad de Utah, con clases y videollamadas. Aprobó 22 asignaturas y obtuvo el título en septiembre."
-    },
-    {
-      "id": "cad0b42a42",
-      "titulo": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-anthropic-como-favorita-microsoft-como-oportunidad-de-compra-3970856",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T06:00:10-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "Morgan Stanley prefiere a Anthropic (objetivo 175 US$) y JPMorgan ve a Microsoft como oportunidad de compra (625 US$). Citi sube a 400 US$ su objetivo para Apple."
     },
     {
       "id": "3aafc7a077",
@@ -613,7 +628,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": ""
     },
@@ -626,7 +641,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": ""
     },
@@ -639,33 +654,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "34a3391dbf",
-      "titulo": "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petróleo en 2027",
-      "bajada": "Ashok Varadhan, codirector de Global Banking & Markets del banco de inversión, espera que el dólar mantenga su fortaleza y que el crudo vuelva a los niveles previos al conflicto en Irán.",
-      "url": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T04:00:00-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": "Ashok Varadhan, de Goldman Sachs, prevé buen desempeño de bonos y acciones en 2027, un dólar fuerte y un petróleo que volvería a niveles previos al conflicto en Irán si este se resuelve."
-    },
-    {
-      "id": "bd054351e3",
-      "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
-      "bajada": "Hay nueve imputados, según la Fiscalía de París, que ha abierto una investigación por ciberataque, robo en banda organizada y blanqueo",
-      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+      "id": "fb37741a9a",
+      "titulo": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
+      "bajada": "La operación incluye un pacto laboral para proteger a los 8.000 trabajadores de la compañía propiedad de Patrick Drahi",
+      "url": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
       "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-20T10:25:29-03:00",
-      "puntaje": 32,
+      "publicado": "2026-12-20T09:58:57-03:00",
+      "puntaje": 30,
       "destacada": false,
       "resumen": ""
     }
