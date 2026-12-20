@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T16:57:21-03:00",
+  "actualizado": "2026-12-20T17:21:30-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T21:58:00-03:00",
-      "puntaje": 76,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -30,9 +30,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T16:16:41-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": true,
-      "resumen": ""
+      "resumen": "En entrevista con Corriere della Sera, Bachelet admite que el progresismo no resolvió desigualdad ni inseguridad y advierte que la democracia está en crisis; llama a articular a la centroizquierda."
     },
     {
       "id": "0b7e2b82f3",
@@ -45,9 +45,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-20T08:01:13-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Jackson quitó de El retorno del rey el epílogo del libro (El Saneamiento de la Comarca) por anticlimático; la muerte de Saruman solo quedó en la versión extendida, lo que molestó a Christopher Lee."
     },
     {
       "id": "f4ab7a1357",
@@ -60,9 +60,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:58:09-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "Gael Yeomans (FA) culpa a Quiroz del deterioro económico y pide su salida, y duda que el cambio de gabinete de Kast corrija el rumbo. Importa por el alza del desempleo."
+    },
+    {
+      "id": "6f02aa9f60",
+      "titulo": "EEUU se blinda tras polémico caso del CEO de Nvidia: Senado aprueba controles a la exportación de chips para limitar el acceso de China",
+      "bajada": "Tras el reciente testimonio del director ejecutivo de Nvidia, Jensen Huang, ante el comité bancario del Senado, aumentó el apoyo bipartidista a la imposición de restricciones más severas a la…",
+      "url": "http://www.df.cl/internacional/politica/eeuu-se-blinda-tras-polemico-caso-del-ceo-de-nvidia-senado-aprueba",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-20T16:58:33-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "0e68470d5f",
@@ -73,7 +86,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T15:37:31-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "Un nuevo derrame de Anglo American en Los Bronces contamina el Mapocho. Parlamentarios presentan denuncias penales y exigen responsabilidades por el riesgo sanitario."
     },
@@ -86,21 +99,19 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T16:06:45-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Hombres armados dispararon contra unas 30 personas en Quinchía, Risaralda. Hay ocho muertos y siete heridos; no se ha atribuido a un grupo y se ofrece recompensa de hasta 60 millones de pesos."
     },
     {
-      "id": "f661cc4d2d",
-      "titulo": "Así ha conseguido 'Vengadores: Doomsday' cumplir el sueño de millones de fans juntando a los dos personajes más queridos de Marvel",
-      "bajada": "‘Vengadores: Doomsday’ reúne a dos iconos de Marvel en un encuentro largamente esperado por los fans y arranca con el mejor estreno de la historia en España.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74741663/vengadores-doomsday-hugh-jackman-tobey-maguire-pelicula-marvel/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [
-        "Espinof"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-20T05:30:00-03:00",
+      "id": "ef29b83c76",
+      "titulo": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+      "bajada": "En las últimas semanas hemos conocido varios incidentes de seguridad que han afectado a empresas que operan en España, entre ellas la plataforma de pagos Redsys . Quizás hayas recibido algún correo…",
+      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T17:01:12-03:00",
       "puntaje": 61,
       "destacada": true,
       "resumen": ""
@@ -114,21 +125,49 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T15:42:32-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": "El ministro de Minería, Daniel Mas, visitó Los Bronces tras la paralización por vertidos al Mapocho, criticó el poco avance de Anglo American y anunció un comité de expertos para la emergencia."
+    },
+    {
+      "id": "b59695189e",
+      "titulo": "Resumen cripto del 20 de diciembre: mercado mixto, Venice Token +12 %",
+      "bajada": "🆕 Mercado mixto: 6 de las 10 mayores criptomonedas suben y 4 caen en las últimas 24 horas. Venice Token lidera las subidas (+11,84%) y Bitcoin cede un 0,17% hast…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-20/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-20T17:00:19-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "02a48dd5a4",
-      "titulo": "Ataque a tiros contra simpatizantes de Hezbolá deja al menos un muerto",
-      "bajada": "El Ejército del Líbano informó que el autor de los disparos fue detenido, aunque no se revelò su identidad ni a qué grupo político o religioso pertenece.",
-      "url": "https://www.dw.com/es/ataque-a-tiros-contra-simpatizantes-de-hezbolá-deja-al-menos-un-muerto/a-80268340?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "6789c0b7f2",
+      "titulo": "Lleva 5 años creando su videojuego y alguien lo ha copiado en 20 minutos con ChatGPT. Ahora quiere dejar la industria",
+      "bajada": "Hace unos días, un desarrollador independiente llamado Rozz Games reafirmó su compromiso de terminar SPGP Super Polygon Grand Prix , su videojuego de carreras, sin recurrir a la inteligencia…",
+      "url": "https://www.3djuegos.com/pc/noticias/lleva-5-anos-creando-su-videojuego-alguien-ha-copiado-20-minutos-chatgpt-ahora-quiere-dejar-industria",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-20T15:06:00-03:00",
+      "categoria": "gaming",
+      "publicado": "2026-12-20T17:07:29-03:00",
       "puntaje": 60,
-      "destacada": true,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f661cc4d2d",
+      "titulo": "Así ha conseguido 'Vengadores: Doomsday' cumplir el sueño de millones de fans juntando a los dos personajes más queridos de Marvel",
+      "bajada": "‘Vengadores: Doomsday’ reúne a dos iconos de Marvel en un encuentro largamente esperado por los fans y arranca con el mejor estreno de la historia en España.",
+      "url": "https://www.fotogramas.es/noticias-cine/a74741663/vengadores-doomsday-hugh-jackman-tobey-maguire-pelicula-marvel/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [
+        "Espinof"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-20T05:30:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -142,9 +181,35 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T11:45:58-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "Diego Schalper, nuevo ministro del Trabajo, revisará la Ley de 40 Horas para evaluar sus efectos y posibles ajustes, con una cesantía cercana al 10% como urgencia."
+    },
+    {
+      "id": "02a48dd5a4",
+      "titulo": "Ataque a tiros contra simpatizantes de Hezbolá deja al menos un muerto",
+      "bajada": "El Ejército del Líbano informó que el autor de los disparos fue detenido, aunque no se revelò su identidad ni a qué grupo político o religioso pertenece.",
+      "url": "https://www.dw.com/es/ataque-a-tiros-contra-simpatizantes-de-hezbolá-deja-al-menos-un-muerto/a-80268340?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T15:06:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d699e31474",
+      "titulo": "Scarlett Johansson confiesa el motivo que le llevó a fichar por 'The Batman: Parte II': \"Llevaba mucho tiempo intentándolo\"",
+      "bajada": "Después de que su Natasha Romanov pasara a mejor vida en el Universo Cinematográfico de Marvel , muchos pensamos que no volveríamos a ver a Scarlett Johansson sumergiéndose de nuevo en los…",
+      "url": "https://www.espinof.com/actores-y-actrices/scarlett-johansson-confiesa-motivo-que-le-llevo-a-fichar-the-batman-parte-ii-llevaba-mucho-tiempo-intentandolo",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-20T17:01:12-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "197e7219d3",
@@ -155,9 +220,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los calambres nocturnos del gemelo se deben más a fatiga muscular y falla nerviosa pasajera que a falta de electrolitos. Los estudios no ven beneficio claro del magnesio; estirar a diario es lo mejor."
     },
     {
       "id": "591e2b0381",
@@ -168,7 +233,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Elle Fanning y Gus Wenner, presidente ejecutivo de la empresa de Rolling Stone, anunciaron su compromiso en Instagram tras unos tres años de relación. Ella estrenará The Nightingale en marzo de 2027."
+    },
+    {
+      "id": "b19d9315ea",
+      "titulo": "Hoy en 'streaming': una buena dosis de acción con Josh Harnett en una mezcla entre 'John Wick' y 'Bullet Train'",
+      "bajada": "¿Qué puede pasar a bordo de un avión? Aparentemente, muchas cosas. Puedes disfrutar de esta cinta en Movistar Plus",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237923/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-20T16:30:00-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -181,7 +259,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T14:03:28-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Unos 150.000 simpatizantes de Hezbolá marcharon en Beirut contra el Gobierno de Salam. Un tiroteo posterior dejó dos muertos; el grupo anunció que seguirá movilizándose, a veces sin aviso."
     },
@@ -194,22 +272,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T15:31:10-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ce805ca046",
-      "titulo": "BitGo supera a Coinbase, custodio de Bitcoin de BlackRock, por 0.8 puntos",
-      "bajada": "BitGo lidera a Coinbase, custodio del fondo de Bitcoin de BlackRock, por 0,8 puntos en la Clasificación del BeInCrypto Live Index de 21 custodios de criptoactivos. El post BitGo supera a Coinbase…",
-      "url": "https://es.beincrypto.com/bitgo-supera-a-coinbase-principal-custodio-cripto/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T15:26:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "En una tumba japonesa del siglo V se halló un plato de vidrio azul con composición casi idéntica al vidrio romano. Sugiere comercio de larga distancia, probablemente por la Ruta de la Seda."
     },
     {
       "id": "9f9dbfda3b",
@@ -220,9 +285,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T15:45:12-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Una patente de Nintendo describe compresión sin pérdida con redes neuronales para que más datos quepan en cartuchos de Switch 2, hoy limitados a 64 GB. Es solo una patente y no hay certeza de uso."
     },
     {
       "id": "752378b2de",
@@ -233,9 +298,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En su crítica de la cinta de Andy Serkis sobre la rebelión en la granja, Espinof nota que los animales jóvenes nunca crecen pese al paso de las estaciones, un fallo de guion que podría justificarse."
     },
     {
       "id": "c7ac172ba5",
@@ -246,37 +311,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T15:01:10-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Danone Nutricia y ARTIS Development quieren usar IA en TAC de pacientes con cáncer para detectar antes la desnutrición. El software aún requiere marcado CE para llegar a hospitales españoles."
     },
     {
-      "id": "4924ef52c0",
-      "titulo": "John Wayne llegó en 1963 a España a bordo de su yate para rodar una película y se pasó el verano disfrutando de nuestras costas",
-      "bajada": "En agosto de 1963, John Wayne visita el puerto de Barcelona . El actor llega en el Wild Goose. Procedía de Palma de Mallorca. Su siguiente parada prevista era Marsella. Con él viajaban su mujer…",
-      "url": "https://www.genbeta.com/celebrities/john-wayne-llego-1963-a-espana-a-bordo-su-yate-para-rodar-pelicula-se-paso-verano-disfrutando-nuestras-costas",
-      "fuente": "Genbeta",
+      "id": "ce805ca046",
+      "titulo": "BitGo supera a Coinbase, custodio de Bitcoin de BlackRock, por 0.8 puntos",
+      "bajada": "BitGo lidera a Coinbase, custodio del fondo de Bitcoin de BlackRock, por 0,8 puntos en la Clasificación del BeInCrypto Live Index de 21 custodios de criptoactivos. El post BitGo supera a Coinbase…",
+      "url": "https://es.beincrypto.com/bitgo-supera-a-coinbase-principal-custodio-cripto/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T15:01:10-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "En 1963 John Wayne llegó a Barcelona en su yate Wild Goose y luego volvió para rodar 'El fabuloso mundo del circo' en Barcelona y Madrid, con Rita Hayworth y bajo taquilla."
-    },
-    {
-      "id": "aa02b24cd3",
-      "titulo": "10 estrenos en Netflix: esta semana, uno de los grandes estrenos del año y el regreso de una de sus series más queridas",
-      "bajada": "Todas las series y películas que se estrenan en Netflix en la semana del 21 al 27 de diciembre",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237952/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-20T03:00:00-03:00",
+      "categoria": "cripto",
+      "publicado": "2026-12-20T15:26:00-03:00",
       "puntaje": 54,
       "destacada": false,
-      "resumen": "Netflix estrena en Navidad la secuela de Érase una vez en... Hollywood con Brad Pitt y la temporada final de Emily en París, que cierra la serie."
+      "resumen": ""
     },
     {
       "id": "369d16d43d",
@@ -287,22 +337,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T13:31:12-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La ministra de Medio Ambiente acusa a Anglo American de incumplir su resolución ambiental por descargas de Los Bronces al Mapocho. Los vertimientos bajaron, pero aún no terminan."
-    },
-    {
-      "id": "419309784d",
-      "titulo": "Reto visual: el inteligente detalle del que solo un verdadero fan de 'Crepúsculo' se daría cuenta",
-      "bajada": "La primera película de la saga cinematográfica inspirada en las novelas de Stephenie Meyer esconde un guiño al material original que solo los más fieles fans captaron",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237894/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-20T15:30:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "bdf2b65763",
@@ -315,7 +352,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "José De Gregorio atribuye la recesión y el desempleo cercano al 10% a la gestión del gobierno y apunta al ministro Quiroz. Valora el subsidio al empleo y cree que la alza de tasas pudo esperar."
     },
@@ -328,9 +365,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:04:42-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Encuesta Criteria: Kast tiene 19% de aprobación y 72% de desaprobación. El desempleo es la mayor preocupación y las expectativas para 2027 bajan, lo que refleja malestar."
+    },
+    {
+      "id": "74c1b32d83",
+      "titulo": "Sudafricanos refugiados en EE.UU.: esperanza y arrepentimiento",
+      "bajada": "El Programa de Admisión de Refugiados de Estados Unidos generó gran controversia debido a su decisión de recibir a afrikáneres procedentes de Sudáfrica. Las experiencias de estos han sido disímiles.",
+      "url": "https://www.dw.com/es/sudafricanos-refugiados-en-ee-uu-esperanza-y-arrepentimiento/a-80267826?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T12:32:00-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "d87e4c77d5",
@@ -341,7 +391,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T14:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Investigadores de Sungkyunkwan y Caltech crearon FOOD, un parche sensor que con aprendizaje automático estima la calidad de un alimento al tocarlo. Es un prototipo publicado en Nature Food."
     },
@@ -354,7 +404,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T15:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Los editores de 3DJuegos listan los 25 mejores juegos de 2026, encabezados por GTA VI y el remake de Zelda: Ocarina of Time, en un año con tantos lanzamientos que cuesta ponerse al día."
     },
@@ -367,22 +417,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T11:46:26-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Juan Luis Castro (PS) dejó la jefatura de su comité tras anular, sin consultar, permisos de dos senadores en una votación clave. Él lo considera legítimo; Fiscalía investiga."
-    },
-    {
-      "id": "acb95238dd",
-      "titulo": "Inteligencia de EE. UU. apunta a Rusia por la explosión en una fábrica de Serbia, según el NYT",
-      "bajada": "El sábado 12 de diciembre, al menos 13 personas murieron tras una serie de explosiones en una fábrica de explosivos en Serbia. Mientras vecinos, voluntarios y autoridades trabajan para atender a los…",
-      "url": "https://www.france24.com/es/video/20261220-inteligencia-de-ee-uu-apunta-a-rusia-como-responsable-de-explosi%C3%B3n-en-f%C3%A1brica-de-serbia",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-20T12:12:18-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "2691613b50",
@@ -393,7 +430,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T12:33:59-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -406,7 +443,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T13:35:16-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -419,7 +456,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T11:59:20-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "OpenAI publicó un trabajo de 896 páginas que afirma probar una conjetura sobre curvas elípticas, un Problema del Milenio. No afecta a Bitcoin: su criptografía usa otro tipo de curva."
     },
@@ -432,7 +469,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T14:21:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Epic Games Store regala Graveyard Keeper, simulador macabro de gestionar un cementerio medieval, hasta el 21 de diciembre a las 17:00. Queda en la biblioteca para siempre."
     },
@@ -458,7 +495,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T12:55:31-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Giuseppe Crescimanno propone frases de 36 o 48 palabras para wallets de Bitcoin. Usar solo una mitad podría mostrar saldo cero, aunque los fondos sigan ahí. Sigue en debate."
     },
@@ -471,7 +508,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T13:00:20-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Empresas cripto piden a Ethereum más margen para algoritmos resistentes a ordenadores cuánticos, por motivos de gas y normativa. Se discute leanSPHINCS frente a ML-DSA."
     },
@@ -484,35 +521,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T13:01:09-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "En el capítulo 1202 de One Piece, Imu engaña a Shuri con el Domi Reversi y ella acaba matando a su padre. Luego le ofrece un pacto que la hace inmortal."
-    },
-    {
-      "id": "eba04e229c",
-      "titulo": "Un experto nuclear explica cuánto tiempo deberías permanecer en un búnker, como en Fallout, en caso de desastre",
-      "bajada": "Tanto en la serie de Fallout como en sus videojuegos , así como en otras producciones similares, se nos presentan unos búnkeres diseñados para mantener la vida humana durante décadas , incluso más…",
-      "url": "https://www.3djuegos.com/3djuegos-trivia/noticias/experto-nuclear-explica-cuanto-tiempo-deberias-permanecer-bunker-como-fallout-caso-desastre",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T13:18:56-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Según el historiador nuclear Alex Wellerstein, los refugios reales no duran un siglo como en Fallout: la estadía suele ser de dos semanas o menos, y no protegen de una explosión directa."
-    },
-    {
-      "id": "6e46ddc29d",
-      "titulo": "Nueva norma en Brasil limita cuándo puedes usar el dinero que recibes en tu cuenta",
-      "bajada": "El Banco Central restringirá la disponibilidad de fondos recibidos durante las noches, los fines de semana y los días feriados. La nota Nueva norma en Brasil limita cuándo puedes usar el dinero que…",
-      "url": "https://www.criptonoticias.com/regulacion/nueva-norma-brasil-limita-cuando-puedes-usar-dinero/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T12:19:00-03:00",
       "puntaje": 47,
       "destacada": false,
-      "resumen": "Desde el 1 de marzo de 2027, Brasil limita el uso de fondos recibidos de noche, fines de semana o feriados (tope de 7.000 reales para personas). La medida también afecta al dinero legítimo."
+      "resumen": "En el capítulo 1202 de One Piece, Imu engaña a Shuri con el Domi Reversi y ella acaba matando a su padre. Luego le ofrece un pacto que la hace inmortal."
     },
     {
       "id": "feda09b717",
@@ -523,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T22:45:52-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Pese a que el MSCI China cayó 23% en 2026 frente a alzas previstas de hasta 20%, grandes bancos de Wall Street proyectan una recuperación en 2027, con objetivos más bajos que los anteriores."
     },
@@ -536,7 +547,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Muse, la herramienta de Meta, permite crear felicitaciones navideñas en video o imagen desde WhatsApp. La cuenta gratuita tendría un límite semanal de unas 16 piezas de video o 200 de imagen."
     },
@@ -549,7 +560,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
     },
@@ -562,7 +573,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T08:01:29-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Según el WSJ, la herramienta china de hackeo con IA Artex, de código abierto, fue adoptada por grupos criminales. CrowdStrike registró 457 ataques asistidos por IA en noviembre, frente a 5 en julio."
     },
@@ -575,7 +586,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T07:01:10-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Adobe se apoyó en la dificultad de Photoshop, pero la IA permite editar imágenes con una instrucción de texto. La acción de Adobe cayó en cinco años y su CEO dejó el cargo en marzo."
     },
@@ -617,19 +628,6 @@
       "puntaje": 36,
       "destacada": false,
       "resumen": "Ashok Varadhan, de Goldman Sachs, prevé buen desempeño de bonos y acciones en 2027, un dólar fuerte y un petróleo que volvería a niveles previos al conflicto en Irán si este se resuelve."
-    },
-    {
-      "id": "bd054351e3",
-      "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
-      "bajada": "Hay nueve imputados, según la Fiscalía de París, que ha abierto una investigación por ciberataque, robo en banda organizada y blanqueo",
-      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-20T10:25:29-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "3aafc7a077",
