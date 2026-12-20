@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T23:21:33-03:00",
+  "actualizado": "2026-12-20T00:21:23-03:00",
   "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,11 +12,12 @@
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Ex-Ante",
-        "El País América"
+        "El País América",
+        "Cooperativa"
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T09:54:54-03:00",
-      "puntaje": 75,
+      "puntaje": 87,
       "destacada": true,
       "resumen": "Tras otra descarga de efluentes ácidos al estero San Francisco, afluente del Mapocho, la SMA pidió al Tribunal Ambiental paralizar por 30 días la faena de Los Bronces."
     },
@@ -27,26 +28,14 @@
       "url": "https://elpais.com/us/2026-12-19/ee-uu-ataca-una-supuesta-narcolancha-en-el-pacifico-y-hay-tres-sobrevivientes.html",
       "fuente": "El País América",
       "otras_fuentes": [
-        "France 24"
+        "France 24",
+        "DW Español"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T17:03:39-03:00",
-      "puntaje": 68,
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "36afee3e6b",
-      "titulo": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre",
-      "bajada": "La policía francesa despliega 70.000 uniformados e impone restricciones ante las manifestaciones anunciadas este sábado por el aumento del coste de la vida, una jornada que las autoridades han…",
-      "url": "https://www.france24.com/es/francia/20261219-francia-afronta-una-nueva-jornada-de-protestas-entre-temores-por-los-desmanes-del-17-de-octubre",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T12:59:47-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": "Francia cumple diez semanas de protestas por el costo de vida. Por temor a disturbios como los del 17 de octubre, despliega 70.000 policías y prohíbe la marcha en París."
     },
     {
       "id": "33b110b4c8",
@@ -59,35 +48,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "a1c53be08a",
-      "titulo": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
-      "bajada": "El 18 de diciembre, el Consejo de Seguridad de la ONU aprobó una resolución que pone fin a las operaciones de los cascos azules en Líbano desde el 31 de diciembre, pero con permisos para seguir…",
-      "url": "https://www.france24.com/es/video/20261220-onu-firma-acuerdo-que-establece-par%C3%A1metros-para-la-retirada-de-los-cascos-azules-en-l%C3%ADbano",
+      "id": "36afee3e6b",
+      "titulo": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre",
+      "bajada": "La policía francesa despliega 70.000 uniformados e impone restricciones ante las manifestaciones anunciadas este sábado por el aumento del coste de la vida, una jornada que las autoridades han…",
+      "url": "https://www.france24.com/es/francia/20261219-francia-afronta-una-nueva-jornada-de-protestas-entre-temores-por-los-desmanes-del-17-de-octubre",
       "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-19T22:22:44-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-19T12:59:47-03:00",
+      "puntaje": 60,
       "destacada": true,
-      "resumen": "La ONU aprobó terminar la misión de cascos azules en Líbano desde el 31 de diciembre. Algunas funciones seguirán en 2027 mientras se define cómo será la retirada."
+      "resumen": "Francia cumple diez semanas de protestas por el costo de vida. Por temor a disturbios como los del 17 de octubre, despliega 70.000 policías y prohíbe la marcha en París."
     },
     {
-      "id": "18138a3920",
-      "titulo": "Entre cánticos racistas, Netanyahu amenaza con más protestas en Israel, hasta tumbar a Eisenkot",
-      "bajada": "Cientos de personas atendieron al llamado del ex primer ministro y ahora líder de la oposición, Benjamin Netanyahu. Con consignas racistas y algunos actos violentos, seguidores de la derecha, la…",
-      "url": "https://www.france24.com/es/video/20261220-entre-c%C3%A1nticos-racistas-netanyahu-amenaza-con-m%C3%A1s-protestas-en-israel-hasta-tumbar-a-eisenkot",
-      "fuente": "France 24",
+      "id": "f07773d464",
+      "titulo": "El auge de las OPV en Hong Kong se frena con más de 600 empresas en espera",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/el-boom-de-opv-en-hong-kong-se-frena-con-mas-de-600-empresas-en-espera-3970815",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T22:23:41-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": "Netanyahu amenaza con más protestas contra el gobierno de Eisenkot. Cientos de seguidores, entre ellos colonos, gritaron consignas racistas y hubo episodios de violencia."
+      "categoria": "acciones",
+      "publicado": "2026-12-19T23:32:32-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "2ee366ed05",
@@ -100,9 +89,35 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
+    },
+    {
+      "id": "15ad33b6b9",
+      "titulo": "Netanyahu pide derrocar a Eisenkot, mientras siguen los ataques israelíes en Gaza",
+      "bajada": "Miles de personas protestaron este sábado 19 de diciembre en Tel Aviv contra el nuevo gobierno israelí de Gadi Eisenkot, en medio de incitaciones de su predecesor a poner fin a una administración a…",
+      "url": "https://www.france24.com/es/medio-oriente/20261220-netanyahu-pide-derrocar-a-eisenkot-mientras-siguen-los-ataques-israel%C3%ADes-en-gaza",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T22:17:07-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a1c53be08a",
+      "titulo": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
+      "bajada": "El 18 de diciembre, el Consejo de Seguridad de la ONU aprobó una resolución que pone fin a las operaciones de los cascos azules en Líbano desde el 31 de diciembre, pero con permisos para seguir…",
+      "url": "https://www.france24.com/es/video/20261220-onu-firma-acuerdo-que-establece-par%C3%A1metros-para-la-retirada-de-los-cascos-azules-en-l%C3%ADbano",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T22:22:44-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "La ONU aprobó terminar la misión de cascos azules en Líbano desde el 31 de diciembre. Algunas funciones seguirán en 2027 mientras se define cómo será la retirada."
     },
     {
       "id": "9a11343fa3",
@@ -113,7 +128,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T21:25:48-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
@@ -126,9 +141,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T22:45:52-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Pese a que bancos como JPMorgan y Goldman preveían alzas, el MSCI China cae 23% en 2026. Rebajan metas y esperan recuperación en 2027, con valoraciones bajas y apoyo de fondos estatales."
     },
     {
       "id": "1f395072a0",
@@ -139,22 +154,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T21:10:44-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "37442fbf3b",
-      "titulo": "Japón impulsa su mercado de opciones mientras el trading de acciones individuales casi se duplica",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/japon-impulsa-su-mercado-de-opciones-mientras-el-trading-de-acciones-individuales-casi-se-duplica-3970808",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T21:56:30-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": "En Japón, las opciones sobre acciones individuales casi se duplican en 2026, mientras las del Nikkei 225 caen cerca de 20%. Tokio y Osaka evalúan ETF de opciones de compra cubiertas."
     },
     {
       "id": "81c31ca78f",
@@ -167,24 +169,22 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "0ed3549fcb",
-      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
-      "bajada": "Cozzi fue convencional constituyente en 2021, representando al Distrito N°. 6 de Valparaíso. Además, integró la directiva del partido durante la administración de Rodrigo Galilea.",
-      "url": "https://www.latercera.com/politica/noticia/rn-nomina-al-exconvencional-ruggero-cozzi-como-reemplazo-de-diego-schalper-en-la-camara-de-diputados/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T12:31:55-03:00",
-      "puntaje": 52,
+      "id": "37442fbf3b",
+      "titulo": "Japón impulsa su mercado de opciones mientras el trading de acciones individuales casi se duplica",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/japon-impulsa-su-mercado-de-opciones-mientras-el-trading-de-acciones-individuales-casi-se-duplica-3970808",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T21:56:30-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
+      "resumen": "En Japón, las opciones sobre acciones individuales casi se duplican en 2026, mientras las del Nikkei 225 caen cerca de 20%. Tokio y Osaka evalúan ETF de opciones de compra cubiertas."
     },
     {
       "id": "2770ae5103",
@@ -195,7 +195,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T19:40:32-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "BofA mantiene su recomendación de Compra para Airbus y cree que 2027 pesará más que las entregas de fin de año, por el alza esperada en la producción de A320 y A350."
     },
@@ -208,7 +208,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T19:38:26-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -221,7 +221,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T19:11:35-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Valve canceló el Next Fest de febrero 2027 por la carga de trabajo y no aceptará festivales de terceros. Planea retomarlo en junio de 2027 con más personal; las revisiones llegaron a tardar 12 días."
     },
@@ -234,7 +234,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T20:45:43-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La SMA ordenó paralizar por diez días la faena Los Bronces de Anglo American tras una nueva descarga de metales al estero San Francisco. El gobierno declaró alerta sanitaria en la RM."
     },
@@ -247,7 +247,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T13:44:29-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La SMA ordenó paralizar por 10 días la faena de Los Bronces tras un nuevo derrame de Anglo American al Mapocho. Parlamentarios critican al Gobierno y piden responsabilidades."
     },
@@ -260,7 +260,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T16:47:28-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Vietjet recibirá 14 aviones en dos semanas, entre ellos sus primeros A330neo, tras pagar al arrendador FW Aviation para resolver una disputa que bloqueaba las entregas."
     },
@@ -273,48 +273,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:44:56-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "1076912c75",
-      "titulo": "Ryan Gosling sobre su esposa, la actriz Eva Mendes: \"Estábamos fingiendo ser una familia y ya no quería seguir fingiendo\"",
-      "bajada": "La vida de Ryan Gosling cambió para siempre durante el rodaje de 'Cruce de caminos' , la película en cuyo rodaje conoció a Eva Mendes . Allí interpretaban a una pareja, algo que acabaría…",
-      "url": "https://www.espinof.com/actores-y-actrices/ryan-gosling-su-esposa-actriz-eva-mendes-estabamos-fingiendo-ser-familia-no-queria-seguir-fingiendo",
-      "fuente": "Espinof",
+      "id": "0ed3549fcb",
+      "titulo": "RN nomina al exconvencional Ruggero Cozzi como reemplazo de Diego Schalper en la Cámara de Diputados",
+      "bajada": "Cozzi fue convencional constituyente en 2021, representando al Distrito N°. 6 de Valparaíso. Además, integró la directiva del partido durante la administración de Rodrigo Galilea.",
+      "url": "https://www.latercera.com/politica/noticia/rn-nomina-al-exconvencional-ruggero-cozzi-como-reemplazo-de-diego-schalper-en-la-camara-de-diputados/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T18:28:08-03:00",
-      "puntaje": 45,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T12:31:55-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "En una entrevista con GQ, Gosling recordó su relación con Eva Mendes, que partió en 2011 tras filmar juntos Cruce de caminos. Tienen dos hijas y siguen juntos."
-    },
-    {
-      "id": "ac09b506c2",
-      "titulo": "La creciente apuesta veterinaria de Stars Companies, de la familia Ibáñez Atkinson",
-      "bajada": "A través de la sociedad Wivet, en cuyo directorio participa Roberto Ibáñez, ya han ingresado como socios mayoritarios a seis complejos veterinarios en Chile, incluido un proyecto específico para…",
-      "url": "http://www.df.cl/df-mas/por-dentro/la-creciente-apuesta-veterinaria-de-stars-companies-de-la-familia-ibanez",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-19T20:11:30-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Stars Companies, de la familia Ibáñez Atkinson, es socia mayoritaria de seis veterinarias en Chile. Invertirá US$ 25 millones en tres complejos nuevos y ya opera 20 sucursales en Colombia."
-    },
-    {
-      "id": "96f2f0fdef",
-      "titulo": "SII irrumpe en caso hermanos Hites: pide a Pamela y Marcos Hites que declaren el impuesto a la herencia",
-      "bajada": "La acción del organismo se da tras haberse cumplido largamente los dos años de plazo legal desde la muerte del padre de ambos, Alex Hites. ¿El problema? En medio del fiero conflicto que desde hace…",
-      "url": "http://www.df.cl/df-mas/por-dentro/sii-irrumpe-en-caso-hermanos-hites-pide-a-pamela-y-marcos-hites-que",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-19T20:13:47-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "El SII acusa a Pamela y Marcos Hites de no declarar el impuesto a la herencia de su padre y les dio un mes para regularizar. El 6 de enero hay audiencia por fondos retenidos a Pamela."
+      "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
     },
     {
       "id": "7fb4360612",
@@ -325,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T17:01:10-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Al restaurar una Virgen en El Real de Gandía (Valencia) hallaron un décimo de lotería de 1960. El pueblo lo comprará para el sorteo de Navidad y así financiar la restauración."
     },
@@ -338,9 +312,48 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T18:01:11-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "HBO exhibió en Londres los dos primeros episodios de su serie de Harry Potter y la prensa reaccionó bien, con elogios a Dominic McLaughlin como Harry. Se estrena en HBO Max el 25 de diciembre."
+    },
+    {
+      "id": "1076912c75",
+      "titulo": "Ryan Gosling sobre su esposa, la actriz Eva Mendes: \"Estábamos fingiendo ser una familia y ya no quería seguir fingiendo\"",
+      "bajada": "La vida de Ryan Gosling cambió para siempre durante el rodaje de 'Cruce de caminos' , la película en cuyo rodaje conoció a Eva Mendes . Allí interpretaban a una pareja, algo que acabaría…",
+      "url": "https://www.espinof.com/actores-y-actrices/ryan-gosling-su-esposa-actriz-eva-mendes-estabamos-fingiendo-ser-familia-no-queria-seguir-fingiendo",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T18:28:08-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "En una entrevista con GQ, Gosling recordó su relación con Eva Mendes, que partió en 2011 tras filmar juntos Cruce de caminos. Tienen dos hijas y siguen juntos."
+    },
+    {
+      "id": "ac09b506c2",
+      "titulo": "La creciente apuesta veterinaria de Stars Companies, de la familia Ibáñez Atkinson",
+      "bajada": "A través de la sociedad Wivet, en cuyo directorio participa Roberto Ibáñez, ya han ingresado como socios mayoritarios a seis complejos veterinarios en Chile, incluido un proyecto específico para…",
+      "url": "http://www.df.cl/df-mas/por-dentro/la-creciente-apuesta-veterinaria-de-stars-companies-de-la-familia-ibanez",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T20:11:30-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "Stars Companies, de la familia Ibáñez Atkinson, es socia mayoritaria de seis veterinarias en Chile. Invertirá US$ 25 millones en tres complejos nuevos y ya opera 20 sucursales en Colombia."
+    },
+    {
+      "id": "96f2f0fdef",
+      "titulo": "SII irrumpe en caso hermanos Hites: pide a Pamela y Marcos Hites que declaren el impuesto a la herencia",
+      "bajada": "La acción del organismo se da tras haberse cumplido largamente los dos años de plazo legal desde la muerte del padre de ambos, Alex Hites. ¿El problema? En medio del fiero conflicto que desde hace…",
+      "url": "http://www.df.cl/df-mas/por-dentro/sii-irrumpe-en-caso-hermanos-hites-pide-a-pamela-y-marcos-hites-que",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T20:13:47-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El SII acusa a Pamela y Marcos Hites de no declarar el impuesto a la herencia de su padre y les dio un mes para regularizar. El 6 de enero hay audiencia por fondos retenidos a Pamela."
     },
     {
       "id": "2dff8fead8",
@@ -351,7 +364,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T13:58:33-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Tras el cambio de gabinete, el ministro de Hacienda Quiroz pierde peso frente a Schalper, Rincón y Ramírez. Se prevé otro ajuste de gabinete en enero."
     },
@@ -364,7 +377,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T15:07:41-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Ucrania dice que atacó la refinería de Ilsky, en Krasnodar; Rusia reportó un incendio por drones. Es el noveno ataque a la planta este año, mientras caen las exportaciones rusas de diésel."
     },
@@ -377,7 +390,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:00:23-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Las diez mayores criptomonedas subieron este 19 de diciembre: Bitcoin avanzó 3,43 % hasta unos 44.045 euros y Bittensor lideró con casi 10 % por una actualización poscuántica."
     },
@@ -390,7 +403,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:00:43-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Tras una recomendación de la NSA, las grandes tecnológicas aceleran su migración a criptografía postcuántica. Chrome dejará de confiar en certificados P-256 desde marzo de 2027."
     },
@@ -403,9 +416,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T17:31:11-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "En una misión secundaria de GTA 6 el protagonista se convierte en rana y, al morir así, aparece una pantalla propia con el mensaje 'Croando malvas' en castellano. La comunidad lo descubrió."
+    },
+    {
+      "id": "21f03af8e9",
+      "titulo": "Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias",
+      "bajada": "El videojuego que fijó las reglas de la estrategia en tiempo real lleva el nombre de una de las franquicias más rentables del momento (con 'Dune: Parte tres' llegando a los cines este 18 de…",
+      "url": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-19T15:31:09-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Dune II, juego de estrategia de 1992, no se vende hoy: EA tiene el código pero los derechos están repartidos entre varios dueños. Solo queda OpenDUNE, que pide los archivos originales."
     },
     {
       "id": "b8623746cb",
@@ -416,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Aunque muchos dicen odiar los villancicos, Mariah Carey superó los 100 millones de oyentes en Spotify. Familiaridad, recompensa cerebral, nostalgia y música en tiendas explicarían la paradoja."
     },
@@ -429,61 +455,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Un fontanero explica que, para desatascar un fregadero de dos senos con ventosa, hay que tapar el rebosadero y el otro desagüe con cinta. Si falla, conviene revisar el sifón."
     },
     {
-      "id": "21f03af8e9",
-      "titulo": "Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias",
-      "bajada": "El videojuego que fijó las reglas de la estrategia en tiempo real lleva el nombre de una de las franquicias más rentables del momento (con 'Dune: Parte tres' llegando a los cines este 18 de…",
-      "url": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
-      "fuente": "Xataka",
+      "id": "2ec4faf90b",
+      "titulo": "Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para reformar el baño o la cocina",
+      "bajada": "El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar excepcionalmente…",
+      "url": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-19T15:31:09-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Dune II, juego de estrategia de 1992, no se vende hoy: EA tiene el código pero los derechos están repartidos entre varios dueños. Solo queda OpenDUNE, que pide los archivos originales."
-    },
-    {
-      "id": "0d08c4a846",
-      "titulo": "La versión de Red Dead Redemption que nos merecemos (y gratis). Un modder lleva 3 años mejorando el western de Rockstar y ha llevado su motor al límite",
-      "bajada": "Tuvieron que pasar 14 años para que Rockstar lanzara Red Dead Redemption en PC , y lo cierto es que la compañía introdujo algunas mejoras que le hacían falta, como la resolución nativa 4K y la…",
-      "url": "https://www.3djuegos.com/juegos/red-dead-redemption/noticias/version-red-dead-redemption-que-nos-merecemos-gratis-modder-lleva-3-anos-mejorando-western-rockstar-ha-llevado-su-motor-al-limite",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T16:13:53-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "El modder BadassBaboon dedicó unos tres años a Reality Redemption, mod gratuito para Red Dead Redemption en PC que mejora gráficos, IA enemiga y diálogos. Solo seguirá corrigiendo errores."
-    },
-    {
-      "id": "6d7940018e",
-      "titulo": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
-      "bajada": "Con un déficit de más de 25.000 viviendas anuales , Madrid necesita construir casas con urgencia . No es algo a lo que sean ajenos los nuevos desarrollos urbanos del sur y este de la ciudad : entre…",
-      "url": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-19T14:31:09-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-19T15:01:13-03:00",
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "d7ceb4be8c",
-      "titulo": "Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta",
-      "bajada": "La película cuenta con un gran reparto formado por Idris Elba o Zazie Beetz",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237856/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T16:00:00-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "SensaCine recomienda 'Más dura será la caída' (2021), western de venganza de Jeymes Samuel con Jonathan Majors e Idris Elba, inspirado en vaqueros afroamericanos reales. Está en Netflix."
     },
     {
       "id": "aaa4c2255c",
@@ -494,22 +481,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "En una misión de GTA VI en Fort Zancudo, dos soldados se quejan del caos que dejó la rampa de GTA V, usada para saltar y conseguir un caza. Es otro guiño de Rockstar a su comunidad."
     },
     {
-      "id": "22e7819eec",
-      "titulo": "Andy Serkis, sobre 'El señor de los anillos: La caza de Gollum' y su fidelidad a Tolkien: \"Si estás interpretando una obra literaria tiene que haber un toma y daca\"",
-      "bajada": "Andy Serkis acaba de estrenar película como director, 'Desmadre en la granja' , pero es innegable que la mayoría del público lo que está esperando es 'El señor de los anillos: La caza de Gollum'…",
-      "url": "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
-      "fuente": "Espinof",
+      "id": "0d08c4a846",
+      "titulo": "La versión de Red Dead Redemption que nos merecemos (y gratis). Un modder lleva 3 años mejorando el western de Rockstar y ha llevado su motor al límite",
+      "bajada": "Tuvieron que pasar 14 años para que Rockstar lanzara Red Dead Redemption en PC , y lo cierto es que la compañía introdujo algunas mejoras que le hacían falta, como la resolución nativa 4K y la…",
+      "url": "https://www.3djuegos.com/juegos/red-dead-redemption/noticias/version-red-dead-redemption-que-nos-merecemos-gratis-modder-lleva-3-anos-mejorando-western-rockstar-ha-llevado-su-motor-al-limite",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 40,
+      "categoria": "gaming",
+      "publicado": "2026-12-19T16:13:53-03:00",
+      "puntaje": 39,
       "destacada": false,
-      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
+      "resumen": "El modder BadassBaboon dedicó unos tres años a Reality Redemption, mod gratuito para Red Dead Redemption en PC que mejora gráficos, IA enemiga y diálogos. Solo seguirá corrigiendo errores."
     },
     {
       "id": "b7c3730ad7",
@@ -520,22 +507,35 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
     },
     {
-      "id": "9409b22593",
-      "titulo": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
-      "fuente": "Investing.com",
+      "id": "d7ceb4be8c",
+      "titulo": "Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta",
+      "bajada": "La película cuenta con un gran reparto formado por Idris Elba o Zazie Beetz",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237856/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T13:02:42-03:00",
-      "puntaje": 39,
+      "categoria": "cine",
+      "publicado": "2026-12-19T16:00:00-03:00",
+      "puntaje": 38,
       "destacada": false,
-      "resumen": "Irak aprobó términos preliminares para que Chevron explote West Qurna 2 y Nasiriyah, y Exxon el campo Majnoon, con contratos ligados al precio del crudo, según Bloomberg."
+      "resumen": "SensaCine recomienda 'Más dura será la caída' (2021), western de venganza de Jeymes Samuel con Jonathan Majors e Idris Elba, inspirado en vaqueros afroamericanos reales. Está en Netflix."
+    },
+    {
+      "id": "22e7819eec",
+      "titulo": "Andy Serkis, sobre 'El señor de los anillos: La caza de Gollum' y su fidelidad a Tolkien: \"Si estás interpretando una obra literaria tiene que haber un toma y daca\"",
+      "bajada": "Andy Serkis acaba de estrenar película como director, 'Desmadre en la granja' , pero es innegable que la mayoría del público lo que está esperando es 'El señor de los anillos: La caza de Gollum'…",
+      "url": "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-19T16:01:08-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
     },
     {
       "id": "a52aac54ef",
@@ -546,7 +546,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T06:00:01-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Rodrigo Delgado (UDI) afirma que el Partido Republicano debe madurar y superar las diferencias con Chile Vamos. Tras el cambio de gabinete, pide construir una coalición más amplia."
     },
@@ -559,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T12:01:10-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
     },
@@ -572,35 +572,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T14:20:22-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Epic Games Store regala 1000xRESIST, aventura narrativa de ciencia ficción, hasta el 20 de diciembre a las 17:00. Tiene 96% de reseñas positivas en Steam, pero no está en español de forma oficial."
     },
     {
-      "id": "7831e1f6c7",
-      "titulo": "Skydance apuesta por los videojuegos: en marcha las adaptaciones de 'Halo' y 'Warcraft' al cine y la televisión",
-      "bajada": "Aunque cueste creerlo, hay vida en Hollywood más allá de los superhéroes y las adaptaciones literarias. La santísima trinidad de bombazos comerciales en potencia la cierran unas traslaciones del…",
-      "url": "https://www.espinof.com/proyectos/skydance-apuesta-videojuegos-marcha-adaptaciones-halo-warcraft-al-cine-television",
-      "fuente": "Espinof",
+      "id": "29ebc188fe",
+      "titulo": "Hace 25 años, Steven Spielberg rechazó dirigir dos grandes películas porque no suponían ningún reto para él: juntas hicieron más de 1.700 millones",
+      "bajada": "\"No necesito que me recuerden lo importante que soy ni necesito competir con nadie para hacer la película más taquillera\", explicó el cineasta sobre su decisión",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237136/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-19T14:01:11-03:00",
-      "puntaje": 37,
+      "publicado": "2026-12-19T14:30:00-03:00",
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8606432f5b",
-      "titulo": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
-      "bajada": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que…",
-      "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
-      "fuente": "Xataka",
+      "id": "9750d54bf2",
+      "titulo": "“Estábamos muriendo lentamente”: lo que cuentan los presos políticos liberados en Venezuela",
+      "bajada": "La liberación, según explicó la presidenta encargada, beneficia a más de 1.000 personas procesadas o condenadas por hechos de violencia y desestabilización política durante las últimas dos décadas.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/estabamos-muriendo-lentamente-lo-que-cuentan-los-presos-politicos-liberados-en-venezuela/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-19T05:25:16-03:00",
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T06:00:00-03:00",
       "puntaje": 33,
       "destacada": false,
-      "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
+      "resumen": ""
     },
     {
       "id": "15afda3ab1",
@@ -611,19 +611,6 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T01:30:00-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0501faa4f3",
-      "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-      "bajada": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
-      "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T01:45:01-03:00",
       "puntaje": 32,
       "destacada": false,
       "resumen": ""
@@ -642,6 +629,19 @@
       "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
     },
     {
+      "id": "8606432f5b",
+      "titulo": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "bajada": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que…",
+      "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-19T05:25:16-03:00",
+      "puntaje": 32,
+      "destacada": false,
+      "resumen": "Neel Nanda deja la interpretabilidad en Google DeepMind para irse a METR: cree que el campo avanza muy lento para la seguridad de la IA. Es la segunda renuncia por seguridad en Google este mes."
+    },
+    {
       "id": "23b0e19a2b",
       "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
       "bajada": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio. La noticia Una familia demanda a la empresa de Grok…",
@@ -650,7 +650,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 26,
+      "puntaje": 25,
       "destacada": false,
       "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
     }
