@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T20:21:46-03:00",
+  "actualizado": "2026-12-20T20:22:15-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -477,19 +477,6 @@
       "resumen": "Una patente de Nintendo describe compresión sin pérdida con redes neuronales para que más datos quepan en cartuchos de Switch 2, hoy limitados a 64 GB. Es solo una patente y no hay certeza de uso."
     },
     {
-      "id": "d4ef2839bc",
-      "titulo": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
-      "bajada": "El banco incorpora una nueva cláusula en los contratos en la que afirma que no será responsable de las actuaciones o errores de los agentes de inteligencia artificial",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T13:35:16-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "d87e4c77d5",
       "titulo": "Un parche con IA detecta si la comida se está estropeando con solo tocarla",
       "bajada": "Un parche con sensores e IA de Sungkyunkwan y Caltech detecta el deterioro de alimentos con solo tocarlos. Cómo funciona y qué ha logrado. La noticia Un parche con IA detecta si la comida se está…",
@@ -501,6 +488,19 @@
       "puntaje": 45,
       "destacada": false,
       "resumen": "Investigadores de Sungkyunkwan y Caltech crearon FOOD, un parche sensor que con aprendizaje automático estima la calidad de un alimento al tocarlo. Es un prototipo publicado en Nature Food."
+    },
+    {
+      "id": "d4ef2839bc",
+      "titulo": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
+      "bajada": "El banco incorpora una nueva cláusula en los contratos en la que afirma que no será responsable de las actuaciones o errores de los agentes de inteligencia artificial",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T13:35:16-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b17cef24a9",
