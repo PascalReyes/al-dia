@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T13:22:07-03:00",
+  "actualizado": "2026-12-20T14:21:31-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T21:58:00-03:00",
-      "puntaje": 86,
+      "puntaje": 83,
       "destacada": true,
       "resumen": ""
     },
@@ -32,24 +32,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:58:09-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "Gael Yeomans (FA) culpa a Quiroz del deterioro económico y pide su salida, y duda que el cambio de gabinete de Kast corrija el rumbo. Importa por el alza del desempleo."
-    },
-    {
-      "id": "26f4df4bb1",
-      "titulo": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
-      "bajada": "",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T15:18:11-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": "A 25 años del corralito, la desconfianza en los bancos persiste en Argentina: unos US$268.824 millones están fuera del sistema local, frente a US$44.790 millones en depósitos privados en dólares."
     },
     {
       "id": "2b02304410",
@@ -62,7 +47,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T15:47:47-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -77,9 +62,48 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T11:45:58-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Diego Schalper, nuevo ministro del Trabajo, revisará la Ley de 40 Horas para evaluar sus efectos y posibles ajustes, con una cesantía cercana al 10% como urgencia."
+    },
+    {
+      "id": "b5d9ecb7ea",
+      "titulo": "Líbano: Hezbolá convocó en Beirut su mayor protesta contra el Gobierno de las últimas tres semanas",
+      "bajada": "Más de 150.000 simpatizantes de Hezbolá se manifestaron este domingo en el centro de la capital libanesa, cerca de la oficina del primer ministro, afirmó una fuente de seguridad libanesa, tras casi…",
+      "url": "https://www.france24.com/es/medio-oriente/20261220-l%C3%ADbano-hezbol%C3%A1-convoca-en-beirut-su-mayor-protesta-contra-el-gobierno-en-tres-semanas",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T14:03:28-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0e68470d5f",
+      "titulo": "Parlamentarios intensifican acciones tras nuevo derrame de Los Bronces en el estero San Francisco",
+      "bajada": "El diputado Daniel Manouchehri (PS) recurrió a la Fiscalía Nacional, mientras que el PC anunció que hará lo propio. A las gestiones de la oposición se sumaron los diputados libertarios, quienes…",
+      "url": "https://www.latercera.com/politica/noticia/parlamentarios-intensifican-acciones-tras-nuevo-derrame-de-los-bronces-en-el-estero-san-francisco/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T12:55:33-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": "Un nuevo derrame de Anglo American en Los Bronces contamina el Mapocho. Parlamentarios presentan denuncias penales y exigen responsabilidades por el riesgo sanitario."
+    },
+    {
+      "id": "369d16d43d",
+      "titulo": "Ministra Toledo califica como \"negligente e irresponsable\" la respuesta de Anglo American frente a contingencia ambiental",
+      "bajada": "La ministra de Medio Ambiente aseguró que actualmente ha habido una evolución respecto de la jornada anterior; sin embargo, aclaró que aún no han terminado los vertimientos.",
+      "url": "http://www.df.cl/empresas/medio-ambiente/ministra-toledo-califica-como-negligente-e-irresponsable-la-respuesta-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T13:31:12-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "aa02b24cd3",
@@ -92,22 +116,48 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-20T03:00:00-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "Netflix estrena en Navidad la secuela de Érase una vez en... Hollywood con Brad Pitt y la temporada final de Emily en París, que cierra la serie."
     },
     {
-      "id": "0e68470d5f",
-      "titulo": "Parlamentarios intensifican acciones tras nuevo derrame de Los Bronces en el estero San Francisco",
-      "bajada": "El diputado Daniel Manouchehri (PS) recurrió a la Fiscalía Nacional, mientras que el PC anunció que hará lo propio. A las gestiones de la oposición se sumaron los diputados libertarios, quienes…",
-      "url": "https://www.latercera.com/politica/noticia/parlamentarios-intensifican-acciones-tras-nuevo-derrame-de-los-bronces-en-el-estero-san-francisco/",
-      "fuente": "La Tercera",
+      "id": "d87e4c77d5",
+      "titulo": "Un parche con IA detecta si la comida se está estropeando con solo tocarla",
+      "bajada": "Un parche con sensores e IA de Sungkyunkwan y Caltech detecta el deterioro de alimentos con solo tocarlos. Cómo funciona y qué ha logrado. La noticia Un parche con IA detecta si la comida se está…",
+      "url": "https://wwwhatsnew.com/2026/12/20/parche-ia-detecta-comida-mal-estado-food-caltech/",
+      "fuente": "WWWhat's new",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T12:55:33-03:00",
-      "puntaje": 66,
+      "categoria": "ia",
+      "publicado": "2026-12-20T14:00:00-03:00",
+      "puntaje": 62,
       "destacada": true,
-      "resumen": "Un nuevo derrame de Anglo American en Los Bronces contamina el Mapocho. Parlamentarios presentan denuncias penales y exigen responsabilidades por el riesgo sanitario."
+      "resumen": ""
+    },
+    {
+      "id": "d4ef2839bc",
+      "titulo": "El BBVA avisa a sus clientes para que no faciliten sus claves a la IA",
+      "bajada": "El banco incorpora una nueva cláusula en los contratos en la que afirma que no será responsable de las actuaciones o errores de los agentes de inteligencia artificial",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T13:35:16-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "42124f2ebf",
+      "titulo": "Actualiza tu PC ahora: Windows 11 resuelve un fallo que rompe el arranque",
+      "bajada": "Windows 11 ha recibido en los últimos días una importante actualización de emergencia que soluciona un fallo que rompe el arranque. Microsoft indica que el problema se ha observado en un número…",
+      "url": "https://hipertextual.com/software/actualiza-tu-pc-ahora-windows-11-resuelve-un-fallo-que-rompe-el-arranque/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T14:00:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b23e0b0474",
@@ -118,8 +168,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:04:42-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": "Encuesta Criteria: Kast tiene 19% de aprobación y 72% de desaprobación. El desempleo es la mayor preocupación y las expectativas para 2027 bajan, lo que refleja malestar."
     },
     {
@@ -131,21 +181,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T12:32:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2691613b50",
-      "titulo": "Quién es la directora ejecutiva del Citi, la primera mujer al mando de un gran banco de Wall Street, que se reunió con Kast en La Moneda",
-      "bajada": "Jane Fraser, directora ejecutiva de Citigroup, marcó un hito en 2021 al convertirse en la primera mujer en liderar uno de los grandes bancos de… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/negocios/jane-fraser-citi-banco-kast-estados-unidos/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T12:33:59-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -157,7 +194,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T11:42:27-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -170,9 +207,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T11:46:26-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Juan Luis Castro (PS) dejó la jefatura de su comité tras anular, sin consultar, permisos de dos senadores en una votación clave. Él lo considera legítimo; Fiscalía investiga."
+    },
+    {
+      "id": "7b021a89b3",
+      "titulo": "OpenAI afirma resolver un problema del milenio sobre curvas elípticas",
+      "bajada": "El estudio trabaja con curvas sobre los números racionales infinitos, no sobre conjuntos finitos como los que usa la red Bitcoin. La nota OpenAI afirma resolver un problema del milenio sobre curvas…",
+      "url": "https://www.criptonoticias.com/tecnologia/openai-problema-milenio-curvas-elipticas-bitcoin/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-20T11:59:20-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "OpenAI publicó un trabajo de 896 páginas que afirma probar una conjetura sobre curvas elípticas, un Problema del Milenio. No afecta a Bitcoin: su criptografía usa otro tipo de curva."
     },
     {
       "id": "da7338e1dc",
@@ -183,35 +233,22 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T12:14:05-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "A 25 años del corralito, Daniel Lutzky analiza la desconfianza bancaria y el temor a una nueva crisis con Milei, cuyas promesas considera incumplidas."
     },
     {
-      "id": "6a399b69c8",
-      "titulo": "En los 50, una enfermedad destronó al plátano más vendido del mundo. Un grupo de investigadores teme que al olivo le pase igual",
-      "bajada": "Empecemos por el plátano. Hoy por hoy, casi todos los plátanos que se comercializan a nivel internacional son Cavendish . Hay otras variedades locales, pero a la hora de la verdad no se explotan a…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual",
-      "fuente": "Xataka",
+      "id": "2691613b50",
+      "titulo": "Quién es la directora ejecutiva del Citi, la primera mujer al mando de un gran banco de Wall Street, que se reunió con Kast en La Moneda",
+      "bajada": "Jane Fraser, directora ejecutiva de Citigroup, marcó un hito en 2021 al convertirse en la primera mujer en liderar uno de los grandes bancos de… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/negocios/jane-fraser-citi-banco-kast-estados-unidos/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T13:01:09-03:00",
-      "puntaje": 61,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T12:33:59-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "97748f199b",
-      "titulo": "Héctor Payá, arquitecto: “Las antiguas casas de piedra eran frescas en verano, pero hoy podemos mejorar algo que nuestros abuelos habrían agradecido en invierno”",
-      "bajada": "En la calle de ses Monges, en el municipio mallorquín de Santa Eugènia, había un antiguo garaje del que se han aprovechado las piedras, las tejas y las persianas para construir seis viviendas de…",
-      "url": "https://www.genbeta.com/actualidad/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T13:01:09-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "En Mallorca, seis viviendas sociales reciclan piedra de un garaje y usan 10 cm de algodón reciclado como aislante, combinando técnicas tradicionales con mejor confort invernal."
     },
     {
       "id": "bdf2b65763",
@@ -224,7 +261,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "José De Gregorio atribuye la recesión y el desempleo cercano al 10% a la gestión del gobierno y apunta al ministro Quiroz. Valora el subsidio al empleo y cree que la alza de tasas pudo esperar."
     },
@@ -237,9 +274,61 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T12:31:13-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Siete IAs auditaron un entorno AWS vulnerable con señuelos de juegos clásicos. Se distrajeron, tardaron más y gastaron más, lo que podría frenar ataques automatizados."
+    },
+    {
+      "id": "6a399b69c8",
+      "titulo": "En los 50, una enfermedad destronó al plátano más vendido del mundo. Un grupo de investigadores teme que al olivo le pase igual",
+      "bajada": "Empecemos por el plátano. Hoy por hoy, casi todos los plátanos que se comercializan a nivel internacional son Cavendish . Hay otras variedades locales, pero a la hora de la verdad no se explotan a…",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T13:01:09-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La enfermedad de Panamá acabó con el plátano Gros Michel en los años 50. Investigadores temen algo similar en el olivo, pues el cultivo superintensivo usa casi solo arbequina y arbosana."
+    },
+    {
+      "id": "97748f199b",
+      "titulo": "Héctor Payá, arquitecto: “Las antiguas casas de piedra eran frescas en verano, pero hoy podemos mejorar algo que nuestros abuelos habrían agradecido en invierno”",
+      "bajada": "En la calle de ses Monges, en el municipio mallorquín de Santa Eugènia, había un antiguo garaje del que se han aprovechado las piedras, las tejas y las persianas para construir seis viviendas de…",
+      "url": "https://www.genbeta.com/actualidad/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T13:01:09-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "En Mallorca, seis viviendas sociales reciclan piedra de un garaje y usan 10 cm de algodón reciclado como aislante, combinando técnicas tradicionales con mejor confort invernal."
+    },
+    {
+      "id": "eba04e229c",
+      "titulo": "Un experto nuclear explica cuánto tiempo deberías permanecer en un búnker, como en Fallout, en caso de desastre",
+      "bajada": "Tanto en la serie de Fallout como en sus videojuegos , así como en otras producciones similares, se nos presentan unos búnkeres diseñados para mantener la vida humana durante décadas , incluso más…",
+      "url": "https://www.3djuegos.com/3djuegos-trivia/noticias/experto-nuclear-explica-cuanto-tiempo-deberias-permanecer-bunker-como-fallout-caso-desastre",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T13:18:56-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Según el historiador nuclear Alex Wellerstein, los refugios reales no duran un siglo como en Fallout: la estadía suele ser de dos semanas o menos, y no protegen de una explosión directa."
+    },
+    {
+      "id": "9d5027f702",
+      "titulo": "Robert De Niro, a los 83 años: \"Me levanto a las 5 de la mañana, desayuno café solo, zumo de naranja, huevos y pan integral\"",
+      "bajada": "Todos cumplimos años, siendo cada vez es más importante cuidar de nuestros hábitos para tener una vejez lo más saludable posible. Hasta las grandes estrellas de Hollywood son conscientes de ellos, y…",
+      "url": "https://www.espinof.com/actores-y-actrices/robert-niro-a-83-anos-me-levanto-a-5-manana-desayuno-cafe-solo-zumo-naranja-huevos-pan-integral",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-20T13:33:13-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "a62152756d",
@@ -250,7 +339,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T12:55:31-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Giuseppe Crescimanno propone frases de 36 o 48 palabras para wallets de Bitcoin. Usar solo una mitad podría mostrar saldo cero, aunque los fondos sigan ahí. Sigue en debate."
     },
@@ -263,22 +352,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T13:00:20-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Empresas cripto piden a Ethereum más margen para algoritmos resistentes a ordenadores cuánticos, por motivos de gas y normativa. Se discute leanSPHINCS frente a ML-DSA."
-    },
-    {
-      "id": "eba04e229c",
-      "titulo": "Un experto nuclear explica cuánto tiempo deberías permanecer en un búnker, como en Fallout, en caso de desastre",
-      "bajada": "Tanto en la serie de Fallout como en sus videojuegos , así como en otras producciones similares, se nos presentan unos búnkeres diseñados para mantener la vida humana durante décadas , incluso más…",
-      "url": "https://www.3djuegos.com/3djuegos-trivia/noticias/experto-nuclear-explica-cuanto-tiempo-deberias-permanecer-bunker-como-fallout-caso-desastre",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T13:18:56-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "f728b133ff",
@@ -289,7 +365,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T13:01:09-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "En el capítulo 1202 de One Piece, Imu engaña a Shuri con el Domi Reversi y ella acaba matando a su padre. Luego le ofrece un pacto que la hace inmortal."
     },
@@ -302,7 +378,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T12:01:15-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un estudio del Instituto Weizmann con gemelos sugiere que la genética explica ~55% de la longevidad ligada al envejecimiento, sin causas externas. Antes se estimaba un 20-25%."
     },
@@ -315,22 +391,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T12:19:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Desde el 1 de marzo de 2027, Brasil limita el uso de fondos recibidos de noche, fines de semana o feriados (tope de 7.000 reales para personas). La medida también afecta al dinero legítimo."
-    },
-    {
-      "id": "7b021a89b3",
-      "titulo": "OpenAI afirma resolver un problema del milenio sobre curvas elípticas",
-      "bajada": "El estudio trabaja con curvas sobre los números racionales infinitos, no sobre conjuntos finitos como los que usa la red Bitcoin. La nota OpenAI afirma resolver un problema del milenio sobre curvas…",
-      "url": "https://www.criptonoticias.com/tecnologia/openai-problema-milenio-curvas-elipticas-bitcoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T11:59:20-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "OpenAI publicó un trabajo de 896 páginas que afirma probar una conjetura sobre curvas elípticas, un Problema del Milenio. No afecta a Bitcoin: su criptografía usa otro tipo de curva."
     },
     {
       "id": "e03b3d2763",
@@ -341,7 +404,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T12:15:13-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Golden Sun, la saga RPG de Camelot, no tiene novedades desde Oscuro Amanecer (DS, 2010). Sus dos primeros juegos están en Switch Online, pero no hay señales de nueva entrega."
     },
@@ -354,7 +417,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T22:45:52-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Pese a que el MSCI China cayó 23% en 2026 frente a alzas previstas de hasta 20%, grandes bancos de Wall Street proyectan una recuperación en 2027, con objetivos más bajos que los anteriores."
     },
@@ -367,7 +430,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T11:31:08-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un sondeo en Doñana halló fósiles marinos en una antigua marisma: indicio de un tsunami hace al menos 44.000 años. Importa: el suroeste ibérico tiene riesgo bajo, no nulo."
     },
@@ -380,35 +443,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T11:45:07-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Fans de Totem Arts crearon Firestorm, un shooter gratuito de hasta 48 jugadores que mezcla acción tipo Battlefield con estrategia de C&C. Por normas de EA, solo se descarga desde su web."
-    },
-    {
-      "id": "731462401f",
-      "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
-      "bajada": "Por situarnos en el mapa: Qatar está a algo menos de 200 kilómetros de Irán, al otro lado del Golfo Pérsico y, por decirlo cortita y al pie: esa zona es un avispero para Estados Unidos. Pues bien…",
-      "url": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T11:01:11-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "EE. UU. licita un complejo espacial militar en la base de Al Udeid, Qatar, con diseño de hasta US$150 millones. Las empresas postulan hasta enero de 2027 y el ganador se sabría en diciembre de 2027."
-    },
-    {
-      "id": "2e1367c355",
-      "titulo": "'Boku no Hero Academia' aún no ha terminado. En marcha una secuela ideada por Kohei Horikoshi para continuar la historia de Deku",
-      "bajada": "Después del final del manga y el anime, los fans de ' Boku no Hero Academia ' se habían mentalizado definitivamente de que la historia de Izuku Midoriya había llegado a su final. Aunque parece que…",
-      "url": "https://www.espinof.com/anime/boku-no-hero-academia-no-ha-terminado-marcha-secuela-ideada-kohei-horikoshi-para-continuar-historia-deku",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-20T11:31:08-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Horikoshi anuncia una quinta película canon de Boku no Hero Academia, ambientada tras el final del anime. Mostrará la etapa estudiantil de Deku nunca vista, con Bones Film de nuevo."
     },
     {
       "id": "3136e3bf9b",
@@ -419,9 +456,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Muse, la herramienta de Meta, permite crear felicitaciones navideñas en video o imagen desde WhatsApp. La cuenta gratuita tendría un límite semanal de unas 16 piezas de video o 200 de imagen."
+    },
+    {
+      "id": "2e1367c355",
+      "titulo": "'Boku no Hero Academia' aún no ha terminado. En marcha una secuela ideada por Kohei Horikoshi para continuar la historia de Deku",
+      "bajada": "Después del final del manga y el anime, los fans de ' Boku no Hero Academia ' se habían mentalizado definitivamente de que la historia de Izuku Midoriya había llegado a su final. Aunque parece que…",
+      "url": "https://www.espinof.com/anime/boku-no-hero-academia-no-ha-terminado-marcha-secuela-ideada-kohei-horikoshi-para-continuar-historia-deku",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-20T11:31:08-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Horikoshi anuncia una quinta película canon de Boku no Hero Academia, ambientada tras el final del anime. Mostrará la etapa estudiantil de Deku nunca vista, con Bones Film de nuevo."
     },
     {
       "id": "fa97ac3225",
@@ -432,22 +482,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T09:36:55-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "En la JUMP Festa 2027, MAPPA presentó un nuevo tráiler de la temporada 4 de Jujutsu Kaisen (Culling Game, parte 2), que llegará en otoño de 2027. Es una gran apuesta del anime."
-    },
-    {
-      "id": "4d60091cb4",
-      "titulo": "\"Ya hay contenido más que suficiente\". El jefe de Sony tiene claro para qué quiere la IA, y no es para hacer juegos más especiales",
-      "bajada": "La irrupción de la inteligencia artificial generativa en la industria de los videojuegos ha llevado a numerosas compañías a replantearse sus procesos de desarrollo, especialmente porque podía ser…",
-      "url": "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T10:15:13-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El CEO de Sony, Hiroki Totoki, reconoce que la IA ayuda a los equipos y puede abaratar costos, pero cree que no hará juegos más distintivos: ese valor seguirá en las personas."
     },
     {
       "id": "276fee7010",
@@ -458,9 +495,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T09:42:44-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "4d60091cb4",
+      "titulo": "\"Ya hay contenido más que suficiente\". El jefe de Sony tiene claro para qué quiere la IA, y no es para hacer juegos más especiales",
+      "bajada": "La irrupción de la inteligencia artificial generativa en la industria de los videojuegos ha llevado a numerosas compañías a replantearse sus procesos de desarrollo, especialmente porque podía ser…",
+      "url": "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T10:15:13-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "El CEO de Sony, Hiroki Totoki, reconoce que la IA ayuda a los equipos y puede abaratar costos, pero cree que no hará juegos más distintivos: ese valor seguirá en las personas."
     },
     {
       "id": "9351ba16dc",
@@ -471,22 +521,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Rodrigo Valdés, del FMI, advierte que la situación fiscal global empeora por tasas más altas y envejecimiento. Dice que los ajustes deben verse como justos y que la IA puede presionar las cuentas."
-    },
-    {
-      "id": "401006b3ac",
-      "titulo": "Los proyectos más relevantes en el plan de rescate de Socovesa",
-      "bajada": "Socovesa comenzó a construir 12 proyectos en 2026 y sumará otros 23 el próximo año. Los proyectos lanzados en este bienio recaudarán, estiman, US$ 776 millones y los cinco más relevantes en ventas…",
-      "url": "https://www.latercera.com/pulso/noticia/los-proyectos-mas-relevantes-en-el-plan-de-rescate-de-socovesa/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Socovesa, con pérdidas desde 2023, busca recuperarse con un aumento de capital de $32.800 millones. Iniciará 23 obras en 2027 y apuesta a cinco proyectos clave en Antofagasta, Las Condes y La Florida."
     },
     {
       "id": "49bdeeb39d",
@@ -497,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
     },
@@ -510,7 +547,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T08:01:29-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Según el WSJ, la herramienta china de hackeo con IA Artex, de código abierto, fue adoptada por grupos criminales. CrowdStrike registró 457 ataques asistidos por IA en noviembre, frente a 5 en julio."
     },
@@ -523,22 +560,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T07:01:10-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Adobe se apoyó en la dificultad de Photoshop, pero la IA permite editar imágenes con una instrucción de texto. La acción de Adobe cayó en cinco años y su CEO dejó el cargo en marzo."
-    },
-    {
-      "id": "22e7819eec",
-      "titulo": "Andy Serkis, sobre 'El señor de los anillos: La caza de Gollum' y su fidelidad a Tolkien: \"Si estás interpretando una obra literaria tiene que haber un toma y daca\"",
-      "bajada": "Andy Serkis acaba de estrenar película como director, 'Desmadre en la granja' , pero es innegable que la mayoría del público lo que está esperando es 'El señor de los anillos: La caza de Gollum'…",
-      "url": "https://www.espinof.com/entrevistas/andy-serkis-senor-anillos-caza-gollum-su-fidelidad-a-tolkien-estas-interpretando-obra-literaria-tiene-que-haber-toma-daca",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Andy Serkis dice que el equipo de La caza de Gollum trabaja de cerca con el Tolkien Estate y que adaptar una obra literaria implica cierto toma y daca. La película se estrena en diciembre de 2027."
     },
     {
       "id": "434f9b5ee1",
@@ -549,7 +573,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Riley Walz usó una IA para cursar su carrera en una universidad de Utah, con clases y videollamadas. Aprobó 22 asignaturas y obtuvo el título en septiembre."
     },
@@ -562,9 +586,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T06:00:10-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Morgan Stanley prefiere a Anthropic (objetivo 175 US$) y JPMorgan ve a Microsoft como oportunidad de compra (625 US$). Citi sube a 400 US$ su objetivo para Apple."
+    },
+    {
+      "id": "bd054351e3",
+      "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros",
+      "bajada": "Hay nueve imputados, según la Fiscalía de París, que ha abierto una investigación por ciberataque, robo en banda organizada y blanqueo",
+      "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-20T10:25:29-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "226b13a924",
@@ -575,7 +612,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T07:11:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fb37741a9a",
+      "titulo": "Bouygues, Free-Iliad y Orange firman la compra definitiva de SFR por 20.350 millones",
+      "bajada": "La operación incluye un pacto laboral para proteger a los 8.000 trabajadores de la compañía propiedad de Patrick Drahi",
+      "url": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-20T09:58:57-03:00",
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -588,7 +638,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T04:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Ashok Varadhan, de Goldman Sachs, prevé buen desempeño de bonos y acciones en 2027, un dólar fuerte y un petróleo que volvería a niveles previos al conflicto en Irán si este se resuelve."
     },
@@ -601,7 +651,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -614,50 +664,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "68f9e66d48",
-      "titulo": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
-      "bajada": "Los alemanes Gisela Goppel y Florian Toperngpong son los ganadores del concurso para diseñar el nuevo papel moneda europeo",
-      "url": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f282176c04",
-      "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
-      "bajada": "Es la mejor compañía del Ibex este año con una subida del 71%. Los analistas valoran que el conflicto en Irán se ha traducido en fortaleza financiera y en una mayor retribución al accionista",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T01:25:00-03:00",
       "puntaje": 37,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "2ee366ed05",
-      "titulo": "Ecuador habilita bono para más de 57.000 familias afectadas por el fenómeno de El Niño",
-      "bajada": "El presidente Daniel Noboa anunció la activación de las ayudas económicas ante una emergencia que ha dejado 74 muertos, daños en viviendas y pérdidas en el sector agrícola de Ecuador.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-habilita-bono-para-mas-de-57000-familias-afectadas-por-el-fenomeno-de-el-nino/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
     }
   ]
 }
