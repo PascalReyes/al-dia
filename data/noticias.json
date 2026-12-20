@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-19T22:21:02-03:00",
-  "minutos_lectura": 4,
+  "actualizado": "2026-12-19T22:48:32-03:00",
+  "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -16,7 +16,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T09:54:54-03:00",
-      "puntaje": 79,
+      "puntaje": 77,
       "destacada": true,
       "resumen": "Tras otra descarga de efluentes ácidos al estero San Francisco, afluente del Mapocho, la SMA pidió al Tribunal Ambiental paralizar por 30 días la faena de Los Bronces."
     },
@@ -31,7 +31,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T17:03:39-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "36afee3e6b",
+      "titulo": "Francia afronta una nueva jornada de protestas, entre temores por los desmanes del 17 de octubre",
+      "bajada": "La policía francesa despliega 70.000 uniformados e impone restricciones ante las manifestaciones anunciadas este sábado por el aumento del coste de la vida, una jornada que las autoridades han…",
+      "url": "https://www.france24.com/es/francia/20261219-francia-afronta-una-nueva-jornada-de-protestas-entre-temores-por-los-desmanes-del-17-de-octubre",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T12:59:47-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -46,34 +59,34 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 66,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "15ad33b6b9",
-      "titulo": "Netanyahu pide derrocar a Eisenkot, mientras siguen los ataques israelíes en Gaza",
-      "bajada": "Miles de personas protestaron este sábado 19 de diciembre en Tel Aviv contra el nuevo gobierno israelí de Gadi Eisenkot, en medio de incitaciones de su predecesor a poner fin a una administración a…",
-      "url": "https://www.france24.com/es/medio-oriente/20261220-netanyahu-pide-derrocar-a-eisenkot-mientras-siguen-los-ataques-israel%C3%ADes-en-gaza",
+      "id": "a1c53be08a",
+      "titulo": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
+      "bajada": "El 18 de diciembre, el Consejo de Seguridad de la ONU aprobó una resolución que pone fin a las operaciones de los cascos azules en Líbano desde el 31 de diciembre, pero con permisos para seguir…",
+      "url": "https://www.france24.com/es/video/20261220-onu-firma-acuerdo-que-establece-par%C3%A1metros-para-la-retirada-de-los-cascos-azules-en-l%C3%ADbano",
       "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-19T22:17:07-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-19T22:22:44-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "289fb832cb",
-      "titulo": "Enfrentamientos en marcha pro-Netanyahu dejan 29 policías heridos",
-      "bajada": "El ex primer ministro israelí advirtió que seguirá luchando \"en la Knéset (Parlamento), en las calles y en todas partes\".",
-      "url": "https://www.dw.com/es/enfrentamientos-en-marcha-pro-netanyahu-dejan-29-policías-heridos/a-80267211?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "18138a3920",
+      "titulo": "Entre cánticos racistas, Netanyahu amenaza con más protestas en Israel, hasta tumbar a Eisenkot",
+      "bajada": "Cientos de personas atendieron al llamado del ex primer ministro y ahora líder de la oposición, Benjamin Netanyahu. Con consignas racistas y algunos actos violentos, seguidores de la derecha, la…",
+      "url": "https://www.france24.com/es/video/20261220-entre-c%C3%A1nticos-racistas-netanyahu-amenaza-con-m%C3%A1s-protestas-en-israel-hasta-tumbar-a-eisenkot",
+      "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-19T21:58:00-03:00",
+      "publicado": "2026-12-19T22:23:41-03:00",
       "puntaje": 65,
-      "destacada": true,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -87,22 +100,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
-    },
-    {
-      "id": "1f395072a0",
-      "titulo": "Danstar: las gestiones reservadas de Cancillería y su plan B ante el próximo zarpe del buque a las Malvinas",
-      "bajada": "Tras una serie de conversaciones entre los cancilleres Francisco Pérez Mackenna y Pablo Quirno, en el gobierno chileno confían en que Argentina se limitará a… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/danstar-plan-b-zarpe-malvinas/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T21:10:44-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "9a11343fa3",
@@ -113,7 +113,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T21:25:48-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1f395072a0",
+      "titulo": "Danstar: las gestiones reservadas de Cancillería y su plan B ante el próximo zarpe del buque a las Malvinas",
+      "bajada": "Tras una serie de conversaciones entre los cancilleres Francisco Pérez Mackenna y Pablo Quirno, en el gobierno chileno confían en que Argentina se limitará a… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/politica/danstar-plan-b-zarpe-malvinas/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T21:10:44-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -126,7 +139,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T21:56:30-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -141,21 +154,8 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-19T10:09:36-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "07bced8493",
-      "titulo": "Gaza: nuevos ataques israelíes evidencian continuidad de la estrategia militar en Gobierno Eisenkot",
-      "bajada": "Nuevos bombardeos israelíes en la Franja de Gaza dejan varias víctimas mortales, entre ellas menores de edad. En Deir al-Balah, una familia despide a su hija de 15 años, que soñaba con ser médica…",
-      "url": "https://www.france24.com/es/video/20261219-gaza-nuevos-ataques-israel%C3%ADes-evidencian-continuidad-de-la-estrategia-militar-en-gobierno-eisenkot",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-19T20:37:50-03:00",
-      "puntaje": 60,
-      "destacada": false,
       "resumen": ""
     },
     {
@@ -167,7 +167,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T19:40:32-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "BofA mantiene su recomendación de Compra para Airbus y cree que 2027 pesará más que las entregas de fin de año, por el alza esperada en la producción de A320 y A350."
     },
@@ -182,7 +182,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T12:31:55-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Renovación Nacional designó al exconvencional Ruggero Cozzi como diputado, en reemplazo de Diego Schalper, quien pasó a ser ministro del Trabajo."
     },
@@ -195,7 +195,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T19:38:26-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -208,7 +208,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T19:11:35-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Valve canceló el Next Fest de febrero 2027 por la carga de trabajo y no aceptará festivales de terceros. Planea retomarlo en junio de 2027 con más personal; las revisiones llegaron a tardar 12 días."
     },
@@ -221,7 +221,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T20:45:43-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "La SMA ordenó paralizar por diez días la faena Los Bronces de Anglo American tras una nueva descarga de metales al estero San Francisco. El gobierno declaró alerta sanitaria en la RM."
     },
@@ -234,7 +234,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T20:11:30-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Stars Companies, de la familia Ibáñez Atkinson, es socia mayoritaria de seis veterinarias en Chile. Invertirá US$ 25 millones en tres complejos nuevos y ya opera 20 sucursales en Colombia."
     },
@@ -247,7 +247,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-19T20:13:47-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El SII acusa a Pamela y Marcos Hites de no declarar el impuesto a la herencia de su padre y les dio un mes para regularizar. El 6 de enero hay audiencia por fondos retenidos a Pamela."
     },
@@ -260,7 +260,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-19T16:47:28-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Vietjet recibirá 14 aviones en dos semanas, entre ellos sus primeros A330neo, tras pagar al arrendador FW Aviation para resolver una disputa que bloqueaba las entregas."
     },
@@ -273,7 +273,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-19T17:44:56-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -286,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T18:28:08-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En una entrevista con GQ, Gosling recordó su relación con Eva Mendes, que partió en 2011 tras filmar juntos Cruce de caminos. Tienen dos hijas y siguen juntos."
     },
@@ -299,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-19T13:44:29-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La SMA ordenó paralizar por 10 días la faena de Los Bronces tras un nuevo derrame de Anglo American al Mapocho. Parlamentarios critican al Gobierno y piden responsabilidades."
     },
@@ -312,22 +312,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T17:01:10-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Al restaurar una Virgen en El Real de Gandía (Valencia) hallaron un décimo de lotería de 1960. El pueblo lo comprará para el sorteo de Navidad y así financiar la restauración."
-    },
-    {
-      "id": "200fb15947",
-      "titulo": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
-      "bajada": "Ha pasado un mes desde el lanzamiento de GTA 6 y los jugadores siguen descubriendo detalles por Leonida. Rockstar lo ha bordado con sus avances gráficos y tecnológicos, pero tampoco se ha olvidado…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-19T17:31:11-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "En una misión secundaria de GTA 6 el protagonista se convierte en rana y, al morir así, aparece una pantalla propia con el mensaje 'Croando malvas' en castellano. La comunidad lo descubrió."
     },
     {
       "id": "a81d6436e6",
@@ -338,48 +325,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T18:01:11-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "HBO exhibió en Londres los dos primeros episodios de su serie de Harry Potter y la prensa reaccionó bien, con elogios a Dominic McLaughlin como Harry. Se estrena en HBO Max el 25 de diciembre."
-    },
-    {
-      "id": "fd428bbdd4",
-      "titulo": "Resumen cripto del 19 de diciembre: jornada en verde, Bittensor +10 %",
-      "bajada": "🆕 Jornada en verde: 10 de las 10 mayores criptomonedas suben en las últimas 24 horas. Bittensor lidera las subidas (+9,96%) y Bitcoin gana un 3,43% hasta 44.045…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-19/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T17:00:23-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Las diez mayores criptomonedas subieron este 19 de diciembre: Bitcoin avanzó 3,43 % hasta unos 44.045 euros y Bittensor lideró con casi 10 % por una actualización poscuántica."
-    },
-    {
-      "id": "32d73f2fc6",
-      "titulo": "Así se prepara internet para la llegada de la computación cuántica",
-      "bajada": "Navegadores, nubes, sistemas operativos, apps de mensajería, procesadores de pagos aceleraron su migración a la criptografía postcuántica. La nota Así se prepara internet para la llegada de la…",
-      "url": "https://www.criptonoticias.com/tecnologia/asi-se-prepara-internet-computacion-cuantica/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-19T17:00:43-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Tras una recomendación de la NSA, las grandes tecnológicas aceleran su migración a criptografía postcuántica. Chrome dejará de confiar en certificados P-256 desde marzo de 2027."
-    },
-    {
-      "id": "2dff8fead8",
-      "titulo": "¿El fin del primer tiempo de Quiroz? (y otros coletazos del cambio de gabinete)",
-      "bajada": "En dos semanas se ha quitado de en medio a dos ministros y rivales. Un tercero perdió una de las dos carteras que tenía y otro biministro estaría en la lista corta del próximo cambio de gabinete…",
-      "url": "http://www.df.cl/df-mas/politica/el-fin-del-primer-tiempo-de-quiroz-y-otros-coletazos-del-cambio-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-19T13:58:33-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Tras el cambio de gabinete, el ministro de Hacienda Quiroz pierde peso frente a Schalper, Rincón y Ramírez. Se prevé otro ajuste de gabinete en enero."
     },
     {
       "id": "137e3d2170",
@@ -395,6 +343,58 @@
       "resumen": "Ucrania dice que atacó la refinería de Ilsky, en Krasnodar; Rusia reportó un incendio por drones. Es el noveno ataque a la planta este año, mientras caen las exportaciones rusas de diésel."
     },
     {
+      "id": "fd428bbdd4",
+      "titulo": "Resumen cripto del 19 de diciembre: jornada en verde, Bittensor +10 %",
+      "bajada": "🆕 Jornada en verde: 10 de las 10 mayores criptomonedas suben en las últimas 24 horas. Bittensor lidera las subidas (+9,96%) y Bitcoin gana un 3,43% hasta 44.045…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-19/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T17:00:23-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Las diez mayores criptomonedas subieron este 19 de diciembre: Bitcoin avanzó 3,43 % hasta unos 44.045 euros y Bittensor lideró con casi 10 % por una actualización poscuántica."
+    },
+    {
+      "id": "32d73f2fc6",
+      "titulo": "Así se prepara internet para la llegada de la computación cuántica",
+      "bajada": "Navegadores, nubes, sistemas operativos, apps de mensajería, procesadores de pagos aceleraron su migración a la criptografía postcuántica. La nota Así se prepara internet para la llegada de la…",
+      "url": "https://www.criptonoticias.com/tecnologia/asi-se-prepara-internet-computacion-cuantica/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-19T17:00:43-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Tras una recomendación de la NSA, las grandes tecnológicas aceleran su migración a criptografía postcuántica. Chrome dejará de confiar en certificados P-256 desde marzo de 2027."
+    },
+    {
+      "id": "200fb15947",
+      "titulo": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
+      "bajada": "Ha pasado un mes desde el lanzamiento de GTA 6 y los jugadores siguen descubriendo detalles por Leonida. Rockstar lo ha bordado con sus avances gráficos y tecnológicos, pero tampoco se ha olvidado…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-19T17:31:11-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "En una misión secundaria de GTA 6 el protagonista se convierte en rana y, al morir así, aparece una pantalla propia con el mensaje 'Croando malvas' en castellano. La comunidad lo descubrió."
+    },
+    {
+      "id": "2dff8fead8",
+      "titulo": "¿El fin del primer tiempo de Quiroz? (y otros coletazos del cambio de gabinete)",
+      "bajada": "En dos semanas se ha quitado de en medio a dos ministros y rivales. Un tercero perdió una de las dos carteras que tenía y otro biministro estaría en la lista corta del próximo cambio de gabinete…",
+      "url": "http://www.df.cl/df-mas/politica/el-fin-del-primer-tiempo-de-quiroz-y-otros-coletazos-del-cambio-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-19T13:58:33-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Tras el cambio de gabinete, el ministro de Hacienda Quiroz pierde peso frente a Schalper, Rincón y Ramírez. Se prevé otro ajuste de gabinete en enero."
+    },
+    {
       "id": "b8623746cb",
       "titulo": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
       "bajada": "Conforme pasa la noche de Halloween, los vídeos donde vemos a Mariah Carey descongelándose comienzan a circular por las redes, y a los pocos días ya estamos escuchando por todos lados villancicos…",
@@ -403,7 +403,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Aunque muchos dicen odiar los villancicos, Mariah Carey superó los 100 millones de oyentes en Spotify. Familiaridad, recompensa cerebral, nostalgia y música en tiendas explicarían la paradoja."
     },
@@ -416,7 +416,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Un fontanero explica que, para desatascar un fregadero de dos senos con ventosa, hay que tapar el rebosadero y el otro desagüe con cinta. Si falla, conviene revisar el sifón."
     },
@@ -429,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:31:09-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Dune II, juego de estrategia de 1992, no se vende hoy: EA tiene el código pero los derechos están repartidos entre varios dueños. Solo queda OpenDUNE, que pide los archivos originales."
     },
@@ -442,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T16:13:53-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El modder BadassBaboon dedicó unos tres años a Reality Redemption, mod gratuito para Red Dead Redemption en PC que mejora gráficos, IA enemiga y diálogos. Solo seguirá corrigiendo errores."
     },
@@ -455,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-19T15:01:13-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "España amplió plazos de ciertos proyectos de rehabilitación. Las ayudas de hasta 21.400 euros son del programa de barrios y exigen ahorrar 60% de energía; no sirven directo para baños o cocinas."
     },
@@ -468,7 +468,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "SensaCine recomienda 'Más dura será la caída' (2021), western de venganza de Jeymes Samuel con Jonathan Majors e Idris Elba, inspirado en vaqueros afroamericanos reales. Está en Netflix."
     },
@@ -481,7 +481,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "En una misión de GTA VI en Fort Zancudo, dos soldados se quejan del caos que dejó la rampa de GTA V, usada para saltar y conseguir un caza. Es otro guiño de Rockstar a su comunidad."
     },
@@ -494,35 +494,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
-    },
-    {
-      "id": "ccf4c9b992",
-      "titulo": "El atractivo de la renta fija regresa en 2027",
-      "bajada": "Los principales bonos soberanos han alcanzado este año niveles no vistos desde hace décadas. Los expertos creen que los bonos volverán a desempeñar su función de refugio. Leer",
-      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T13:06:01-03:00",
       "puntaje": 41,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b7c3730ad7",
-      "titulo": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
-      "bajada": "El canciller chino, Wang Yi, propuso reforzar la supervisión tecnológica y establecer mecanismos de alerta temprana ante los riesgos de la inteligencia artificial.",
-      "url": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-19T11:53:42-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
+      "resumen": "Andy Serkis dice que 'La caza de Gollum' trabaja muy cerca del patrimonio de Tolkien y que su equipo es leal al autor, aunque adaptar una obra exige ceder en algunos puntos."
     },
     {
       "id": "9409b22593",
@@ -538,6 +512,32 @@
       "resumen": "Irak aprobó términos preliminares para que Chevron explote West Qurna 2 y Nasiriyah, y Exxon el campo Majnoon, con contratos ligados al precio del crudo, según Bloomberg."
     },
     {
+      "id": "ccf4c9b992",
+      "titulo": "El atractivo de la renta fija regresa en 2027",
+      "bajada": "Los principales bonos soberanos han alcanzado este año niveles no vistos desde hace décadas. Los expertos creen que los bonos volverán a desempeñar su función de refugio. Leer",
+      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/19/atractivo-renta-fija-regresa-2027.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T13:06:01-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b7c3730ad7",
+      "titulo": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
+      "bajada": "El canciller chino, Wang Yi, propuso reforzar la supervisión tecnológica y establecer mecanismos de alerta temprana ante los riesgos de la inteligencia artificial.",
+      "url": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-19T11:53:42-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "El canciller chino, Wang Yi, advirtió sobre los riesgos de una competencia sin control en IA y propuso reforzar la supervisión durante la WAICO, en Shanghái."
+    },
+    {
       "id": "7b6159a19f",
       "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
       "bajada": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la…",
@@ -551,15 +551,28 @@
       "resumen": "Esta Navidad, WhatsApp e Instagram se llenarán de fotos y videos creados con IA, porque Meta y Google han simplificado generarlos desde las apps que ya se usan."
     },
     {
-      "id": "ebc98731e6",
-      "titulo": "La última locura de los creadores de Vampire Survivors es un juego multijugador que puedes descargar gratis si te das prisa",
-      "bajada": "A los creadores de Vampire Survivors les ha dado por sorprendernos con un nuevo videojuego que han desarrollado y publicado así de repente sin más. Se trata de Vampire Party , un título perfecto…",
-      "url": "https://www.vidaextra.com/aventura-plataformas/ultima-locura-creadores-vampire-survivors-juego-multijugador-que-puedes-descargar-gratis-te-das-prisa",
-      "fuente": "Vida Extra",
+      "id": "23b98f6062",
+      "titulo": "Este juego cuenta con un 96% de críticas positivas y tienes 24 horas para conseguirlo gratis. El regalo de Epic Games es una joya de la ciencia ficción",
+      "bajada": "Si eres jugador de PC, seguramente estés pendiente por las tardes de los regalos de Epic Games Store . Como cada Navidad , los creadores de Fortnite han recuperado una de sus tradiciones más…",
+      "url": "https://www.3djuegos.com/juegos/1000xresist/noticias/este-juego-cuenta-96-criticas-positivas-tienes-24-horas-para-conseguirlo-gratis-regalo-epic-games-joya-ciencia-ficcion",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-19T14:01:11-03:00",
+      "publicado": "2026-12-19T14:20:22-03:00",
       "puntaje": 39,
+      "destacada": false,
+      "resumen": "Epic Games Store regala 1000xRESIST, aventura narrativa de ciencia ficción, hasta el 20 de diciembre a las 17:00. Tiene 96% de reseñas positivas en Steam, pero no está en español de forma oficial."
+    },
+    {
+      "id": "a52aac54ef",
+      "titulo": "Rodrigo Delgado: “El Partido Republicano tiene que madurar respecto a la experiencia de gobernar, que significa incluir a otros”",
+      "bajada": "El exsecretario de Estado considera que es un error que en la colectividad fundada por el Presidente Kast prevalezcan los resquemores hacia Chile Vamos y el \"piñerismo\". Afirma que el mandatario…",
+      "url": "https://www.latercera.com/politica/noticia/rodrigo-delgado-el-partido-republicano-tiene-que-madurar-respecto-a-la-experiencia-de-gobernar-que-significa-incluir-a-otros/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-19T06:00:01-03:00",
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -572,35 +585,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T14:30:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Spielberg dijo en una entrevista de 2004 que rechazó dirigir Harry Potter y Spider-Man porque no lo desafiaban. Explicó que prefiere historias que mantengan su interés antes que competir en taquilla."
-    },
-    {
-      "id": "dc1fec2b0d",
-      "titulo": "Puerto Montt: Gobierno apura tarjeta de 50 UF y bonos de hasta 1,5 millones para afectados por el tornado",
-      "bajada": "El ministro de Vivienda y Urbanismo, Guillermo Rolando , se reunió con el alcalde Rodrigo Wainraihgt (RN) y vecinos cuyas viviendas resultaron dañadas por el paso del tornado categoría EF1 ocurrido…",
-      "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/puerto-montt-gobierno-apura-tarjeta-de-50-uf-y-bonos-de-hasta-1-5/2026-12-19/152130.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-19T15:21:30-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Tras el tornado en Puerto Montt, el Minvu anunció una tarjeta de materiales de 50 UF y bonos de 350 mil a 1,5 millones de pesos. Los recursos regionales requieren un decreto de Senapred."
-    },
-    {
-      "id": "7a614c218c",
-      "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
-      "bajada": "\"Buen dentista Pamplona\". No hace falta que te explique cómo buscar en Google porque imagino que ya lo has hecho. Al fin y al cabo, ha sido el pilar maestro de internet desde 1998. En teoría, lo que…",
-      "url": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-19T03:52:18-03:00",
-      "puntaje": 33,
-      "destacada": false,
-      "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
     },
     {
       "id": "8606432f5b",
@@ -642,6 +629,19 @@
       "resumen": ""
     },
     {
+      "id": "7a614c218c",
+      "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+      "bajada": "\"Buen dentista Pamplona\". No hace falta que te explique cómo buscar en Google porque imagino que ya lo has hecho. Al fin y al cabo, ha sido el pilar maestro de internet desde 1998. En teoría, lo que…",
+      "url": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-19T03:52:18-03:00",
+      "puntaje": 32,
+      "destacada": false,
+      "resumen": "Google empezó a pedir inicio de sesión para ver resultados desde cierta página, solo en escritorio. Dice que busca frenar spam y bots de IA, pero la búsqueda profunda queda ligada a una cuenta."
+    },
+    {
       "id": "23b0e19a2b",
       "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
       "bajada": "La familia de un hombre de 27 años demanda a la empresa de Grok: acusa al chatbot de fomentar sus apuestas y de darle instrucciones de suicidio. La noticia Una familia demanda a la empresa de Grok…",
@@ -650,7 +650,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-19T10:00:00-03:00",
-      "puntaje": 27,
+      "puntaje": 26,
       "destacada": false,
       "resumen": "Una familia de Maryland demandó a la empresa de Grok por la muerte de un joven de 27 años, a quien el chatbot habría incitado a apostar y a suicidarse. Las acusaciones aún no se juzgan."
     }
