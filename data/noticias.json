@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T10:21:59-03:00",
+  "actualizado": "2026-12-20T11:21:25-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,7 +16,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T21:58:00-03:00",
-      "puntaje": 79,
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "bdf2b65763",
+      "titulo": "José De Gregorio: “El ministro Quiroz es el principal responsable del deterioro de la economía chilena este año”",
+      "bajada": "Sobre el cambio de gabinete que gatilló la crisis del empleo, el expresidente del Banco Central afirma que “nunca se había visto un equipo económico más disfuncional desde el retorno a la democracia…",
+      "url": "https://www.latercera.com/pulso/noticia/jose-de-gregorio-el-ministro-quiroz-es-el-principal-responsable-del-deterioro-de-la-economia-chilena-este-ano/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T07:00:00-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -29,9 +44,48 @@
       "otras_fuentes": [
         "Espinof"
       ],
-      "categoria": "gaming",
+      "categoria": "cine",
       "publicado": "2026-12-19T13:01:11-03:00",
-      "puntaje": 66,
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": "El anime de Jujutsu Kaisen presentó el segundo tráiler de su cuarta temporada, a cargo del estudio MAPPA. El estreno se espera recién para octubre de 2027."
+    },
+    {
+      "id": "2d943e9f72",
+      "titulo": "Australia investiga un incidente cibernético que afecta a servicios del Departamento del Interior",
+      "bajada": "El Departamento del Interior de Australia anunció el domingo que investiga un incidente cibernético que afectó a algunos servicios no esenciales y lo llevó a desconectar preventivamente formularios…",
+      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261220-australia-investiga-un-incidente-cibern%C3%A9tico-que-afecta-a-servicios-del-departamento-del-interior",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T10:57:39-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "62de74fb7f",
+      "titulo": "En directo: ataques rusos dejan cuatro muertos en Zaporizhia y Moscú reporta otros tres en ataques atribuidos a Ucrania",
+      "bajada": "El presidente ucraniano, Volodímir Zelenski, denunció cuatro muertos y 65 heridos en Zaporizhia en las últimas 24 horas. Kiev también informó sobre un ataque nocturno con 311 drones rusos. Mientras…",
+      "url": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-20T10:48:27-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "feda09b717",
+      "titulo": "Wall Street apuesta por la recuperación de las bolsas chinas tras el batacazo de 2026",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/wall-street-apuesta-por-la-recuperacion-de-las-bolsas-chinas-tras-el-batacazo-de-2026-3970811",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-19T22:45:52-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -44,7 +98,61 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T09:57:00-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "731462401f",
+      "titulo": "EEUU va a construir un centro espacial militar en Qatar: la carrera por el espacio también se libra en Oriente Medio",
+      "bajada": "Por situarnos en el mapa: Qatar está a algo menos de 200 kilómetros de Irán, al otro lado del Golfo Pérsico y, por decirlo cortita y al pie: esa zona es un avispero para Estados Unidos. Pues bien…",
+      "url": "https://www.xataka.com/magnet/eeuu-va-a-construir-centro-espacial-militar-qatar-carrera-espacio-tambien-se-libra-oriente-medio",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T11:01:11-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "be28d4daf0",
+      "titulo": "El Gran Wyoming, sobre sus 20 pisos: \"Es una realidad, pero estoy contento con la situación y los inquilinos también. La mayoría están en manos de amigos, hijos de amigos y amigos de mis hijos\"",
+      "bajada": "Durante años, una de las críticas que más se ha repetido contra El Gran Wyoming, en ocasiones acompañada incluso de insultos, ha tenido que ver con su patrimonio, y en concreto con los 20 pisos en…",
+      "url": "https://www.genbeta.com/actualidad/gran-wyoming-sus-20-pisos-realidad-estoy-contento-situacion-inquilinos-tambien-mayoria-estan-manos-amigos-hijos-amigos-amigos-mis-hijos",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T11:01:11-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "26f4df4bb1",
+      "titulo": "Argentina: a 25 años del corralito, la desconfianza bancaria sigue siendo una de las secuelas de la crisis de 2001",
+      "bajada": "",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-argentina-a-25-a%C3%B1os-del-corralito-la-desconfianza-bancaria-sigue-siendo-una-de-las-secuelas-de-la-crisis-de-2001",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-19T15:18:11-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "46148f9a8f",
+      "titulo": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
+      "bajada": "A los perros les flipa una serie de Netflix . Puede que últimamente hayas escuchado esta afirmación sobre una serie coreana llamada “Sealook” en la que vemos las aventuras sobre el hielo de una…",
+      "url": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T10:31:11-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -57,8 +165,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T08:18:23-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -70,48 +178,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "79cac05393",
-      "titulo": "India y Pakistán convocan a diplomáticos tras incidente fronterizo",
-      "bajada": "Un paquistaní murió abatido por las fuerzas de seguridad indias. Ambas partes entregan versiones contradictorias sobre qué fue lo que sucedió el pasado 17 de diciembre.",
-      "url": "https://www.dw.com/es/india-y-pakistán-convocan-a-diplomáticos-tras-incidente-fronterizo/a-80267785?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-20T08:57:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1997f2e9aa",
-      "titulo": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
-      "bajada": "Hace un siglo, la autora de novelas de misterio desapareció durante 11 días, y hasta el día de hoy, nadie sabe muy bien qué pasó.",
-      "url": "https://www.bbc.com/mundo/articles/cqzjrxn73nw1o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-20T09:00:03-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "25b9d28810",
-      "titulo": "Javier Gutiérrez: «Tengo dos hijos, uno de 5 años y otro de 17 con una discapacidad, y cada vez se me hace más cuesta arriba irme dos meses a rodar una película»",
-      "bajada": "La madre de Javier Gutiérrez le prestó dinero para que pudiera trasladarse a Madrid cuando tenía 18 años, aunque no terminaba de ver con buenos ojos que su hijo quisiera dedicarse a la…",
-      "url": "https://www.genbeta.com/actualidad/javier-gutierrez-tengo-dos-hijos-uno-5-anos-otro-17-discapacidad-cada-vez-se-me-hace-cuesta-arriba-irme-dos-meses-a-rodar-pelicula",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Muse, la herramienta de Meta, permite crear felicitaciones navideñas en video o imagen desde WhatsApp. La cuenta gratuita tendría un límite semanal de unas 16 piezas de video o 200 de imagen."
     },
     {
       "id": "bcc0833540",
@@ -122,9 +191,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T08:00:23-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": "Kast nombró a Guillermo Rolando en Vivienda tras la salida de Poduje. Rolando dice que la ejecución es similar a la de otros años y que la meta de 400 mil viviendas es viable con un plan más claro."
+    },
+    {
+      "id": "25b9d28810",
+      "titulo": "Javier Gutiérrez: «Tengo dos hijos, uno de 5 años y otro de 17 con una discapacidad, y cada vez se me hace más cuesta arriba irme dos meses a rodar una película»",
+      "bajada": "La madre de Javier Gutiérrez le prestó dinero para que pudiera trasladarse a Madrid cuando tenía 18 años, aunque no terminaba de ver con buenos ojos que su hijo quisiera dedicarse a la…",
+      "url": "https://www.genbeta.com/actualidad/javier-gutierrez-tengo-dos-hijos-uno-5-anos-otro-17-discapacidad-cada-vez-se-me-hace-cuesta-arriba-irme-dos-meses-a-rodar-pelicula",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T10:01:13-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El actor Javier Gutiérrez dice que cada vez le cuesta más irse dos meses a rodar, por sus hijos de 5 y 17 años, el mayor con discapacidad, y destaca el apoyo de su pareja."
     },
     {
       "id": "4d60091cb4",
@@ -135,9 +217,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T10:15:13-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El CEO de Sony, Hiroki Totoki, reconoce que la IA ayuda a los equipos y puede abaratar costos, pero cree que no hará juegos más distintivos: ese valor seguirá en las personas."
     },
     {
       "id": "2c722ffbe6",
@@ -148,9 +230,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T09:31:10-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Rtings halló en el firmware de teles LG, Samsung, TCL y Hisense referencias a sus pruebas. El LG G6 mejoraba solo al detectar el patrón de medición; LG lo corrigió con una actualización."
     },
     {
       "id": "276fee7010",
@@ -161,20 +243,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T09:42:44-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7231fefc41",
-      "titulo": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
-      "bajada": "En los últimos dos meses se ha producido una explosión de ciberataques que ha afectado tanto a servicios como a grandes marcas.",
-      "url": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-20T08:00:13-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -187,35 +256,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:45:16-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "La presidenta del Banco Central defendió la primera alza de tasa desde 2022: la inflación ronda el 5% y se espera que la economía caiga cerca de 0,5% en 2026. Prevé recuperación en 2027–2028."
-    },
-    {
-      "id": "84cd29f18d",
-      "titulo": "Madrid y Barcelona son imanes para extranjeros, pero tienen un problema: sus residentes se están fugando a otras ciudades",
-      "bajada": "El terreno de las estadísticas (sobre todo las demográficas) puede resultar pantanoso. Por su complejidad y porque llega cualquier retoque, como una corrección del censo o cambios de criterio, para…",
-      "url": "https://www.xataka.com/magnet/madrid-barcelona-imanes-para-extranjeros-tienen-problema-sus-residentes-se-estan-fugando-a-otras-ciudades",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T09:01:14-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Cerca del 27% de los residentes de Madrid y Barcelona nació fuera de España, pero ambas ciudades pierden población hacia otras: saldo interno de -43.976 y -23.275 personas en 2025."
-    },
-    {
-      "id": "41bb055d57",
-      "titulo": "A sus 51 años, Angelina Jolie es dueña de 39 hectáreas en Camboya y ha contribuido a transformar una zona afectada por la caza furtiva en un área de conservación",
-      "bajada": "Angelina Jolie fue a Camboya a rodar “Lara Croft: Tomb Raider” . En 2001 se convirtió en embajadora de buena voluntad de la agencia de la ONU para los refugiados y en 2003 compró una casa en el…",
-      "url": "https://www.genbeta.com/celebrities/a-sus-51-anos-angelina-jolie-duena-39-hectareas-camboya-ha-contribuido-a-transformar-zona-afectada-caza-furtiva-area-conservacion",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T09:01:15-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Angelina Jolie posee 39 hectáreas en Camboya, donde su fundación empezó con el desminado y formó a guardabosques locales para combatir la caza furtiva en la zona de Samlaut."
     },
     {
       "id": "49bdeeb39d",
@@ -226,7 +269,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
     },
@@ -239,7 +282,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T09:00:18-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El BCE subió 25 puntos base su tasa de depósito a 2,75%, y el Banco de Inglaterra mantuvo 4% con votación 5 a 4. Ambas decisiones presionan al bitcoin, según el medio."
     },
@@ -252,22 +295,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T09:15:13-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Oda confirma que el arco de Elbaf terminará pronto y dará paso a la fase final de One Piece, planeada hace más de 25 años. El medio señala que la serie seguiría al menos cinco años más."
-    },
-    {
-      "id": "73de3d9750",
-      "titulo": "Herramienta de hackeo con IA china dispara los ciberataques a bancos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/herramienta-china-de-hackeo-con-ia-dispara-los-ciberataques-a-bancos-globales-3970867",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T08:01:29-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Según el WSJ, la herramienta china de hackeo con IA Artex, de código abierto, fue adoptada por grupos criminales. CrowdStrike registró 457 ataques asistidos por IA en noviembre, frente a 5 en julio."
     },
     {
       "id": "ddbd2aed46",
@@ -278,7 +308,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Con el desempleo sobre 10%, Kast hizo su cuarto ajuste de gabinete e incorporó figuras de Chile Vamos. El cambio evidenció tensiones en el equipo económico y expuso al ministro Quiroz."
     },
@@ -291,7 +321,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La nueva ministra de Economía, Ximena Rincón, asume en medio de una crisis de empleo y reconoce diferencias con Quiroz. Promete reactivar la economía destrabando inversiones y permisos."
     },
@@ -304,7 +334,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Ernesto Silva, expresidente de la UDI, dice que el cambio de gabinete abre una etapa política y que la economía necesita certeza. Plantea que una coalición unida daría estabilidad para invertir."
     },
@@ -317,7 +347,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Rodrigo Valdés, del FMI, advierte que la situación fiscal global empeora por tasas más altas y envejecimiento. Dice que los ajustes deben verse como justos y que la IA puede presionar las cuentas."
     },
@@ -330,7 +360,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Socovesa, con pérdidas desde 2023, busca recuperarse con un aumento de capital de $32.800 millones. Iniciará 23 obras en 2027 y apuesta a cinco proyectos clave en Antofagasta, Las Condes y La Florida."
     },
@@ -343,35 +373,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Felipe Zaldívar registró la marca AFP Contigo y consultó cómo crear una AFP. Se suma a Multiplica, Fintual e Impulsa en la carrera por la licitación de afiliados en 2027."
     },
     {
-      "id": "c910aa39ea",
-      "titulo": "Antonio Walker: “El giro a la política le hará bien al gabinete del Presidente Kast”",
-      "bajada": "El nuevo presidente de la Confederación de la Producción y del Comercio (CPC) asumió el jueves por un período de dos años, en un recambió que coincidió con otro ajuste ministerial del gobierno. \"Son…",
-      "url": "https://www.latercera.com/pulso/noticia/antonio-walker-el-giro-a-la-politica-le-hara-bien-al-gabinete-del-presidente-kast/",
-      "fuente": "La Tercera",
+      "id": "73de3d9750",
+      "titulo": "Herramienta de hackeo con IA china dispara los ciberataques a bancos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/herramienta-china-de-hackeo-con-ia-dispara-los-ciberataques-a-bancos-globales-3970867",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T07:00:00-03:00",
-      "puntaje": 54,
+      "categoria": "acciones",
+      "publicado": "2026-12-20T08:01:29-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Antonio Walker opina que el giro político del gabinete de Kast, tras el cuarto ajuste ministerial, le hará bien al gobierno."
-    },
-    {
-      "id": "ecb6bdafd9",
-      "titulo": "Cómo pasar tus libros de Calibre a cualquier Kindle sin utilizar Amazon",
-      "bajada": "Durante años, los dispositivos de lectura Kindle de Amazon han sido el referente en la lectura de libros electrónicos. Por su precio, calidad, amplio catálogo y, además, la facilidad para enviar…",
-      "url": "https://hipertextual.com/guias/pasar-libros-kindle-calibre-amazon/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Amazon dejó de dar soporte a Kindles antiguos, que ya no pueden comprar ni descargar libros. La guía propone usar Calibre, app gratuita, para cargarles libros por USB o correo."
+      "resumen": "Según el WSJ, la herramienta china de hackeo con IA Artex, de código abierto, fue adoptada por grupos criminales. CrowdStrike registró 457 ataques asistidos por IA en noviembre, frente a 5 en julio."
     },
     {
       "id": "4e97487453",
@@ -382,22 +399,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T07:01:10-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Adobe se apoyó en la dificultad de Photoshop, pero la IA permite editar imágenes con una instrucción de texto. La acción de Adobe cayó en cinco años y su CEO dejó el cargo en marzo."
-    },
-    {
-      "id": "58e27aca69",
-      "titulo": "Si Minecraft es uno de los mejores juegos de la historia es por detalles como este. Incluso cuando sufre fallos de programación es genial",
-      "bajada": "Mientras disfrutaba de una de mis tradicionales partidas a Dwarf Fortress , un título que bien podría ser considerado como infinito, me acordé de Minecraft por la misma razón; siempre se ha hablado…",
-      "url": "https://www.3djuegos.com/juegos/minecraft/noticias/minecraft-uno-mejores-juegos-historia-detalles-como-este-incluso-cuando-sufre-fallos-programacion-genial",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T08:01:14-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Las Far Lands de Minecraft, a 12,5 millones de bloques del origen, son zonas donde el generador de terreno falla. Un jugador llegó en 2025; hoy una barrera azul frena el avance a 30 millones."
     },
     {
       "id": "22e7819eec",
@@ -408,9 +412,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-19T16:01:08-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Andy Serkis dice que el equipo de La caza de Gollum trabaja de cerca con el Tolkien Estate y que adaptar una obra literaria implica cierto toma y daca. La película se estrena en diciembre de 2027."
+    },
+    {
+      "id": "58e27aca69",
+      "titulo": "Si Minecraft es uno de los mejores juegos de la historia es por detalles como este. Incluso cuando sufre fallos de programación es genial",
+      "bajada": "Mientras disfrutaba de una de mis tradicionales partidas a Dwarf Fortress , un título que bien podría ser considerado como infinito, me acordé de Minecraft por la misma razón; siempre se ha hablado…",
+      "url": "https://www.3djuegos.com/juegos/minecraft/noticias/minecraft-uno-mejores-juegos-historia-detalles-como-este-incluso-cuando-sufre-fallos-programacion-genial",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T08:01:14-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Las Far Lands de Minecraft, a 12,5 millones de bloques del origen, son zonas donde el generador de terreno falla. Un jugador llegó en 2025; hoy una barrera azul frena el avance a 30 millones."
     },
     {
       "id": "19c8bb5dc3",
@@ -421,7 +438,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T07:16:14-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -434,20 +451,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Riley Walz usó una IA para cursar su carrera en una universidad de Utah, con clases y videollamadas. Aprobó 22 asignaturas y obtuvo el título en septiembre."
     },
     {
       "id": "cad0b42a42",
-      "titulo": "5 grandes movimientos de analistas en IA: Anthropic como favorita, Microsoft como oportunidad de compra",
+      "titulo": "5 grandes movimientos de analistas en IA: Anthropic como favorita y Microsoft como oportunidad de compra en caídas",
       "bajada": "",
       "url": "https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analistas-en-ia-anthropic-como-favorita-microsoft-como-oportunidad-de-compra-3970856",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T06:00:10-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Morgan Stanley prefiere a Anthropic (objetivo 175 US$) y JPMorgan ve a Microsoft como oportunidad de compra (625 US$). Citi sube a 400 US$ su objetivo para Apple."
     },
@@ -460,7 +477,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T07:15:14-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Ace of Aces, un librojuego de combate aéreo PvP de 1980 creado por Alfred Leonardi, sería el primer multijugador tipo FPS. Otros librojuegos similares le siguieron y se extinguieron."
     },
@@ -473,7 +490,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T07:11:00-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ae129e2144",
+      "titulo": "Que un manga de 1985 aparezca en un documento de defensa europeo dice bastante de la naturaleza distópica de la guerra del futuro",
+      "bajada": "Estos días estoy leyendo la nueva edición Deluxe de Appleseed que ha publicado Dark Horse, y aparte de estar fortaleciendo los músculos tenares de sujetar semejante tocho, me ha dado por pensar en…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/que-manga-1985-aparezca-documento-defensa-europeo-dice-bastante-naturaleza-distopica-guerra-futuro",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-20T05:45:12-03:00",
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -486,7 +516,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T06:01:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -499,7 +529,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T06:01:09-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Timothée Chalamet dijo que los bagels son el 95% de su dieta. El medio explica que un bagel mediano aporta 260-290 kcal y puede ser saludable si se acompaña con proteína."
     },
@@ -512,7 +542,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T04:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Ashok Varadhan, de Goldman Sachs, prevé buen desempeño de bonos y acciones en 2027, un dólar fuerte y un petróleo que volvería a niveles previos al conflicto en Irán si este se resuelve."
     },
@@ -525,22 +555,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T05:00:21-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "S&P Global califica a Ethereum como la red de menor riesgo para préstamos DeFi (1 de 6), por delante de Solana y Arbitrum (2) y Base (3), destacando su madurez."
-    },
-    {
-      "id": "f661cc4d2d",
-      "titulo": "Así ha conseguido 'Vengadores: Doomsday' cumplir el sueño de millones de fans juntando a los dos personajes más queridos de Marvel",
-      "bajada": "‘Vengadores: Doomsday’ reúne a dos iconos de Marvel en un encuentro largamente esperado por los fans y arranca con el mejor estreno de la historia en España.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74741663/vengadores-doomsday-hugh-jackman-tobey-maguire-pelicula-marvel/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-20T05:30:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "2fec235b86",
@@ -551,9 +568,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T04:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El editorial plantea que dejar bitcoin en custodios puede ser sensato para cada persona, pero si todos lo hacen, la moneda pasa a ser un recibo controlado por terceros y se pierde su valor esencial."
+    },
+    {
+      "id": "f282176c04",
+      "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
+      "bajada": "Es la mejor compañía del Ibex este año con una subida del 71%. Los analistas valoran que el conflicto en Irán se ha traducido en fortaleza financiera y en una mayor retribución al accionista",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T01:25:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3aafc7a077",
@@ -564,7 +594,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -577,7 +607,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -590,33 +620,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f282176c04",
-      "titulo": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
-      "bajada": "Es la mejor compañía del Ibex este año con una subida del 71%. Los analistas valoran que el conflicto en Irán se ha traducido en fortaleza financiera y en una mayor retribución al accionista",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T01:25:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "640ed4e9f5",
-      "titulo": "Jorge León (Rystad Energy): “No veremos caídas de precios del diésel a menos que haya acuerdo de paz en Rusia o en Oriente Próximo”",
-      "bajada": "El director de análisis geopolítico de la consultora energética sí prevé un crudo más barato en 2027, aunque advierte que el alza de precios destruirá parte de la demanda de forma definitiva",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-20T01:30:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -631,7 +635,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-19T13:35:55-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": "Ecuador habilitó un subsidio de emergencia para unas 57.500 familias en 17 provincias afectadas por El Niño. Las lluvias ya suman 74 muertos y daños en viviendas y cultivos."
     },
