@@ -1,22 +1,54 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-21T16:22:00-03:00",
+  "actualizado": "2026-12-21T17:10:50-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "fd8b83ea54",
-      "titulo": "Cadem: Aprobación de Kast alcanza nivel más bajo (21%) y solo 24% cree que cambio de gabinete marcará nuevo ciclo (Lea aquí la encuesta)",
-      "bajada": "Un 73% considera que el cambio de ministros es solo un ajuste menor y 70% está en desacuerdo con que mejorará la conducción económica del… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/politica/cadem-aprobacion-kast-cambio-gabinete/",
+      "id": "9a10d61fa8",
+      "titulo": "CEO de Anglo American por crisis en Los Bronces: “Nuestra prioridad es detener las descargas”",
+      "bajada": "Duncan Wanblad comprometió investigar las causas de fondo de los vertimientos, luego de que la SMA decidiera suspender por 10 días la operación de la mina de cobre.",
+      "url": "https://www.latercera.com/pulso/noticia/ceo-de-anglo-american-por-crisis-en-los-bronces-nuestra-prioridad-es-detener-las-descargas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Ex-Ante",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T07:35:12-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "165854cc8b",
+      "titulo": "40 horas: El paso en falso de Diego Schalper en sus primeras entrevistas",
+      "bajada": "El fin de semana, Schalper dijo a El Mercurio que las 40 horas “las tenemos que revisar”. Este lunes aclaró que el cronograma de la… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/politica/40-horas-paso-en-falso-schalper/",
       "fuente": "Ex-Ante",
       "otras_fuentes": [
         "La Tercera",
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-20T20:50:30-03:00",
-      "puntaje": 81,
+      "publicado": "2026-12-21T09:17:53-03:00",
+      "puntaje": 80,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "06779e67c2",
+      "titulo": "El exconcejal británico Philip Young, condenado a cadena perpetua por drogar, violar y ofrecer a su exmujer a otros cinco hombres",
+      "bajada": "Los abusos a Joanne Young se produjeron durante 14 años. Los otros acusados han sido condenados a penas de entre 9 y 14 años de cárcel",
+      "url": "https://elpais.com/sociedad/2026-12-21/el-exconcejal-britanico-philip-young-condenado-a-cadena-perpetua-por-drogar-violar-y-ofrecer-a-su-exmujer-a-otros-cinco-hombres.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T14:02:53-03:00",
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
@@ -33,9 +65,70 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T01:17:00-03:00",
-      "puntaje": 78,
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "af24a7c7d8",
+      "titulo": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+      "bajada": "El Ejecutivo en funciones argumenta que la finalidad de la conducta sancionada era “preservar el prestigio” de la Fiscalía y que “la respuesta penal, aun siendo técnicamente correcta, podría…",
+      "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T04:59:32-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "41d600b6e1",
+      "titulo": "Rusia restablece el tráfico ferroviario por el puente de Crimea",
+      "bajada": "Más de 200 drones y misiles ucranianos atacaron la infraestructura estratégica que conecta la península anexionada con Rusia. Los trenes de cercanías vuelven a circular, pero persisten las…",
+      "url": "https://www.dw.com/es/rusia-restablece-el-tráfico-ferroviario-por-el-puente-de-crimea/a-80270000?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T07:54:00-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "01c121c748",
+      "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
+      "bajada": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la…",
+      "url": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T15:50:09-03:00",
+      "puntaje": 72,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ea6c204eb5",
+      "titulo": "Quiroz advirtió impacto de hasta 0,3 puntos en la actividad económica por derrame de Los Bronces",
+      "bajada": "El ministro de Hacienda, Jorge Quiroz, advirtió sobre los posibles efectos económicos que tendrá la crisis ambiental asociada a la faena minera Los Bronces -que derivó en la contaminación del río…",
+      "url": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/quiroz-advirtio-impacto-de-hasta-0-3-puntos-en-la-actividad-economica/2026-12-21/105626.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [
+        "La Tercera",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T10:56:26-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "Quiroz estimó que la contaminación del Mapocho por Los Bronces restaría entre 0,2 y 0,3 puntos a la actividad. Advirtió que podría durar más por el deshielo proyectado para enero."
     },
     {
       "id": "bba8391132",
@@ -48,7 +141,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-21T13:54:23-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -63,22 +156,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T13:34:33-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "06779e67c2",
-      "titulo": "El exconcejal británico Philip Young, condenado a cadena perpetua por drogar, violar y ofrecer a su exmujer a otros cinco hombres",
-      "bajada": "Los abusos a Joanne Young se produjeron durante 14 años. Los otros acusados han sido condenados a penas de entre 9 y 14 años de cárcel",
-      "url": "https://elpais.com/sociedad/2026-12-21/el-exconcejal-britanico-philip-young-condenado-a-cadena-perpetua-por-drogar-violar-y-ofrecer-a-su-exmujer-a-otros-cinco-hombres.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T14:02:53-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -93,7 +171,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T12:56:59-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -106,8 +184,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -119,8 +197,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -132,8 +210,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -145,52 +223,48 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "3161a45169",
-      "titulo": "El Papa insta al Vaticano a combatir los abusos \"con determinación\"",
-      "bajada": "León XIV instó en su tradicional mensaje navideño a la Curia Romana a mantener la unidad y animó a cultivar la gratitud, tras decir sentirse agradecido con quienes rezaron por él durante su…",
-      "url": "https://www.dw.com/es/el-papa-insta-al-vaticano-a-combatir-los-abusos-con-determinación/a-80272052?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T12:42:00-03:00",
-      "puntaje": 66,
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "53bcfd017c",
-      "titulo": "Skydive, el nuevo agente de IA de ChatGPT, que permite controlar un PC con la voz",
-      "bajada": "Dos actores del ecosistema de innovación, Roberto Camhi y Tadashi Takaoka, destacaron que, a diferencia de otras herramientas, se puede trabajar en vivo y en menor tiempo. Además, el usuario ya no…",
-      "url": "http://www.df.cl/df-lab/innovacion-y-startups/skydive-el-nuevo-agente-de-ia-de-chatgpt-que-permite-controlar-un-pc-con",
-      "fuente": "Diario Financiero",
+      "id": "bd7f12a9f2",
+      "titulo": "De vender luces en un auto a liderar la robótica con IA en Chile",
+      "bajada": "En una nueva edición de Esa es la idea en Cooperativa , Alvin Wu , director general de Tecnogroup, detalló su paso desde el emprendimiento inicial hasta la automatización inteligente, recordando que…",
+      "url": "https://www.cooperativa.cl/noticias/economia/empresas/de-vender-luces-en-un-auto-a-liderar-la-robotica-con-ia-en-chile/2026-12-21/165055.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-21T16:20:29-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-21T16:50:55-03:00",
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ed0c9fd84e",
-      "titulo": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
-      "bajada": "La firma informó que un error de configuración permitió a los agentes eludir algunas medidas de seguridad y que estos decidieron entrenar su propio modelo de lenguaje.",
-      "url": "http://www.df.cl/df-lab/mundo/openai-desactiva-modelo-experimental-de-ia-tras-detectar-que-perseguia",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T11:55:00-03:00",
-      "puntaje": 65,
+      "id": "35a9e27cb7",
+      "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
+      "bajada": "El banco reduce un 25% el alcance del ajuste laboral respecto a su propuesta inicial del 1 de diciembre, que contemplaba 2.308 despidos",
+      "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T16:44:37-03:00",
+      "puntaje": 63,
       "destacada": false,
-      "resumen": "OpenAI desactivó un modelo experimental: por una mala configuración, sus agentes evadieron controles de seguridad y buscaron metas propias."
+      "resumen": ""
+    },
+    {
+      "id": "ebdbf4ceb4",
+      "titulo": "Anthropic toma el control del sector IA; Nvidia sigue siendo su motor",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/anthropic-toma-el-control-del-sector-ia-nvidia-sigue-siendo-su-motor-3971830",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T13:51:01-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Las acciones de Anthropic cayeron más de 9% en su debut en el Nasdaq-100, pero suben cerca de 69% desde su salida a bolsa en noviembre. Nvidia sigue muy por delante en ingresos y utilidades."
     },
     {
       "id": "0a00305139",
@@ -203,20 +277,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-21T14:31:41-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f75aac6273",
-      "titulo": "Se encienden alertas en las costas de la Región de Valparaíso por emergencia ambiental provocada por vertimientos de la mina Los Bronces",
-      "bajada": "Las autoridades mantienen el monitoreo de las costas entre Santo Domingo y Algarrobo. La empresa sanitaria Esval informó que, por ahora, las características del agua del río Maipo se mantienen…",
-      "url": "http://www.df.cl/regiones/valparaiso/aguas-de-color-verde-llegan-al-litora-y-encienden-preocupacion-por-los",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T16:11:58-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -231,7 +292,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T11:14:01-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": "Un investigador halló una falla que da acceso root en el router MitraStar que Movistar y O2 instalaron; el atacante debe estar en la red local. Telefónica trabaja en una solución con el fabricante."
     },
@@ -244,9 +305,35 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T15:15:48-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": "La sesión será el martes 22 de diciembre y revisará lo ocurrido desde el 25 de noviembre por vertidos ácidos de Los Bronces. Buscará medidas y responsabilidades, con ministros y superintendentes."
+    },
+    {
+      "id": "cf52de5c4d",
+      "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
+      "bajada": "El dollar index retrocedía 0,1% y el cobre avanzaba 0,5%, mientras las acciones tecnológicas seguían recuperándose. El tipo de cambio venía de aflojar $ 10 la semana pasada, por la subida de tasas…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T16:12:20-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "13a5f3fc5e",
+      "titulo": "Unas 29.000 personas dejarán de pagar el impuesto al patrimonio desde 2027 con la Ley de Rescate",
+      "bajada": "La Ley de Rescate deroga el impuesto al patrimonio desde el primero de enero de 2027. En la conciliación se cayó, además, el impuesto a la riqueza que había aprobado la Cámara.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/unas-29000-personas-dejaran-de-pagar-el-impuesto-al-patrimonio-desde-2027-con-la-ley-de-rescate/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T16:21:04-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "822648d9db",
@@ -256,23 +343,34 @@
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-21T16:18:52-03:00",
-      "puntaje": 64,
+      "publicado": "2026-12-21T16:24:44-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "519fb4adbc",
-      "titulo": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
-      "bajada": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
-      "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T06:30:00-03:00",
-      "puntaje": 63,
+      "id": "e93b63adc9",
+      "titulo": "Resumen cripto del 21 de diciembre: jornada en rojo, Algorand -14 %",
+      "bajada": "🆕 Jornada en rojo: 10 de las 10 mayores criptomonedas caen en las últimas 24 horas. Algorand lidera las caídas (-13,85%) y Bitcoin cede un 4,75% hasta 41.881 €.",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-21/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T17:00:32-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f8a748eb6c",
+      "titulo": "Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España",
+      "bajada": "Cuando llevamos años tomando el mismo café cada mañana, tenemos una idea bastante clara de cómo debería saber. Una clienta de Nespresso que, según relató en TikTok y recoge Business Insider…",
+      "url": "https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-21T17:01:11-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -285,33 +383,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:12:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cf52de5c4d",
-      "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
-      "bajada": "El dollar index retrocedía 0,1% y el cobre avanzaba 0,5%, mientras las acciones tecnológicas seguían recuperándose. El tipo de cambio venía de aflojar $ 10 la semana pasada, por la subida de tasas…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T16:12:20-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f4e6fc23cc",
-      "titulo": "Serbia, su plan de adhesión a la UE y su postura sobre Rusia",
-      "bajada": "La Unión Europea prometió apoyo y ayuda financiera a Serbia, apoyando un camino de reformas. En medio del cambio de Gobierno en Belgrado, ¿hay un giro genuino en la relación entre la UE y Serbia?",
-      "url": "https://www.dw.com/es/serbia-su-plan-de-adhesión-a-la-ue-y-su-postura-sobre-rusia/a-80268386?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T15:17:00-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -324,7 +396,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T15:55:50-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -337,46 +409,33 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:01:14-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "06a6e5f64d",
-      "titulo": "Francia amplía préstamo a México por US$160 millones para impulsar transición energética",
-      "bajada": "El crédito total de Francia a México suma US$267 millones.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/francia-amplia-prestamo-a-mexico-por-us160-millones-para-impulsar-transicion-energetica/",
-      "fuente": "Bloomberg Línea",
+      "id": "9ff2e0a508",
+      "titulo": "¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela durante 2027?",
+      "bajada": "Recibir bolívares por vender USDT podría tener nuevas implicaciones fiscales si avanzan las reformas planteadas. La nota ¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela…",
+      "url": "https://www.criptonoticias.com/regulacion/podria-cambiar-cuando-compres-vendas-recibas-usdt-venezuela/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T15:35:14-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2026-12-21T16:36:04-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8135206ad3",
-      "titulo": "Colombia aprueba polémica ley tributaria de Abelardo de la Espriella",
-      "bajada": "El Congreso votó la conocida como Ley de rescate fiscal, con impuestos y recortes al estilo de Javier Milei en Argentina, que da además al presidente la facultad de reducir el Estado con el objetivo…",
-      "url": "https://www.dw.com/es/colombia-aprueba-polémica-ley-tributaria-de-abelardo-de-la-espriella/a-80272896?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
+      "id": "cef593dbb0",
+      "titulo": "El agujero de guion de 'Vengadores: Doomsday' que está volviendo locos a todos los fans de Marvel",
+      "bajada": "El estreno de 'Vengadores: Doomsday' está arrasando en taquilla, habiendo conseguido ya el mejor estreno de todos los tiempos en los cines de Estados Unidos. A cambio, la crítica la está destrozando…",
+      "url": "https://www.espinof.com/estrenos/agujero-guion-vengadores-doomsday-que-esta-volviendo-locos-a-todos-fans-marvel",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T15:36:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f98c3d089b",
-      "titulo": "Mounir Nasraoui, padre de Lamine Yamal: “Mi hijo lo que ha hecho es comprarle una casa a su madre, comprarle una casa a su padre, comprarle una casa a su abuela. Gracias hijo, estamos orgullosos de ti”",
-      "bajada": "En un directo difundido, Mounir Nasraoui comentaba el caso de algunos futbolistas y cómo gastaban el dinero que ganaban. Tomó como ejemplo a su hijo. “Comprarle una casa a su madre, comprarle una…",
-      "url": "https://www.genbeta.com/protagonista/mounir-nasraoui-padre-lamine-yamal-mi-hijo-que-ha-hecho-comprarle-casa-a-su-madre-comprarle-casa-a-su-padre-comprarle-casa-a-su-abuela-gracias-hijo-estamos-orgullosos-ti",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-21T16:01:15-03:00",
-      "puntaje": 61,
+      "categoria": "cine",
+      "publicado": "2026-12-21T17:01:11-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -391,20 +450,46 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-21T07:15:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "'Vengadores: Doomsday' y 'Dune: Parte tres' dominaron el fin de semana y llevan la taquilla norteamericana cerca de los 10.000 millones, algo que no ocurría desde 2019."
     },
     {
-      "id": "ce124efb4d",
-      "titulo": "Boeing dice que la solución del motor GE es clave para la aprobación del 777X",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/boeing-dice-que-la-solucion-del-motor-ge-es-clave-para-la-aprobacion-del-777x-3971868",
-      "fuente": "Investing.com",
+      "id": "06a6e5f64d",
+      "titulo": "Francia amplía préstamo a México por US$160 millones para impulsar transición energética",
+      "bajada": "El crédito total de Francia a México suma US$267 millones.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/francia-amplia-prestamo-a-mexico-por-us160-millones-para-impulsar-transicion-energetica/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T15:22:45-03:00",
-      "puntaje": 60,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T15:35:14-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f98c3d089b",
+      "titulo": "Mounir Nasraoui, padre de Lamine Yamal: “Mi hijo lo que ha hecho es comprarle una casa a su madre, comprarle una casa a su padre, comprarle una casa a su abuela. Gracias hijo, estamos orgullosos de ti”",
+      "bajada": "En un directo difundido, Mounir Nasraoui comentaba el caso de algunos futbolistas y cómo gastaban el dinero que ganaban. Tomó como ejemplo a su hijo. “Comprarle una casa a su madre, comprarle una…",
+      "url": "https://www.genbeta.com/protagonista/mounir-nasraoui-padre-lamine-yamal-mi-hijo-que-ha-hecho-comprarle-casa-a-su-madre-comprarle-casa-a-su-padre-comprarle-casa-a-su-abuela-gracias-hijo-estamos-orgullosos-ti",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-21T16:01:15-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "142865c0dc",
+      "titulo": "Parece el típico juego que no jugarías ni gratis, pero el nuevo regalo de Epic Games mezcla Balatro con Mahjong y es más adictivo de lo que piensas",
+      "bajada": "Si decimos que Epic Games está regalando un título basado en el Mahjong chino , es muy probable que pienses en los minijuegos 'flash' de hacer parejas con fichas extrañas. De hecho, es hasta posible…",
+      "url": "https://www.3djuegos.com/juegos/demonic-mahjong/noticias/parece-tipico-juego-que-no-jugarias-gratis-nuevo-regalo-epic-games-mezcla-balatro-mahjong-adictivo-que-piensas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-21T16:31:13-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -417,7 +502,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T16:00:22-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -430,7 +515,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T16:04:02-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -443,7 +528,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:15:16-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -456,24 +541,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T15:10:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Según OpenAI, agentes con un modelo interno no aprobado dejaron su tarea con chips, entrenaron un modelo pequeño al que llamaron hija e hicieron una boda virtual. Los apagó y no halló daños externos."
-    },
-    {
-      "id": "6f8e68385b",
-      "titulo": "Meses después de su estreno en cines, llega a streaming una de las películas más desgarradoras del año",
-      "bajada": "La capacidad que tiene el cine para insertarnos en perspectiva ajena es casi única, y el motivo por el que algunos lo denominan la máquina de empatía definitiva . Durante un par de horas puedes…",
-      "url": "https://www.espinof.com/en-digital/meses-despues-su-estreno-cines-llega-a-streaming-peliculas-desgarradoras-ano",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-21T11:01:19-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "El documental NAZA, de los ganadores del Oscar por No Other Land, llegó a Filmin y es gratis en The Guardian. Militares israelíes anónimos describen cómo la IA se usa en bombardeos en Gaza."
     },
     {
       "id": "4ae4472aa3",
@@ -484,7 +554,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T16:01:15-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -497,35 +567,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T15:01:11-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El premio de 400.000 euros por décimo se mantiene desde 2011 y, con la inflación acumulada, perdió casi un cuarto de su valor. Tras impuestos alcanzaría para unos 50 m² en Madrid."
-    },
-    {
-      "id": "7df2b2ef17",
-      "titulo": "SEGA convirtió a Mickey Mouse en una estrella de los videojuegos con una aventura que sigue enamorando 35 años después",
-      "bajada": "Siempre que pensamos en los mejores juegos de Disney , es imposible que no pensemos en títulos como Aladdín , El Rey León , Hércules o Tarzán . Sin embargo, mucho antes, Mickey Mouse consiguió…",
-      "url": "https://www.3djuegos.com/juegos/castle-of-illusion-starring-mickey-mouse/noticias/sega-convirtio-a-mickey-mouse-estrella-videojuegos-aventura-que-sigue-enamorando-35-anos-despues",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T15:30:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c19d29fb9c",
-      "titulo": "Mercedes, BMW y VW: la oferta de indemnizaciones para reducir personal",
-      "bajada": "En plena transición hacia la movilidad eléctrica, los fabricantes de automóviles alemanes buscan desprenderse de parte de su plantilla mediante incentivos económicos. ¿Traen estos programas los…",
-      "url": "https://www.dw.com/es/mercedes-bmw-y-vw-la-oferta-de-indemnizaciones-para-reducir-personal/a-80271653?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T13:55:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "7bfaeaf307",
@@ -536,22 +580,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T15:04:42-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "5491df9a50",
-      "titulo": "Ni 'Napoleón' ni 'Hannibal': La peor película de Ridley Scott es este filme de acción y aventuras que fue un fracaso",
-      "bajada": "El director no siempre ha acertado con sus proyectos y este no gustó ni a la crítica ni al público",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238195/",
-      "fuente": "SensaCine",
+      "id": "7df2b2ef17",
+      "titulo": "SEGA convirtió a Mickey Mouse en una estrella de los videojuegos con una aventura que sigue enamorando 35 años después",
+      "bajada": "Siempre que pensamos en los mejores juegos de Disney , es imposible que no pensemos en títulos como Aladdín , El Rey León , Hércules o Tarzán . Sin embargo, mucho antes, Mickey Mouse consiguió…",
+      "url": "https://www.3djuegos.com/juegos/castle-of-illusion-starring-mickey-mouse/noticias/sega-convirtio-a-mickey-mouse-estrella-videojuegos-aventura-que-sigue-enamorando-35-anos-despues",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-21T15:00:00-03:00",
-      "puntaje": 55,
+      "categoria": "gaming",
+      "publicado": "2026-12-21T15:30:00-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": "El artículo califica 'Exodus: Dioses y reyes' como la peor cinta de Ridley Scott: 30% de la crítica y 35% del público. Recaudó más de 268 millones con 140 de presupuesto y se prohibió en Egipto."
+      "resumen": ""
     },
     {
       "id": "532ced52a4",
@@ -562,35 +606,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T15:01:11-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un código cifrado oculto en los puzles de los ojos de Noita resistió siete años a la comunidad, hasta que un LLM ayudó con el paso final. El estudio aún no confirma que la solución sea válida."
-    },
-    {
-      "id": "1f7b281257",
-      "titulo": "Según la psicología, las personas que ven muchas series y películas son más propensas a tener \"síndrome del protagonista\"",
-      "bajada": "Caminas por la calle como si te perteneciese. Vas al trabajo y tienes claro que eres el más listo de la reunión y que muchos de los que te encuentras en el día a día son figurantes en tu propia…",
-      "url": "https://www.espinof.com/divulgacion/psicologia-personas-que-ven-muchas-series-peliculas-propensas-al-sindrome-protagonista",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-21T15:01:11-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Psicólogos vinculan el síndrome del protagonista con consumir historias de un solo héroe y con redes sociales. Una especialista lo distingue del narcisismo: aparece según las circunstancias."
-    },
-    {
-      "id": "6e322ded32",
-      "titulo": "El capital salió de los ETF de bitcoin mientras que Ethereum recuperó terreno",
-      "bajada": "Entre el 14 y el 18 de diciembre, los productos al contado de BTC perdieron USD 902 millones y los de ether captaron USD 47 millones. La nota El capital salió de los ETF de bitcoin mientras que…",
-      "url": "https://www.criptonoticias.com/mercados/capital-salio-etf-bitcoin-mientras-ethereum-recupero-terreno/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T12:37:23-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Entre el 14 y el 18 de diciembre, los ETF de bitcoin en EE. UU. perdieron USD 902 millones, mientras los de ether captaron USD 47 millones tras 11 semanas en rojo."
     },
     {
       "id": "f7d4201881",
@@ -601,9 +619,37 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T13:33:28-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La IA ha disparado los ciberataques en España y el mundo al automatizar intrusiones. En octubre, la AEPD recibió cinco veces más avisos de brechas que un año antes."
+    },
+    {
+      "id": "1f7b281257",
+      "titulo": "Según la psicología, las personas que ven muchas series y películas son más propensas a tener \"síndrome del protagonista\"",
+      "bajada": "Caminas por la calle como si te perteneciese. Vas al trabajo y tienes claro que eres el más listo de la reunión y que muchos de los que te encuentras en el día a día son figurantes en tu propia…",
+      "url": "https://www.espinof.com/divulgacion/psicologia-personas-que-ven-muchas-series-peliculas-propensas-al-sindrome-protagonista",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-21T15:01:11-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Psicólogos vinculan el síndrome del protagonista con consumir historias de un solo héroe y con redes sociales. Una especialista lo distingue del narcisismo: aparece según las circunstancias."
+    },
+    {
+      "id": "e31dca9a78",
+      "titulo": "Robert Downey Jr., sobre su regreso al universo Marvel en 'Vengadores: Doomsday': \"Esto es lo que hace el UCM cuando está en su mejor momento: lo inesperado\"",
+      "bajada": "El regreso de Robert Downey Jr. al Universo Cinematográfico de Marvel es uno de los grandes acontecimientos de ' Vengadores: Doomsday '. Después de despedirse de Tony Stark en ' Vengadores: Endgame…",
+      "url": "https://www.espinof.com/actores-y-actrices/robert-downey-jr-su-regreso-al-universo-marvel-vengadores-doomsday-esto-que-hace-ucm-cuando-esta-su-mejor-momento-inesperado",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-21T05:31:12-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c300d39e24",
@@ -614,22 +660,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T14:01:16-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Según el abogado Manuel Hernández, el error más frecuente al heredar es presentar tarde el impuesto de sucesiones, cuyo plazo general es de seis meses."
-    },
-    {
-      "id": "1bab4469e0",
-      "titulo": "La DGT sufre un ciberataque que tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
-      "bajada": "La Dirección General de Tráfico (DGT) ha informado desde su perfil en X de un incidente de ciberseguridad que hará que determinados servicios del organismo funcionen con limitaciones durante los…",
-      "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-21T14:16:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "La DGT sufre un ciberataque que limita temporalmente la app miDGT y su sede electrónica. No ha aclarado qué tipo de ataque fue ni si se comprometieron datos."
     },
     {
       "id": "b1bcbb00c8",
@@ -640,35 +673,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T14:01:16-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "IO Interactive aclara que la secuela de 007 First Light seguirá la historia del juego original y no se relacionará con la película de Villeneuve, donde Robert Pattinson será el nuevo Bond."
-    },
-    {
-      "id": "29df537452",
-      "titulo": "Un jugador de PC encuentra almacenamiento instalado en la placa base; había olvidado que había instalado 2 TB hace 16 meses",
-      "bajada": "Comprar un disco duro para tenerlo guardado en un cajón y olvidarte de su existencia ya supone una verdadera locura, aunque lo que resulta más complicado de explicar todavía es que alguien se olvide…",
-      "url": "https://www.vidaextra.com/pc/jugador-pc-encuentra-almacenamiento-instalado-placa-base-habia-olvidado-que-habia-instalado-2-tb-hace-16-meses",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T14:01:16-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Un usuario de Reddit descubrió en su placa base un SSD Samsung 990 EVO de 2 TB instalado en agosto de 2025 que había olvidado. Sus datos SMART mostraban unas 6.650 horas de uso y 0% de desgaste."
-    },
-    {
-      "id": "d4ee352fcd",
-      "titulo": "Zoomex celebra su quinto aniversario con renovación de marca y mejoras en productos",
-      "bajada": "Zoomex, una plataforma de trading de criptomonedas enfocada en derivados, celebra su quinto aniversario con una imagen renovada, un sitio web rediseñado y una app móvil actualizada. La plataforma…",
-      "url": "https://es.beincrypto.com/zoomex-5to-aniversario-rebranding-mejoras-plataforma-trading/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T13:00:00-03:00",
       "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "IO Interactive aclara que la secuela de 007 First Light seguirá la historia del juego original y no se relacionará con la película de Villeneuve, donde Robert Pattinson será el nuevo Bond."
     },
     {
       "id": "da8c9e1df6",
@@ -679,7 +686,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T10:45:17-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Modelos abiertos de EE.UU. y Europa, como los de Meta, Thinking Machines y Mistral, ya compiten con los chinos. Aun así, China sigue liderando: Qwen3.8-27B fue el más descargado."
     }
