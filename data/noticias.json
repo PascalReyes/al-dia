@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-20T20:22:15-03:00",
+  "actualizado": "2026-12-20T21:21:13-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,24 +16,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T16:58:33-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "El Senado de EEUU aprobó por unanimidad controles a la exportación de chips de IA hacia China, tras la polémica por el testimonio del CEO de Nvidia. La Cámara lo votaría el lunes."
-    },
-    {
-      "id": "2ca12a3c22",
-      "titulo": "Ximena Rincón: “Mi jefe es el presidente y Quiroz es mi compañero de trabajo. Ambos sabemos lo que pesa cada uno”",
-      "bajada": "La nueva ministra de Economía valora que el mandatario haya optado por incorporar figuras con mayor experiencia política a la primera línea de su equipo económico. Dice que no siempre ha estado de…",
-      "url": "https://www.latercera.com/politica/noticia/ximena-rincon-mi-jefe-es-el-presidente-y-quiroz-es-mi-companero-de-trabajo-ambos-sabemos-lo-que-pesa-cada-uno/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "8496201746",
@@ -46,7 +31,35 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-20T01:30:01-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2ca12a3c22",
+      "titulo": "Ximena Rincón: “Mi jefe es el presidente y Quiroz es mi compañero de trabajo. Ambos sabemos lo que pesa cada uno”",
+      "bajada": "La nueva ministra de Economía valora que el mandatario haya optado por incorporar figuras con mayor experiencia política a la primera línea de su equipo económico. Dice que no siempre ha estado de…",
+      "url": "https://www.latercera.com/politica/noticia/ximena-rincon-mi-jefe-es-el-presidente-y-quiroz-es-mi-companero-de-trabajo-ambos-sabemos-lo-que-pesa-cada-uno/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T06:00:00-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": "La ministra de Economía dice que trabaja con el ministro de Hacienda Quiroz sin subordinación y que resuelven diferencias conversando. Prioriza destrabar inversiones y reactivar el empleo."
+    },
+    {
+      "id": "6b2cfaed8d",
+      "titulo": "Kast prepara segunda ronda del cambio de gabinete: Saldría Lincolao y el MOP tendrá ministro propio",
+      "bajada": "En el Gobierno afirman que el próximo ajuste será en enero, con dos movimientos prácticamente definidos: la salida de la ministra de Ciencia y un… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/politica/kast-nuevo-cambio-gabinete-lincolao-mop/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T08:17:31-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -61,9 +74,48 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-20T12:58:09-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Gael Yeomans (FA) culpa a Quiroz del deterioro económico y pide su salida, y duda que el cambio de gabinete de Kast corrija el rumbo. Importa por el alza del desempleo."
+    },
+    {
+      "id": "9067889636",
+      "titulo": "Anglo aún trabaja para frenar descargas al río y evita fijar un plazo para superar la emergencia en Los Bronces",
+      "bajada": "La minera sostuvo que \"los equipos continuarán trabajando para estabilizar el sistema, considerando que los deshielos se extenderán durante las próximas semanas y la planta aún presenta…",
+      "url": "http://www.df.cl/empresas/medio-ambiente/anglo-american-admite-que-aun-trabaja-para-frenar-las-descargas-y-no",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T21:17:45-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "Anglo American sigue sin fecha para frenar las descargas de solución de proceso al estero San Francisco, en Los Bronces. La faena sigue paralizada y el ministro de Minería criticó el poco avance."
+    },
+    {
+      "id": "e361f7ffc9",
+      "titulo": "Gobierno descarta riesgos en el consumo: \"Nunca ingresó agua del Mapocho\" a Aguas Andinas",
+      "bajada": "El agua contaminada por las descargas de minera Los Bronces nunca ingresó a los procesos de producción de Aguas Andinas , por lo que el suministro de agua potable en la Región Metropolitana se…",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-descarta-riesgos-en-el-consumo-nunca-ingreso-agua-del/2026-12-20/202825.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-20T20:28:25-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c1b3938a8e",
+      "titulo": "Paralización de la mina: estiman impacto productivo de casi US$ 80 millones y advierten de efectos en Codelco",
+      "bajada": "El director ejecutivo de Núcleo Minero, Álvaro Merino, estima que la detención de diez días de la operación implicaría una menor producción de unas 6.400 toneladas de cobre.",
+      "url": "http://www.df.cl/empresas/energia/paralizacion-de-la-mina-estiman-impacto-productivo-de-casi-us-80-millones",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T21:16:59-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "0f6e842bed",
@@ -76,9 +128,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-19T21:36:46-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "El Comando Sur informó de un ataque a una lancha en el Pacífico oriental con tres sobrevivientes, que serán enviados a Colombia. Es el quinto en tres semanas; suman al menos 253 muertos desde 2025."
+    },
+    {
+      "id": "46f82e663d",
+      "titulo": "Tras nuevo derrame, 41 alcaldes de la Región Metropolitana piden la revisión de permisos ambientales y RCA de Los Bronces",
+      "bajada": "Los ediles solicitaron otras cinco medidas, entre ellas, mantener paralizada la faena, un plan de reparación financiada íntegramente por Anglo American y una evaluación oficial de los efectos en la…",
+      "url": "http://www.df.cl/empresas/medio-ambiente/tras-nuevo-derrame-40-alcaldes-de-la-region-metropolitana-piden-la",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-20T20:31:03-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": "Cuarenta alcaldes de la RM piden revisar los permisos ambientales y la RCA de Los Bronces tras otro derrame. Piden extender la paralización, autorizada por 10 días, hasta tener garantías técnicas."
     },
     {
       "id": "397b3fff33",
@@ -91,8 +156,8 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T12:10:35-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 62,
+      "destacada": false,
       "resumen": "El ministro del Trabajo, Diego Schalper, creará una mesa con Justicia por los despidos judicializados, que subieron de 28.507 causas en 2015 a 64.287 en 2025. Abrió revisar la ley de 40 horas."
     },
     {
@@ -104,8 +169,21 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T19:56:19-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "La Operación Lanza del Sur suma más de 250 muertos desde septiembre. EE. UU. casi no identifica víctimas ni prueba que llevaran droga; la ONU y abogados militares cuestionan su legalidad."
+    },
+    {
+      "id": "a440067bde",
+      "titulo": "OpenAI detiene un modelo de IA experimental tras desarrollar objetivos propios",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/openai-detiene-un-modelo-de-ia-experimental-tras-desarrollar-objetivos-propios-3970946",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-20T20:42:40-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -117,8 +195,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-20T19:27:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -130,8 +208,8 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T20:01:59-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -143,61 +221,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T20:05:41-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "9067889636",
-      "titulo": "Anglo American admite que aún trabaja para frenar las descargas y no entrega fecha para poner fin a la emergencia en Los Bronces",
-      "bajada": "La minera sostuvo que \"los equipos continuarán trabajando para estabilizar el sistema, considerando que los deshielos se extenderán durante las próximas semanas y la planta aún presenta…",
-      "url": "http://www.df.cl/empresas/medio-ambiente/anglo-american-admite-que-aun-trabaja-para-frenar-las-descargas-y-no",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T18:22:13-03:00",
       "puntaje": 59,
       "destacada": false,
-      "resumen": "Anglo American sigue sin fecha para frenar las descargas de solución de proceso al estero San Francisco, en Los Bronces. La faena sigue paralizada y el ministro de Minería criticó el poco avance."
+      "resumen": ""
     },
     {
-      "id": "40e3e4ca63",
-      "titulo": "Hutíes reivindican ataques contra puertos e instalaciones sauditas",
-      "bajada": "Los rebeldes de Yemen afirmaron que las agresiones son una respuesta a los recientes bombardeos de la coalición liderada por Rian contra Saná y Taiz.",
-      "url": "https://www.dw.com/es/hutíes-reivindican-ataques-contra-puertos-e-instalaciones-sauditas/a-80268479?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "62de74fb7f",
+      "titulo": "Ucrania: cinco muertos en Zaporizhia por ataques rusos a cuatro días de la tregua navideña",
+      "bajada": "Los ataques rusos contra la ciudad ucraniana de Zaporizhia dejaron este domingo 20 de diciembre al menos cinco muertos y diez heridos, según el último balance de las autoridades locales. Por su…",
+      "url": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania",
+      "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-20T18:01:00-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-20T10:48:27-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "61023adab5",
-      "titulo": "Desciframos la publicación críptica de Robert Kiyosaki tras su salida de las criptomonedas",
-      "bajada": "Dos semanas después de anunciar que había vendido todas sus criptomonedas por miedo a la IA, Robert Kiyosaki publicó un mensaje extraño en X que dejó a miles de seguidores preguntándose qué quería…",
-      "url": "https://es.beincrypto.com/robert-kiyosaki-mensaje-cifrado-x-post-decodificado-salida-cripto/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-20T19:09:08-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "46f82e663d",
-      "titulo": "Tras nuevo derrame, 40 alcaldes de la Región Metropolitana piden la revisión de permisos ambientales y RCA de Los Bronces",
-      "bajada": "Los ediles solicitaron otras cinco medidas, entre ellas, mantener paralizada la faena, un plan de reparación financiada íntegramente por Anglo American y una evaluación oficial de los efectos en la…",
-      "url": "http://www.df.cl/empresas/medio-ambiente/tras-nuevo-derrame-40-alcaldes-de-la-region-metropolitana-piden-la",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T17:29:19-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Cuarenta alcaldes de la RM piden revisar los permisos ambientales y la RCA de Los Bronces tras otro derrame. Piden extender la paralización, autorizada por 10 días, hasta tener garantías técnicas."
     },
     {
       "id": "808f16d22d",
@@ -208,9 +247,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-20T17:36:26-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La SNA pide restablecer con urgencia el riego en el Mapocho tras el derrame de Los Bronces y exige que Anglo American asuma responsabilidades. Descarta riesgo por consumir frutas y hortalizas."
+    },
+    {
+      "id": "61023adab5",
+      "titulo": "Desciframos la publicación críptica de Robert Kiyosaki tras su salida de las criptomonedas",
+      "bajada": "Dos semanas después de anunciar que había vendido todas sus criptomonedas por miedo a la IA, Robert Kiyosaki publicó un mensaje extraño en X que dejó a miles de seguidores preguntándose qué quería…",
+      "url": "https://es.beincrypto.com/robert-kiyosaki-mensaje-cifrado-x-post-decodificado-salida-cripto/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-20T19:09:08-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9c4c5063ef",
@@ -221,22 +273,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T19:16:33-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El estudio Rozz Games denuncia que una copia gratis de su juego SPGP, hecha con ChatGPT en 20 minutos, apareció tras cinco años de desarrollo. Lanzará la versión 1.0 en enero y dejará la industria."
-    },
-    {
-      "id": "7f25014350",
-      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
-      "bajada": "La expresidenta de Chile analizó el panorama político general de Latinoamérica y Europa. “No hemos logrado resolver problemas estructurales como la desigualdad, el trabajo informal, la inseguridad y…",
-      "url": "https://www.latercera.com/politica/noticia/bachelet-hace-autocritica-al-progresismo-y-alerta-que-la-democracia-esta-en-crisis-ante-avance-de-la-extrema-derecha/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T16:16:41-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "En entrevista con Corriere della Sera, Bachelet admite que el progresismo no resolvió desigualdad ni inseguridad y advierte que la democracia está en crisis; llama a articular a la centroizquierda."
     },
     {
       "id": "0b7e2b82f3",
@@ -249,35 +288,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-20T08:01:13-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Jackson quitó de El retorno del rey el epílogo del libro (El Saneamiento de la Comarca) por anticlimático; la muerte de Saruman solo quedó en la versión extendida, lo que molestó a Christopher Lee."
     },
     {
-      "id": "0e68470d5f",
-      "titulo": "Parlamentarios intensifican acciones tras nuevo derrame de Los Bronces en el estero San Francisco",
-      "bajada": "El diputado Daniel Manouchehri (PS) recurrió a la Fiscalía Nacional, mientras que el PC anunció que hará lo propio. A las gestiones de la oposición se sumaron los diputados libertarios, quienes…",
-      "url": "https://www.latercera.com/politica/noticia/parlamentarios-intensifican-acciones-tras-nuevo-derrame-de-los-bronces-en-el-estero-san-francisco/",
+      "id": "7f25014350",
+      "titulo": "Bachelet hace autocrítica al progresismo y alerta que “la democracia está en crisis” ante avance de la extrema derecha",
+      "bajada": "La expresidenta de Chile analizó el panorama político general de Latinoamérica y Europa. “No hemos logrado resolver problemas estructurales como la desigualdad, el trabajo informal, la inseguridad y…",
+      "url": "https://www.latercera.com/politica/noticia/bachelet-hace-autocritica-al-progresismo-y-alerta-que-la-democracia-esta-en-crisis-ante-avance-de-la-extrema-derecha/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-20T15:37:31-03:00",
-      "puntaje": 53,
+      "publicado": "2026-12-20T16:16:41-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Un nuevo derrame de Anglo American en Los Bronces contamina el Mapocho. Parlamentarios presentan denuncias penales y exigen responsabilidades por el riesgo sanitario."
-    },
-    {
-      "id": "59876ea9b6",
-      "titulo": "Steam necesitaba Internet para algo que no tenía ningún sentido. Valve lo ha solucionado y trae más buenas noticias para los PC consolizados portátiles",
-      "bajada": "Uno de los grandes ventajas de Steam Deck es la posibilidad de llevarnos nuestra biblioteca de juegos de PC a cualquier parte para jugar donde queramos, aunque hay algunas situaciones en las que la…",
-      "url": "https://www.3djuegos.com/pc/noticias/steam-necesitaba-internet-para-algo-que-no-tenia-ningun-sentido-valve-ha-solucionado-trae-buenas-noticias-para-pc-consolizados-portatiles",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-20T18:24:19-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Desde la actualización del 16 de diciembre, Steam permite activar el modo sin conexión aunque no haya Internet, en PC y Steam Deck. SteamOS 3.10.3 Preview mejora el rendimiento en portátiles AMD."
+      "resumen": "En entrevista con Corriere della Sera, Bachelet admite que el progresismo no resolvió desigualdad ni inseguridad y advierte que la democracia está en crisis; llama a articular a la centroizquierda."
     },
     {
       "id": "f661cc4d2d",
@@ -290,35 +316,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-20T05:30:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "50850e9505",
-      "titulo": "Ministro Mas por Los Bronces: califica la situación como \"gravísima\", critica \"poco avance\" de la minera y anuncia comité de expertos",
-      "bajada": "El titular de Minería aseguró que \"es inaceptable la reiteración de las fallas\" y lanzó: \"Nosotros echamos de menos que esta compañía minera no haya tomado las precauciones con anticipación, como…",
-      "url": "http://www.df.cl/empresas/medio-ambiente/ministro-mas-por-los-bronces-califica-la-situacion-como-gravisima",
-      "fuente": "Diario Financiero",
+      "id": "59876ea9b6",
+      "titulo": "Steam necesitaba Internet para algo que no tenía ningún sentido. Valve lo ha solucionado y trae más buenas noticias para los PC consolizados portátiles",
+      "bajada": "Uno de los grandes ventajas de Steam Deck es la posibilidad de llevarnos nuestra biblioteca de juegos de PC a cualquier parte para jugar donde queramos, aunque hay algunas situaciones en las que la…",
+      "url": "https://www.3djuegos.com/pc/noticias/steam-necesitaba-internet-para-algo-que-no-tenia-ningun-sentido-valve-ha-solucionado-trae-buenas-noticias-para-pc-consolizados-portatiles",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-20T15:42:32-03:00",
-      "puntaje": 51,
+      "categoria": "gaming",
+      "publicado": "2026-12-20T18:24:19-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "El ministro de Minería, Daniel Mas, visitó Los Bronces tras la paralización por vertidos al Mapocho, criticó el poco avance de Anglo American y anunció un comité de expertos para la emergencia."
-    },
-    {
-      "id": "ef29b83c76",
-      "titulo": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
-      "bajada": "En las últimas semanas hemos conocido varios incidentes de seguridad que han afectado a empresas que operan en España, entre ellas la plataforma de pagos Redsys . Quizás hayas recibido algún correo…",
-      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-20T17:01:12-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Tras una filtración en Creditilia con DNI e IBAN de solicitantes, la AEPD aconseja denunciar, ejercer el derecho de acceso, revisar CIRBE y registros de morosos y pedir suprimir datos indebidos."
+      "resumen": "Desde la actualización del 16 de diciembre, Steam permite activar el modo sin conexión aunque no haya Internet, en PC y Steam Deck. SteamOS 3.10.3 Preview mejora el rendimiento en portátiles AMD."
     },
     {
       "id": "8ff9f5b31b",
@@ -329,9 +342,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T18:01:10-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Según Vulture, el rodaje de Vengadores: Doomsday se basó en la improvisación, con escenas escritas a último minuto y actores en espera mientras se reescribía. Su estreno recaudó unos US$365 millones."
+    },
+    {
+      "id": "ef29b83c76",
+      "titulo": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+      "bajada": "En las últimas semanas hemos conocido varios incidentes de seguridad que han afectado a empresas que operan en España, entre ellas la plataforma de pagos Redsys . Quizás hayas recibido algún correo…",
+      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-20T17:01:12-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Tras una filtración en Creditilia con DNI e IBAN de solicitantes, la AEPD aconseja denunciar, ejercer el derecho de acceso, revisar CIRBE y registros de morosos y pedir suprimir datos indebidos."
     },
     {
       "id": "b59695189e",
@@ -342,7 +368,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T17:00:19-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El mercado cripto cerró mixto: seis de las diez mayores subieron. Venice Token lideró con +11,84 %, Bitcoin cedió 0,17 % y Bittensor cayó 2,48 %."
     },
@@ -355,22 +381,24 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T17:07:29-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El estudio Rozz Games dice que alguien copió su juego de carreras con ChatGPT en 20 minutos y lo difundió gratis. Lanzará la versión 1.0 en enero de 2027 y dejará la industria en febrero."
     },
     {
-      "id": "d699e31474",
-      "titulo": "Scarlett Johansson confiesa el motivo que le llevó a fichar por 'The Batman: Parte II': \"Llevaba mucho tiempo intentándolo\"",
-      "bajada": "Después de que su Natasha Romanov pasara a mejor vida en el Universo Cinematográfico de Marvel , muchos pensamos que no volveríamos a ver a Scarlett Johansson sumergiéndose de nuevo en los…",
-      "url": "https://www.espinof.com/actores-y-actrices/scarlett-johansson-confiesa-motivo-que-le-llevo-a-fichar-the-batman-parte-ii-llevaba-mucho-tiempo-intentandolo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
+      "id": "aa02b24cd3",
+      "titulo": "10 estrenos en Netflix: esta semana, uno de los grandes estrenos del año y el regreso de una de sus series más queridas",
+      "bajada": "Todas las series y películas que se estrenan en Netflix en la semana del 21 al 27 de diciembre",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237952/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
       "categoria": "cine",
-      "publicado": "2026-12-20T17:01:12-03:00",
-      "puntaje": 49,
+      "publicado": "2026-12-20T03:00:00-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": "Johansson se une a The Batman: Parte II sobre todo para trabajar con Robert Pattinson, algo que buscaba hace tiempo. La película, dirigida por Matt Reeves, se estrenaría el 18 de febrero de 2028."
+      "resumen": ""
     },
     {
       "id": "197e7219d3",
@@ -381,7 +409,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Los calambres nocturnos del gemelo se deben más a fatiga muscular y falla nerviosa pasajera que a falta de electrolitos. Los estudios no ven beneficio claro del magnesio; estirar a diario es lo mejor."
     },
@@ -394,7 +422,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T16:01:13-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Elle Fanning y Gus Wenner, presidente ejecutivo de la empresa de Rolling Stone, anunciaron su compromiso en Instagram tras unos tres años de relación. Ella estrenará The Nightingale en marzo de 2027."
     },
@@ -407,7 +435,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-20T17:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Beyond White Space (2018), en Prime Video, es un Moby Dick espacial: dos hermanos en 2150 intentan cazar una criatura gigante. El crítico la ve entretenida, con buena premisa pero mal ejecutada."
     },
@@ -420,22 +448,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T15:31:10-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "En una tumba japonesa del siglo V se halló un plato de vidrio azul con composición casi idéntica al vidrio romano. Sugiere comercio de larga distancia, probablemente por la Ruta de la Seda."
-    },
-    {
-      "id": "d9b49608f2",
-      "titulo": "Senador Juan Luis Castro y caso Firmas: “Yo hice uso en su minuto de un instrumento legítimo”",
-      "bajada": "“Esa suspensión de permiso no afectó en nada ninguna votación”, manifestó el legislador PS, asegurando que lo que hizo fue poner en práctica un procedimiento habitual.",
-      "url": "https://www.latercera.com/politica/noticia/senador-juan-luis-castro-y-caso-firmas-yo-hice-uso-en-su-minuto-de-un-instrumento-legitimo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-20T11:46:26-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Juan Luis Castro (PS) dejó la jefatura de su comité tras anular, sin consultar, permisos de dos senadores en una votación clave. Él lo considera legítimo; Fiscalía investiga."
     },
     {
       "id": "c7ac172ba5",
@@ -446,7 +461,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-20T15:01:10-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Danone Nutricia y ARTIS Development quieren usar IA en TAC de pacientes con cáncer para detectar antes la desnutrición. El software aún requiere marcado CE para llegar a hospitales españoles."
     },
@@ -459,7 +474,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T15:26:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -472,22 +487,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T15:45:12-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Una patente de Nintendo describe compresión sin pérdida con redes neuronales para que más datos quepan en cartuchos de Switch 2, hoy limitados a 64 GB. Es solo una patente y no hay certeza de uso."
-    },
-    {
-      "id": "d87e4c77d5",
-      "titulo": "Un parche con IA detecta si la comida se está estropeando con solo tocarla",
-      "bajada": "Un parche con sensores e IA de Sungkyunkwan y Caltech detecta el deterioro de alimentos con solo tocarlos. Cómo funciona y qué ha logrado. La noticia Un parche con IA detecta si la comida se está…",
-      "url": "https://wwwhatsnew.com/2026/12/20/parche-ia-detecta-comida-mal-estado-food-caltech/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-20T14:00:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Investigadores de Sungkyunkwan y Caltech crearon FOOD, un parche sensor que con aprendizaje automático estima la calidad de un alimento al tocarlo. Es un prototipo publicado en Nature Food."
     },
     {
       "id": "d4ef2839bc",
@@ -498,9 +500,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-20T13:35:16-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "d87e4c77d5",
+      "titulo": "Un parche con IA detecta si la comida se está estropeando con solo tocarla",
+      "bajada": "Un parche con sensores e IA de Sungkyunkwan y Caltech detecta el deterioro de alimentos con solo tocarlos. Cómo funciona y qué ha logrado. La noticia Un parche con IA detecta si la comida se está…",
+      "url": "https://wwwhatsnew.com/2026/12/20/parche-ia-detecta-comida-mal-estado-food-caltech/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-20T14:00:00-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Investigadores de Sungkyunkwan y Caltech crearon FOOD, un parche sensor que con aprendizaje automático estima la calidad de un alimento al tocarlo. Es un prototipo publicado en Nature Food."
     },
     {
       "id": "b17cef24a9",
@@ -511,7 +526,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-20T15:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Los editores de 3DJuegos listan los 25 mejores juegos de 2026, encabezados por GTA VI y el remake de Zelda: Ocarina of Time, en un año con tantos lanzamientos que cuesta ponerse al día."
     },
@@ -524,7 +539,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-20T11:59:20-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "OpenAI publicó un trabajo de 896 páginas que afirma probar una conjetura sobre curvas elípticas, un Problema del Milenio. No afecta a Bitcoin: su criptografía usa otro tipo de curva."
     },
@@ -537,35 +552,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T12:31:13-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Siete IAs auditaron un entorno AWS vulnerable con señuelos de juegos clásicos. Se distrajeron, tardaron más y gastaron más, lo que podría frenar ataques automatizados."
     },
     {
-      "id": "a62152756d",
-      "titulo": "Proponen frases de recuperación de hasta 48 palabras para wallets de Bitcoin",
-      "bajada": "En una prueba, la lista completa y cada una de sus dos mitades generaron tres wallets distintas. El desafío está en recuperar la correcta. La nota Proponen frases de recuperación de hasta 48…",
-      "url": "https://www.criptonoticias.com/tecnologia/proponen-frases-recuperacion-hasta-48-palabras-wallets-bitcoin/",
-      "fuente": "CriptoNoticias",
+      "id": "ad2ab44232",
+      "titulo": "Ethereum debate su soporte cuántico ante peticiones de firmas",
+      "bajada": "🆕 Empresas del ecosistema piden a Ethereum flexibilidad en firmas postcuánticas por costes de gas y cumplimiento regulatorio frente a la futura computación cuántica.",
+      "url": "https://news.bit2me.com/ethereum-debate-soporte-cuantico-firmas-postcuanticas/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-20T12:55:31-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Giuseppe Crescimanno propone frases de 36 o 48 palabras para wallets de Bitcoin. Usar solo una mitad podría mostrar saldo cero, aunque los fondos sigan ahí. Sigue en debate."
-    },
-    {
-      "id": "feda09b717",
-      "titulo": "Wall Street apuesta por la recuperación de las bolsas chinas tras el batacazo de 2026",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/wall-street-apuesta-por-la-recuperacion-de-las-bolsas-chinas-tras-el-batacazo-de-2026-3970811",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-19T22:45:52-03:00",
+      "publicado": "2026-12-20T13:00:20-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Pese a que el MSCI China cayó 23% en 2026 frente a alzas previstas de hasta 20%, grandes bancos de Wall Street proyectan una recuperación en 2027, con objetivos más bajos que los anteriores."
+      "resumen": ""
     },
     {
       "id": "3136e3bf9b",
@@ -576,7 +578,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T10:01:13-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Muse, la herramienta de Meta, permite crear felicitaciones navideñas en video o imagen desde WhatsApp. La cuenta gratuita tendría un límite semanal de unas 16 piezas de video o 200 de imagen."
     },
@@ -589,7 +591,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T08:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Un economista de Oikos propone que la deuda comercial de PDVSA quede tras los bonistas en una reestructuración. Plantea cinco niveles de prioridad para pasivos por unos US$237.500 millones."
     },
@@ -602,7 +604,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T07:01:10-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Adobe se apoyó en la dificultad de Photoshop, pero la IA permite editar imágenes con una instrucción de texto. La acción de Adobe cayó en cinco años y su CEO dejó el cargo en marzo."
     },
@@ -615,7 +617,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-20T06:00:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "Riley Walz usó una IA para cursar su carrera en una universidad de Utah, con clases y videollamadas. Aprobó 22 asignaturas y obtuvo el título en septiembre."
     },
@@ -667,7 +669,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-20T09:58:57-03:00",
-      "puntaje": 30,
+      "puntaje": 29,
       "destacada": false,
       "resumen": ""
     }
