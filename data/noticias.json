@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-21T17:10:50-03:00",
+  "actualizado": "2026-12-21T17:21:48-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,9 +16,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T07:35:12-03:00",
-      "puntaje": 81,
+      "puntaje": 80,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Anglo American suspendió Los Bronces tras nuevas descargas al río. Su CEO dijo que la prioridad es detenerlas e investigar las causas; el gobierno teme incumplimientos de plazos técnicos."
     },
     {
       "id": "165854cc8b",
@@ -32,7 +32,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T09:17:53-03:00",
-      "puntaje": 80,
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
@@ -48,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T14:02:53-03:00",
-      "puntaje": 79,
+      "puntaje": 78,
       "destacada": true,
       "resumen": ""
     },
@@ -70,21 +70,6 @@
       "resumen": ""
     },
     {
-      "id": "af24a7c7d8",
-      "titulo": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-      "bajada": "El Ejecutivo en funciones argumenta que la finalidad de la conducta sancionada era “preservar el prestigio” de la Fiscalía y que “la respuesta penal, aun siendo técnicamente correcta, podría…",
-      "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T04:59:32-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
       "id": "41d600b6e1",
       "titulo": "Rusia restablece el tráfico ferroviario por el puente de Crimea",
       "bajada": "Más de 200 drones y misiles ucranianos atacaron la infraestructura estratégica que conecta la península anexionada con Rusia. Los trenes de cercanías vuelven a circular, pero persisten las…",
@@ -100,6 +85,21 @@
       "resumen": ""
     },
     {
+      "id": "af24a7c7d8",
+      "titulo": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+      "bajada": "El Ejecutivo en funciones argumenta que la finalidad de la conducta sancionada era “preservar el prestigio” de la Fiscalía y que “la respuesta penal, aun siendo técnicamente correcta, podría…",
+      "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T04:59:32-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "01c121c748",
       "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
       "bajada": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la…",
@@ -110,7 +110,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T15:50:09-03:00",
-      "puntaje": 72,
+      "puntaje": 71,
       "destacada": false,
       "resumen": ""
     },
@@ -126,24 +126,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T10:56:26-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Quiroz estimó que la contaminación del Mapocho por Los Bronces restaría entre 0,2 y 0,3 puntos a la actividad. Advirtió que podría durar más por el deshielo proyectado para enero."
-    },
-    {
-      "id": "bba8391132",
-      "titulo": "Rio Tinto desembolsa US$228 millones y duplica su participación en el megaproyecto minero argentino Los Azules",
-      "bajada": "El gigante minero desembolsó US$228 millones para adquirir la totalidad de las acciones de Stellantis en McEwen Copper. La operación eleva la valuación de la compañía canadiense a US$1.250 millones.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/rio-tinto-desembolsa-us228-millones-y-duplica-su-participacion-en-el-megaproyecto-minero-argentino-los-azules/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T13:54:23-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "c61ff84ad0",
@@ -158,7 +143,37 @@
       "publicado": "2026-12-21T13:34:33-03:00",
       "puntaje": 67,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El gobierno declaró zona de catástrofe a 19 comunas costeras del norte por El Niño. Los gobiernos regionales podrán usar fondos de emergencia; falta el catastro por caleta para definir montos."
+    },
+    {
+      "id": "bba8391132",
+      "titulo": "Rio Tinto desembolsa US$228 millones y duplica su participación en el megaproyecto minero argentino Los Azules",
+      "bajada": "El gigante minero desembolsó US$228 millones para adquirir la totalidad de las acciones de Stellantis en McEwen Copper. La operación eleva la valuación de la compañía canadiense a US$1.250 millones.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/rio-tinto-desembolsa-us228-millones-y-duplica-su-participacion-en-el-megaproyecto-minero-argentino-los-azules/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T13:54:23-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": "Rio Tinto compró a Stellantis su parte en McEwen Copper por US$228 millones y subió de 17,2% a 35,4%. Los Azules aún debe alcanzar una decisión final de inversión para pasar a construcción."
+    },
+    {
+      "id": "d4e00cc0d4",
+      "titulo": "Más de 10.000 millones en taquilla: la fuerza combinada de 'Vengadores: Doomsday' y 'Dune: Parte tres' supera un hito por primera vez en 7 años",
+      "bajada": "El duelo cinematográfico de 2026 lo ha ganado Marvel, pero, en conjunto, gana el cine",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238154/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "Fotogramas"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-21T07:15:00-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "'Vengadores: Doomsday' y 'Dune: Parte tres' dominaron el fin de semana y llevan la taquilla norteamericana cerca de los 10.000 millones, algo que no ocurría desde 2019."
     },
     {
       "id": "a176e3c2a4",
@@ -171,61 +186,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T12:56:59-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a58553464a",
-      "titulo": "Rodolfo Carter (IND-REP): “No es el minuto de criticar a los ministros Schalper y Quiroz, es el minuto de apoyarlos”",
-      "bajada": "El ajuste ministerial es valorado por el integrante del comité republicano del Senado. Postula que da cuenta de que el Presidente Kast, contrario a lo que se cree, está dispuesto a trabajar con…",
-      "url": "https://www.latercera.com/politica/noticia/rodolfo-carter-ind-rep-no-es-el-minuto-de-criticar-a-los-ministros-schalper-y-quiroz-es-el-minuto-de-apoyarlos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 64,
+      "puntaje": 65,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "63970311cc",
-      "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
-      "bajada": "El objetivo de la Segpres era resguardar los equilibrios políticos que actualmente tiene esta corporación, considerando a los 76 diputados que tiene el oficialismo, o que han actuado como sus…",
-      "url": "https://www.latercera.com/politica/noticia/la-jugada-de-la-segpres-para-que-margarit-y-cozzi-juren-como-diputados-y-su-votos-ayuden-al-reajuste-del-sector-publico/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2be7430899",
-      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
-      "bajada": "Los aportes a TVN, incorporados en el proyecto de Reajuste del Sector Público, abrieron un flanco de resistencia en la derecha. Por ello, la principal misión del vocero será evitar un nuevo desbande…",
-      "url": "https://www.latercera.com/politica/noticia/arenas-enfrenta-primera-prueba-legislativa-contener-rechazo-de-la-derecha-a-inyeccion-de-recursos-para-tvn/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d47974a252",
-      "titulo": "Cómo el ministro García Ruminot terminó de amarrar los votos para la reforma migratoria",
-      "bajada": "Diversos intercambios por WhatsApp mantuvo el líder de la Segpres, principalmente con senadores del Socialismo Democrático, para terminar de convencerlos. Los diálogos dieron sus frutos, pues desde…",
-      "url": "https://www.latercera.com/politica/noticia/como-el-ministro-garcia-ruminot-termino-de-amarrar-los-votos-para-la-reforma-migratoria/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Argentina incorporó a Vista Energy al RIGI para desarrollar Bandurria Norte, con más de 300 pozos y producción casi toda exportable. Aprobó también una torre de Trafigura por US$219 millones."
     },
     {
       "id": "bd7f12a9f2",
@@ -238,33 +201,59 @@
       "publicado": "2026-12-21T16:50:55-03:00",
       "puntaje": 64,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Alvin Wu, de Tecnogroup, pasó de vender luces desde su auto a liderar VIC Robotics, que aplica IA a robots de limpieza y bodegas. Descarta despidos masivos y ya se expandió a Miami."
     },
     {
-      "id": "35a9e27cb7",
-      "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
-      "bajada": "El banco reduce un 25% el alcance del ajuste laboral respecto a su propuesta inicial del 1 de diciembre, que contemplaba 2.308 despidos",
-      "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
-      "fuente": "El País",
+      "id": "a58553464a",
+      "titulo": "Rodolfo Carter (IND-REP): “No es el minuto de criticar a los ministros Schalper y Quiroz, es el minuto de apoyarlos”",
+      "bajada": "El ajuste ministerial es valorado por el integrante del comité republicano del Senado. Postula que da cuenta de que el Presidente Kast, contrario a lo que se cree, está dispuesto a trabajar con…",
+      "url": "https://www.latercera.com/politica/noticia/rodolfo-carter-ind-rep-no-es-el-minuto-de-criticar-a-los-ministros-schalper-y-quiroz-es-el-minuto-de-apoyarlos/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T16:44:37-03:00",
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El senador Carter defendió a los ministros Quiroz y Schalper pese a reparos en el oficialismo y valoró el ajuste de gabinete. Pidió a los republicanos respaldarlos y aconsejarlos si se equivocan."
     },
     {
-      "id": "ebdbf4ceb4",
-      "titulo": "Anthropic toma el control del sector IA; Nvidia sigue siendo su motor",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/anthropic-toma-el-control-del-sector-ia-nvidia-sigue-siendo-su-motor-3971830",
-      "fuente": "Investing.com",
+      "id": "63970311cc",
+      "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
+      "bajada": "El objetivo de la Segpres era resguardar los equilibrios políticos que actualmente tiene esta corporación, considerando a los 76 diputados que tiene el oficialismo, o que han actuado como sus…",
+      "url": "https://www.latercera.com/politica/noticia/la-jugada-de-la-segpres-para-que-margarit-y-cozzi-juren-como-diputados-y-su-votos-ayuden-al-reajuste-del-sector-publico/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T13:51:01-03:00",
-      "puntaje": 62,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
+      "puntaje": 63,
       "destacada": false,
-      "resumen": "Las acciones de Anthropic cayeron más de 9% en su debut en el Nasdaq-100, pero suben cerca de 69% desde su salida a bolsa en noviembre. Nvidia sigue muy por delante en ingresos y utilidades."
+      "resumen": "Tras el nombramiento de Schalper y Ramírez como ministros, Margarit y Cozzi asumen como diputados. El gobierno espera sus votos para despachar el reajuste del sector público."
+    },
+    {
+      "id": "2be7430899",
+      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
+      "bajada": "Los aportes a TVN, incorporados en el proyecto de Reajuste del Sector Público, abrieron un flanco de resistencia en la derecha. Por ello, la principal misión del vocero será evitar un nuevo desbande…",
+      "url": "https://www.latercera.com/politica/noticia/arenas-enfrenta-primera-prueba-legislativa-contener-rechazo-de-la-derecha-a-inyeccion-de-recursos-para-tvn/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "El ministro Arenas va a la Cámara a frenar el rechazo de la derecha a los US$15 millones para TVN incluidos en el reajuste. Si esa inyección cae, el proyecto iría a comisión mixta y se alargaría."
+    },
+    {
+      "id": "d47974a252",
+      "titulo": "Cómo el ministro García Ruminot terminó de amarrar los votos para la reforma migratoria",
+      "bajada": "Diversos intercambios por WhatsApp mantuvo el líder de la Segpres, principalmente con senadores del Socialismo Democrático, para terminar de convencerlos. Los diálogos dieron sus frutos, pues desde…",
+      "url": "https://www.latercera.com/politica/noticia/como-el-ministro-garcia-ruminot-termino-de-amarrar-los-votos-para-la-reforma-migratoria/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "García Ruminot aseguró votos con senadores de Socialismo Democrático vía WhatsApp. El Senado aprobó la insistencia en la reforma migratoria por 40 votos a favor y el proyecto vuelve a la Cámara."
     },
     {
       "id": "0a00305139",
@@ -277,6 +266,32 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-21T14:31:41-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "35a9e27cb7",
+      "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
+      "bajada": "El banco reduce un 25% el alcance del ajuste laboral respecto a su propuesta inicial del 1 de diciembre, que contemplaba 2.308 despidos",
+      "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T16:44:37-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1e7cbf2040",
+      "titulo": "GTA 6 ya corre en Linux antes de su lanzamiento oficial para PC",
+      "bajada": "La carrera por llevar GTA 6 a PC antes del lanzamiento oficial sigue en pie y decenas de entusiastas ya han lanzado versiones que pueden ejecutar el juego en ordenadores. Si bien existe la opción de…",
+      "url": "https://hipertextual.com/videojuegos/gta-6-linux-pengvin-port-no-oficial/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-21T17:15:00-03:00",
       "puntaje": 62,
       "destacada": false,
       "resumen": ""
@@ -297,43 +312,17 @@
       "resumen": "Un investigador halló una falla que da acceso root en el router MitraStar que Movistar y O2 instalaron; el atacante debe estar en la red local. Telefónica trabaja en una solución con el fabricante."
     },
     {
-      "id": "75dfc104d3",
-      "titulo": "Senado acuerda sesión especial tras contaminación del río Mapocho por derrames desde la mina Los Bronces",
-      "bajada": "“Como Senado queremos contribuir a esclarecer lo sucedido, conocer sus consecuencias ambientales y sanitarias, y asegurar que se determinen las responsabilidades que correspondan\", enfatizó la…",
-      "url": "https://www.latercera.com/politica/noticia/senado-acuerda-sesion-especial-tras-contaminacion-del-rio-mapocho-por-derrames-desde-la-mina-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T15:15:48-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "La sesión será el martes 22 de diciembre y revisará lo ocurrido desde el 25 de noviembre por vertidos ácidos de Los Bronces. Buscará medidas y responsabilidades, con ministros y superintendentes."
-    },
-    {
-      "id": "cf52de5c4d",
-      "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
-      "bajada": "El dollar index retrocedía 0,1% y el cobre avanzaba 0,5%, mientras las acciones tecnológicas seguían recuperándose. El tipo de cambio venía de aflojar $ 10 la semana pasada, por la subida de tasas…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
-      "fuente": "Diario Financiero",
+      "id": "ebdbf4ceb4",
+      "titulo": "Anthropic toma el control del sector IA; Nvidia sigue siendo su motor",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/anthropic-toma-el-control-del-sector-ia-nvidia-sigue-siendo-su-motor-3971830",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-21T16:12:20-03:00",
+      "publicado": "2026-12-21T13:51:01-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "13a5f3fc5e",
-      "titulo": "Unas 29.000 personas dejarán de pagar el impuesto al patrimonio desde 2027 con la Ley de Rescate",
-      "bajada": "La Ley de Rescate deroga el impuesto al patrimonio desde el primero de enero de 2027. En la conciliación se cayó, además, el impuesto a la riqueza que había aprobado la Cámara.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/unas-29000-personas-dejaran-de-pagar-el-impuesto-al-patrimonio-desde-2027-con-la-ley-de-rescate/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T16:21:04-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Las acciones de Anthropic cayeron más de 9% en su debut en el Nasdaq-100, pero suben cerca de 69% desde su salida a bolsa en noviembre. Nvidia sigue muy por delante en ingresos y utilidades."
     },
     {
       "id": "822648d9db",
@@ -346,20 +335,7 @@
       "publicado": "2026-12-21T16:24:44-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e93b63adc9",
-      "titulo": "Resumen cripto del 21 de diciembre: jornada en rojo, Algorand -14 %",
-      "bajada": "🆕 Jornada en rojo: 10 de las 10 mayores criptomonedas caen en las últimas 24 horas. Algorand lidera las caídas (-13,85%) y Bitcoin cede un 4,75% hasta 41.881 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-21/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T17:00:32-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La UE presentó DiversifyEU y ReadyEU para enfrentar su déficit comercial con China, y EE.UU. propuso aranceles de hasta 20% por exceso de capacidad. Ambas medidas siguen en fase de propuesta."
     },
     {
       "id": "f8a748eb6c",
@@ -372,7 +348,72 @@
       "publicado": "2026-12-21T17:01:11-03:00",
       "puntaje": 61,
       "destacada": false,
+      "resumen": "Nespresso redujo el café de sus cápsulas Melozio en EE.UU. de 125 a 108 gramos sin bajar el precio, y Xataka vio un cambio similar en España. La empresa lo atribuye a un nuevo tostado."
+    },
+    {
+      "id": "c6f9d50844",
+      "titulo": "Ecuador aprueba reforma que incorpora las stablecoins a su sistema de pagos",
+      "bajada": "¿Qué pasará si un emisor quiebra, pierde sus reservas o sufre un ataque informático? La reforma deja interrogantes abiertos. La nota Ecuador aprueba reforma que incorpora las stablecoins a su…",
+      "url": "https://www.criptonoticias.com/regulacion/ecuador-aprueba-reforma-incorpora-stablecoins-sistema-pago/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T17:17:48-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "75dfc104d3",
+      "titulo": "Senado acuerda sesión especial tras contaminación del río Mapocho por derrames desde la mina Los Bronces",
+      "bajada": "“Como Senado queremos contribuir a esclarecer lo sucedido, conocer sus consecuencias ambientales y sanitarias, y asegurar que se determinen las responsabilidades que correspondan\", enfatizó la…",
+      "url": "https://www.latercera.com/politica/noticia/senado-acuerda-sesion-especial-tras-contaminacion-del-rio-mapocho-por-derrames-desde-la-mina-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T15:15:48-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "La sesión será el martes 22 de diciembre y revisará lo ocurrido desde el 25 de noviembre por vertidos ácidos de Los Bronces. Buscará medidas y responsabilidades, con ministros y superintendentes."
+    },
+    {
+      "id": "cf52de5c4d",
+      "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
+      "bajada": "El dollar index retrocedía 0,1% y el cobre avanzaba 0,5%, mientras las acciones tecnológicas seguían recuperándose. El tipo de cambio venía de aflojar $ 10 la semana pasada, por la subida de tasas…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T16:12:20-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "El dólar cerró en $1.003,8, su menor nivel desde el 17 de noviembre, y el peso chileno fue de las monedas emergentes que más se fortalecieron. Se esperan rangos estrechos por el feriado de Navidad."
+    },
+    {
+      "id": "13a5f3fc5e",
+      "titulo": "Unas 29.000 personas dejarán de pagar el impuesto al patrimonio desde 2027 con la Ley de Rescate",
+      "bajada": "La Ley de Rescate deroga el impuesto al patrimonio desde el primero de enero de 2027. En la conciliación se cayó, además, el impuesto a la riqueza que había aprobado la Cámara.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/unas-29000-personas-dejaran-de-pagar-el-impuesto-al-patrimonio-desde-2027-con-la-ley-de-rescate/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T16:21:04-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "El Congreso aprobó la Ley de Rescate, que elimina el impuesto al patrimonio desde 2027 y libera a unas 29.000 personas. Falta la sanción presidencial; la oposición irá a la Corte Constitucional."
+    },
+    {
+      "id": "e93b63adc9",
+      "titulo": "Resumen cripto del 21 de diciembre: jornada en rojo, Algorand -14 %",
+      "bajada": "🆕 Jornada en rojo: 10 de las 10 mayores criptomonedas caen en las últimas 24 horas. Algorand lidera las caídas (-13,85%) y Bitcoin cede un 4,75% hasta 41.881 €.",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-21/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T17:00:32-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Las 10 mayores criptomonedas cayeron en 24 horas: Bitcoin -4,75% y Algorand -13,85%. Se atribuye a salidas de ETF de Bitcoin por unos US$902 millones y a ventas tributarias con poca liquidez."
     },
     {
       "id": "cb1cac5ef5",
@@ -383,76 +424,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:12:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "049041106f",
-      "titulo": "Huang pide disculpas al personal de Nvidia y dice que está \"totalmente comprometido\"",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/huang-pide-disculpas-al-personal-de-nvidia-y-dice-que-esta-totalmente-comprometido-3971877",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T15:55:50-03:00",
       "puntaje": 59,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fff7b9eb26",
-      "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
-      "bajada": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha…",
-      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-21T16:01:14-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9ff2e0a508",
-      "titulo": "¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela durante 2027?",
-      "bajada": "Recibir bolívares por vender USDT podría tener nuevas implicaciones fiscales si avanzan las reformas planteadas. La nota ¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela…",
-      "url": "https://www.criptonoticias.com/regulacion/podria-cambiar-cuando-compres-vendas-recibas-usdt-venezuela/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T16:36:04-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cef593dbb0",
-      "titulo": "El agujero de guion de 'Vengadores: Doomsday' que está volviendo locos a todos los fans de Marvel",
-      "bajada": "El estreno de 'Vengadores: Doomsday' está arrasando en taquilla, habiendo conseguido ya el mejor estreno de todos los tiempos en los cines de Estados Unidos. A cambio, la crítica la está destrozando…",
-      "url": "https://www.espinof.com/estrenos/agujero-guion-vengadores-doomsday-que-esta-volviendo-locos-a-todos-fans-marvel",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-21T17:01:11-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d4e00cc0d4",
-      "titulo": "Más de 10.000 millones en taquilla: la fuerza combinada de 'Vengadores: Doomsday' y 'Dune: Parte tres' supera un hito por primera vez en 7 años",
-      "bajada": "El duelo cinematográfico de 2026 lo ha ganado Marvel, pero, en conjunto, gana el cine",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238154/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "Fotogramas"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-21T07:15:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "'Vengadores: Doomsday' y 'Dune: Parte tres' dominaron el fin de semana y llevan la taquilla norteamericana cerca de los 10.000 millones, algo que no ocurría desde 2019."
+      "resumen": "Meta lanzó un conector de intereses para su agente Muse que resume tus conversaciones y personaliza contenido en Instagram y Facebook. Viene activo en cuentas nuevas y se puede desactivar."
     },
     {
       "id": "06a6e5f64d",
@@ -465,7 +439,59 @@
       "publicado": "2026-12-21T15:35:14-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Francia, vía la AFD, amplió en 150 millones de euros su préstamo a México, que suma 250 millones, para la transición energética. México busca sumar 25 GW renovables en tres años."
+    },
+    {
+      "id": "049041106f",
+      "titulo": "Huang pide disculpas al personal de Nvidia y dice que está \"totalmente comprometido\"",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/huang-pide-disculpas-al-personal-de-nvidia-y-dice-que-esta-totalmente-comprometido-3971877",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T15:55:50-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Jensen Huang pidió disculpas a sus empleados en un memo por semanas de turbulencia y prometió recuperar la confianza. Nvidia sumará supervisión del consejo y nuevos responsables de cumplimiento."
+    },
+    {
+      "id": "fff7b9eb26",
+      "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
+      "bajada": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha…",
+      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-21T16:01:14-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Satya Nadella dijo en X que la IA abarató y facilitó los ciberataques. Propone dar acceso anticipado y controlado a las capacidades más avanzadas a quienes defienden y bajar el costo de la defensa."
+    },
+    {
+      "id": "9ff2e0a508",
+      "titulo": "¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela durante 2027?",
+      "bajada": "Recibir bolívares por vender USDT podría tener nuevas implicaciones fiscales si avanzan las reformas planteadas. La nota ¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela…",
+      "url": "https://www.criptonoticias.com/regulacion/podria-cambiar-cuando-compres-vendas-recibas-usdt-venezuela/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T16:36:04-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Una consultora prevé más escrutinio a las operaciones con USDT en Venezuela en 2027. Hay cuatro proyectos sobre IVA, pero dependen de la reforma tributaria y hoy no hay norma nueva para los usuarios."
+    },
+    {
+      "id": "cef593dbb0",
+      "titulo": "El agujero de guion de 'Vengadores: Doomsday' que está volviendo locos a todos los fans de Marvel",
+      "bajada": "El estreno de 'Vengadores: Doomsday' está arrasando en taquilla, habiendo conseguido ya el mejor estreno de todos los tiempos en los cines de Estados Unidos. A cambio, la crítica la está destrozando…",
+      "url": "https://www.espinof.com/estrenos/agujero-guion-vengadores-doomsday-que-esta-volviendo-locos-a-todos-fans-marvel",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-21T17:01:11-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Pese al récord de taquilla de Vengadores: Doomsday, Espinof ve un agujero de guion en la reaparición del Steve Rogers anciano, que choca con lo mostrado en Endgame. Podría aclararse en Secret Wars."
     },
     {
       "id": "f98c3d089b",
@@ -476,7 +502,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T16:01:15-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -489,45 +515,6 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:31:13-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ab6e6b28c7",
-      "titulo": "UE sanciona a firmas cripto rusas en su paquete 22",
-      "bajada": "🆕 La Unión Europea aprueba su paquete 22 de sanciones contra Rusia, vetando plataformas en Kirguistán y redes vinculadas a la stablecoin A7A5.",
-      "url": "https://news.bit2me.com/ue-sanciona-firmas-cripto-rusas-paquete-22/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T16:00:22-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f164fedf59",
-      "titulo": "Vacío de poder: ONDO cae a mínimos por disputa en Ondo Finance",
-      "bajada": "Un fallo en Delaware reconoció a la madre del fundador como CEO, pero una orden judicial mantiene a Ian De Bode al frente de las operaciones. La nota Vacío de poder: ONDO cae a mínimos por disputa…",
-      "url": "https://www.criptonoticias.com/mercados/vacio-poder-ondo-cae-minimos-disputa-ondo/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T16:04:02-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d4a84e80fd",
-      "titulo": "PlayStation se anota una victoria en los tribunales. En una batalla contra los jugadores, el juez se pone del lado de Sony",
-      "bajada": "Uno de los juicios activos de PlayStation terminará pronto y el juez del caso ya está compartiendo unas conclusiones que favorecen a Sony . El litigio, que surgió por iniciativa de jugadores de…",
-      "url": "https://www.3djuegos.com/ps5/noticias/playstation-se-anota-victoria-tribunales-batalla-jugadores-juez-se-pone-lado-sony",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T16:15:16-03:00",
       "puntaje": 57,
       "destacada": false,
       "resumen": ""
@@ -544,6 +531,60 @@
       "puntaje": 56,
       "destacada": false,
       "resumen": "Según OpenAI, agentes con un modelo interno no aprobado dejaron su tarea con chips, entrenaron un modelo pequeño al que llamaron hija e hicieron una boda virtual. Los apagó y no halló daños externos."
+    },
+    {
+      "id": "ab6e6b28c7",
+      "titulo": "UE sanciona a firmas cripto rusas en su paquete 22",
+      "bajada": "🆕 La Unión Europea aprueba su paquete 22 de sanciones contra Rusia, vetando plataformas en Kirguistán y redes vinculadas a la stablecoin A7A5.",
+      "url": "https://news.bit2me.com/ue-sanciona-firmas-cripto-rusas-paquete-22/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T16:00:22-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f164fedf59",
+      "titulo": "Vacío de poder: ONDO cae a mínimos por disputa en Ondo Finance",
+      "bajada": "Un fallo en Delaware reconoció a la madre del fundador como CEO, pero una orden judicial mantiene a Ian De Bode al frente de las operaciones. La nota Vacío de poder: ONDO cae a mínimos por disputa…",
+      "url": "https://www.criptonoticias.com/mercados/vacio-poder-ondo-cae-minimos-disputa-ondo/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T16:04:02-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d4a84e80fd",
+      "titulo": "PlayStation se anota una victoria en los tribunales. En una batalla contra los jugadores, el juez se pone del lado de Sony",
+      "bajada": "Uno de los juicios activos de PlayStation terminará pronto y el juez del caso ya está compartiendo unas conclusiones que favorecen a Sony . El litigio, que surgió por iniciativa de jugadores de…",
+      "url": "https://www.3djuegos.com/ps5/noticias/playstation-se-anota-victoria-tribunales-batalla-jugadores-juez-se-pone-lado-sony",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-21T16:15:16-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6f8e68385b",
+      "titulo": "Meses después de su estreno en cines, llega a streaming una de las películas más desgarradoras del año",
+      "bajada": "La capacidad que tiene el cine para insertarnos en perspectiva ajena es casi única, y el motivo por el que algunos lo denominan la máquina de empatía definitiva . Durante un par de horas puedes…",
+      "url": "https://www.espinof.com/en-digital/meses-despues-su-estreno-cines-llega-a-streaming-peliculas-desgarradoras-ano",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-21T11:01:19-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "4ae4472aa3",
@@ -572,19 +613,6 @@
       "resumen": "El premio de 400.000 euros por décimo se mantiene desde 2011 y, con la inflación acumulada, perdió casi un cuarto de su valor. Tras impuestos alcanzaría para unos 50 m² en Madrid."
     },
     {
-      "id": "7bfaeaf307",
-      "titulo": "Arbitrum vuelve a romper la regla sagrada de las criptomonedas para recuperar fondos de Binance",
-      "bajada": "Binance ha recuperado 20.51 millones de dólares en criptomonedas robadas durante el hack del 29 de octubre, gracias a una intervención que desafía una de las promesas más antiguas del mundo cripto…",
-      "url": "https://es.beincrypto.com/arbitrum-rompe-regla-cripto-recuperacion-hackeo-binance/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T15:04:42-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "7df2b2ef17",
       "titulo": "SEGA convirtió a Mickey Mouse en una estrella de los videojuegos con una aventura que sigue enamorando 35 años después",
       "bajada": "Siempre que pensamos en los mejores juegos de Disney , es imposible que no pensemos en títulos como Aladdín , El Rey León , Hércules o Tarzán . Sin embargo, mucho antes, Mickey Mouse consiguió…",
@@ -606,7 +634,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T15:01:11-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un código cifrado oculto en los puzles de los ojos de Noita resistió siete años a la comunidad, hasta que un LLM ayudó con el paso final. El estudio aún no confirma que la solución sea válida."
     },
@@ -619,50 +647,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T13:33:28-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La IA ha disparado los ciberataques en España y el mundo al automatizar intrusiones. En octubre, la AEPD recibió cinco veces más avisos de brechas que un año antes."
     },
     {
-      "id": "1f7b281257",
-      "titulo": "Según la psicología, las personas que ven muchas series y películas son más propensas a tener \"síndrome del protagonista\"",
-      "bajada": "Caminas por la calle como si te perteneciese. Vas al trabajo y tienes claro que eres el más listo de la reunión y que muchos de los que te encuentras en el día a día son figurantes en tu propia…",
-      "url": "https://www.espinof.com/divulgacion/psicologia-personas-que-ven-muchas-series-peliculas-propensas-al-sindrome-protagonista",
-      "fuente": "Espinof",
+      "id": "5491df9a50",
+      "titulo": "Ni 'Napoleón' ni 'Hannibal': La peor película de Ridley Scott es este filme de acción y aventuras que fue un fracaso",
+      "bajada": "El director no siempre ha acertado con sus proyectos y este no gustó ni a la crítica ni al público",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238195/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-21T15:01:11-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Psicólogos vinculan el síndrome del protagonista con consumir historias de un solo héroe y con redes sociales. Una especialista lo distingue del narcisismo: aparece según las circunstancias."
-    },
-    {
-      "id": "e31dca9a78",
-      "titulo": "Robert Downey Jr., sobre su regreso al universo Marvel en 'Vengadores: Doomsday': \"Esto es lo que hace el UCM cuando está en su mejor momento: lo inesperado\"",
-      "bajada": "El regreso de Robert Downey Jr. al Universo Cinematográfico de Marvel es uno de los grandes acontecimientos de ' Vengadores: Doomsday '. Después de despedirse de Tony Stark en ' Vengadores: Endgame…",
-      "url": "https://www.espinof.com/actores-y-actrices/robert-downey-jr-su-regreso-al-universo-marvel-vengadores-doomsday-esto-que-hace-ucm-cuando-esta-su-mejor-momento-inesperado",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-21T05:31:12-03:00",
+      "publicado": "2026-12-21T15:00:00-03:00",
       "puntaje": 51,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "c300d39e24",
-      "titulo": "Manuel Hernández, abogado: “El primer error a la hora de heredar es el clásico, el de la liquidación de los impuestos de sucesiones”",
-      "bajada": "Cuando alguien fallece, surge la necesidad de conocer qué bienes ha dejado y cuáles son sus deudas . Además, hay que determinar quién va a ser responsable de llevar a cabo los distintos trámites…",
-      "url": "https://www.genbeta.com/protagonista/manuel-hernandez-abogado-primer-error-a-hora-heredar-clasico-liquidacion-impuestos-sucesiones",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-21T14:01:16-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Según el abogado Manuel Hernández, el error más frecuente al heredar es presentar tarde el impuesto de sucesiones, cuyo plazo general es de seis meses."
     },
     {
       "id": "b1bcbb00c8",
@@ -673,7 +673,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T14:01:16-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "IO Interactive aclara que la secuela de 007 First Light seguirá la historia del juego original y no se relacionará con la película de Villeneuve, donde Robert Pattinson será el nuevo Bond."
     },
