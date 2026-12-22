@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-22T16:21:24-03:00",
+  "actualizado": "2026-12-22T17:22:04-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,30 +16,31 @@
         "El País América",
         "BeInCrypto",
         "Bloomberg Línea",
-        "Cinco Días"
+        "Cinco Días",
+        "Bit2Me News"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T07:18:00-03:00",
-      "puntaje": 89,
+      "puntaje": 93,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "2444b4473b",
-      "titulo": "Anglo American destruye US$ 1.700 millones en valor bursátil en un solo día por paralización de Los Bronces",
-      "bajada": "Acción de la británica cayó 3,39% en la Bolsa de Londres y se situó en su nivel más bajo desde fines de noviembre.",
-      "url": "https://www.latercera.com/pulso/noticia/anglo-american-destruye-us-1700-millones-en-valor-bursatil-en-un-solo-dia-por-paralizacion-de-los-bronces/",
+      "id": "7d11bb1188",
+      "titulo": "El CEO global de Anglo American, Duncan Wanblad, viaja a Chile por crisis ambiental en el río Mapocho",
+      "bajada": "Se espera que el alto ejecutivo arribe esta semana a Chile.",
+      "url": "https://www.latercera.com/pulso/noticia/el-ceo-global-de-anglo-american-duncan-wanblad-viaja-a-chile-por-crisis-ambiental-en-el-rio-mapocho/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Diario Financiero",
+        "Ex-Ante",
         "France 24",
-        "Bloomberg Línea"
+        "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-21T17:22:14-03:00",
-      "puntaje": 87,
+      "publicado": "2026-12-21T18:04:28-03:00",
+      "puntaje": 89,
       "destacada": true,
-      "resumen": "La acción de Anglo American cayó 3,39% en Londres tras la orden de detener Los Bronces por 10 días por derrames mineros que afectaron al río Mapocho."
+      "resumen": "El CEO global de Anglo American llegaría esta semana a Chile por los derrames en Los Bronces. El COO no asistió a una reunión citada por el ministro de Minería."
     },
     {
       "id": "69fb1fd685",
@@ -53,7 +54,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T20:26:12-03:00",
-      "puntaje": 81,
+      "puntaje": 78,
       "destacada": true,
       "resumen": "La Cámara rechazó por empate 72-72 eliminar el IFE para cesantes y no subió la capitalización de TVN a US$15 millones. Ambos puntos van a comisión mixta; el resto de cambios del Senado se aprobó."
     },
@@ -69,25 +70,56 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T11:43:21-03:00",
-      "puntaje": 81,
+      "puntaje": 78,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Gadi Eisenkot se reúne en Mar-a-Lago con Donald Trump, su primer encuentro. Lo hacen en medio de tensiones entre sus países por las guerras en Gaza e Irán."
     },
     {
-      "id": "7d11bb1188",
-      "titulo": "El CEO global de Anglo American, Duncan Wanblad, viaja a Chile por crisis ambiental en el río Mapocho",
-      "bajada": "Se espera que el alto ejecutivo arribe esta semana a Chile.",
-      "url": "https://www.latercera.com/pulso/noticia/el-ceo-global-de-anglo-american-duncan-wanblad-viaja-a-chile-por-crisis-ambiental-en-el-rio-mapocho/",
+      "id": "bcdf76fb64",
+      "titulo": "Diputados despachan reforma al mercado de capitales y queda listo para convertirse en ley",
+      "bajada": "La iniciativa crea el Fonavi, el cual alcanzaría un tamaño de US$22 mil millones para adqurir créditos hipotecarios a los originadores, con lo cual se busca reducir la tasa de las hipotecas.",
+      "url": "https://www.latercera.com/pulso/noticia/diputados-despachan-reforma-al-mercado-de-capitales-y-queda-listo-para-convertirse-en-ley/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Ex-Ante",
+        "Diario Financiero",
+        "Cooperativa"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T13:42:04-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": "La Cámara aprobó en tercer trámite la reforma al mercado de capitales y vivienda; solo falta promulgarla. Crea el fondo Fonavi para comprar créditos hipotecarios y bajar tasas hasta un punto."
+    },
+    {
+      "id": "2444b4473b",
+      "titulo": "Anglo American destruye US$ 1.700 millones en valor bursátil en un solo día por paralización de Los Bronces",
+      "bajada": "Acción de la británica cayó 3,39% en la Bolsa de Londres y se situó en su nivel más bajo desde fines de noviembre.",
+      "url": "https://www.latercera.com/pulso/noticia/anglo-american-destruye-us-1700-millones-en-valor-bursatil-en-un-solo-dia-por-paralizacion-de-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Bloomberg Línea"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T17:22:14-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "La acción de Anglo American cayó 3,39% en Londres tras la orden de detener Los Bronces por 10 días por derrames mineros que afectaron al río Mapocho."
+    },
+    {
+      "id": "8eb159d615",
+      "titulo": "DP World seguirá en Puerto San Antonio hasta 2041: firma extensión de la concesión con inversiones por US$ 227 millones",
+      "bajada": "El contrato, que vencía en 2031, suma 10 años a cambio de un plan de obras entre 2027 y 2029. La empresa portuaria proyecta más capacidad para contenedores y graneles limpios, además de mejoras en…",
+      "url": "https://www.latercera.com/pulso/noticia/dp-world-seguira-en-puerto-san-antonio-hasta-2041-firma-extension-de-la-concesion-con-inversiones-por-us-227-millones/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-21T18:04:28-03:00",
-      "puntaje": 79,
+      "publicado": "2026-12-22T16:48:17-03:00",
+      "puntaje": 73,
       "destacada": true,
-      "resumen": "El CEO global de Anglo American llegaría esta semana a Chile por los derrames en Los Bronces. El COO no asistió a una reunión citada por el ministro de Minería."
+      "resumen": ""
     },
     {
       "id": "8338957a30",
@@ -101,7 +133,7 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-22T13:26:36-03:00",
       "puntaje": 72,
-      "destacada": true,
+      "destacada": false,
       "resumen": "Fontaine, nominado al Consejo del Banco Central, defendió ante el Senado la autonomía del organismo. La comisión de Hacienda lo aprobó por unanimidad; falta la sala."
     },
     {
@@ -116,7 +148,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T11:53:24-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Este 22 de diciembre se conocerá el veredicto sobre si seis profesionales de la salud son responsables de la muerte de Maradona en 2020, en una casa de Tigre."
     },
@@ -133,23 +165,64 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-22T11:07:30-03:00",
-      "puntaje": 70,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "62d89c6d02",
-      "titulo": "Crisis ambiental: paralización de Los Bronces afectaría entre 0,2 y 0,5 puntos el PIB entre diciembre y enero",
-      "bajada": "El ministro de Hacienda, Jorge Quiroz, lo anticipó al participar en un seminario de Sofofa. \"Por favor, cuando salga el Imacec del primero de marzo, que muestra la actividad en de enero, se acuerden…",
-      "url": "https://www.latercera.com/pulso/noticia/crisis-ambiental-paralizacion-de-los-bronces-afectaria-entre-02-y-05-puntos-el-pib-entre-diciembre-y-enero/",
-      "fuente": "La Tercera",
+      "id": "4c26f3ae85",
+      "titulo": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
+      "bajada": "¡Ahora sí, SpaceX ha hecho historia! El vuelo 16 de Starship ha completado con éxito sus tres puntos clave: recuperar el propulsor, desplegar los 24 satélites V3 de Starlink que llevaba a bordo y…",
+      "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+      "fuente": "Xataka",
       "otras_fuentes": [
-        "Diario Financiero"
+        "El País América"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T20:40:00-03:00",
-      "puntaje": 69,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T16:54:00-03:00",
+      "puntaje": 68,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8a701c5935",
+      "titulo": "Gaza: desplazados enfrentan nuevos ataques israelíes, la crisis humanitaria se agrava",
+      "bajada": "Los habitantes de Gaza enfrentan nuevos ataques israelíes que han dejado muertos, heridos y refugios destruidos. En medio de los desplazamientos, cerca de dos millones de personas sobreviven en…",
+      "url": "https://www.france24.com/es/video/20261222-gaza-desplazados-enfrentan-nuevos-ataques-israel%C3%ADes-la-crisis-humanitaria-se-agrava",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-22T17:06:40-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "77dee22635",
+      "titulo": "Marvel rectifica con 'Vengadores: Doomsday'. La escena post-créditos llega a todos los cines",
+      "bajada": "Ir al cine en una sala convencional ya no supondrá perderse una de las sorpresas de 'Vengadores: Doomsday' . Disney ha dado marcha atrás en su decisión inicial y distribuirá la escena poscréditos de…",
+      "url": "https://www.espinof.com/estrenos/marvel-rectifica-vengadores-doomsday-llevara-su-escena-poscreditos-a-todos-cines",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-22T14:00:00-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": "Tras las quejas de fans, Disney llevará la escena post-créditos de Vengadores: Doomsday a todas las salas y no solo a formatos premium. Llegará con una actualización de la copia."
+    },
+    {
+      "id": "076a3f79a3",
+      "titulo": "Gobierno se presenta ante el Senado por descargas en Los Bronces y advierte nuevas exigencias a Anglo American",
+      "bajada": "En una sesión especial, el ministro de Minería señaló que dentro de las medidas que se le exigirá a la empresa cesar completamente el envío de soluciones al tranque Pérez Caldera y preparar una…",
+      "url": "https://www.latercera.com/politica/noticia/gobierno-se-presenta-ante-el-senado-por-descargas-en-los-bronces-y-advierte-nuevas-exigencias-a-anglo-american/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-22T16:13:33-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -161,9 +234,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T16:17:09-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": "La comisión del Senado aprobó crear un delito específico para quien recluta menores en bandas criminales, con penas de 541 días a cinco años. El proyecto pasa ahora a la Sala."
     },
     {
       "id": "c7933307b7",
@@ -174,24 +247,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T21:04:07-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bcdf76fb64",
-      "titulo": "Diputados despachan reforma al mercado de capitales y queda listo para convertirse en ley",
-      "bajada": "La iniciativa crea el Fonavi, el cual alcanzaría un tamaño de US$22 mil millones para adqurir créditos hipotecarios a los originadores, con lo cual se busca reducir la tasa de las hipotecas.",
-      "url": "https://www.latercera.com/pulso/noticia/diputados-despachan-reforma-al-mercado-de-capitales-y-queda-listo-para-convertirse-en-ley/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-22T13:42:04-03:00",
-      "puntaje": 67,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La Cámara rechazó por un voto (69 a 70) el artículo que permitía a Hacienda inyectar hasta US$15 millones a TVN en 2027. El tema irá a comisión mixta."
     },
     {
       "id": "87b82ea39a",
@@ -202,100 +260,139 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T16:03:53-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tras el derrame de Los Bronces del 19 de diciembre, cuatro ministros sectoriales fueron a comisiones del Senado. La ministra de Medioambiente debió justificar su reunión con Anglo American."
     },
     {
-      "id": "23d9bdc180",
-      "titulo": "Comisión de Relaciones Exteriores de la Cámara de Diputados efectúa sesión secreta sobre el estrecho de Magallanes",
-      "bajada": "El canciller Francisco Pérez Mackenna fue convocado para responder preguntas sobre el tema.",
-      "url": "https://www.latercera.com/politica/noticia/comision-de-relaciones-exteriores-de-la-camara-de-diputados-efectua-sesion-secreta-sobre-el-estrecho-de-magallanes/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-22T16:08:35-03:00",
-      "puntaje": 67,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4bc16207b3",
-      "titulo": "Alemania: ¿qué límites tienen los planes de \"remigración\" de AfD?",
-      "bajada": "El partido de ultraderecha AfD quiere crear una oficina de \"remigración\" en Sajonia-Anhalt. Aunque no todos sus planes son viables, los afectados podrían tener dificultades para defender sus derechos.",
-      "url": "https://www.dw.com/es/alemania-¿qué-límites-tienen-los-planes-de-remigración-de-afd/a-80280048?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "043eb8d5eb",
+      "titulo": "El auge de hackers norcoreanos y lo que se puede hacer en su contra",
+      "bajada": "Pyongyang impulsa su campaña de robo de criptomonedas con hackers altamente calificados, afirman expertos estadounidenses. Estas acciones, respaldadas por el Estado, permiten obtener miles de…",
+      "url": "https://www.dw.com/es/el-auge-de-hackers-norcoreanos-y-lo-que-se-puede-hacer-en-su-contra/a-80281800?maca=spa-rss-sp-eco-1009-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-22T15:57:00-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b0ac79b6eb",
-      "titulo": "El dólar despega en la jornada y cierra próximo a los $ 1.020 a medida que la crisis ambiental por Los Bronces entra al radar de los inversionistas",
-      "bajada": "El peso chileno fue la divisa emergente con peor desempeño, mientras el precio del cobre bajaba 0,4% y el del petróleo escalaba 3,2%, agitados por la intensificación de conflictos geopolíticos…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-4e7ps",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T16:19:46-03:00",
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-22T16:56:00-03:00",
       "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "2a06d55029",
-      "titulo": "Diputados da aprobación definitiva al Presupuesto 2027 de Javier Milei",
-      "bajada": "La Cámara baja aprobó los cambios que introdujo el Senado a la ‘ley de leyes’ para el año próximo y dio sanción definitiva al Súper RIGI. El oficialismo en el Senado, en cambio, no logró quorum para…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/diputados-da-aprobacion-definitiva-al-presupuesto-2027-de-javier-milei/",
-      "fuente": "Bloomberg Línea",
+      "id": "b6fe370d90",
+      "titulo": "SpaceX atrapa el orbitador Starship en la torre de lanzamiento en un vuelo histórico",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/spacex-atrapa-el-orbitador-starship-en-la-torre-de-lanzamiento-en-un-vuelo-historico-3972986",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-22T15:29:54-03:00",
-      "puntaje": 61,
+      "categoria": "acciones",
+      "publicado": "2026-12-22T16:51:47-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "98082921f2",
-      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
-      "bajada": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones tripuladas podría estar mucho más cerca…",
-      "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "044ad420ca",
-      "titulo": "Los jubilados cambian Santa Pola por la isla habitada más pequeña de España: en invierno viven 50 vecinos dentro de una muralla, se fundó en 1770 y su mar fue la primera reserva marina del país",
-      "bajada": "Desde el puerto de Santa Pola salen los barcos hacia esta isla. Una vez en ella, solo hay que caminar para llegar a sus diferentes calas y callejas del amurallado pueblo. Como muchos lugares de la…",
-      "url": "https://www.genbeta.com/espana/jubilados-cambian-santa-pola-isla-habitada-pequena-espana-invierno-viven-50-vecinos-dentro-muralla-se-fundo-1770-su-mar-fue-primera-reserva-marina-pais",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bdb1e7d64b",
-      "titulo": "Deportados por Trump a República Centroafricana: la \"pesadilla\" sin fin de los latinoamericanos",
-      "bajada": "Arrancados de Estados Unidos y trasladados a miles de kilómetros de sus hogares, más de 200 ciudadanos extranjeros se encuentran abandonados a su suerte en República Centroafricana. Deportados por…",
-      "url": "https://www.france24.com/es/%C3%A1frica/20261222-deportados-por-trump-a-rep%C3%BAblica-centroafricana-la-pesadilla-sin-fin-de-los-latinoamericanos",
-      "fuente": "France 24",
+      "id": "494599726a",
+      "titulo": "Alemania: ¿hay límites para los planes de \"remigración\" de AfD?",
+      "bajada": "El partido de ultraderecha AfD quiere crear una oficina de \"remigración\" en Sajonia-Anhalt. Aunque no todos sus planes son viables, los afectados podrían tener dificultades para defender sus derechos.",
+      "url": "https://www.dw.com/es/alemania-¿hay-límites-para-los-planes-de-remigración-de-afd/a-80280048?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-22T14:42:25-03:00",
+      "publicado": "2026-12-22T15:57:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7945a5143a",
+      "titulo": "IPSA logra un leve repunte de último minuto pese a nueva tensión comercial y el recrudecimiento del conflicto en Medio Oriente",
+      "bajada": "Los volúmenes transados fueron especialmente bajos, previo a la sesión corta de este jueves y el feriado del día siguiente. Las acciones nacionales sumaron cerca de $ 146.700 millones y, de estos…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-3xvvu",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T16:39:47-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a63dcf81ae",
+      "titulo": "¿Por qué caen hoy las acciones de Space Exploration Technologies?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-space-exploration-technologies-93CH-3972932",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T14:18:20-03:00",
       "puntaje": 60,
       "destacada": false,
-      "resumen": "Más de 200 deportados por EE. UU., en su mayoría latinoamericanos, fueron enviados a República Centroafricana, donde viven sin agua ni electricidad ni documentos, según una investigación de la AFP."
+      "resumen": ""
+    },
+    {
+      "id": "4449cc983c",
+      "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
+      "bajada": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a…",
+      "url": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-22T16:31:20-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "58cfd48956",
+      "titulo": "Evaluador independiente detecta fallos en la supervisión de IA de Anthropic",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/evaluador-independiente-detecta-fallos-en-la-supervision-de-ia-de-anthropic-3972978",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T16:33:43-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d35fbfb08e",
+      "titulo": "Resumen cripto del 22 de diciembre: mercado mixto, Near Protocol -4 %",
+      "bajada": "🆕 Mercado mixto: 4 de las 10 mayores criptomonedas suben y 6 caen en las últimas 24 horas. Near Protocol lidera las caídas (-3,75%) y Bitcoin gana un 1,43% hasta…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-22/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T17:00:21-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d34a41e837",
+      "titulo": "Banco argentino suspende operaciones y deja a 8.000 clientes sin acceso a sus ahorros",
+      "bajada": "Ni siquiera una garantía por la totalidad de los depósitos evita que miles de personas queden sin poder utilizar sus ahorros. La nota Banco argentino suspende operaciones y deja a 8.000 clientes sin…",
+      "url": "https://www.criptonoticias.com/sucesos/banco-argentino-suspende-operaciones-deja-a-8-000/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T17:01:56-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "059c73f550",
+      "titulo": "Nunca me había dado cuenta del homenaje de Aragorn a Boromir en 'El señor de los anillos', pero ahora no puedo dejar de verlo",
+      "bajada": "Tras la muerte de Boromir, Aragorn decide rendir tributo al Hijo de Gondor de la mejor manera posible. Peter Jackson decidió ser sutil y mostrar el cariño que se tenían sin subrayarlo…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238442/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-22T17:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "f46fe05d3f",
@@ -306,46 +403,59 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-22T15:02:11-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El analista Edward Tenthoff de Piper Sandler espera que la biotecnología siga al alza en 2027. Sus favoritas son Arrowhead, Dyne Therapeutics y Mesoblast, todas con recomendación Overweight."
     },
     {
-      "id": "5cb30eca85",
-      "titulo": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
-      "bajada": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA. Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que…",
-      "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
-      "fuente": "Hipertextual",
+      "id": "2a06d55029",
+      "titulo": "Diputados da aprobación definitiva al Presupuesto 2027 de Javier Milei",
+      "bajada": "La Cámara baja aprobó los cambios que introdujo el Senado a la ‘ley de leyes’ para el año próximo y dio sanción definitiva al Súper RIGI. El oficialismo en el Senado, en cambio, no logró quorum para…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/diputados-da-aprobacion-definitiva-al-presupuesto-2027-de-javier-milei/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-22T15:20:00-03:00",
-      "puntaje": 60,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-22T15:29:54-03:00",
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "Investigadores de UC Santa Cruz e Intel corrieron un modelo de lenguaje en chips neuromórficos Loihi 2, con cálculos más simples y cerca de 96% menos energía que en GPU. Podría llegar a móviles."
+      "resumen": "Diputados sancionó el Presupuesto 2027 de Milei con 144 votos a favor y aprobó el Súper RIGI. El Senado no logró quórum para el acuerdo comercial con EE.UU., que quedó para 2027."
     },
     {
-      "id": "5f60fead51",
-      "titulo": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
-      "bajada": "Para acabar con la tradicional veneración que el mundo empresarial estadounidense profesa a los consejeros delegados todopoderosos, hace falta una supervisión real por parte de los inversores, y no…",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html",
-      "fuente": "Expansión",
+      "id": "98082921f2",
+      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
+      "bajada": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones tripuladas podría estar mucho más cerca…",
+      "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T15:31:50-03:00",
-      "puntaje": 60,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T16:01:12-03:00",
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un equipo francés analizó más de 700 cráteres con imágenes de sondas de la NASA y la ESA y halló 29 posibles glaciares enterrados cerca de Alba Patera, protegidos por polvo y roca."
     },
     {
-      "id": "bb359f3850",
-      "titulo": "Los padres de Dungeons & Dragons han roto sus reglas en Ravenloft enfrentándonos a la ciencia ficción más oscura",
-      "bajada": "El gigantesco universo de Dungeons & Dragons se ha ampliado un poco más para hacer espacio a un módulo adicional: Project Lamordia . No es una maniobra extraña para Wizards of the Coast; a lo largo…",
-      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/padres-dungeons-dragons-han-roto-sus-reglas-ravenloft-enfrentandonos-a-ciencia-ficcion-oscura",
-      "fuente": "3DJuegos",
+      "id": "044ad420ca",
+      "titulo": "Los jubilados cambian Santa Pola por la isla habitada más pequeña de España: en invierno viven 50 vecinos dentro de una muralla, se fundó en 1770 y su mar fue la primera reserva marina del país",
+      "bajada": "Desde el puerto de Santa Pola salen los barcos hacia esta isla. Una vez en ella, solo hay que caminar para llegar a sus diferentes calas y callejas del amurallado pueblo. Como muchos lugares de la…",
+      "url": "https://www.genbeta.com/espana/jubilados-cambian-santa-pola-isla-habitada-pequena-espana-invierno-viven-50-vecinos-dentro-muralla-se-fundo-1770-su-mar-fue-primera-reserva-marina-pais",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T16:01:12-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Nueva Tabarca, frente a Alicante, es la única isla habitada de la Comunidad Valenciana. Familias genovesas se instalaron en 1770 y su mar fue declarado en 1986 la primera reserva marina de España."
+    },
+    {
+      "id": "76b2d24db2",
+      "titulo": "FromSoftware y el equipo del anime de Sekiro se disculpan por el malestar causado al ocultar el anuncio de su serie",
+      "bajada": "El año que viene arrancará por todo lo alto con el estreno de la serie anime Sekiro: No Defeat , la adaptación del galardonado videojuego de FromSoftware para la pequeña pantalla y que plasmará los…",
+      "url": "https://www.vidaextra.com/series/fromsoftware-equipo-anime-sekiro-se-disculpan-malestar-causado-al-ocultar-anuncio-su-serie",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-22T16:15:15-03:00",
-      "puntaje": 60,
+      "publicado": "2026-12-22T16:31:12-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -360,9 +470,48 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T12:15:20-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "La Comisión Antimonopolio de México aprobó la fusión de Volaris y Viva Aerobus con condiciones de precios, oferta, conectividad y empleo. Ambas quedarán bajo Grupo Más Vuelos."
+    },
+    {
+      "id": "5cb30eca85",
+      "titulo": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+      "bajada": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA. Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que…",
+      "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-22T15:20:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Investigadores de UC Santa Cruz e Intel corrieron un modelo de lenguaje en chips neuromórficos Loihi 2, con cálculos más simples y cerca de 96% menos energía que en GPU. Podría llegar a móviles."
+    },
+    {
+      "id": "bb359f3850",
+      "titulo": "Los padres de Dungeons & Dragons han roto sus reglas en Ravenloft enfrentándonos a la ciencia ficción más oscura",
+      "bajada": "El gigantesco universo de Dungeons & Dragons se ha ampliado un poco más para hacer espacio a un módulo adicional: Project Lamordia . No es una maniobra extraña para Wizards of the Coast; a lo largo…",
+      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/padres-dungeons-dragons-han-roto-sus-reglas-ravenloft-enfrentandonos-a-ciencia-ficcion-oscura",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-22T16:15:15-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Wizards of the Coast lanzó Project Lamordia, módulo digital para D&D Beyond que lleva Lamordia a un thriller de ciencia ficción e incluye reglas para personajes de nivel 0."
+    },
+    {
+      "id": "ae321f7358",
+      "titulo": "'Ink' analiza a la perfección dónde se torció el periodismo actual. Danny Boyle nunca deja de pisar el acelerador en una película tan carismática como coja",
+      "bajada": "No creo que nadie se lleve las manos a la cabeza si digo que el periodismo pasa por horas bajas. Las fake news están a la orden del día, los reportajes trabajados quedan sepultados por titulares…",
+      "url": "https://www.espinof.com/criticas/ink-analiza-a-perfeccion-donde-se-torcio-periodismo-actual-danny-boyle-nunca-deja-pisar-acelerador-pelicula-carismatica-como-coja",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-22T16:31:12-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "f4d72670c9",
@@ -373,9 +522,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un directivo de Rockstar dice que la aparición de Niko Bellic en GTA 6 no estaba planeada: surgió al desarrollar la historia de Giorgio. También rescataron ideas de GTA 4."
     },
     {
       "id": "0330e544ec",
@@ -386,35 +535,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cc1e844c23",
-      "titulo": "Las mejores selecciones de bienes de consumo de marca de Goldman Sachs para 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-mejores-selecciones-de-bienes-de-consumo-de-marca-de-goldman-sachs-para-2027-3972939",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T14:31:42-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Goldman Sachs prevé un 2027 mixto para la ropa de marca en EE. UU. y recomienda comprar Burlington Stores y Ross Stores, con potencial de alza de 63% y 52%."
-    },
-    {
-      "id": "1afcf99bd6",
-      "titulo": "El euro se encamina hacia su mayor caída anual en más de una década",
-      "bajada": "Las fuertes ventas de bonos franceses y los altos precios de la energía han contribuido a borrar la mayor parte de las ganancias acumuladas por la moneda única el año pasado. Leer",
-      "url": "https://www.expansion.com/economia/financial-times/2026/12/22/euro-encamina-mayor-caida-anual-decada.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T14:38:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Jamie Dornan cuenta que Ian McKellen le susurró \"Tú eres Aragorn\" en su primer día de rodaje de La caza de Gollum, de Andy Serkis, que se estrena el 17 de diciembre de 2027."
     },
     {
       "id": "4e544795a8",
@@ -425,22 +548,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T15:17:23-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Según CoinMarketCap, USDT y USDC suman cerca del 13,9% del mercado cripto, casi el doble que hace un año, por la caída de bitcoin tras la volatilidad del 5 de diciembre."
     },
     {
-      "id": "d5423b8492",
-      "titulo": "PlayStation Store arranca sus Rebajas de enero con miles de descuentos y estos nueve juegazos de PS5 y PS4 por menos de 10 euros",
-      "bajada": "Estamos ya en la recta final del 2026, así que PlayStation Store ha querido que pongamos el punto de mira en el año que viene, de ahí que haya iniciado una nueva promoción. Las Rebajas de enero han…",
-      "url": "https://www.vidaextra.com/ps5/playstation-store-arranca-sus-rebajas-enero-miles-descuentos-estos-nueve-juegazos-ps5-ps4-10-euros",
-      "fuente": "Vida Extra",
+      "id": "ded7d3a146",
+      "titulo": "Un jefe de Activision queda en evidencia. Sus palabras sobre Zelda: Ocarina of Time enfadaron a miles de fans y ahora la realidad le ha dado de lleno",
+      "bajada": "Muchos jugadores se enfadaron cuando Tyler Bahl, director de marketing de Activision, aseguró públicamente y \" sin ánimo de ofender a Zelda \" que Grand Theft Auto VI y Call of Duty: Modern Warfare 4…",
+      "url": "https://www.3djuegos.com/juegos/call-of-duty-modern-warfare-4/noticias/jefe-activision-queda-evidencia-sus-palabras-zelda-ocarina-of-time-enfadaron-a-miles-fans-ahora-realidad-le-ha-dado-lleno",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-22T15:31:12-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-22T15:30:00-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tras decir un directivo de Activision que GTA VI y Modern Warfare 4 eran lo más importante del año, datos de Circana muestran al remake de Ocarina of Time por delante en ingresos en EE.UU."
     },
     {
       "id": "005f7b846b",
@@ -451,35 +574,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-22T15:31:12-03:00",
-      "puntaje": 57,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ded7d3a146",
-      "titulo": "Un jefe de Activision queda en evidencia. Sus palabras sobre Zelda: Ocarina of Time enfadaron a miles de fans y ahora la realidad le ha dado de lleno",
-      "bajada": "Muchos jugadores se enfadaron cuando Tyler Bahl, director de marketing de Activision, aseguró públicamente y \" sin ánimo de ofender a Zelda \" que Grand Theft Auto VI y Call of Duty: Modern Warfare 4…",
-      "url": "https://www.3djuegos.com/juegos/call-of-duty-modern-warfare-4/noticias/jefe-activision-queda-evidencia-sus-palabras-zelda-ocarina-of-time-enfadaron-a-miles-fans-ahora-realidad-le-ha-dado-lleno",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-22T15:31:13-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "582e742d11",
-      "titulo": "España aprueba decreto que permite congelar cuentas de criptomonedas sin orden judicial",
-      "bajada": "Dejar bitcoin en un exchange tendrá una implicación que va más allá de la custodia: las autoridades podrán ordenar que no se muevan. La nota España aprueba decreto que permite congelar cuentas de…",
-      "url": "https://www.criptonoticias.com/regulacion/espana-aprueba-decreto-congelar-cuentas-criptomonedas-juez/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T14:36:15-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "España convalidó un decreto que deja al Sepblac suspender por cinco días cuentas bancarias y de cripto ante sospechas de lavado, sin juez inicial. No afecta a la autocustodia. Rige el 25 de enero."
+      "resumen": "Liam Neeson descartó una cuarta parte de Venganza salvo que secuestren a los nietos de Bryan Mills, pues cree que agotaron la trama. Dice que su etapa de héroe de acción terminó."
     },
     {
       "id": "8ebdabb95c",
@@ -490,7 +587,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T14:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un sismo de magnitud 4,7 sacudió Granada y parte de Málaga, con epicentro en Cacín. Andalucía activó la preemergencia sísmica y por ahora no hay daños estructurales importantes."
     },
@@ -503,22 +600,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T14:01:11-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El santuario de Frank Cuesta en Tailandia cobra entre 380 y 1.000 euros por visita para cubrir unos 14.000 euros mensuales de gastos y alberga cerca de 300 animales."
     },
     {
-      "id": "6c9e4f4778",
-      "titulo": "Bybit Pay introduce el pago de facturas con cripto en mercados seleccionados de LATAM",
-      "bajada": "La nueva función convierte las criptomonedas de forma automática, sin que el usuario tenga que retirar antes su dinero a una cuenta bancaria. La nota Bybit Pay introduce el pago de facturas con…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/bybit-pay-pago-facturas-cripto-latam/",
-      "fuente": "CriptoNoticias",
+      "id": "f4795b2f3e",
+      "titulo": "La IA pone en aprietos a la ciberseguridad y a la banca digital",
+      "bajada": "El rápido avance de la inteligencia artificial está dejando en evidencia las vulnerabilidades en la banca en línea y las criptomonedas, lo que genera preocupación sobre la seguridad de los sistemas…",
+      "url": "https://www.dw.com/es/la-ia-pone-en-aprietos-a-la-ciberseguridad-y-a-la-banca-digital/a-80281332?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T14:06:29-03:00",
-      "puntaje": 53,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-22T16:24:00-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Bybit Pay permite pagar facturas de luz, agua, gas e internet con cripto en mercados seleccionados de LATAM, con conversión automática y cashback de 2 a 10%. El texto es publicitario."
+      "resumen": ""
     },
     {
       "id": "70fdccf488",
@@ -529,35 +626,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T14:07:07-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "fa9141e013",
-      "titulo": "Cómo se creó la batalla inicial de 'Dune: Parte Tres'. Una barbaridad que confirma que Denis Villeneuve está a otro nivel entre pantallas gigantescas y lluvias torrenciales",
-      "bajada": "Puede que, comparándola con sus dos predecesoras, 'Dune: Parte Tres' de la sensación de no ser el cierre que merecía la trilogía. Su narrativa se antoja algo precipitada para encajar en un ajustado…",
-      "url": "https://www.espinof.com/directores-y-guionistas/como-se-creo-primera-batalla-dune-parte-tres-barbaridad-que-vuelve-a-demostrar-que-denis-villeneuve-esta-a-otro-nivel-pantallas-led-gigantescas-lluvias-torrenciales",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T14:31:13-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Para la batalla de Enfield en Dune: Parte Tres, Villeneuve construyó en Budapest una pantalla LED de 112 por 18 metros y usó 700 focos y torres de lluvia durante tres semanas de rodaje."
-    },
-    {
-      "id": "2ac38ddafa",
-      "titulo": "En Málaga quieren levantar un hotel-rascacielos de 144 metros en pleno puerto. La justicia ha dicho no tan rápido",
-      "bajada": "Aspira a ser un rascacielos de más de 140 metros de altura con un lujoso hotel que reinvente el skyline de Málaga, pero se arriesga a quedarse en un puñado de infografías resultonas. La Torre del…",
-      "url": "https://www.xataka.com/magnet/malaga-hay-quieren-levantar-hotel-rascacielos-140-metros-pleno-puerto-justicia-ha-dicho-no-rapido",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T13:31:13-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El TSJ de Andalucía anuló el acuerdo que dio encaje urbanístico a la Torre del Puerto, hotel de más de 140 metros en Málaga. Cabe recurso ante el Supremo, por lo que el proyecto no está descartado."
     },
     {
       "id": "f591125e1a",
@@ -568,37 +639,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T13:12:43-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "77dee22635",
-      "titulo": "Marvel rectifica con 'Vengadores: Doomsday'. La escena post-créditos llega a todos los cines",
-      "bajada": "Ir al cine en una sala convencional ya no supondrá perderse una de las sorpresas de 'Vengadores: Doomsday' . Disney ha dado marcha atrás en su decisión inicial y distribuirá la escena poscréditos de…",
-      "url": "https://www.espinof.com/estrenos/marvel-rectifica-vengadores-doomsday-llevara-su-escena-poscreditos-a-todos-cines",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T14:00:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Tras las quejas de fans, Disney llevará la escena post-créditos de Vengadores: Doomsday a todas las salas y no solo a formatos premium. Llegará con una actualización de la copia."
-    },
-    {
-      "id": "d6f131c079",
-      "titulo": "Decirnos qué te ha parecido 'Vengadores: Doomsday' o 'Dune: Parte tres' tiene premio: sorteamos una entrada doble de cine entre las mejores críticas de nuestra comunidad",
-      "bajada": "Deja tu crítica en cualquiera de las dos películas recién estrenadas en nuestra web y la próxima vez que vayas al cine podría salirte gratis",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238269/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "Fotogramas"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-21T17:00:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "SensaCine sortea una entrada doble de Kinépolis entre los mejores comentarios sobre 'Vengadores: Doomsday' o 'Dune: Parte tres'. Se puede participar hasta el 8 de enero."
     },
     {
       "id": "3a0c869f4b",
@@ -609,7 +652,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T11:06:42-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -622,7 +665,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:16:27-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Sin acceso a los mejores chips de Nvidia, empresas chinas como MiniMax y DeepSeek adaptan sus modelos de IA a chips de Huawei, aunque la oferta local aún no alcanza."
     },
@@ -635,7 +678,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "España registró 8.861 notificaciones de brechas de datos entre enero y noviembre de 2026, casi las 9.454 de los cuatro años previos juntos, con fuerte alza desde julio."
     },
@@ -648,48 +691,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Proton lanzó Translate, traductor web gratuito de textos, imágenes y documentos en 75 idiomas. Dice que no guarda lo traducido ni lo usa para entrenar IA."
-    },
-    {
-      "id": "e19ddcfe3e",
-      "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
-      "bajada": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA . Esta tecnología permite automatizar…",
-      "url": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-22T09:21:12-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Xataka recuerda una frase de Asimov de 1988 sobre que el conocimiento crece más rápido que la sabiduría, y la usa para criticar que la regulación de la IA va atrasada."
-    },
-    {
-      "id": "fdadf04823",
-      "titulo": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
-      "bajada": "El Gobierno tiene dos meses para aportar documentación y recuperar la retención. España ha recibido casi 99.000 millones de euros en total",
-      "url": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-22T12:35:47-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4c9b48cd1b",
-      "titulo": "Ley de Rescate no salvaría las finanzas de Colombia y el país necesitaría nuevas reformas",
-      "bajada": "Corficolombiana advierte que el ajuste fiscal aprobado por el Congreso es insuficiente para estabilizar la deuda pública, que podría alcanzar el 86,9% del PIB en 2035.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T18:48:06-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "El Congreso aprobó la Ley de Rescate, pero Corficolombiana estima que no basta: la deuda llegaría a 86,9% del PIB en 2035 y harían falta nuevas reformas."
     }
   ]
 }
