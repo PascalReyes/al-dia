@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-22T19:56:11-03:00",
+  "actualizado": "2026-12-22T20:21:49-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -21,9 +21,25 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-22T07:18:00-03:00",
-      "puntaje": 90,
+      "puntaje": 88,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "69fb1fd685",
+      "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
+      "bajada": "Con una estrecha votación, la Cámara rechazó esta jornada la enmienda del Senado que había eliminado del proyecto esta ayuda económica para los desempleados.",
+      "url": "https://www.latercera.com/politica/noticia/reajuste-del-sector-publico-camara-envia-ife-por-cesantia-y-capitalizacion-de-tvn-a-comision-mixta/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T20:26:12-03:00",
+      "puntaje": 83,
+      "destacada": true,
+      "resumen": "La Cámara rechazó por empate 72-72 eliminar el IFE para cesantes y no subió la capitalización de TVN a US$15 millones. Ambos puntos van a comisión mixta; el resto de cambios del Senado se aprobó."
     },
     {
       "id": "103f8224a9",
@@ -39,23 +55,7 @@
       "publicado": "2026-12-21T21:16:46-03:00",
       "puntaje": 83,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "69fb1fd685",
-      "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
-      "bajada": "Con una estrecha votación, la Cámara rechazó esta jornada la enmienda del Senado que había eliminado del proyecto esta ayuda económica para los desempleados.",
-      "url": "https://www.latercera.com/politica/noticia/reajuste-del-sector-publico-camara-envia-ife-por-cesantia-y-capitalizacion-de-tvn-a-comision-mixta/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Cooperativa"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T20:26:12-03:00",
-      "puntaje": 81,
-      "destacada": true,
-      "resumen": "La Cámara rechazó por empate 72-72 eliminar el IFE para cesantes y no subió la capitalización de TVN a US$15 millones. Ambos puntos van a comisión mixta; el resto de cambios del Senado se aprobó."
+      "resumen": "El Gobierno encargó al ministro de Minería, Daniel Mas, liderar la emergencia por Los Bronces con vocería diaria y una fuerza de tarea; el CDE evalúa acciones judiciales."
     },
     {
       "id": "3e5ccee30f",
@@ -69,7 +69,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T16:55:44-03:00",
-      "puntaje": 80,
+      "puntaje": 78,
       "destacada": true,
       "resumen": ""
     },
@@ -85,9 +85,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T11:43:21-03:00",
-      "puntaje": 77,
+      "puntaje": 76,
       "destacada": true,
       "resumen": "Gadi Eisenkot se reúne en Mar-a-Lago con Donald Trump, su primer encuentro. Lo hacen en medio de tensiones entre sus países por las guerras en Gaza e Irán."
+    },
+    {
+      "id": "6952563a17",
+      "titulo": "Victoria para Quiroz: Congreso despachó a ley la reforma al mercado de capitales",
+      "bajada": "La Cámara Baja despachó a ley la reforma al mercado de capitales propuesta por el Gobierno; una significativa victoria legislativa para el -por estos días, cuestionado- ministro de Hacienda, Jorge…",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/victoria-para-quiroz-congreso-despacho-a-ley-la-reforma-al-mercado-de/2026-12-22/162935.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-22T16:29:35-03:00",
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "8797fece83",
@@ -100,9 +115,9 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-22T14:07:11-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Ebury proyecta que el dólar cierre 2027 en $950, desde $1.021 a mediados de diciembre, si repunta el cobre, mejora la actividad local y baja la tensión en Medio Oriente."
     },
     {
       "id": "ad0caf4e06",
@@ -115,62 +130,36 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T16:32:11-03:00",
-      "puntaje": 69,
+      "puntaje": 68,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Fontaine fue ratificado con 38 votos a favor, 2 en contra y 2 abstenciones. Reemplazará a Rosanna Costa, cuyo período termina en febrero."
     },
     {
-      "id": "27b8095219",
-      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
-      "bajada": "En una carta a sus socios, el directorio informó que cerró las compuertas el 1 de diciembre y que espera para fines de mes los resultados de los análisis de agua.",
-      "url": "http://www.df.cl/empresas/industria/club-de-golf-los-leones-reporta-muerte-de-cisnes-patos-y-peces-en-su",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-22T19:37:53-03:00",
-      "puntaje": 65,
+      "id": "d35fbfb08e",
+      "titulo": "Resumen cripto del 22 de diciembre: mercado mixto, Near Protocol -4 %",
+      "bajada": "🆕 Mercado mixto: 4 de las 10 mayores criptomonedas suben y 6 caen en las últimas 24 horas. Near Protocol lidera las caídas (-3,75%) y Bitcoin gana un 1,43% hasta…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-22/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T17:00:21-03:00",
+      "puntaje": 66,
       "destacada": true,
-      "resumen": "El directorio del club informó a sus socios de la muerte de aves y peces en su laguna, ligada a la contaminación del Mapocho. Los análisis del agua llegarían a fines de mes."
+      "resumen": "El mercado cripto cerró mixto: 4 de las 10 mayores subieron y 6 cayeron, con baja media de 0,78%. Bitcoin avanzó 1,43% hasta 42.483 euros y Near Protocol cayó 3,75%."
     },
     {
-      "id": "701c0d8eef",
-      "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
-      "bajada": "En la cita participaron el presidente de Antofagasta plc, Jean Paul Luksic; el CEO de ese grupo minero, Iván Arriagada; su par de Codelco, Jorge Gómez; el gerente general de Glencore Chile, Andrés…",
-      "url": "http://www.df.cl/empresas/mineria/sonami-convoca-a-directorio-extraordinario-por-la-crisis-de-anglo-american",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-22T19:49:23-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "86794a4dcf",
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "bajada": "La iniciativa, impulsada por la presidenta de la Cámara Alta, Paulina Núñez, solicita al Ejecutivo un estudio técnico independiente para determinar la magnitud de la afectación y busca esclarecer…",
-      "url": "https://www.latercera.com/politica/noticia/los-bronces-senado-aprueba-por-unanimidad-acuerdo-que-pide-al-presidente-kast-exigir-reparacion-ambiental-e-indemnizaciones-a-los-afectados/",
+      "id": "739ffe4551",
+      "titulo": "CPC por contaminación de Los Bronces: “cuando una empresa comete un error, su responsabilidad es enfrentarlo”",
+      "bajada": "El gremio hizo el llamado a Anglo American para “actuar con la máxima celeridad, rigurosidad y sentido de urgencia, adoptando las medidas necesarias para mitigar y reparar los daños\".",
+      "url": "https://www.latercera.com/pulso/noticia/cpc-por-contaminacion-de-los-bronces-cuando-una-empresa-comete-un-error-su-responsabilidad-es-enfrentarlo/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-22T18:53:53-03:00",
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T20:01:40-03:00",
       "puntaje": 64,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "62d89c6d02",
-      "titulo": "Crisis ambiental: paralización de Los Bronces afectaría entre 0,2 y 0,5 puntos el PIB entre diciembre y enero",
-      "bajada": "El ministro de Hacienda, Jorge Quiroz, lo anticipó al participar en un seminario de Sofofa. \"Por favor, cuando salga el Imacec del primero de marzo, que muestra la actividad en de enero, se acuerden…",
-      "url": "https://www.latercera.com/pulso/noticia/crisis-ambiental-paralizacion-de-los-bronces-afectaria-entre-02-y-05-puntos-el-pib-entre-diciembre-y-enero/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T20:40:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
       "resumen": ""
     },
     {
@@ -191,6 +180,47 @@
       "resumen": ""
     },
     {
+      "id": "86794a4dcf",
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "bajada": "La iniciativa, impulsada por la presidenta de la Cámara Alta, Paulina Núñez, solicita al Ejecutivo un estudio técnico independiente para determinar la magnitud de la afectación y busca esclarecer…",
+      "url": "https://www.latercera.com/politica/noticia/los-bronces-senado-aprueba-por-unanimidad-acuerdo-que-pide-al-presidente-kast-exigir-reparacion-ambiental-e-indemnizaciones-a-los-afectados/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-22T18:53:53-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "El Senado pidió por unanimidad al Presidente Kast exigir reparación ambiental e indemnizaciones por Los Bronces, y aclarar si hubo advertencias previas, como un informe de 2025."
+    },
+    {
+      "id": "27b8095219",
+      "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
+      "bajada": "En una carta a sus socios, el directorio informó que cerró las compuertas el 1 de diciembre y que espera para fines de mes los resultados de los análisis de agua.",
+      "url": "http://www.df.cl/empresas/industria/club-de-golf-los-leones-reporta-muerte-de-cisnes-patos-y-peces-en-su",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T19:37:53-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "El directorio del club informó a sus socios de la muerte de aves y peces en su laguna, ligada a la contaminación del Mapocho. Los análisis del agua llegarían a fines de mes."
+    },
+    {
+      "id": "62d89c6d02",
+      "titulo": "Crisis ambiental: paralización de Los Bronces afectaría entre 0,2 y 0,5 puntos el PIB entre diciembre y enero",
+      "bajada": "El ministro de Hacienda, Jorge Quiroz, lo anticipó al participar en un seminario de Sofofa. \"Por favor, cuando salga el Imacec del primero de marzo, que muestra la actividad en de enero, se acuerden…",
+      "url": "https://www.latercera.com/pulso/noticia/crisis-ambiental-paralizacion-de-los-bronces-afectaria-entre-02-y-05-puntos-el-pib-entre-diciembre-y-enero/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T20:40:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Hacienda estima que Los Bronces restaría 0,2 a 0,3 puntos al PIB; economistas proyectan un impacto de 0,2 a 0,5 puntos en el Imacec de diciembre y enero."
+    },
+    {
       "id": "f47edefd0b",
       "titulo": "Chile sancionará a Anglo American por un vertido contaminante en un afluente del río Mapocho",
       "bajada": "El Gobierno de Chile impondrá sanciones contra el gigante mundial de la minería de cobre Anglo American por un reciente vertido contaminante en un afluente del río Mapocho, clave para el…",
@@ -201,7 +231,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T11:42:27-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Kast anunció que el Gobierno sancionará a Anglo American por el vertido contaminante en un afluente del Mapocho, clave para el agua de Santiago y la agricultura de la zona central."
+    },
+    {
+      "id": "755ab66beb",
+      "titulo": "Ministro Mas tras llegada de máximo ejecutivo de Anglo American: “Hemos pedido soluciones, no explicaciones”",
+      "bajada": "“Me quedo con la sensación de que la emergencia todavía no se controla\", sostuvo Mas tras visitar Los Bronces. En cuanto a la cita con el CEO de Anglo American, Duncan Wanblad, dijo que “las…",
+      "url": "https://www.latercera.com/pulso/noticia/ministro-mas-tras-llegada-de-maximo-ejecutivo-de-anglo-american-hemos-pedido-soluciones-no-explicaciones/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T11:44:57-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -217,19 +262,32 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T11:53:24-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
       "resumen": "Este 22 de diciembre se conocerá el veredicto sobre si seis profesionales de la salud son responsables de la muerte de Maradona en 2020, en una casa de Tigre."
     },
     {
-      "id": "242ad4bd49",
-      "titulo": "Las acciones cripto suben mientras Bitcoin repunta por investigación cuántica de Anthropic",
+      "id": "9dfb1b065b",
+      "titulo": "Coto Digital sigue sin funcionar por incidente de seguridad: qué pasa con los pedidos y cómo reclamar si no llegan",
+      "bajada": "Coto suspendió sus compras online el 20 de diciembre tras detectar actividades inusuales. Dice que los pedidos ya hechos se entregarán según lo previsto.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/coto-digital-sigue-sin-funcionar-por-incidente-de-seguridad-que-pasa-con-los-pedidos-y-como-reclamar-si-no-llegan/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-22T19:55:03-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3bbc3fdc58",
+      "titulo": "Trump muestra escepticismo ante el proyecto de ley de exportación de chips",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-cripto-suben-mientras-bitcoin-repunta-por-investigacion-cuantica-de-anthropic-3973132",
+      "url": "https://es.investing.com/news/stock-market-news/trump-muestra-escepticismo-ante-el-proyecto-de-ley-de-exportacion-de-chips-3973157",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-22T19:34:22-03:00",
+      "publicado": "2026-12-22T20:01:42-03:00",
       "puntaje": 62,
       "destacada": false,
       "resumen": ""
@@ -243,9 +301,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T19:11:22-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Martin Wolf destaca la resiliencia económica y de la democracia en EE.UU., pero advierte que crecen las guerras, la tiranía y los riesgos de la IA de cara a 2027."
     },
     {
       "id": "4c26f3ae85",
@@ -258,7 +316,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T16:54:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "SpaceX completó el vuelo 16 de Starship: desplegó 24 satélites Starlink V3 y capturó la nave Ship 43 con la torre. El propulsor Super Heavy falló y fue destruido sobre el mar."
     },
@@ -271,20 +329,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T17:49:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b249420a0f",
-      "titulo": "Brookfield vende participación hidroeléctrica por 3.000 millones de dólares",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/brookfield-vende-participacion-hidroelectrica-por-3000-millones-de-dolares-3973079",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T18:38:10-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -297,22 +342,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T18:50:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d39ed72101",
-      "titulo": "En 1973, el primer reality de la historia quería retratar el día a día de una familia de clase media en EEUU. Acabó destruyéndola",
-      "bajada": "El 11 de enero de 1973 , Estados Unidos asistía a algo totalmente inédito en PBS , la cadena pública estatal: el retrato de una familia como cualquiera de los espectadores . Bill, Pat y sus cinco…",
-      "url": "https://www.espinof.com/reality/1973-primer-reality-historia-queria-retratar-dia-a-dia-familia-clase-media-eeuu-acabo-destruyendola",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T19:28:28-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Google reconoció en un blog que la IA en buscadores reduce las visitas a las webs de origen, pero luego borró la publicación por considerarla demasiado general."
+    },
+    {
+      "id": "b249420a0f",
+      "titulo": "Brookfield vende participación hidroeléctrica por 3.000 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/brookfield-vende-participacion-hidroelectrica-por-3000-millones-de-dolares-3973079",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T18:38:10-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Brookfield vende cerca de US$3.000 millones de una cartera hidroeléctrica de 714 MW en Pensilvania y conservará 10% y el control operativo, en medio de alta demanda por centros de datos."
     },
     {
       "id": "7945a5143a",
@@ -323,22 +368,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-22T18:10:35-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El IPSA cerró con alza de 0,1% en una jornada de bajo volumen, pese a tensiones comerciales y Medio Oriente. Wall Street cortó su racha alcista y el Brent subió cerca de 3,7%."
     },
     {
-      "id": "fce9cae92f",
-      "titulo": "De noche no emite ni un destello y de día cualquiera lo tomaría por una foto revelada de toda la vida",
-      "bajada": "Un marco de fotos digital que no muestra ni un rayo de luz es una rareza en una categoría dominada por los paneles LCD. En eso se basa el Reflection Frame 10\" Walnut y de su gemelo, el Reflection…",
-      "url": "https://www.eurogamer.es/de-noche-no-emite-ni-un-destello-y-de-dia-cualquiera-lo-tomaria-por-una-foto-revelada-de-toda-la-vida",
-      "fuente": "Eurogamer",
+      "id": "d39ed72101",
+      "titulo": "En 1973, el primer reality de la historia quería retratar el día a día de una familia de clase media en EEUU. Acabó destruyéndola",
+      "bajada": "El 11 de enero de 1973 , Estados Unidos asistía a algo totalmente inédito en PBS , la cadena pública estatal: el retrato de una familia como cualquiera de los espectadores . Bill, Pat y sus cinco…",
+      "url": "https://www.espinof.com/reality/1973-primer-reality-historia-queria-retratar-dia-a-dia-familia-clase-media-eeuu-acabo-destruyendola",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-22T19:00:00-03:00",
-      "puntaje": 57,
+      "categoria": "cine",
+      "publicado": "2026-12-22T19:28:28-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En 1973 PBS emitió 'An American Family', considerado el primer reality: ante unos 10 millones de personas mostró el divorcio de los Loud y dejó a la familia muy afectada."
     },
     {
       "id": "77dee22635",
@@ -351,22 +396,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-22T14:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Tras las quejas de fans, Disney llevará la escena post-créditos de Vengadores: Doomsday a todas las salas y no solo a formatos premium. Llegará con una actualización de la copia."
-    },
-    {
-      "id": "076a3f79a3",
-      "titulo": "Gobierno se presenta ante el Senado por descargas en Los Bronces y advierte nuevas exigencias a Anglo American",
-      "bajada": "En una sesión especial, el ministro de Minería señaló que dentro de las medidas que se le exigirá a la empresa cesar completamente el envío de soluciones al tranque Pérez Caldera y preparar una…",
-      "url": "https://www.latercera.com/politica/noticia/gobierno-se-presenta-ante-el-senado-por-descargas-en-los-bronces-y-advierte-nuevas-exigencias-a-anglo-american/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-22T16:13:33-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "El Gobierno expuso en el Senado los derrames de Los Bronces que afectan al río Mapocho y planteó cuatro exigencias a Anglo American. La SMA acusa información incorrecta y pide paralizar faenas."
     },
     {
       "id": "611667b85d",
@@ -377,7 +409,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T16:17:09-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La comisión del Senado aprobó crear un delito específico para quien recluta menores en bandas criminales, con penas de 541 días a cinco años. El proyecto pasa ahora a la Sala."
     },
@@ -390,20 +422,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T17:39:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c841f98647",
-      "titulo": "El paternalismo divide a quienes buscan proteger a Bitcoin de un robo de firmas",
-      "bajada": "Algunos desarrolladores quieren que las direcciones nuevas admitan la firma actual, mientras que otros prefieren omitirla por una firma más fuerte. La nota El paternalismo divide a quienes buscan…",
-      "url": "https://www.criptonoticias.com/tecnologia/paternalismo-criptografia-bitcoin-cuantica-desarrolladores/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T18:27:43-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -416,7 +435,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-22T18:58:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Britney Spears defendió a Justin Timberlake en redes en medio de la polémica por la docuserie de Apple TV y reconoció que quizá no debió contar detalles tan íntimos en sus memorias."
+    },
+    {
+      "id": "fce9cae92f",
+      "titulo": "De noche no emite ni un destello y de día cualquiera lo tomaría por una foto revelada de toda la vida",
+      "bajada": "Un marco de fotos digital que no muestra ni un rayo de luz es una rareza en una categoría dominada por los paneles LCD. En eso se basa el Reflection Frame 10\" Walnut y de su gemelo, el Reflection…",
+      "url": "https://www.eurogamer.es/de-noche-no-emite-ni-un-destello-y-de-dia-cualquiera-lo-tomaria-por-una-foto-revelada-de-toda-la-vida",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-22T19:00:00-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -429,9 +461,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T18:13:26-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "c841f98647",
+      "titulo": "El paternalismo divide a quienes buscan proteger a Bitcoin de un robo de firmas",
+      "bajada": "Algunos desarrolladores quieren que las direcciones nuevas admitan la firma actual, mientras que otros prefieren omitirla por una firma más fuerte. La nota El paternalismo divide a quienes buscan…",
+      "url": "https://www.criptonoticias.com/tecnologia/paternalismo-criptografia-bitcoin-cuantica-desarrolladores/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T18:27:43-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Desarrolladores de Bitcoin preparan defensas ante posibles firmas falsificadas por avances cuánticos y discrepan sobre cuánto decidir por los usuarios; hay acusaciones de paternalismo."
     },
     {
       "id": "28093e82b8",
@@ -442,7 +487,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T17:45:00-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Aurora Silicon, en beta pública, instala una de seis distribuciones Linux junto a macOS en Macs con Apple Silicon. Aún no admite monitores externos ni AirDrop."
     },
@@ -455,19 +500,6 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T17:57:30-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "19380b8ef8",
-      "titulo": "Oscar Isaac sobre Pedro Pascal, su amigo desde hace 22 años: \"¿Cómo no enamorarse de él? Se puede sentir la gran bondad que irradia\"",
-      "bajada": "Se conocieron en 2005 gracias a una obra de teatro por la que apenas cobraban 500 dólares. Ahora ambos son dos de las estrellas más potentes de Hollywood, y su amistad ha continuado a lo largo de…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238518/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T18:00:00-03:00",
       "puntaje": 53,
       "destacada": false,
       "resumen": ""
@@ -481,22 +513,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T16:31:20-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Motorola desarrolla el Moto AI Pin, accesorio tipo colgante con cámara de 16 megapíxeles y asistente Qira. Según una filtración de documentos de Lenovo, se presentaría en el CES 2027."
     },
     {
-      "id": "d35fbfb08e",
-      "titulo": "Resumen cripto del 22 de diciembre: mercado mixto, Near Protocol -4 %",
-      "bajada": "🆕 Mercado mixto: 4 de las 10 mayores criptomonedas suben y 6 caen en las últimas 24 horas. Near Protocol lidera las caídas (-3,75%) y Bitcoin gana un 1,43% hasta…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-22/",
-      "fuente": "Bit2Me News",
+      "id": "19380b8ef8",
+      "titulo": "Oscar Isaac sobre Pedro Pascal, su amigo desde hace 22 años: \"¿Cómo no enamorarse de él? Se puede sentir la gran bondad que irradia\"",
+      "bajada": "Se conocieron en 2005 gracias a una obra de teatro por la que apenas cobraban 500 dólares. Ahora ambos son dos de las estrellas más potentes de Hollywood, y su amistad ha continuado a lo largo de…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238518/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T17:00:21-03:00",
+      "categoria": "cine",
+      "publicado": "2026-12-22T18:00:00-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "El mercado cripto cerró mixto: 4 de las 10 mayores subieron y 6 cayeron, con baja media de 0,78%. Bitcoin avanzó 1,43% hasta 42.483 euros y Near Protocol cayó 3,75%."
+      "resumen": "Oscar Isaac y Pedro Pascal se conocieron en 2005 ensayando una obra Off-Broadway por 500 dólares semanales y siguen siendo amigos; Isaac destacó la calidez de Pascal."
     },
     {
       "id": "d34a41e837",
@@ -507,48 +539,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T17:01:56-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El Banco Central argentino suspendió por 30 días a Banco Masventas, con unas 8.000 cuentas. Galicia asumirá los depósitos, pero al 22 de diciembre los clientes aún no podían acceder a sus fondos."
-    },
-    {
-      "id": "42125a72e6",
-      "titulo": "Pese a ausencias opositoras, Quiroz no logra derribar bonos de cesantía incluidos en Ley de Reajuste",
-      "bajada": "La mayoría opositora en la Cámara, con un par de descolgados del oficialismo, le propinó al gobierno una nueva derrota legislativa, al rechazar el intento de suprimir un paquete de subsidios para…",
-      "url": "https://www.latercera.com/politica/noticia/pese-a-ausencias-opositoras-quiroz-no-logra-derribar-bonos-de-cesantia-incluidos-en-ley-de-reajuste/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T21:13:55-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "La Cámara rechazó eliminar los bonos de cesantía de la Ley de Reajuste, con empate 72 a 72. Ese punto y la capitalización de TVN pasan a comisión mixta."
-    },
-    {
-      "id": "2a06d55029",
-      "titulo": "Milei logra aprobar el Presupuesto y el súper RIGI, pero acuerdo con EE.UU. se frena en el Senado",
-      "bajada": "La Cámara baja aprobó los cambios que introdujo el Senado a la ‘ley de leyes’ para el año próximo y dio sanción definitiva al Súper RIGI. El oficialismo en el Senado, en cambio, no logró quorum para…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/diputados-da-aprobacion-definitiva-al-presupuesto-2027-de-javier-milei/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-22T15:29:54-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Diputados sancionó el Presupuesto 2027 de Milei con 144 votos a favor y aprobó el Súper RIGI. El Senado no logró quórum para el acuerdo comercial con EE.UU., que quedó para 2027."
-    },
-    {
-      "id": "059c73f550",
-      "titulo": "Nunca me había dado cuenta del homenaje de Aragorn a Boromir en 'El señor de los anillos', pero ahora no puedo dejar de verlo",
-      "bajada": "Tras la muerte de Boromir, Aragorn decide rendir tributo al Hijo de Gondor de la mejor manera posible. Peter Jackson decidió ser sutil y mostrar el cariño que se tenían sin subrayarlo…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238442/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T17:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "5cb30eca85",
@@ -559,7 +552,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T15:20:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Investigadores de UC Santa Cruz e Intel corrieron un modelo de lenguaje en chips neuromórficos Loihi 2, con cálculos más simples y cerca de 96% menos energía que en GPU. Podría llegar a móviles."
     },
@@ -572,7 +565,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Un equipo francés analizó más de 700 cráteres con imágenes de sondas de la NASA y la ESA y halló 29 posibles glaciares enterrados cerca de Alba Patera, protegidos por polvo y roca."
     },
@@ -585,7 +578,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Nueva Tabarca, frente a Alicante, es la única isla habitada de la Comunidad Valenciana. Familias genovesas se instalaron en 1770 y su mar fue declarado en 1986 la primera reserva marina de España."
     },
@@ -598,9 +591,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-22T16:31:12-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "FromSoftware y el equipo del anime de Sekiro se disculparon por no avisar que la película estrenada en Japón era un montaje de la serie. La serie de ocho episodios llegaría en enero a Crunchyroll."
+    },
+    {
+      "id": "059c73f550",
+      "titulo": "Nunca me había dado cuenta del homenaje de Aragorn a Boromir en 'El señor de los anillos', pero ahora no puedo dejar de verlo",
+      "bajada": "Tras la muerte de Boromir, Aragorn decide rendir tributo al Hijo de Gondor de la mejor manera posible. Peter Jackson decidió ser sutil y mostrar el cariño que se tenían sin subrayarlo…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238442/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-22T17:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Aragorn usa unos brazales con el Árbol Blanco de Gondor tras la muerte de Boromir. La idea fue de Viggo Mortensen y Peter Jackson la mostró con sutileza en la trilogía."
     },
     {
       "id": "b7498abe65",
@@ -613,7 +619,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T12:15:20-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "La Comisión Antimonopolio de México aprobó la fusión de Volaris y Viva Aerobus con condiciones de precios, oferta, conectividad y empleo. Ambas quedarán bajo Grupo Más Vuelos."
     },
@@ -626,7 +632,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Un directivo de Rockstar dice que la aparición de Niko Bellic en GTA 6 no estaba planeada: surgió al desarrollar la historia de Giorgio. También rescataron ideas de GTA 4."
     },
@@ -639,7 +645,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-22T16:15:15-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Wizards of the Coast lanzó Project Lamordia, módulo digital para D&D Beyond que lleva Lamordia a un thriller de ciencia ficción e incluye reglas para personajes de nivel 0."
     },
@@ -652,7 +658,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-22T14:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un sismo de magnitud 4,7 sacudió Granada y parte de Málaga, con epicentro en Cacín. Andalucía activó la preemergencia sísmica y por ahora no hay daños estructurales importantes."
     },
@@ -665,7 +671,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T16:56:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -678,22 +684,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "España registró 8.861 notificaciones de brechas de datos entre enero y noviembre de 2026, casi las 9.454 de los cuatro años previos juntos, con fuerte alza desde julio."
     },
     {
-      "id": "975eac8e32",
-      "titulo": "Proton lanza Translate, un traductor privado para textos, imágenes y documentos en 75 idiomas",
-      "bajada": "Proton Translate traduce textos, fotos y documentos en 75 idiomas sin guardar nada ni entrenar IA. Gratis y sin cuenta hasta 2.000 caracteres. La noticia Proton lanza Translate, un traductor privado…",
-      "url": "https://wwwhatsnew.com/2026/12/22/proton-translate-traductor-privado-75-idiomas/",
-      "fuente": "WWWhat's new",
+      "id": "8cbe5950fe",
+      "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+      "bajada": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento…",
+      "url": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+      "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-22T10:00:00-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-22T10:16:27-03:00",
+      "puntaje": 39,
       "destacada": false,
-      "resumen": "Proton lanzó Translate, traductor web gratuito de textos, imágenes y documentos en 75 idiomas. Dice que no guarda lo traducido ni lo usa para entrenar IA."
+      "resumen": ""
     }
   ]
 }
