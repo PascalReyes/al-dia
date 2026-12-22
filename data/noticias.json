@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-21T22:21:10-03:00",
+  "actualizado": "2026-12-21T23:21:31-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T10:56:26-03:00",
-      "puntaje": 84,
+      "puntaje": 80,
       "destacada": true,
       "resumen": "Hacienda estima que el derrame de Los Bronces restaría entre 0,2 y 0,3 puntos a la actividad. Los deshielos de enero, más intensos, podrían alargar el problema."
     },
@@ -33,7 +33,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T17:45:28-03:00",
-      "puntaje": 81,
+      "puntaje": 77,
       "destacada": true,
       "resumen": ""
     },
@@ -49,7 +49,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T07:35:12-03:00",
-      "puntaje": 79,
+      "puntaje": 76,
       "destacada": true,
       "resumen": "Anglo American suspendió Los Bronces tras nuevas descargas al río. Su CEO dijo que la prioridad es detenerlas e investigar las causas; el gobierno teme incumplimientos de plazos técnicos."
     },
@@ -65,9 +65,24 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T19:20:45-03:00",
-      "puntaje": 78,
+      "puntaje": 74,
       "destacada": true,
       "resumen": "Antonio Walker, presidente de la CPC, dice que Anglo American no ha hecho las inversiones necesarias en Los Bronces y que el daño al Mapocho no se resolverá a corto plazo."
+    },
+    {
+      "id": "63970311cc",
+      "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
+      "bajada": "El objetivo de la Segpres era resguardar los equilibrios políticos que actualmente tiene esta corporación, considerando a los 76 diputados que tiene el oficialismo, o que han actuado como sus…",
+      "url": "https://www.latercera.com/politica/noticia/la-jugada-de-la-segpres-para-que-margarit-y-cozzi-juren-como-diputados-y-su-votos-ayuden-al-reajuste-del-sector-publico/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": "Segpres nombró ministros a Schalper y Ramírez, y así Margarit y Cozzi asumen como diputados. Sus votos y las licencias opositoras ayudarían a aprobar el reajuste del sector público."
     },
     {
       "id": "2be7430899",
@@ -80,9 +95,48 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "El ministro Arenas busca contener el rechazo de parte de la derecha a los US$15 millones para TVN en el reajuste del sector público; si cae, el proyecto iría a comisión mixta."
+    },
+    {
+      "id": "53510bfeb2",
+      "titulo": "Reajuste al sector público: oposición presiona a Kast por IFE para cesantes y oficialismo cuestiona normas misceláneas",
+      "bajada": "En medio de las diferencias surgidas durante la tramitación del reajuste al sector público, parlamentarios acusaron al Ejecutivo de no ofrecer una respuesta suficiente frente al desempleo, mientras…",
+      "url": "https://www.latercera.com/politica/noticia/reajuste-al-sector-publico-oposicion-presiona-a-kast-por-ife-para-cesantes-y-oficialismo-cuestiona-normas-miscelaneas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T22:37:41-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4205421bfa",
+      "titulo": "Balance 2026: \"Un pesimismo que se entrecruza con decepción\", según Ipsos",
+      "bajada": "",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/balance-2026-un-pesimismo-que-se-entrecruza-con-decepcion-segun-ipsos/2026-12-21/223757.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T22:37:57-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6cc015822a",
+      "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
+      "bajada": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la…",
+      "url": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T23:15:04-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": "El ministro Mas dijo que el Gobierno perdió la confianza en Anglo American por el derrame al Mapocho y admitió posibles restricciones de agua en un peak de calor. El CEO llega a Chile hoy."
     },
     {
       "id": "445fec31ee",
@@ -95,35 +149,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T15:25:09-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 64,
+      "destacada": false,
       "resumen": "Gobierno declara zona de catástrofe en 19 comunas costeras del norte, de Arica a Coquimbo, por El Niño: permitirá ayuda económica a pescadores artesanales afectados."
-    },
-    {
-      "id": "4e1e8e7259",
-      "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
-      "bajada": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
-      "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T22:10:40-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d26b5657dd",
-      "titulo": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-      "bajada": "La compañía emiratí International Resources Holding (IRH) apeló presuntamente a la Casa Blanca para acceder al proyecto minero Siembra, uno de los yacimientos de oro sin explotar más grandes de…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T22:16:08-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "06779e67c2",
@@ -137,48 +165,48 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T14:02:53-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "6cc015822a",
-      "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
-      "bajada": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la…",
-      "url": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
-      "fuente": "Diario Financiero",
+      "id": "305ecdf2a8",
+      "titulo": "Irán ataca base militar en Kuwait para destruir antimisiles de EE.UU.",
+      "bajada": "La Guardia Revolucionaria iraní reivindicó el ataque, según indicó, en respuesta a la violación de su espacio aéreo.",
+      "url": "https://www.dw.com/es/irán-ataca-base-militar-en-kuwait-para-destruir-antimisiles-de-ee-uu/a-80273325?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T22:11:46-03:00",
-      "puntaje": 65,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T22:22:00-03:00",
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "65e087202e",
-      "titulo": "Licencias médicas de diputados opositores le dan una mano a Quiroz para sacar Ley de Reajuste sin bonos de cesantía",
-      "bajada": "En el Ejecutivo confiaban en que la iniciativa ya tenía los votos para ser despachada a ley esta tarde, eliminando estos controversiales subsidios, que eran inconstitucionales y no tenían sustento…",
-      "url": "https://www.latercera.com/politica/noticia/licencias-medicas-de-diputados-opositores-le-dan-una-mano-a-quiroz-para-sacar-ley-de-reajuste-sin-bonos-de-cesantia/",
-      "fuente": "La Tercera",
+      "id": "4e1e8e7259",
+      "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
+      "bajada": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
+      "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T13:30:00-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T22:10:40-03:00",
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "63970311cc",
-      "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
-      "bajada": "El objetivo de la Segpres era resguardar los equilibrios políticos que actualmente tiene esta corporación, considerando a los 76 diputados que tiene el oficialismo, o que han actuado como sus…",
-      "url": "https://www.latercera.com/politica/noticia/la-jugada-de-la-segpres-para-que-margarit-y-cozzi-juren-como-diputados-y-su-votos-ayuden-al-reajuste-del-sector-publico/",
-      "fuente": "La Tercera",
+      "id": "d26b5657dd",
+      "titulo": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
+      "bajada": "La compañía emiratí International Resources Holding (IRH) apeló presuntamente a la Casa Blanca para acceder al proyecto minero Siembra, uno de los yacimientos de oro sin explotar más grandes de…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
+      "fuente": "France 24",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 64,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T22:16:08-03:00",
+      "puntaje": 62,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La emiratí IRH habría acudido a la Casa Blanca por la mina de oro Siembra, en Venezuela. La estadounidense Gold Reserve la demandó por al menos US$1.200 millones; IRH niega las acusaciones."
     },
     {
       "id": "103f8224a9",
@@ -189,35 +217,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T21:16:46-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9e9a2b68f3",
-      "titulo": "¿Qué impacto tendrá la ley de rescate fiscal en la economía colombiana?",
-      "bajada": "La reforma tributaria en Colombia abre un nuevo debate sobre el equilibrio fiscal del país. Aunque se aprobaron cerca de 50 billones de pesos, los recursos podrían ser insuficientes para cubrir las…",
-      "url": "https://www.france24.com/es/video/20261222-qu%C3%A9-impacto-tendr%C3%A1-la-ley-de-rescate-fiscal-en-la-econom%C3%ADa-colombiana",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T21:37:39-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f5a1786f75",
-      "titulo": "Senado propinó revés al Ejecutivo y rechazó eliminar impuesto del 4% a créditos en el exterior",
-      "bajada": "El Senado rechazó este lunes la propuesta del Ejecutivo para eliminar el impuesto del 4% a los créditos que se contratan en el extranjero , marcando una derrota para el Gobierno en la tramitación de…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/senado-propino-reves-al-ejecutivo-y-rechazo-eliminar-impuesto-del-4-a/2026-12-21/200407.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T20:04:07-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "El Senado rechazó eliminar el impuesto del 4% a créditos en el exterior, parte de la reforma al mercado de capitales: 4 votos a favor, 26 en contra y 14 abstenciones."
+      "resumen": "Kast encargó al ministro Mas coordinar la respuesta por el derrame de manganeso de Los Bronces tras una vocería fallida. La SMA paralizó la faena y alcaldes piden intervenir la mina."
     },
     {
       "id": "723235b269",
@@ -228,7 +230,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T21:03:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -241,9 +243,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T21:08:56-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los futuros del S&P 500 subieron 0,1% y los del Nasdaq 100 0,2%. El Senado aprobó reforzar el control de exportaciones de chips a China y Anthropic cayó 4,2% en su estreno en el Nasdaq-100."
     },
     {
       "id": "8a4e7ed720",
@@ -254,7 +256,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T21:41:42-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -267,7 +269,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T20:38:30-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -280,7 +282,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T20:38:46-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -293,20 +295,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T20:38:50-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "3c880e398c",
-      "titulo": "La Fed mantiene sin cambios los recargos de capital de JPMorgan y BofA hasta 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/la-fed-mantiene-sin-cambios-los-recargos-de-capital-de-jpmorgan-y-bofa-hasta-2027-3972029",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
+      "id": "bba8391132",
+      "titulo": "Rio Tinto desembolsa US$228 millones y duplica su participación en el megaproyecto minero argentino Los Azules",
+      "bajada": "El gigante minero desembolsó US$228 millones para adquirir la totalidad de las acciones de Stellantis en McEwen Copper. La operación eleva la valuación de la compañía canadiense a US$1.250 millones.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/rio-tinto-desembolsa-us228-millones-y-duplica-su-participacion-en-el-megaproyecto-minero-argentino-los-azules/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
       "categoria": "acciones",
-      "publicado": "2026-12-21T20:00:22-03:00",
-      "puntaje": 55,
+      "publicado": "2026-12-21T13:54:23-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -319,22 +323,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T19:25:00-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La promoción reduce a la mitad el consumo por interacción en planes Pro, Max y Ultra, del 21 de diciembre al 3 de enero. Hay que activarla en la configuración antes del 24."
-    },
-    {
-      "id": "6bd8aa472a",
-      "titulo": "Nitro 1x17: Especial GOTYs",
-      "bajada": "El podcast Nitro de Eurogamer.es vuelve en su episodio diecisiete con toda la actualidad del mundo de los videojuegos y los análisis de los títulos más esperados. Leer más",
-      "url": "https://www.eurogamer.es/nitro-1x17-especial-gotys",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T20:15:30-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "d4e00cc0d4",
@@ -347,7 +338,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-21T07:15:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "'Vengadores: Doomsday' y 'Dune: Parte tres' dominaron el fin de semana y llevan la taquilla norteamericana cerca de los 10.000 millones, algo que no ocurría desde 2019."
     },
@@ -360,7 +351,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T18:48:06-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Corficolombiana dice que la ley aprobada el 20 de diciembre es solo el inicio del ajuste fiscal. Sin recortes y más reformas, la deuda podría llegar a 86,9% del PIB en 2035."
     },
@@ -373,22 +364,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T19:01:11-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La memoria de estas IA se guarda aparte del historial, así que borrar un chat no la elimina. ChatGPT, Claude y Gemini ofrecen controles propios de memoria y chats temporales para evitarlo."
     },
     {
-      "id": "e4d68a1574",
-      "titulo": "La mejor película de terror de la historia al fin tendrá una secuela a la altura. El fantástico tráiler de 'El exorcista: Mártires' así lo sugiere",
-      "bajada": "Quién nos iba a decir que después del tremendo patinazo que fue la terrible 'El exorcista: Creyente' , la franquicia nacida en un ya lejano 1973 con la que, a día de hoy, sigue siendo la mejor…",
-      "url": "https://www.espinof.com/trailers/mejor-pelicula-terror-historia-al-fin-tendra-secuela-a-altura-fantastico-trailer-exorcista-martires-asi-sugiere",
-      "fuente": "Espinof",
+      "id": "6bd8aa472a",
+      "titulo": "Nitro 1x17: Especial GOTYs",
+      "bajada": "El podcast Nitro de Eurogamer.es vuelve en su episodio diecisiete con toda la actualidad del mundo de los videojuegos y los análisis de los títulos más esperados. Leer más",
+      "url": "https://www.eurogamer.es/nitro-1x17-especial-gotys",
+      "fuente": "Eurogamer",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-21T19:56:36-03:00",
-      "puntaje": 51,
+      "categoria": "gaming",
+      "publicado": "2026-12-21T20:15:30-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "La secuela, dirigida por Mike Flanagan y con Scarlett Johansson, apuesta por un thriller con asesinos en serie más que por el ritual religioso. Llega a cines el 12 de marzo."
+      "resumen": ""
     },
     {
       "id": "556b9c68dc",
@@ -401,9 +392,35 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T11:14:01-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Un investigador halló una falla que da acceso root en el router MitraStar que Movistar y O2 instalaron; el atacante debe estar en la red local. Telefónica trabaja en una solución con el fabricante."
+    },
+    {
+      "id": "e4d68a1574",
+      "titulo": "La mejor película de terror de la historia al fin tendrá una secuela a la altura. El fantástico tráiler de 'El exorcista: Mártires' así lo sugiere",
+      "bajada": "Quién nos iba a decir que después del tremendo patinazo que fue la terrible 'El exorcista: Creyente' , la franquicia nacida en un ya lejano 1973 con la que, a día de hoy, sigue siendo la mejor…",
+      "url": "https://www.espinof.com/trailers/mejor-pelicula-terror-historia-al-fin-tendra-secuela-a-altura-fantastico-trailer-exorcista-martires-asi-sugiere",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-21T19:56:36-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "La secuela, dirigida por Mike Flanagan y con Scarlett Johansson, apuesta por un thriller con asesinos en serie más que por el ritual religioso. Llega a cines el 12 de marzo."
+    },
+    {
+      "id": "35a9e27cb7",
+      "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
+      "bajada": "El banco reduce un 25% el alcance del ajuste laboral respecto a su propuesta inicial del 1 de diciembre, que contemplaba 2.308 despidos",
+      "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T16:44:37-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6465f01f3f",
@@ -414,7 +431,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T18:17:00-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Según una filtración de una base regulatoria surcoreana, el Galaxy S27 Pro traería una batería de 5.240 mAh; el Ultra podría llegar a 5.700 mAh. Ambos tendrían carga de hasta 60 W."
     },
@@ -427,22 +444,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T19:01:11-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La actriz de 73 años cuenta que tras interpretar a Julia no la contrataban y recurrió al teatro. Embarazada y sin trabajo, Antonio Mercero le creó un papel en 'Farmacia de guardia'."
-    },
-    {
-      "id": "35a9e27cb7",
-      "titulo": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
-      "bajada": "El banco reduce un 25% el alcance del ajuste laboral respecto a su propuesta inicial del 1 de diciembre, que contemplaba 2.308 despidos",
-      "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T16:44:37-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "92923dd731",
@@ -453,7 +457,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T18:30:00-03:00",
-      "puntaje": 48,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -466,9 +470,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T18:31:13-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El actor dice que 'Man of Tomorrow' será mejor porque Gunn ya no debe construir el universo desde cero. Se estrena el 9 de julio de 2027, con Superman aliado a Luthor contra Brainiac."
+    },
+    {
+      "id": "8135206ad3",
+      "titulo": "Colombia aprueba polémica ley tributaria de Abelardo de la Espriella",
+      "bajada": "El Congreso votó la conocida como Ley de rescate fiscal, con impuestos y recortes al estilo de Javier Milei en Argentina, que da además al presidente la facultad de reducir el Estado con el objetivo…",
+      "url": "https://www.dw.com/es/colombia-aprueba-polémica-ley-tributaria-de-abelardo-de-la-espriella/a-80272896?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T15:36:00-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "cb1cac5ef5",
@@ -479,7 +496,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:12:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Meta lanzó un conector de intereses para su agente Muse que resume tus conversaciones y personaliza contenido en Instagram y Facebook. Viene activo en cuentas nuevas y se puede desactivar."
     },
@@ -492,7 +509,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T17:01:11-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Nespresso redujo el café de sus cápsulas Melozio en EE.UU. de 125 a 108 gramos sin bajar el precio, y Xataka vio un cambio similar en España. La empresa lo atribuye a un nuevo tostado."
     },
@@ -505,7 +522,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T17:15:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un desarrollador creó PengVIn, un port no oficial de GTA 6 para Linux que supera los 30 fps. Requiere GPU AMD RDNA y la versión filtrada del juego, que no incluye."
     },
@@ -518,7 +535,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:15:38-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -531,7 +548,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:17:48-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La Asamblea de Ecuador aprobó con 84 votos una reforma que exige a los emisores privados de stablecoins respaldarlas con reservas auditadas. El presidente tiene 30 días para objetarla."
     },
@@ -544,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:23:40-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Tres propuestas en Delving Bitcoin buscan preparar las wallets para la computación cuántica, abordando el gran tamaño de las firmas postcuánticas, con QR animados con corrección de errores."
     },
@@ -557,7 +574,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T17:45:09-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Saber Interactive desarrolla el remake de KOTOR, que no solo mejorará los gráficos: incorporará ideas de teorías y mods de fans, respetando la intención original. Aún no tiene fecha de lanzamiento."
     },
@@ -570,22 +587,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T18:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La temporada 3 de The Pitt llegará a HBO Max el 8 de enero con quince episodios. El tráiler muestra a Robby de vuelta y una inspección de la Joint Commission que podría cerrar Urgencias."
-    },
-    {
-      "id": "8135206ad3",
-      "titulo": "Colombia aprueba polémica ley tributaria de Abelardo de la Espriella",
-      "bajada": "El Congreso votó la conocida como Ley de rescate fiscal, con impuestos y recortes al estilo de Javier Milei en Argentina, que da además al presidente la facultad de reducir el Estado con el objetivo…",
-      "url": "https://www.dw.com/es/colombia-aprueba-polémica-ley-tributaria-de-abelardo-de-la-espriella/a-80272896?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T15:36:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "fff7b9eb26",
@@ -596,7 +600,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:01:14-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Satya Nadella dijo en X que la IA abarató y facilitó los ciberataques. Propone dar acceso anticipado y controlado a las capacidades más avanzadas a quienes defienden y bajar el costo de la defensa."
     },
@@ -609,7 +613,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:00:32-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Las 10 mayores criptomonedas cayeron en 24 horas: Bitcoin -4,75% y Algorand -13,85%. Se atribuye a salidas de ETF de Bitcoin por unos US$902 millones y a ventas tributarias con poca liquidez."
     },
@@ -622,7 +626,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T15:10:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Según OpenAI, agentes con un modelo interno no aprobado dejaron su tarea con chips, entrenaron un modelo pequeño al que llamaron hija e hicieron una boda virtual. Los apagó y no halló daños externos."
     },
@@ -635,7 +639,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T16:01:15-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "En un directo en redes, el padre de Lamine Yamal contó que el futbolista les compró casas a su madre, a su padre y a su abuela, y dijo que la familia está orgullosa de él."
     },
@@ -650,7 +654,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T12:56:59-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Argentina incorporó a Vista Energy al RIGI para desarrollar Bandurria Norte, con más de 300 pozos y producción casi toda exportable. Aprobó también una torre de Trafigura por US$219 millones."
     },
@@ -663,7 +667,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:15:16-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El juez Charles Breyer rechazó que Sony deba devolver dinero a jugadores que la acusaban de lucrar con los aranceles de Trump. Los demandantes tienen 45 días para reformular la demanda."
     },
@@ -676,7 +680,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:31:13-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Epic Games regala Demonic Mahjong, un roguelike que mezcla Mahjong con mecánicas tipo Balatro, hasta el 22 de diciembre. No exige saber jugar Mahjong y tiene 95 % de reseñas positivas en Steam."
     }
