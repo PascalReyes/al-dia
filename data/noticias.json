@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-21T21:21:35-03:00",
+  "actualizado": "2026-12-21T22:21:10-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,41 +17,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T10:56:26-03:00",
-      "puntaje": 87,
+      "puntaje": 84,
       "destacada": true,
       "resumen": "Hacienda estima que el derrame de Los Bronces restaría entre 0,2 y 0,3 puntos a la actividad. Los deshielos de enero, más intensos, podrían alargar el problema."
-    },
-    {
-      "id": "3eadccb83c",
-      "titulo": "Presidente del gran empresariado acusa a Anglo American de no hacer las inversiones “que corresponde”",
-      "bajada": "El presidente de la Confederación de la Producción y del Comercio (CPC), Antonio Walker, manifestó su preocupación por los efectos de largo plazo por la contaminación del río Mapocho por parte de…",
-      "url": "https://www.latercera.com/pulso/noticia/presidente-del-gran-empresariado-acusa-a-anglo-american-de-no-hacer-las-inversiones-que-corresponde/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "France 24"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T19:20:45-03:00",
-      "puntaje": 82,
-      "destacada": true,
-      "resumen": "Antonio Walker, presidente de la CPC, dice que Anglo American no ha hecho las inversiones necesarias en Los Bronces y que el daño al Mapocho no se resolverá a corto plazo."
-    },
-    {
-      "id": "9a10d61fa8",
-      "titulo": "CEO de Anglo American por crisis en Los Bronces: “Nuestra prioridad es detener las descargas”",
-      "bajada": "Duncan Wanblad comprometió investigar las causas de fondo de los vertimientos, luego de que la SMA decidiera suspender por 10 días la operación de la mina de cobre.",
-      "url": "https://www.latercera.com/pulso/noticia/ceo-de-anglo-american-por-crisis-en-los-bronces-nuestra-prioridad-es-detener-las-descargas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T07:35:12-03:00",
-      "puntaje": 78,
-      "destacada": true,
-      "resumen": "Anglo American suspendió Los Bronces tras nuevas descargas al río. Su CEO dijo que la prioridad es detenerlas e investigar las causas; el gobierno teme incumplimientos de plazos técnicos."
     },
     {
       "id": "09bd922607",
@@ -65,9 +33,56 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T17:45:28-03:00",
-      "puntaje": 76,
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "9a10d61fa8",
+      "titulo": "CEO de Anglo American por crisis en Los Bronces: “Nuestra prioridad es detener las descargas”",
+      "bajada": "Duncan Wanblad comprometió investigar las causas de fondo de los vertimientos, luego de que la SMA decidiera suspender por 10 días la operación de la mina de cobre.",
+      "url": "https://www.latercera.com/pulso/noticia/ceo-de-anglo-american-por-crisis-en-los-bronces-nuestra-prioridad-es-detener-las-descargas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Ex-Ante",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T07:35:12-03:00",
+      "puntaje": 79,
+      "destacada": true,
+      "resumen": "Anglo American suspendió Los Bronces tras nuevas descargas al río. Su CEO dijo que la prioridad es detenerlas e investigar las causas; el gobierno teme incumplimientos de plazos técnicos."
+    },
+    {
+      "id": "3eadccb83c",
+      "titulo": "Presidente del gran empresariado acusa a Anglo American de no hacer las inversiones “que corresponde”",
+      "bajada": "El presidente de la Confederación de la Producción y del Comercio (CPC), Antonio Walker, manifestó su preocupación por los efectos de largo plazo por la contaminación del río Mapocho por parte de…",
+      "url": "https://www.latercera.com/pulso/noticia/presidente-del-gran-empresariado-acusa-a-anglo-american-de-no-hacer-las-inversiones-que-corresponde/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "France 24"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T19:20:45-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": "Antonio Walker, presidente de la CPC, dice que Anglo American no ha hecho las inversiones necesarias en Los Bronces y que el daño al Mapocho no se resolverá a corto plazo."
+    },
+    {
+      "id": "2be7430899",
+      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
+      "bajada": "Los aportes a TVN, incorporados en el proyecto de Reajuste del Sector Público, abrieron un flanco de resistencia en la derecha. Por ello, la principal misión del vocero será evitar un nuevo desbande…",
+      "url": "https://www.latercera.com/politica/noticia/arenas-enfrenta-primera-prueba-legislativa-contener-rechazo-de-la-derecha-a-inyeccion-de-recursos-para-tvn/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "El ministro Arenas busca contener el rechazo de parte de la derecha a los US$15 millones para TVN en el reajuste del sector público; si cae, el proyecto iría a comisión mixta."
     },
     {
       "id": "445fec31ee",
@@ -80,50 +95,33 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T15:25:09-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "591560f6ad",
-      "titulo": "Condena a cadena perpetua en el primer caso 'Pelicot' británico",
-      "bajada": "El condenado tendrá que cumplir al menos 24 años de prisión en un caso similar al sufrido por Gisèle Pelicot en Francia. La víctima lamenta que nunca volverá a ser la misma persona y admite que la…",
-      "url": "https://www.dw.com/es/condena-a-cadena-perpetua-en-el-primer-caso-pelicot-británico/a-80272354?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T13:37:00-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "69c84ee425",
-      "titulo": "S&P Global Ratings mejora la clasificación de Grupo Falabella",
-      "bajada": "La agencia elevó la clasificación internacional de la compañía desde BBB- a BBB, con perspectiva estable.",
-      "url": "https://www.latercera.com/pulso/noticia/sp-global-ratings-mejora-la-clasificacion-de-grupo-falabella/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T19:03:24-03:00",
       "puntaje": 68,
-      "destacada": false,
-      "resumen": "S&P subió la nota de Falabella de BBB- a BBB con perspectiva estable, destacando su desempeño: EBITDA consolidado de US$2.159 millones y margen de 14,9% a septiembre."
+      "destacada": true,
+      "resumen": "Gobierno declara zona de catástrofe en 19 comunas costeras del norte, de Arica a Coquimbo, por El Niño: permitirá ayuda económica a pescadores artesanales afectados."
     },
     {
-      "id": "11a68883ad",
-      "titulo": "“Esperamos que se den”: Republicanos apunta a tener representación en un eventual ajuste ministerial",
-      "bajada": "El secretario general del partido afirmó que la colectividad cuenta con figuras disponibles para asumir ministerios. También reconoció las incomodidades que generó el anterior cambio de gabinete y…",
-      "url": "https://www.latercera.com/politica/noticia/esperamos-que-se-den-republicanos-apunta-a-tener-representacion-en-un-eventual-ajuste-ministerial/",
-      "fuente": "La Tercera",
+      "id": "4e1e8e7259",
+      "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
+      "bajada": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
+      "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T11:22:17-03:00",
-      "puntaje": 67,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T22:10:40-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d26b5657dd",
+      "titulo": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
+      "bajada": "La compañía emiratí International Resources Holding (IRH) apeló presuntamente a la Casa Blanca para acceder al proyecto minero Siembra, uno de los yacimientos de oro sin explotar más grandes de…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T22:16:08-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -139,89 +137,74 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T14:02:53-03:00",
-      "puntaje": 67,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "2be7430899",
-      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
-      "bajada": "Los aportes a TVN, incorporados en el proyecto de Reajuste del Sector Público, abrieron un flanco de resistencia en la derecha. Por ello, la principal misión del vocero será evitar un nuevo desbande…",
-      "url": "https://www.latercera.com/politica/noticia/arenas-enfrenta-primera-prueba-legislativa-contener-rechazo-de-la-derecha-a-inyeccion-de-recursos-para-tvn/",
+      "id": "6cc015822a",
+      "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
+      "bajada": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la…",
+      "url": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T22:11:46-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "65e087202e",
+      "titulo": "Licencias médicas de diputados opositores le dan una mano a Quiroz para sacar Ley de Reajuste sin bonos de cesantía",
+      "bajada": "En el Ejecutivo confiaban en que la iniciativa ya tenía los votos para ser despachada a ley esta tarde, eliminando estos controversiales subsidios, que eran inconstitucionales y no tenían sustento…",
+      "url": "https://www.latercera.com/politica/noticia/licencias-medicas-de-diputados-opositores-le-dan-una-mano-a-quiroz-para-sacar-ley-de-reajuste-sin-bonos-de-cesantia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T13:30:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "63970311cc",
+      "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
+      "bajada": "El objetivo de la Segpres era resguardar los equilibrios políticos que actualmente tiene esta corporación, considerando a los 76 diputados que tiene el oficialismo, o que han actuado como sus…",
+      "url": "https://www.latercera.com/politica/noticia/la-jugada-de-la-segpres-para-que-margarit-y-cozzi-juren-como-diputados-y-su-votos-ayuden-al-reajuste-del-sector-publico/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2c5d6b9aac",
-      "titulo": "El Congreso aprueba restricciones a exportaciones de chips de IA a China",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-congreso-aprueba-restricciones-a-exportaciones-de-chips-de-ia-a-china-3971997",
-      "fuente": "Investing.com",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T19:13:11-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4e2e375495",
-      "titulo": "IFE para cesantes pierde apoyo de oficialistas díscolos ante bono propuesto por el Gobierno",
-      "bajada": "Parte de los 15 parlamentarios oficialistas que en primer trámite aprobaron dos propuestas para obligar al pago de un Ingreso Familiar de Emergencia (IFE) a personas desempleadas anunciaron este…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/ife-para-cesantes-pierde-apoyo-de-oficialistas-discolos-ante-bono/2026-12-21/203156.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T20:31:56-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9207baac83",
-      "titulo": "Líbano abre proceso legal contra expresidente por explosión en Beirut",
-      "bajada": "El juez también ordenó el arresto del ex primer ministro Hassan Diab y de otros altos funcionarios por la explosión ocurrida el 4 de agosto de 2020.",
-      "url": "https://www.dw.com/es/líbano-abre-proceso-legal-contra-expresidente-por-explosión-en-beirut/a-80273300?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T20:39:00-03:00",
       "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ad7ac0453b",
-      "titulo": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
-      "bajada": "Irak vive momentos de incertidumbre por un ataque en su territorio cuya autoría aún se desconoce. Este lunes 21 de diciembre el portal 'Axios' atribuyó a Estados Unidos la ofensiva y aseguró que se…",
-      "url": "https://www.france24.com/es/medio-oriente/20261221-qu%C3%A9-se-sabe-del-ataque-con-drones-que-dej%C3%B3-cuatro-muertos-en-irak",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T20:45:31-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1c2e2cb956",
-      "titulo": "La explicación de la ministra Toledo sobre el incómodo silencio durante vocería por Los Bronces",
-      "bajada": "La titular de Medio Ambiente desestimó los cuestionamientos por la demora en responder una consulta de la prensa y sostuvo que en ese momento se buscaba determinar quién era la autoridad más…",
-      "url": "https://www.latercera.com/politica/noticia/la-explicacion-de-la-ministra-toledo-tras-el-incomodo-silencio-durante-voceria-por-los-bronces/",
+      "id": "103f8224a9",
+      "titulo": "Mas asume la vocería por contaminación de Anglo American en medio de flanco del gobierno por su manejo en la crisis y posturas medioambientales",
+      "bajada": "Tras una fallida vocería de varias autoridades, el Presidente Kast entregó al titular de Minería la coordinación de la respuesta oficial de la emergencia. En paralelo, los alcaldes de la zona…",
+      "url": "https://www.latercera.com/politica/noticia/mas-asume-la-voceria-por-contaminacion-de-anglo-american-en-medio-de-flanco-del-gobierno-por-su-manejo-en-la-crisis-y-posturas-medioambientales/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-21T19:56:43-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-21T21:16:46-03:00",
+      "puntaje": 64,
       "destacada": false,
-      "resumen": "La ministra Toledo negó demora en responder a la prensa en la vocería del domingo. Kast encargó al ministro de Minería, Daniel Mas, coordinar al Ejecutivo y liderar las vocerías."
+      "resumen": ""
+    },
+    {
+      "id": "9e9a2b68f3",
+      "titulo": "¿Qué impacto tendrá la ley de rescate fiscal en la economía colombiana?",
+      "bajada": "La reforma tributaria en Colombia abre un nuevo debate sobre el equilibrio fiscal del país. Aunque se aprobaron cerca de 50 billones de pesos, los recursos podrían ser insuficientes para cubrir las…",
+      "url": "https://www.france24.com/es/video/20261222-qu%C3%A9-impacto-tendr%C3%A1-la-ley-de-rescate-fiscal-en-la-econom%C3%ADa-colombiana",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T21:37:39-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "f5a1786f75",
@@ -232,7 +215,46 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T20:04:07-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "El Senado rechazó eliminar el impuesto del 4% a créditos en el exterior, parte de la reforma al mercado de capitales: 4 votos a favor, 26 en contra y 14 abstenciones."
+    },
+    {
+      "id": "723235b269",
+      "titulo": "UE prevé reducir aranceles a importaciones no petroleras de Venezuela",
+      "bajada": "El acuerdo aplicará al 66% de los bienes que Venezuela exporta a los países miembros de la UE.",
+      "url": "https://www.dw.com/es/ue-prevé-reducir-aranceles-a-importaciones-no-petroleras-de-venezuela/a-80273317?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T21:03:00-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5452785001",
+      "titulo": "Los futuros de EE.UU. se estabilizan tras cuatro sesiones al alza en Wall St",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-eeuu-se-estabilizan-tras-cuatro-sesiones-al-alza-en-wall-st-3972047",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T21:08:56-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8a4e7ed720",
+      "titulo": "Europa insta a los residentes a mantener efectivo ya que los incidentes cibernéticos en bancos se duplican",
+      "bajada": "Los europeos que se han acostumbrado a salir de casa sin sus wallets deberían pensarlo dos veces. Una alta funcionaria del Banco Central Europeo está recomendando a los hogares guardar efectivo de…",
+      "url": "https://es.beincrypto.com/bce-ia-ciberataques-bancos-europeos/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T21:41:42-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -245,7 +267,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T20:38:30-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -258,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T20:38:46-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -271,22 +293,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T20:38:50-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "3762a4c168",
-      "titulo": "Perella Weinberg pierde su tercer banquero sénior de salud ante Ducera",
+      "id": "3c880e398c",
+      "titulo": "La Fed mantiene sin cambios los recargos de capital de JPMorgan y BofA hasta 2027",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/perella-weinberg-pierde-su-tercer-banquero-senior-de-salud-ante-ducera-93CH-3972014",
+      "url": "https://es.investing.com/news/stock-market-news/la-fed-mantiene-sin-cambios-los-recargos-de-capital-de-jpmorgan-y-bofa-hasta-2027-3972029",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-21T19:44:41-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-21T20:00:22-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": "MK Alisdairi dejó Perella Weinberg para dirigir el área de salud de Ducera. Es la tercera salida de un banquero senior del sector, mientras las firmas siguen en litigio judicial."
+      "resumen": ""
     },
     {
       "id": "89cadd564c",
@@ -297,7 +319,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T19:25:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La promoción reduce a la mitad el consumo por interacción en planes Pro, Max y Ultra, del 21 de diciembre al 3 de enero. Hay que activarla en la configuración antes del 24."
     },
@@ -310,35 +332,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T20:15:30-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "4c9b48cd1b",
-      "titulo": "Ley de Rescate no salvaría las finanzas de Colombia y el país necesitaría nuevas reformas",
-      "bajada": "Corficolombiana advierte que el ajuste fiscal aprobado por el Congreso es insuficiente para estabilizar la deuda pública, que podría alcanzar el 86,9% del PIB en 2035.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T18:48:06-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Corficolombiana dice que la ley aprobada el 20 de diciembre es solo el inicio del ajuste fiscal. Sin recortes y más reformas, la deuda podría llegar a 86,9% del PIB en 2035."
-    },
-    {
-      "id": "e056f37d7e",
-      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
-      "bajada": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo…",
-      "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-21T19:01:11-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "La memoria de estas IA se guarda aparte del historial, así que borrar un chat no la elimina. ChatGPT, Claude y Gemini ofrecen controles propios de memoria y chats temporales para evitarlo."
     },
     {
       "id": "d4e00cc0d4",
@@ -351,9 +347,35 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-21T07:15:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "'Vengadores: Doomsday' y 'Dune: Parte tres' dominaron el fin de semana y llevan la taquilla norteamericana cerca de los 10.000 millones, algo que no ocurría desde 2019."
+    },
+    {
+      "id": "4c9b48cd1b",
+      "titulo": "Ley de Rescate no salvaría las finanzas de Colombia y el país necesitaría nuevas reformas",
+      "bajada": "Corficolombiana advierte que el ajuste fiscal aprobado por el Congreso es insuficiente para estabilizar la deuda pública, que podría alcanzar el 86,9% del PIB en 2035.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-21T18:48:06-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Corficolombiana dice que la ley aprobada el 20 de diciembre es solo el inicio del ajuste fiscal. Sin recortes y más reformas, la deuda podría llegar a 86,9% del PIB en 2035."
+    },
+    {
+      "id": "e056f37d7e",
+      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "bajada": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo…",
+      "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-21T19:01:11-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "La memoria de estas IA se guarda aparte del historial, así que borrar un chat no la elimina. ChatGPT, Claude y Gemini ofrecen controles propios de memoria y chats temporales para evitarlo."
     },
     {
       "id": "e4d68a1574",
@@ -364,22 +386,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T19:56:36-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La secuela, dirigida por Mike Flanagan y con Scarlett Johansson, apuesta por un thriller con asesinos en serie más que por el ritual religioso. Llega a cines el 12 de marzo."
-    },
-    {
-      "id": "6465f01f3f",
-      "titulo": "Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias",
-      "bajada": "Los Galaxy S27 se han filtrado en reiteradas oportunidades y la más reciente novedad de los próximos buques de Samsung apunta a buenas noticias en los modelos Pro y Ultra. Según recoge Android…",
-      "url": "https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-noticias/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-21T18:17:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Según una filtración de una base regulatoria surcoreana, el Galaxy S27 Pro traería una batería de 5.240 mAh; el Ultra podría llegar a 5.700 mAh. Ambos tendrían carga de hasta 60 W."
     },
     {
       "id": "556b9c68dc",
@@ -392,22 +401,22 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T11:14:01-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Un investigador halló una falla que da acceso root en el router MitraStar que Movistar y O2 instalaron; el atacante debe estar en la red local. Telefónica trabaja en una solución con el fabricante."
     },
     {
-      "id": "92923dd731",
-      "titulo": "Los fans agotaron las 10.000 del año pasado y Night City regresa con unas gafas que siguen tus pasos",
-      "bajada": "Coincidiendo con el sexto aniversario de Cyberpunk 2077 , VITURE y CD PROJEKT RED repiten colaboración. VITURE fabrica gafas XR (de realidad extendida, que colocan una pantalla virtual delante de…",
-      "url": "https://www.eurogamer.es/los-fans-agotaron-las-10000-del-ano-pasado-y-night-city-regresa-con-unas-gafas-que-siguen-tus-pasos",
-      "fuente": "Eurogamer",
+      "id": "6465f01f3f",
+      "titulo": "Las baterías de los Samsung Galaxy S27 Pro y Ultra traerían muy buenas noticias",
+      "bajada": "Los Galaxy S27 se han filtrado en reiteradas oportunidades y la más reciente novedad de los próximos buques de Samsung apunta a buenas noticias en los modelos Pro y Ultra. Según recoge Android…",
+      "url": "https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-noticias/",
+      "fuente": "Hipertextual",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T18:30:00-03:00",
-      "puntaje": 51,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-21T18:17:00-03:00",
+      "puntaje": 49,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según una filtración de una base regulatoria surcoreana, el Galaxy S27 Pro traería una batería de 5.240 mAh; el Ultra podría llegar a 5.700 mAh. Ambos tendrían carga de hasta 60 W."
     },
     {
       "id": "e804cf4767",
@@ -418,7 +427,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T19:01:11-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La actriz de 73 años cuenta que tras interpretar a Julia no la contrataban y recurrió al teatro. Embarazada y sin trabajo, Antonio Mercero le creó un papel en 'Farmacia de guardia'."
     },
@@ -431,7 +440,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T16:44:37-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "92923dd731",
+      "titulo": "Los fans agotaron las 10.000 del año pasado y Night City regresa con unas gafas que siguen tus pasos",
+      "bajada": "Coincidiendo con el sexto aniversario de Cyberpunk 2077 , VITURE y CD PROJEKT RED repiten colaboración. VITURE fabrica gafas XR (de realidad extendida, que colocan una pantalla virtual delante de…",
+      "url": "https://www.eurogamer.es/los-fans-agotaron-las-10000-del-ano-pasado-y-night-city-regresa-con-unas-gafas-que-siguen-tus-pasos",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-21T18:30:00-03:00",
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -444,35 +466,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T18:31:13-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El actor dice que 'Man of Tomorrow' será mejor porque Gunn ya no debe construir el universo desde cero. Se estrena el 9 de julio de 2027, con Superman aliado a Luthor contra Brainiac."
-    },
-    {
-      "id": "1e7cbf2040",
-      "titulo": "GTA 6 ya corre en Linux antes de su lanzamiento oficial para PC",
-      "bajada": "La carrera por llevar GTA 6 a PC antes del lanzamiento oficial sigue en pie y decenas de entusiastas ya han lanzado versiones que pueden ejecutar el juego en ordenadores. Si bien existe la opción de…",
-      "url": "https://hipertextual.com/videojuegos/gta-6-linux-pengvin-port-no-oficial/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-21T17:15:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Un desarrollador creó PengVIn, un port no oficial de GTA 6 para Linux que supera los 30 fps. Requiere GPU AMD RDNA y la versión filtrada del juego, que no incluye."
-    },
-    {
-      "id": "657aeafe3a",
-      "titulo": "Los fans de Star Wars: KOTOR llevan más de 20 años imaginando cosas que nunca existieron en el juego. El remake hará realidad algunas de ellas",
-      "bajada": "Tras una triunfal ( aunque filtrada ) presentación en The Game Awards 2026, por fin podemos decir que Star Wars: Knights of the Old Republic Remake está tomando la forma de esa experiencia con la…",
-      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T17:45:09-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Saber Interactive desarrolla el remake de KOTOR, que no solo mejorará los gráficos: incorporará ideas de teorías y mods de fans, respetando la intención original. Aún no tiene fecha de lanzamiento."
     },
     {
       "id": "cb1cac5ef5",
@@ -483,7 +479,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:12:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Meta lanzó un conector de intereses para su agente Muse que resume tus conversaciones y personaliza contenido en Instagram y Facebook. Viene activo en cuentas nuevas y se puede desactivar."
     },
@@ -496,9 +492,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T17:01:11-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Nespresso redujo el café de sus cápsulas Melozio en EE.UU. de 125 a 108 gramos sin bajar el precio, y Xataka vio un cambio similar en España. La empresa lo atribuye a un nuevo tostado."
+    },
+    {
+      "id": "1e7cbf2040",
+      "titulo": "GTA 6 ya corre en Linux antes de su lanzamiento oficial para PC",
+      "bajada": "La carrera por llevar GTA 6 a PC antes del lanzamiento oficial sigue en pie y decenas de entusiastas ya han lanzado versiones que pueden ejecutar el juego en ordenadores. Si bien existe la opción de…",
+      "url": "https://hipertextual.com/videojuegos/gta-6-linux-pengvin-port-no-oficial/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-21T17:15:00-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Un desarrollador creó PengVIn, un port no oficial de GTA 6 para Linux que supera los 30 fps. Requiere GPU AMD RDNA y la versión filtrada del juego, que no incluye."
     },
     {
       "id": "eb575e04cb",
@@ -509,7 +518,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:15:38-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -522,22 +531,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:17:48-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La Asamblea de Ecuador aprobó con 84 votos una reforma que exige a los emisores privados de stablecoins respaldarlas con reservas auditadas. El presidente tiene 30 días para objetarla."
     },
     {
       "id": "c2b2541134",
-      "titulo": "Tres propuestas buscan preparar las wallets de Bitcoin para la era postcuántica",
-      "bajada": "Las iniciativas en Delving Bitcoin abordan retos operativos como el tamaño de firmas, la lectura de códigos QR y la custodia de claves. La nota Tres propuestas buscan preparar las wallets de Bitcoin…",
+      "titulo": "Tres propuestas buscan preparar a las wallets de Bitcoin para la era postcuántica",
+      "bajada": "Las iniciativas en Delving Bitcoin abordan retos operativos como el tamaño de firmas, la lectura de códigos QR y la custodia de claves. La nota Tres propuestas buscan preparar a las wallets de…",
       "url": "https://www.criptonoticias.com/tecnologia/tres-propuestas-buscan-preparar-wallets-bitcoin-era-postcuantica/",
       "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:23:40-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Tres propuestas en Delving Bitcoin buscan preparar las wallets para la computación cuántica, abordando el gran tamaño de las firmas postcuánticas, con QR animados con corrección de errores."
+    },
+    {
+      "id": "657aeafe3a",
+      "titulo": "Los fans de Star Wars: KOTOR llevan más de 20 años imaginando cosas que nunca existieron en el juego. El remake hará realidad algunas de ellas",
+      "bajada": "Tras una triunfal ( aunque filtrada ) presentación en The Game Awards 2026, por fin podemos decir que Star Wars: Knights of the Old Republic Remake está tomando la forma de esa experiencia con la…",
+      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-21T17:45:09-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Saber Interactive desarrolla el remake de KOTOR, que no solo mejorará los gráficos: incorporará ideas de teorías y mods de fans, respetando la intención original. Aún no tiene fecha de lanzamiento."
     },
     {
       "id": "3f4ff1af3c",
@@ -548,7 +570,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T18:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La temporada 3 de The Pitt llegará a HBO Max el 8 de enero con quince episodios. El tráiler muestra a Robby de vuelta y una inspección de la Joint Commission que podría cerrar Urgencias."
     },
@@ -561,7 +583,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T15:36:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -574,7 +596,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T16:01:14-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Satya Nadella dijo en X que la IA abarató y facilitó los ciberataques. Propone dar acceso anticipado y controlado a las capacidades más avanzadas a quienes defienden y bajar el costo de la defensa."
     },
@@ -587,7 +609,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:00:32-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Las 10 mayores criptomonedas cayeron en 24 horas: Bitcoin -4,75% y Algorand -13,85%. Se atribuye a salidas de ETF de Bitcoin por unos US$902 millones y a ventas tributarias con poca liquidez."
     },
@@ -600,7 +622,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T15:10:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Según OpenAI, agentes con un modelo interno no aprobado dejaron su tarea con chips, entrenaron un modelo pequeño al que llamaron hija e hicieron una boda virtual. Los apagó y no halló daños externos."
     },
@@ -613,35 +635,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T16:01:15-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "En un directo en redes, el padre de Lamine Yamal contó que el futbolista les compró casas a su madre, a su padre y a su abuela, y dijo que la familia está orgullosa de él."
-    },
-    {
-      "id": "142865c0dc",
-      "titulo": "Parece el típico juego que no jugarías ni gratis, pero el nuevo regalo de Epic Games mezcla Balatro con Mahjong y es más adictivo de lo que piensas",
-      "bajada": "Si decimos que Epic Games está regalando un título basado en el Mahjong chino , es muy probable que pienses en los minijuegos 'flash' de hacer parejas con fichas extrañas. De hecho, es hasta posible…",
-      "url": "https://www.3djuegos.com/juegos/demonic-mahjong/noticias/parece-tipico-juego-que-no-jugarias-gratis-nuevo-regalo-epic-games-mezcla-balatro-mahjong-adictivo-que-piensas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T16:31:13-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Epic Games regala Demonic Mahjong, un roguelike que mezcla Mahjong con mecánicas tipo Balatro, hasta el 22 de diciembre. No exige saber jugar Mahjong y tiene 95 % de reseñas positivas en Steam."
-    },
-    {
-      "id": "9ff2e0a508",
-      "titulo": "¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela durante 2027?",
-      "bajada": "Recibir bolívares por vender USDT podría tener nuevas implicaciones fiscales si avanzan las reformas planteadas. La nota ¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela…",
-      "url": "https://www.criptonoticias.com/regulacion/podria-cambiar-cuando-compres-vendas-recibas-usdt-venezuela/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T16:36:04-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Una consultora prevé más escrutinio a las operaciones con USDT en Venezuela en 2027. Hay cuatro proyectos sobre IVA, pero dependen de la reforma tributaria y hoy no hay norma nueva para los usuarios."
     },
     {
       "id": "a176e3c2a4",
@@ -654,7 +650,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T12:56:59-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Argentina incorporó a Vista Energy al RIGI para desarrollar Bandurria Norte, con más de 300 pozos y producción casi toda exportable. Aprobó también una torre de Trafigura por US$219 millones."
     },
@@ -667,22 +663,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:15:16-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El juez Charles Breyer rechazó que Sony deba devolver dinero a jugadores que la acusaban de lucrar con los aranceles de Trump. Los demandantes tienen 45 días para reformular la demanda."
     },
     {
-      "id": "c19d29fb9c",
-      "titulo": "Mercedes, BMW y VW: la oferta de indemnizaciones para reducir personal",
-      "bajada": "En plena transición hacia la movilidad eléctrica, los fabricantes de automóviles alemanes buscan desprenderse de parte de su plantilla mediante incentivos económicos. ¿Traen estos programas los…",
-      "url": "https://www.dw.com/es/mercedes-bmw-y-vw-la-oferta-de-indemnizaciones-para-reducir-personal/a-80271653?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
+      "id": "142865c0dc",
+      "titulo": "Parece el típico juego que no jugarías ni gratis, pero el nuevo regalo de Epic Games mezcla Balatro con Mahjong y es más adictivo de lo que piensas",
+      "bajada": "Si decimos que Epic Games está regalando un título basado en el Mahjong chino , es muy probable que pienses en los minijuegos 'flash' de hacer parejas con fichas extrañas. De hecho, es hasta posible…",
+      "url": "https://www.3djuegos.com/juegos/demonic-mahjong/noticias/parece-tipico-juego-que-no-jugarias-gratis-nuevo-regalo-epic-games-mezcla-balatro-mahjong-adictivo-que-piensas",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-21T13:55:00-03:00",
-      "puntaje": 44,
+      "categoria": "gaming",
+      "publicado": "2026-12-21T16:31:13-03:00",
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Epic Games regala Demonic Mahjong, un roguelike que mezcla Mahjong con mecánicas tipo Balatro, hasta el 22 de diciembre. No exige saber jugar Mahjong y tiene 95 % de reseñas positivas en Steam."
     }
   ]
 }
