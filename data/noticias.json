@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-21T20:21:31-03:00",
+  "actualizado": "2026-12-21T21:21:35-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,9 +17,25 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T10:56:26-03:00",
-      "puntaje": 86,
+      "puntaje": 87,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Hacienda estima que el derrame de Los Bronces restaría entre 0,2 y 0,3 puntos a la actividad. Los deshielos de enero, más intensos, podrían alargar el problema."
+    },
+    {
+      "id": "3eadccb83c",
+      "titulo": "Presidente del gran empresariado acusa a Anglo American de no hacer las inversiones “que corresponde”",
+      "bajada": "El presidente de la Confederación de la Producción y del Comercio (CPC), Antonio Walker, manifestó su preocupación por los efectos de largo plazo por la contaminación del río Mapocho por parte de…",
+      "url": "https://www.latercera.com/pulso/noticia/presidente-del-gran-empresariado-acusa-a-anglo-american-de-no-hacer-las-inversiones-que-corresponde/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "France 24"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T19:20:45-03:00",
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": "Antonio Walker, presidente de la CPC, dice que Anglo American no ha hecho las inversiones necesarias en Los Bronces y que el daño al Mapocho no se resolverá a corto plazo."
     },
     {
       "id": "9a10d61fa8",
@@ -33,7 +49,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T07:35:12-03:00",
-      "puntaje": 81,
+      "puntaje": 78,
       "destacada": true,
       "resumen": "Anglo American suspendió Los Bronces tras nuevas descargas al río. Su CEO dijo que la prioridad es detenerlas e investigar las causas; el gobierno teme incumplimientos de plazos técnicos."
     },
@@ -49,53 +65,37 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T17:45:28-03:00",
-      "puntaje": 80,
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "c57761a8e9",
-      "titulo": "El Senado de EE. UU. aprueba más restricciones a la exportación de chips y China amenaza con responder",
-      "bajada": "China advirtió este lunes que adoptará \"medidas contundentes\" tras la aprobación en el Senado estadounidense de tres proyectos de ley para endurecer los controles a las exportaciones de chips, en…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261221-el-senado-de-ee-uu-aprueba-m%C3%A1s-restricciones-a-la-exportaci%C3%B3n-de-chips-y-china-amenaza-con-responder",
-      "fuente": "France 24",
+      "id": "445fec31ee",
+      "titulo": "Gobierno decretó zona de catástrofe en 19 comunas costeras del norte ante efectos negativos de El Niño",
+      "bajada": "El Gobierno declaró este lunes zona de catástrofe en 19 comunas costeras de las regiones de Arica y Parinacota, Tarapacá, Antofagasta, Atacama y Coquimbo , debido a los efectos negativos del…",
+      "url": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/pesca/gobierno-decreto-zona-de-catastrofe-en-19-comunas-costeras-del-norte/2026-12-21/152509.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [
-        "Investing.com",
         "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T15:25:09-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "591560f6ad",
+      "titulo": "Condena a cadena perpetua en el primer caso 'Pelicot' británico",
+      "bajada": "El condenado tendrá que cumplir al menos 24 años de prisión en un caso similar al sufrido por Gisèle Pelicot en Francia. La víctima lamenta que nunca volverá a ser la misma persona y admite que la…",
+      "url": "https://www.dw.com/es/condena-a-cadena-perpetua-en-el-primer-caso-pelicot-británico/a-80272354?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-21T08:29:38-03:00",
-      "puntaje": 79,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8b1714abfd",
-      "titulo": "Crisis ambiental en río Mapocho: Ministro de Minería se reunirá con el director de operaciones global de Anglo American, Rubén Fernandes",
-      "bajada": "Fuentes aseguran que la reunión se ejecutará este lunes. Fernandes está a cargo de garantizar operaciones seguras en los proyectos de Anglo American a nivel mundial. En la tarde, sesionará el comité…",
-      "url": "https://www.latercera.com/pulso/noticia/crisis-ambiental-en-rio-mapocho-ministro-de-mineria-se-reunira-con-el-director-de-operaciones-global-de-anglo-american-ruben-fernandes/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T12:19:50-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "3eadccb83c",
-      "titulo": "Presidente del gran empresariado acusa a Anglo American de no hacer las inversiones “que corresponde”",
-      "bajada": "El presidente de la Confederación de la Producción y del Comercio (CPC), Antonio Walker, manifestó su preocupación por los efectos de largo plazo por la contaminación del río Mapocho por parte de…",
-      "url": "https://www.latercera.com/pulso/noticia/presidente-del-gran-empresariado-acusa-a-anglo-american-de-no-hacer-las-inversiones-que-corresponde/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T19:20:45-03:00",
-      "puntaje": 72,
+      "publicado": "2026-12-21T13:37:00-03:00",
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -110,9 +110,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T19:03:24-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": false,
       "resumen": "S&P subió la nota de Falabella de BBB- a BBB con perspectiva estable, destacando su desempeño: EBITDA consolidado de US$2.159 millones y margen de 14,9% a septiembre."
+    },
+    {
+      "id": "11a68883ad",
+      "titulo": "“Esperamos que se den”: Republicanos apunta a tener representación en un eventual ajuste ministerial",
+      "bajada": "El secretario general del partido afirmó que la colectividad cuenta con figuras disponibles para asumir ministerios. También reconoció las incomodidades que generó el anterior cambio de gabinete y…",
+      "url": "https://www.latercera.com/politica/noticia/esperamos-que-se-den-republicanos-apunta-a-tener-representacion-en-un-eventual-ajuste-ministerial/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T11:22:17-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "06779e67c2",
@@ -126,8 +139,75 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T14:02:53-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2be7430899",
+      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
+      "bajada": "Los aportes a TVN, incorporados en el proyecto de Reajuste del Sector Público, abrieron un flanco de resistencia en la derecha. Por ello, la principal misión del vocero será evitar un nuevo desbande…",
+      "url": "https://www.latercera.com/politica/noticia/arenas-enfrenta-primera-prueba-legislativa-contener-rechazo-de-la-derecha-a-inyeccion-de-recursos-para-tvn/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T16:00:00-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2c5d6b9aac",
+      "titulo": "El Congreso aprueba restricciones a exportaciones de chips de IA a China",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/el-congreso-aprueba-restricciones-a-exportaciones-de-chips-de-ia-a-china-3971997",
+      "fuente": "Investing.com",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T19:13:11-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4e2e375495",
+      "titulo": "IFE para cesantes pierde apoyo de oficialistas díscolos ante bono propuesto por el Gobierno",
+      "bajada": "Parte de los 15 parlamentarios oficialistas que en primer trámite aprobaron dos propuestas para obligar al pago de un Ingreso Familiar de Emergencia (IFE) a personas desempleadas anunciaron este…",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/ife-para-cesantes-pierde-apoyo-de-oficialistas-discolos-ante-bono/2026-12-21/203156.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T20:31:56-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9207baac83",
+      "titulo": "Líbano abre proceso legal contra expresidente por explosión en Beirut",
+      "bajada": "El juez también ordenó el arresto del ex primer ministro Hassan Diab y de otros altos funcionarios por la explosión ocurrida el 4 de agosto de 2020.",
+      "url": "https://www.dw.com/es/líbano-abre-proceso-legal-contra-expresidente-por-explosión-en-beirut/a-80273300?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T20:39:00-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ad7ac0453b",
+      "titulo": "¿Qué se sabe del ataque con drones que dejó cuatro muertos en Irak?",
+      "bajada": "Irak vive momentos de incertidumbre por un ataque en su territorio cuya autoría aún se desconoce. Este lunes 21 de diciembre el portal 'Axios' atribuyó a Estados Unidos la ofensiva y aseguró que se…",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-qu%C3%A9-se-sabe-del-ataque-con-drones-que-dej%C3%B3-cuatro-muertos-en-irak",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T20:45:31-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -139,36 +219,60 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-21T19:56:43-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "La ministra Toledo negó demora en responder a la prensa en la vocería del domingo. Kast encargó al ministro de Minería, Daniel Mas, coordinar al Ejecutivo y liderar las vocerías."
+    },
+    {
+      "id": "f5a1786f75",
+      "titulo": "Senado propinó revés al Ejecutivo y rechazó eliminar impuesto del 4% a créditos en el exterior",
+      "bajada": "El Senado rechazó este lunes la propuesta del Ejecutivo para eliminar el impuesto del 4% a los créditos que se contratan en el extranjero , marcando una derrota para el Gobierno en la tramitación de…",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/senado-propino-reves-al-ejecutivo-y-rechazo-eliminar-impuesto-del-4-a/2026-12-21/200407.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T20:04:07-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "01c121c748",
-      "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
-      "bajada": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la…",
-      "url": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T15:50:09-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "35b4cb45d1",
-      "titulo": "DC Blox estudia su venta mientras busca capital para expandir sus centros de datos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/dc-blox-estudia-su-venta-mientras-busca-capital-para-expandir-sus-centros-de-datos-93CH-3972011",
-      "fuente": "Investing.com",
+      "id": "55f3fa0da7",
+      "titulo": "El valor que pisa el acelerador este mes y adelanta al segundo puesto del año",
+      "bajada": "La compañía española marcó ayer récord histórico y se comporta mucho mejor que la media de su sector y gigantes de la industria europea. Pese al rally que vive, el valor aún tiene recorrido alcista…",
+      "url": "https://www.expansion.com/inversion/2026/12/22/valor-pisa-acelerador-mes-adelanta-segundo-puesto-ano.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-21T19:39:42-03:00",
+      "publicado": "2026-12-21T20:38:30-03:00",
       "puntaje": 61,
-      "destacada": true,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6a01d86ead",
+      "titulo": "El gigante del Ibex que gusta a todos y puede subir un 31% en 2027",
+      "bajada": "Una de las compañías de mayor tamaño del Ibex es la que más gusta a los expertos. No tiene ninguna recomendación de venta. De las 29 firmas que cubren su cotización, 22 aconsejan comprar sus títulos…",
+      "url": "https://www.expansion.com/inversion/2026/12/22/gigante-ibex-gusta-todos-subir-31-2027.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T20:38:46-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e3d7585c7a",
+      "titulo": "¿Adiós al rally de Navidad? Los datos ya lo cuestionan",
+      "bajada": "Independientemente de lo que suceda en las últimas jornadas de 2026, la serie histórica más reciente lleva ya años cuestionando la vigencia del tradicional rally de fin de año en Bolsa. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/22/adios-rally-navidad-datos-cuestionan.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T20:38:50-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -180,24 +284,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-21T19:44:41-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f72e8d4b67",
-      "titulo": "Kast escala presión a Anglo American y pide al CDE “evaluar e interponer acciones judiciales” por contaminación del río Mapocho",
-      "bajada": "Asimismo, exigió a los máximos ejecutivos internacionales de Anglo American que viajen a Chile para “responder personalmente por lo ocurrido, explicar las circunstancias que originaron esta…",
-      "url": "https://www.latercera.com/politica/noticia/kast-escala-presion-a-anglo-american-y-pide-al-cde-evaluar-e-interponer-acciones-judiciales-por-contaminacion-del-rio-mapocho/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T09:48:03-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "MK Alisdairi dejó Perella Weinberg para dirigir el área de salud de Ducera. Es la tercera salida de un banquero senior del sector, mientras las firmas siguen en litigio judicial."
     },
     {
       "id": "89cadd564c",
@@ -208,22 +297,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T19:25:00-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fd3d3167eb",
-      "titulo": "Trump impone un arancel del 100% a las importaciones de carbón antracita citando riesgos de seguridad",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/trump-impone-un-arancel-del-100-a-las-importaciones-de-carbon-antracita-citando-riesgos-de-seguridad-3972003",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T19:26:56-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La promoción reduce a la mitad el consumo por interacción en planes Pro, Max y Ultra, del 21 de diciembre al 3 de enero. Hay que activarla en la configuración antes del 24."
     },
     {
       "id": "6bd8aa472a",
@@ -234,76 +310,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T20:15:30-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "63970311cc",
-      "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
-      "bajada": "El objetivo de la Segpres era resguardar los equilibrios políticos que actualmente tiene esta corporación, considerando a los 76 diputados que tiene el oficialismo, o que han actuado como sus…",
-      "url": "https://www.latercera.com/politica/noticia/la-jugada-de-la-segpres-para-que-margarit-y-cozzi-juren-como-diputados-y-su-votos-ayuden-al-reajuste-del-sector-publico/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Tras el nombramiento de Schalper y Ramírez como ministros, Margarit y Cozzi asumen como diputados. El gobierno espera sus votos para despachar el reajuste del sector público."
-    },
-    {
-      "id": "1294cb2e1e",
-      "titulo": "Cámara de Diputados aprueba conformar comisión investigadora relativa a la crisis ambiental tras derrames de Los Bronces",
-      "bajada": "La acción levantada por la oposición, y aceptada por unanimidad, busca recabar antecedentes por medidas preventivas y de fiscalización adoptadas, la fecha en que se tuvo conocimiento de la…",
-      "url": "https://www.latercera.com/politica/noticia/camara-de-diputados-aprueba-conformar-comision-investigadora-relativa-a-la-crisis-ambiental-tras-derrames-de-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T17:40:03-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "La Cámara aprobó por unanimidad una comisión investigadora sobre los derrames de Los Bronces. Revisará la actuación del Gobierno desde marzo de 2026 y deberá entregar un informe en 60 días."
-    },
-    {
-      "id": "2534e220bb",
-      "titulo": "Eisenkot va a su primer cara a cara con Trump mientras Netanyahu lo acusa de frenar un ataque a Irán",
-      "bajada": "El primer ministro israelí, Gadi Eisenkot, anunció este lunes que el tema principal de su encuentro del martes 22 de diciembre con Donald Trump en Florida será Irán, e insistió en que \"no habrá…",
-      "url": "https://www.france24.com/es/medio-oriente/20261221-eisenkot-va-a-su-primer-cara-a-cara-con-trump-mientras-netanyahu-lo-acusa-de-frenar-un-ataque-a-ir%C3%A1n",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T18:18:52-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Eisenkot se reunirá el 22 de diciembre con Trump en Florida y dice que Irán será el tema central. Netanyahu lo acusa de frenar un ataque que ordenó; el partido de Eisenkot lo niega."
-    },
-    {
-      "id": "bba8391132",
-      "titulo": "Rio Tinto desembolsa US$228 millones y duplica su participación en el megaproyecto minero argentino Los Azules",
-      "bajada": "El gigante minero desembolsó US$228 millones para adquirir la totalidad de las acciones de Stellantis en McEwen Copper. La operación eleva la valuación de la compañía canadiense a US$1.250 millones.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/rio-tinto-desembolsa-us228-millones-y-duplica-su-participacion-en-el-megaproyecto-minero-argentino-los-azules/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T13:54:23-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Rio Tinto compró a Stellantis su parte en McEwen Copper por US$228 millones y subió de 17,2% a 35,4%. Los Azules aún debe alcanzar una decisión final de inversión para pasar a construcción."
-    },
-    {
-      "id": "be0110956e",
-      "titulo": "Comisión de Futuro despacha proyecto que regula la creación y difusión de imitaciones digitales con IA",
-      "bajada": "El proyecto se encuentra en primer trámite y fue despachado a Sala para su discusión.",
-      "url": "https://www.latercera.com/politica/noticia/comision-de-futuro-despacha-proyecto-que-regula-la-creacion-y-difusion-de-imitaciones-digitales-con-ia/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T17:29:44-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "La comisión despachó a la Sala el proyecto que regula imitaciones de imagen o voz hechas con IA. Exige retirar el contenido en 24 horas si hay niños y en 48 horas en los demás casos."
     },
     {
       "id": "4c9b48cd1b",
@@ -314,9 +323,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T18:48:06-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Corficolombiana dice que la ley aprobada el 20 de diciembre es solo el inicio del ajuste fiscal. Sin recortes y más reformas, la deuda podría llegar a 86,9% del PIB en 2035."
     },
     {
       "id": "e056f37d7e",
@@ -327,35 +336,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T19:01:11-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La memoria de estas IA se guarda aparte del historial, así que borrar un chat no la elimina. ChatGPT, Claude y Gemini ofrecen controles propios de memoria y chats temporales para evitarlo."
-    },
-    {
-      "id": "e4d68a1574",
-      "titulo": "La mejor película de terror de la historia al fin tendrá una secuela a la altura. El fantástico tráiler de 'El exorcista: Mártires' así lo sugiere",
-      "bajada": "Quién nos iba a decir que después del tremendo patinazo que fue la terrible 'El exorcista: Creyente' , la franquicia nacida en un ya lejano 1973 con la que, a día de hoy, sigue siendo la mejor…",
-      "url": "https://www.espinof.com/trailers/mejor-pelicula-terror-historia-al-fin-tendra-secuela-a-altura-fantastico-trailer-exorcista-martires-asi-sugiere",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-21T19:56:36-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fd71865f84",
-      "titulo": "Las acciones de Powerfleet caen tras el anuncio de la salida de su director ejecutivo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-powerfleet-caen-tras-el-anuncio-de-la-salida-de-su-director-ejecutivo-3971978",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-21T18:37:54-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Las acciones de PowerFleet cayeron más de 13% fuera de horario. Su CEO, Steve Towe, deja el cargo el 31 de enero de 2027; Eddie Capel será interino mientras se busca reemplazo."
     },
     {
       "id": "d4e00cc0d4",
@@ -368,9 +351,22 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-21T07:15:00-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "'Vengadores: Doomsday' y 'Dune: Parte tres' dominaron el fin de semana y llevan la taquilla norteamericana cerca de los 10.000 millones, algo que no ocurría desde 2019."
+    },
+    {
+      "id": "e4d68a1574",
+      "titulo": "La mejor película de terror de la historia al fin tendrá una secuela a la altura. El fantástico tráiler de 'El exorcista: Mártires' así lo sugiere",
+      "bajada": "Quién nos iba a decir que después del tremendo patinazo que fue la terrible 'El exorcista: Creyente' , la franquicia nacida en un ya lejano 1973 con la que, a día de hoy, sigue siendo la mejor…",
+      "url": "https://www.espinof.com/trailers/mejor-pelicula-terror-historia-al-fin-tendra-secuela-a-altura-fantastico-trailer-exorcista-martires-asi-sugiere",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-21T19:56:36-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "La secuela, dirigida por Mike Flanagan y con Scarlett Johansson, apuesta por un thriller con asesinos en serie más que por el ritual religioso. Llega a cines el 12 de marzo."
     },
     {
       "id": "6465f01f3f",
@@ -381,22 +377,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T18:17:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Según una filtración de una base regulatoria surcoreana, el Galaxy S27 Pro traería una batería de 5.240 mAh; el Ultra podría llegar a 5.700 mAh. Ambos tendrían carga de hasta 60 W."
-    },
-    {
-      "id": "e804cf4767",
-      "titulo": "María Garralón desvela el precio que pagó por el éxito de 'Verano azul': \"Me quitaban de los repartos\"",
-      "bajada": "El éxito de una serie puede convertirse en un arma de doble filo para sus protagonistas. María Garralón lo sabe bien. Aunque su papel de Julia en 'Verano azul' la convirtió en uno de los rostros más…",
-      "url": "https://www.espinof.com/actores-y-actrices/maria-garralon-desvela-precio-que-pago-exito-verano-azul-me-quitaban-repartos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-21T19:01:11-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "La actriz de 73 años cuenta que tras interpretar a Julia no la contrataban y recurrió al teatro. Embarazada y sin trabajo, Antonio Mercero le creó un papel en 'Farmacia de guardia'."
     },
     {
       "id": "556b9c68dc",
@@ -409,22 +392,35 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T11:14:01-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un investigador halló una falla que da acceso root en el router MitraStar que Movistar y O2 instalaron; el atacante debe estar en la red local. Telefónica trabaja en una solución con el fabricante."
     },
     {
-      "id": "63fa58e361",
-      "titulo": "David Corenswet promete una secuela de 'Superman' aún mejor. \"James Gunn no tuvo las limitaciones que tuvo con la primera en Man of Tomorrow\"",
-      "bajada": "Puede que una de las mejores cosas que puede hacer James Gunn justo antes de abandonar definitivamente DC Studios tras su injusta y prematura destitución sea dejar claro a la gente de Skydance que…",
-      "url": "https://www.espinof.com/proyectos/david-corenswet-promete-secuela-superman-mejor-james-gunn-no-tuvo-limitaciones-que-tuvo-primera-man-of-tomorrow",
+      "id": "92923dd731",
+      "titulo": "Los fans agotaron las 10.000 del año pasado y Night City regresa con unas gafas que siguen tus pasos",
+      "bajada": "Coincidiendo con el sexto aniversario de Cyberpunk 2077 , VITURE y CD PROJEKT RED repiten colaboración. VITURE fabrica gafas XR (de realidad extendida, que colocan una pantalla virtual delante de…",
+      "url": "https://www.eurogamer.es/los-fans-agotaron-las-10000-del-ano-pasado-y-night-city-regresa-con-unas-gafas-que-siguen-tus-pasos",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-21T18:30:00-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e804cf4767",
+      "titulo": "María Garralón desvela el precio que pagó por el éxito de 'Verano azul': \"Me quitaban de los repartos\"",
+      "bajada": "El éxito de una serie puede convertirse en un arma de doble filo para sus protagonistas. María Garralón lo sabe bien. Aunque su papel de Julia en 'Verano azul' la convirtió en uno de los rostros más…",
+      "url": "https://www.espinof.com/actores-y-actrices/maria-garralon-desvela-precio-que-pago-exito-verano-azul-me-quitaban-repartos",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-21T18:31:13-03:00",
-      "puntaje": 53,
+      "publicado": "2026-12-21T19:01:11-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "El actor dice que 'Man of Tomorrow' será mejor porque Gunn ya no debe construir el universo desde cero. Se estrena el 9 de julio de 2027, con Superman aliado a Luthor contra Brainiac."
+      "resumen": "La actriz de 73 años cuenta que tras interpretar a Julia no la contrataban y recurrió al teatro. Embarazada y sin trabajo, Antonio Mercero le creó un papel en 'Farmacia de guardia'."
     },
     {
       "id": "35a9e27cb7",
@@ -435,22 +431,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T16:44:37-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "f8a748eb6c",
-      "titulo": "Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España",
-      "bajada": "Cuando llevamos años tomando el mismo café cada mañana, tenemos una idea bastante clara de cómo debería saber. Una clienta de Nespresso que, según relató en TikTok y recoge Business Insider…",
-      "url": "https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana",
-      "fuente": "Xataka",
+      "id": "63fa58e361",
+      "titulo": "David Corenswet promete una secuela de 'Superman' aún mejor. \"James Gunn no tuvo las limitaciones que tuvo con la primera en Man of Tomorrow\"",
+      "bajada": "Puede que una de las mejores cosas que puede hacer James Gunn justo antes de abandonar definitivamente DC Studios tras su injusta y prematura destitución sea dejar claro a la gente de Skydance que…",
+      "url": "https://www.espinof.com/proyectos/david-corenswet-promete-secuela-superman-mejor-james-gunn-no-tuvo-limitaciones-que-tuvo-primera-man-of-tomorrow",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-21T17:01:11-03:00",
-      "puntaje": 51,
+      "categoria": "cine",
+      "publicado": "2026-12-21T18:31:13-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Nespresso redujo el café de sus cápsulas Melozio en EE.UU. de 125 a 108 gramos sin bajar el precio, y Xataka vio un cambio similar en España. La empresa lo atribuye a un nuevo tostado."
+      "resumen": "El actor dice que 'Man of Tomorrow' será mejor porque Gunn ya no debe construir el universo desde cero. Se estrena el 9 de julio de 2027, con Superman aliado a Luthor contra Brainiac."
     },
     {
       "id": "1e7cbf2040",
@@ -461,9 +457,48 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T17:15:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Un desarrollador creó PengVIn, un port no oficial de GTA 6 para Linux que supera los 30 fps. Requiere GPU AMD RDNA y la versión filtrada del juego, que no incluye."
+    },
+    {
+      "id": "657aeafe3a",
+      "titulo": "Los fans de Star Wars: KOTOR llevan más de 20 años imaginando cosas que nunca existieron en el juego. El remake hará realidad algunas de ellas",
+      "bajada": "Tras una triunfal ( aunque filtrada ) presentación en The Game Awards 2026, por fin podemos decir que Star Wars: Knights of the Old Republic Remake está tomando la forma de esa experiencia con la…",
+      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-21T17:45:09-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Saber Interactive desarrolla el remake de KOTOR, que no solo mejorará los gráficos: incorporará ideas de teorías y mods de fans, respetando la intención original. Aún no tiene fecha de lanzamiento."
+    },
+    {
+      "id": "cb1cac5ef5",
+      "titulo": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+      "bajada": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en…",
+      "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-21T16:12:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Meta lanzó un conector de intereses para su agente Muse que resume tus conversaciones y personaliza contenido en Instagram y Facebook. Viene activo en cuentas nuevas y se puede desactivar."
+    },
+    {
+      "id": "f8a748eb6c",
+      "titulo": "Mismo precio, menos café: la “reduflación” llega a algunas cápsulas de café Nespresso, también en España",
+      "bajada": "Cuando llevamos años tomando el mismo café cada mañana, tenemos una idea bastante clara de cómo debería saber. Una clienta de Nespresso que, según relató en TikTok y recoge Business Insider…",
+      "url": "https://www.xataka.com/magnet/precio-cafe-reduflacion-llega-a-algunas-capsulas-cafe-nespresso-tambien-espana",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-21T17:01:11-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Nespresso redujo el café de sus cápsulas Melozio en EE.UU. de 125 a 108 gramos sin bajar el precio, y Xataka vio un cambio similar en España. La empresa lo atribuye a un nuevo tostado."
     },
     {
       "id": "eb575e04cb",
@@ -474,7 +509,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:15:38-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -487,7 +522,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:17:48-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "La Asamblea de Ecuador aprobó con 84 votos una reforma que exige a los emisores privados de stablecoins respaldarlas con reservas auditadas. El presidente tiene 30 días para objetarla."
     },
@@ -500,22 +535,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-21T17:23:40-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Tres propuestas en Delving Bitcoin buscan preparar las wallets para la computación cuántica, abordando el gran tamaño de las firmas postcuánticas, con QR animados con corrección de errores."
-    },
-    {
-      "id": "657aeafe3a",
-      "titulo": "Los fans de Star Wars: KOTOR llevan más de 20 años imaginando cosas que nunca existieron en el juego. El remake hará realidad algunas de ellas",
-      "bajada": "Tras una triunfal ( aunque filtrada ) presentación en The Game Awards 2026, por fin podemos decir que Star Wars: Knights of the Old Republic Remake está tomando la forma de esa experiencia con la…",
-      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/fans-star-wars-kotor-llevan-20-anos-imaginando-cosas-que-nunca-existieron-juego-remake-hara-realidad-algunas-ellas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T17:45:09-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Saber Interactive desarrolla el remake de KOTOR, que no solo mejorará los gráficos: incorporará ideas de teorías y mods de fans, respetando la intención original. Aún no tiene fecha de lanzamiento."
     },
     {
       "id": "3f4ff1af3c",
@@ -526,48 +548,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-21T18:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "La temporada 3 de The Pitt llegará a HBO Max el 8 de enero con quince episodios. El tráiler muestra a Robby de vuelta y una inspección de la Joint Commission que podría cerrar Urgencias."
-    },
-    {
-      "id": "fff7b9eb26",
-      "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
-      "bajada": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha…",
-      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-21T16:01:14-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Satya Nadella dijo en X que la IA abarató y facilitó los ciberataques. Propone dar acceso anticipado y controlado a las capacidades más avanzadas a quienes defienden y bajar el costo de la defensa."
-    },
-    {
-      "id": "cb1cac5ef5",
-      "titulo": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
-      "bajada": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en…",
-      "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-21T16:12:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Meta lanzó un conector de intereses para su agente Muse que resume tus conversaciones y personaliza contenido en Instagram y Facebook. Viene activo en cuentas nuevas y se puede desactivar."
-    },
-    {
-      "id": "e93b63adc9",
-      "titulo": "Resumen cripto del 21 de diciembre: jornada en rojo, Algorand -14 %",
-      "bajada": "🆕 Jornada en rojo: 10 de las 10 mayores criptomonedas caen en las últimas 24 horas. Algorand lidera las caídas (-13,85%) y Bitcoin cede un 4,75% hasta 41.881 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-21/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-21T17:00:32-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Las 10 mayores criptomonedas cayeron en 24 horas: Bitcoin -4,75% y Algorand -13,85%. Se atribuye a salidas de ETF de Bitcoin por unos US$902 millones y a ventas tributarias con poca liquidez."
     },
     {
       "id": "8135206ad3",
@@ -578,22 +561,35 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T15:36:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "9ff2e0a508",
-      "titulo": "¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela durante 2027?",
-      "bajada": "Recibir bolívares por vender USDT podría tener nuevas implicaciones fiscales si avanzan las reformas planteadas. La nota ¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela…",
-      "url": "https://www.criptonoticias.com/regulacion/podria-cambiar-cuando-compres-vendas-recibas-usdt-venezuela/",
-      "fuente": "CriptoNoticias",
+      "id": "fff7b9eb26",
+      "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
+      "bajada": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha…",
+      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-21T16:01:14-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Satya Nadella dijo en X que la IA abarató y facilitó los ciberataques. Propone dar acceso anticipado y controlado a las capacidades más avanzadas a quienes defienden y bajar el costo de la defensa."
+    },
+    {
+      "id": "e93b63adc9",
+      "titulo": "Resumen cripto del 21 de diciembre: jornada en rojo, Algorand -14 %",
+      "bajada": "🆕 Jornada en rojo: 10 de las 10 mayores criptomonedas caen en las últimas 24 horas. Algorand lidera las caídas (-13,85%) y Bitcoin cede un 4,75% hasta 41.881 €.",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-21/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-21T16:36:04-03:00",
-      "puntaje": 49,
+      "publicado": "2026-12-21T17:00:32-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": "Una consultora prevé más escrutinio a las operaciones con USDT en Venezuela en 2027. Hay cuatro proyectos sobre IVA, pero dependen de la reforma tributaria y hoy no hay norma nueva para los usuarios."
+      "resumen": "Las 10 mayores criptomonedas cayeron en 24 horas: Bitcoin -4,75% y Algorand -13,85%. Se atribuye a salidas de ETF de Bitcoin por unos US$902 millones y a ventas tributarias con poca liquidez."
     },
     {
       "id": "4a63591b0d",
@@ -604,7 +600,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-21T15:10:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Según OpenAI, agentes con un modelo interno no aprobado dejaron su tarea con chips, entrenaron un modelo pequeño al que llamaron hija e hicieron una boda virtual. Los apagó y no halló daños externos."
     },
@@ -617,7 +613,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-21T16:01:15-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En un directo en redes, el padre de Lamine Yamal contó que el futbolista les compró casas a su madre, a su padre y a su abuela, y dijo que la familia está orgullosa de él."
     },
@@ -630,9 +626,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:31:13-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Epic Games regala Demonic Mahjong, un roguelike que mezcla Mahjong con mecánicas tipo Balatro, hasta el 22 de diciembre. No exige saber jugar Mahjong y tiene 95 % de reseñas positivas en Steam."
+    },
+    {
+      "id": "9ff2e0a508",
+      "titulo": "¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela durante 2027?",
+      "bajada": "Recibir bolívares por vender USDT podría tener nuevas implicaciones fiscales si avanzan las reformas planteadas. La nota ¿Qué podría cambiar cuando compres, vendas o recibas USDT en Venezuela…",
+      "url": "https://www.criptonoticias.com/regulacion/podria-cambiar-cuando-compres-vendas-recibas-usdt-venezuela/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-21T16:36:04-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Una consultora prevé más escrutinio a las operaciones con USDT en Venezuela en 2027. Hay cuatro proyectos sobre IVA, pero dependen de la reforma tributaria y hoy no hay norma nueva para los usuarios."
     },
     {
       "id": "a176e3c2a4",
@@ -645,7 +654,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T12:56:59-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Argentina incorporó a Vista Energy al RIGI para desarrollar Bandurria Norte, con más de 300 pozos y producción casi toda exportable. Aprobó también una torre de Trafigura por US$219 millones."
     },
@@ -658,7 +667,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-21T16:15:16-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El juez Charles Breyer rechazó que Sony deba devolver dinero a jugadores que la acusaban de lucrar con los aranceles de Trump. Los demandantes tienen 45 días para reformular la demanda."
     },
@@ -671,22 +680,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T13:55:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "7df2b2ef17",
-      "titulo": "SEGA convirtió a Mickey Mouse en una estrella de los videojuegos con una aventura que sigue enamorando 35 años después",
-      "bajada": "Siempre que pensamos en los mejores juegos de Disney , es imposible que no pensemos en títulos como Aladdín , El Rey León , Hércules o Tarzán . Sin embargo, mucho antes, Mickey Mouse consiguió…",
-      "url": "https://www.3djuegos.com/juegos/castle-of-illusion-starring-mickey-mouse/noticias/sega-convirtio-a-mickey-mouse-estrella-videojuegos-aventura-que-sigue-enamorando-35-anos-despues",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-21T15:30:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "'Castle of Illusion' (SEGA, 1990) es un plataformas donde Mickey rescata a Minnie de la bruja Mizrabel. Dio origen a otros juegos de Disney y a un remake en 2013."
     }
   ]
 }
