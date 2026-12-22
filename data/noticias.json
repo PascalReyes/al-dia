@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-22T12:22:26-03:00",
+  "actualizado": "2026-12-22T13:21:43-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T19:28:11-03:00",
-      "puntaje": 96,
+      "puntaje": 92,
       "destacada": true,
       "resumen": "La Cámara de EE. UU. aprobó 331 a 0 una ley que endurece los controles a la venta de chips de IA a China. Falta la firma de Trump."
     },
@@ -35,24 +35,57 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-21T14:26:31-03:00",
-      "puntaje": 89,
+      "puntaje": 86,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "2444b4473b",
-      "titulo": "Anglo American destruye US$ 1.700 millones en valor bursátil en un solo día por paralización de Los Bronces",
-      "bajada": "Acción de la británica cayó 3,39% en la Bolsa de Londres y se situó en su nivel más bajo desde fines de noviembre.",
-      "url": "https://www.latercera.com/pulso/noticia/anglo-american-destruye-us-1700-millones-en-valor-bursatil-en-un-solo-dia-por-paralizacion-de-los-bronces/",
+      "id": "69fb1fd685",
+      "titulo": "Reajuste del sector público: Cámara propina revés al gobierno y envía IFE por cesantía y capitalización de TVN a mixta",
+      "bajada": "Con una estrecha votación, la Cámara rechazó esta jornada la enmienda del Senado que había eliminado del proyecto esta ayuda económica para los desempleados.",
+      "url": "https://www.latercera.com/politica/noticia/reajuste-del-sector-publico-camara-envia-ife-por-cesantia-y-capitalizacion-de-tvn-a-comision-mixta/",
       "fuente": "La Tercera",
       "otras_fuentes": [
+        "Cooperativa",
         "Diario Financiero"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T17:22:14-03:00",
-      "puntaje": 74,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-21T20:26:12-03:00",
+      "puntaje": 82,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "d35d112d93",
+      "titulo": "Argentina decide si seis profesionales sanitarios son responsables de la muerte de Maradona",
+      "bajada": "Este martes 22 de diciembre se conocerá el veredicto sobre la responsabilidad de seis profesionales de la salud en la muerte de Diego Armando Maradona. El exfutbolista falleció el 25 de noviembre de…",
+      "url": "https://www.france24.com/es/video/20261222-argentina-decide-si-seis-profesionales-sanitarios-son-responsables-de-la-muerte-de-maradona",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-22T11:53:24-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": "Este 22 de diciembre se conocerá el veredicto sobre si seis profesionales de la salud son responsables de la muerte de Maradona en 2020, en una casa de Tigre."
+    },
+    {
+      "id": "2534e220bb",
+      "titulo": "Eisenkot va a su primer cara a cara con Trump mientras Netanyahu lo acusa de frenar un ataque a Irán",
+      "bajada": "El primer ministro israelí, Gadi Eisenkot, anunció este lunes que el tema principal de su encuentro del martes 22 de diciembre con Donald Trump en Florida será Irán, e insistió en que \"no habrá…",
+      "url": "https://www.france24.com/es/medio-oriente/20261221-eisenkot-va-a-su-primer-cara-a-cara-con-trump-mientras-netanyahu-lo-acusa-de-frenar-un-ataque-a-ir%C3%A1n",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-21T18:18:52-03:00",
+      "puntaje": 80,
+      "destacada": true,
+      "resumen": "Eisenkot se reúne con Trump en Florida y dice que Irán será el tema central, sin concesiones en lo nuclear. Netanyahu lo acusa de frenar un ataque que ordenó; el partido de Eisenkot lo niega."
     },
     {
       "id": "bab46405e4",
@@ -66,51 +99,6 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-22T11:07:30-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2534e220bb",
-      "titulo": "Eisenkot va a su primer cara a cara con Trump mientras Netanyahu lo acusa de frenar un ataque a Irán",
-      "bajada": "El primer ministro israelí, Gadi Eisenkot, anunció este lunes que el tema principal de su encuentro del martes 22 de diciembre con Donald Trump en Florida será Irán, e insistió en que \"no habrá…",
-      "url": "https://www.france24.com/es/medio-oriente/20261221-eisenkot-va-a-su-primer-cara-a-cara-con-trump-mientras-netanyahu-lo-acusa-de-frenar-un-ataque-a-ir%C3%A1n",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-21T18:18:52-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": "Eisenkot se reúne con Trump en Florida y dice que Irán será el tema central, sin concesiones en lo nuclear. Netanyahu lo acusa de frenar un ataque que ordenó; el partido de Eisenkot lo niega."
-    },
-    {
-      "id": "8ff4fc6590",
-      "titulo": "Quiroz responde a sus críticos, defiende bencinazo y refrenda repunte 2027: “Chile tiene las mejores perspectivas de inversión en 10 años”",
-      "bajada": "Sin nombrar a nadie, el ministro de Hacienda rebatió en un seminario de la Sofofa la idea de que la contracción del PIB 2026 se explique en una proporción importante por responsabilidad del…",
-      "url": "https://www.latercera.com/pulso/noticia/quiroz-responde-a-sus-criticos-defiende-bencinazo-y-refrenda-repunte-2027-chile-tiene-las-mejores-perspectivas-de-inversion-en-10-anos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-21T12:38:28-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": "Quiroz defendió en la Sofofa el alza de combustibles de marzo, rechazó culpar a su gobierno por la caída del PIB 2026 y mantuvo su proyección de crecimiento de 3,3% para 2027."
-    },
-    {
-      "id": "5d91642ba1",
-      "titulo": "Merz se opone a crear un grupo que analice la ilegalización de AfD",
-      "bajada": "El canciller no considera que su Gobierno tenga la responsabilidad de iniciar el proceso contra el partido ultra y lo deja en manos de los Estados",
-      "url": "https://elpais.com/internacional/2026-12-22/merz-se-opone-a-crear-un-grupo-que-analice-la-ilegalizacion-de-afd.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-22T09:23:31-03:00",
       "puntaje": 71,
       "destacada": true,
       "resumen": ""
@@ -127,8 +115,38 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-21T23:27:00-03:00",
-      "puntaje": 70,
+      "puntaje": 68,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7733c6e61c",
+      "titulo": "Xbox Live sufre una caída que afecta al inicio de sesión y al juego online",
+      "bajada": "A tres días de Navidad, quienes tenían previsto dedicar parte de su tiempo libre a los videojuegos pueden encontrarse con un contratiempo. Xbox Live está sufriendo una caída que afecta al inicio de…",
+      "url": "https://www.xataka.com/videojuegos/xbox-live-sufre-caida-que-afecta-al-inicio-sesion-al-juego-online",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T12:31:00-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "5d91642ba1",
+      "titulo": "Merz se opone a crear un grupo que analice la ilegalización de AfD",
+      "bajada": "El canciller no considera que su Gobierno tenga la responsabilidad de iniciar el proceso contra el partido ultra y lo deja en manos de los Estados",
+      "url": "https://elpais.com/internacional/2026-12-22/merz-se-opone-a-crear-un-grupo-que-analice-la-ilegalizacion-de-afd.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-22T09:23:31-03:00",
+      "puntaje": 67,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -142,8 +160,47 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-22T05:51:40-03:00",
-      "puntaje": 69,
+      "puntaje": 65,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "79e0bb40e5",
+      "titulo": "Tras 16 años de espera habilitan tránsito del viaducto Chacabuco que conecta San Pedro de la Paz con Concepción en el centro de la capital del Biobío",
+      "bajada": "La obra, ejecutada por la empresa OHLA con una inversión estimada en $ 30 mil millones, completa la reposición del antiguo Puente Viejo sobre el río Biobío, estructura que sufrió daños irreversibles…",
+      "url": "http://www.df.cl/regiones/biobio/tras-16-anos-de-espera-viaducto-chacabuco-habilita-el-transito-vehicular",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T13:05:09-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "28f0c66c96",
+      "titulo": "A días del plazo final, Subtel abre la puerta a un plan de cumplimiento de WOM para terminar su Proyecto 5G",
+      "bajada": "La subsecretaria Romina Garrido dijo que mira con \"bastante optimismo\" el cierre del proyecto al 31 de diciembre, aunque admitió que hay situaciones de fuerza mayor en análisis. Dentro de la telco…",
+      "url": "http://www.df.cl/empresas/industria/a-dias-del-plazo-final-subtel-abre-la-puerta-a-un-plan-de-cumplimiento",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T13:13:32-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0c344a4cb0",
+      "titulo": "Gobierno ingresa proyecto que entrega un bono a la niñez que beneficiará a más de 2,3 millones de personas",
+      "bajada": "La iniciativa se comenzará a analizar este martes en la Comisión de Hacienda de la Cámara de Diputados. La propuesta tiene un mayor gasto fiscal de $125.460 millones con cargo al presupuesto del…",
+      "url": "https://www.latercera.com/pulso/noticia/gobierno-ingresa-proyecto-que-entrega-un-bono-a-la-ninez-que-beneficiara-a-mas-de-23-millones-de-personas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-21T20:40:00-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -155,76 +212,100 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T11:53:44-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d35d112d93",
-      "titulo": "Argentina decide si seis profesionales sanitarios son responsables de la muerte de Maradona",
-      "bajada": "Este martes 22 de diciembre se conocerá el veredicto sobre la responsabilidad de seis profesionales de la salud en la muerte de Diego Armando Maradona. El exfutbolista falleció el 25 de noviembre de…",
-      "url": "https://www.france24.com/es/video/20261222-argentina-decide-si-seis-profesionales-sanitarios-son-responsables-de-la-muerte-de-maradona",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-22T11:53:24-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El ministro Arenas dijo que el gobierno no descarta ninguna medida ante el derrame ácido de Los Bronces en el Mapocho, pese a los llamados a decretar estado de catástrofe."
     },
     {
-      "id": "9a182a5e5b",
-      "titulo": "Mañalich recomendó decretar Estado de Excepción Constitucional para la Cuenca del Mapocho",
-      "bajada": "En el marco de su partición en la Comisión de Salud del Senado, la ministra de Salud May Chomalí aseguró que el agua potable “es 100% segura”.",
-      "url": "http://www.df.cl/economia-y-politica/congreso/manalich-recomendo-decretar-estado-de-excepcion-constitucional-para-la",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-22T12:08:10-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cc08f9089e",
-      "titulo": "Fidelización de clientes: la apuesta del retail ante una economía débil y mayor competencia",
-      "bajada": "Durante el segundo semestre del año, la industria ha experimentado un renovado dinamismo en sus plataformas de lealtad, con relanzamientos emblemáticos y apuestas por ecosistemas más integrados…",
-      "url": "https://www.latercera.com/pulso/noticia/fidelizacion-de-clientes-la-apuesta-del-retail-ante-una-economia-debil-y-mayor-competencia/",
+      "id": "a32263ef89",
+      "titulo": "“Les fallé”: la carta en que el CEO de Nvidia promete a sus empleados recuperar su confianza tras el escándalo",
+      "bajada": "Jensen Huang calificó como “un privilegio” estar de vuelta en la compañía, cuatro semanas después de que el directorio lo restituyera. Había renunciado el 12 de noviembre, en medio de las…",
+      "url": "https://www.latercera.com/pulso/noticia/les-falle-la-carta-en-que-el-ceo-de-nvidia-promete-a-sus-empleados-recuperar-su-confianza-tras-el-escandalo/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-22T12:14:18-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b7498abe65",
-      "titulo": "México aprueba con condiciones la fusión de las aerolíneas Volaris y Viva Aerobus",
-      "bajada": "Las dos mayores aerolíneas low cost del país deberán cumplir exigencias en precios, conectividad y empleo para integrarse bajo Grupo Más Vuelos.",
-      "url": "http://www.df.cl/internacional/economia/mexico-aprueba-con-condiciones-la-fusion-de-las-aerolineas-volaris-y-viva",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-22T12:15:20-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "016c3264f1",
-      "titulo": "Samsung anticipa el futuro Galaxy S27 con el Exynos 2700, su nuevo chip propio de 2 nm y CPU de 10 núcleos",
-      "bajada": "Un año después de abrir la era de los 2 nm en móviles con su Exynos 2600 , Samsung ha hecho oficial su sucesor: el Exynos 2700 , que ha entrado en la fase de producción en masa. El nuevo chip se…",
-      "url": "https://www.xataka.com/moviles/samsung-anticipa-futuro-galaxy-s27-exynos-2700-su-nuevo-chip-propio-2-nm-cpu-10-nucleos",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "Hipertextual"
-      ],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T05:29:07-03:00",
+      "publicado": "2026-12-22T12:36:36-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": "Samsung inició la producción en masa del Exynos 2700 de 2 nm, con CPU de 10 núcleos y mejoras de hasta 19% en rendimiento y 38% en eficiencia. Debutaría en el Galaxy S27 a inicios de 2027."
+      "resumen": ""
+    },
+    {
+      "id": "b0ac79b6eb",
+      "titulo": "El dólar despega a niveles de $ 1.020 con mercados atentos los conflictos geopolíticos internacionales y la crisis ambiental en Chile",
+      "bajada": "El peso chileno era la divisa emergente con peor desempeño, mientras el precio del cobre bajaba 0,4% y el del petróleo subía 2,7%. Las alzas de esta sesión borraban por completo la caída con la que…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-4e7ps",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T13:00:21-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "El dólar subió a cerca de $1.019 y borró su baja inicial de la semana, por la tensión comercial EE.UU.-China, el conflicto con Irán y la crisis ambiental de Los Bronces."
+    },
+    {
+      "id": "7945a5143a",
+      "titulo": "Bolsa chilena cae golpeada por la nueva tensión comercial y el recrudecimiento del conflicto en Medio Oriente",
+      "bajada": "China amenazó con una respuesta contundente contra EEUU, que aprobó una histórica ley de controles de exportación de chips. En el mercado energético, el petróleo Brent avanzaba 2,6% hasta los US$ 93…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-3xvvu",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T13:06:38-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2f12d5133d",
+      "titulo": "Xiaomi quiere que los proyectores baratos se vean mejor con luz ambiental: su nuevo Redmi apuesta por dos paneles LCD y 120 Hz",
+      "bajada": "Los proyectores domésticos tienen un enemigo bastante difícil de combatir: la luz. Basta con dejar una persiana medio levantada o encender una lámpara para que la imagen pierda fuerza y los colores…",
+      "url": "https://www.xataka.com/proyector-de-video/xiaomi-quiere-que-proyectores-baratos-se-vean-mejor-luz-ambiental-su-nuevo-redmi-apuesta-dos-paneles-lcd-120-hz",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T13:15:17-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9b41f8944d",
+      "titulo": "¿Por qué se dispara hoy la acción de SIFCO Industries?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-sifco-industries-93CH-3972830",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T12:09:59-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4dbdb18d51",
+      "titulo": "Versant Media sube tras acuerdo de Len Blavatnik para adquirir un tercio del capital con derecho a voto",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/versant-media-sube-tras-acuerdo-de-len-blavatnik-para-adquirir-un-tercio-del-capital-con-derecho-a-voto-3972865",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T12:49:52-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e6f82f61d8",
+      "titulo": "Li Ping, experta en medicina tradicional china: «Desayunar pan con jamón y una siesta española son una rutina buenísima de salud»",
+      "bajada": "Hace casi cuatro décadas que Li Ping se instaló en Barcelona, donde compagina su trabajo como acupuntora con la enseñanza de la medicina tradicional china. En este tiempo ha ido incorporando algunas…",
+      "url": "https://www.genbeta.com/actualidad/li-ping-experta-medicina-tradicional-china-desayunar-pan-jamon-siesta-espanola-rutina-buenisima-salud",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T13:01:13-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "09390c2720",
@@ -237,7 +318,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-22T07:33:28-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "Según logros y trofeos, solo el 11% de los jugadores terminó GTA 6 un mes después de su salida y apenas el 0,1% logró el platino. La historia exige entre 80 y 100 horas."
     },
@@ -250,20 +331,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T11:02:17-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "El diputado republicano Schubert dijo que el ministro de Hacienda puede frenar recursos de otras carteras. Tras el cambio de gabinete, que mantuvo a Quiroz, le gustaría ver más ministros republicanos."
     },
     {
-      "id": "b0ac79b6eb",
-      "titulo": "Dólar repunta con fuerza y supera los $ 1.010 a medida que se intensifican los conflictos geopolíticos",
-      "bajada": "El peso chileno era la divisa emergente con peor desempeño, mientras el cobre transado en Londres bajaba 0,4% a US$ 5,42 por libra. El tipo de cambio chileno venía de partir la semana con una fuerte…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-4e7ps",
-      "fuente": "Diario Financiero",
+      "id": "92d20a8af2",
+      "titulo": "Ciberseguridad cripto: Fireblocks frena robo de 500M$",
+      "bajada": "🆕 Fireblocks evita el robo de más de 500 millones de dólares en criptoactivos gracias a su detección de anomalías en API frente a ciberataques con IA.",
+      "url": "https://news.bit2me.com/fireblocks-evita-robo-cripto-api/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T12:13:45-03:00",
-      "puntaje": 63,
+      "categoria": "cripto",
+      "publicado": "2026-12-22T13:00:38-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -276,9 +357,51 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T10:49:24-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "El diputado Winter pidió a Kast tomar el control de Anglo American por los derrames de Los Bronces. Propuso decretar estado de catástrofe y pidió la salida de la ministra de Medio Ambiente."
+    },
+    {
+      "id": "6ca54c3bac",
+      "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+      "bajada": "Un gigante chino que necesite hoy potencia para IA no mira solo hacia Nvidia , está claro. Pues bien, ByteDance, Alibaba y Tencent habrían comprometido la compra de más de dos millones de chips…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T12:35:12-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "41eacc6b84",
+      "titulo": "Regalos de Navidad 2026 para bitcoiners: ofertas en wallets, bonos, libros y suscripciones",
+      "bajada": "Desde suscripciones hasta hardware wallets con hasta 40 % de descuento, bonos navideños en exchanges, VPN, libros y accesorios verificados hoy. La nota Regalos de Navidad 2026 para bitcoiners…",
+      "url": "https://www.criptonoticias.com/tutoriales-guias/regalos-navidad-2026-bitcoiner-ofertas-wallets-libros-bonos/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T12:51:30-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "be67bf8f8b",
+      "titulo": "El Ibex consolida los 19.000 con un alza del 0,7% de la mano de Wall Street",
+      "bajada": "A apenas seis jornadas para que concluya el año bursátil, los inversores se agarran a la expectativa del ‘rally’ navideño",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Bloomberg Línea",
+        "BeInCrypto"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-21T13:43:35-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "4c9b48cd1b",
@@ -289,124 +412,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-21T18:48:06-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Congreso aprobó la Ley de Rescate, pero Corficolombiana estima que no basta: la deuda llegaría a 86,9% del PIB en 2035 y harían falta nuevas reformas."
     },
     {
-      "id": "c36de87f31",
-      "titulo": "Jensen Huang está \"totalmente comprometido\", ¿pero ha tocado techo Nvidia?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/jensen-huang-esta-totalmente-comprometido-pero-ha-tocado-techo-nvidia-3972801",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T11:35:55-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f083521859",
-      "titulo": "EE UU se alía con TRM Labs para reforzar la lucha contra el fraude con criptomonedas",
-      "bajada": "La administración estadounidense adjudica un contrato de 95 millones de dólares a la firma de análisis en la ‘blockchain’ para rastrear fondos y desarticular redes criminales",
-      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-22/ee-uu-se-alia-con-trm-labs-para-reforzar-la-lucha-contra-el-fraude-con-criptomonedas.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T11:39:56-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c614dba0b8",
-      "titulo": "400 buitres llevan años yendo a comer a la misma masía de Teruel. Ahora su dueño se jubila y nadie toma el relevo",
-      "bajada": "El observatorio de Mas de Bunyol está en Valderrobres (Teruel) en la masía familiar de José Ramón Moragrega. Desde 1990, este ingeniero industrial y exmarino mercante ha impulsado este proyecto (y…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/400-buitres-llevan-anos-yendo-a-comer-a-masia-teruel-ahora-su-dueno-se-jubila-nadie-toma-relevo",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T12:01:10-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e30ff05b98",
-      "titulo": "Así es el pueblo de Ávila donde Juan del Val y Nuria Roca se han comprado su refugio rural: arquitectura típica, pozas y ermitas en el bosque",
-      "bajada": "Nuria Roca mostró cómo comenzó sus vacaciones de verano junto a Juan del Val. En sus fotografías hay momentos de relax con amigos, además de cerezas y un plato de patatas revolconas con torreznos…",
-      "url": "https://www.genbeta.com/celebrities/asi-pueblo-avila-donde-juan-val-nuria-roca-se-han-comprado-su-refugio-rural-arquitectura-tipica-pozas-ermitas-bosque",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T12:01:10-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "00f69f7c16",
-      "titulo": "Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te admiren\"",
-      "bajada": "Vivimos en una época en la que nunca había sido tan fácil recibir la aprobación de los demás y, sin embargo, millones de personas se sienten solas . Para Harry Reis , catedrático de Psicología de la…",
-      "url": "https://www.xataka.com/medicina-y-salud/harry-reis-psicologo-mayoria-cree-que-para-sentirse-querido-tiene-que-mostrarse-atractivo-exitoso-posible-eso-solo-logra-que-te-admiren",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T12:05:28-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bab13a6fcd",
-      "titulo": "Barclays advierte que los bonos venezolanos podrían valer menos de lo que descuenta el mercado",
-      "bajada": "El banco calcula que los acreedores recuperarían entre 26% y 37,3% del principal bajo dos escenarios de reestructuración, por debajo de las cotizaciones actuales.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/barclays-advierte-que-los-bonos-venezolanos-podrian-valer-menos-de-lo-que-descuenta-el-mercado/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-22T11:17:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Barclays bajó a infraponderar su recomendación de bonos venezolanos: en sus escenarios de reestructuración los acreedores recuperarían entre 26% y 37,3% del principal, bajo los precios actuales."
-    },
-    {
-      "id": "a7e840faaf",
-      "titulo": "El especialista TMT de Mizuho prefiere estas 3 acciones de chips frente a Nvidia",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-especialista-tmt-de-mizuho-prefiere-estas-3-acciones-de-chips-frente-a-nvidia-3972764",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T11:23:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e61573c268",
-      "titulo": "¿Por qué caen hoy las acciones de Legend Biotech?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-legend-biotech-93CH-3972787",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-22T11:32:36-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6a4938b881",
-      "titulo": "344 episodios y sumando. La serie de animación más gamberra y ácida acaba de aterrizar (casi) completa en HBO Max",
-      "bajada": "La verdad, si me dijeran qué sería mi estrella del norte en cuanto a series de sátira sin ataduras, esa sería una que lleva ya tres décadas (29 años tiene) desmontándome de risa. Y, ahora después de…",
-      "url": "https://www.espinof.com/hbo/344-episodios-sumando-serie-animacion-gamberra-acida-acaba-aterrizar-casi-completa-hbo-max",
+      "id": "5500d9be39",
+      "titulo": "Netflix recupera el espíritu de 'Lizzie McGuire' con esta serie juvenil que reivindica la amistad entre chicas y las primeras aventuras de la adolescencia",
+      "bajada": "Crecer nunca ha sido fácil, pero hacerlo en plena era de las redes sociales, los influencers y la presión constante por encajar añade unas cuantas dificultades más. Y, aunque últimamente las…",
+      "url": "https://www.espinof.com/criticas/netflix-recupera-espiritu-lizzie-mcguire-esta-serie-juvenil-que-reivindica-amistad-chicas-primeras-aventuras-adolescencia",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-22T12:21:11-03:00",
-      "puntaje": 60,
+      "publicado": "2026-12-22T13:01:13-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -421,7 +440,46 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T07:18:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bab13a6fcd",
+      "titulo": "Barclays advierte que los bonos venezolanos podrían valer menos de lo que descuenta el mercado",
+      "bajada": "El banco calcula que los acreedores recuperarían entre 26% y 37,3% del principal bajo dos escenarios de reestructuración, por debajo de las cotizaciones actuales.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/barclays-advierte-que-los-bonos-venezolanos-podrian-valer-menos-de-lo-que-descuenta-el-mercado/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-22T11:17:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Barclays bajó a infraponderar su recomendación de bonos venezolanos: en sus escenarios de reestructuración los acreedores recuperarían entre 26% y 37,3% del principal, bajo los precios actuales."
+    },
+    {
+      "id": "e30ff05b98",
+      "titulo": "Así es el pueblo de Ávila donde Juan del Val y Nuria Roca se han comprado su refugio rural: arquitectura típica, pozas y ermitas en el bosque",
+      "bajada": "Nuria Roca mostró cómo comenzó sus vacaciones de verano junto a Juan del Val. En sus fotografías hay momentos de relax con amigos, además de cerezas y un plato de patatas revolconas con torreznos…",
+      "url": "https://www.genbeta.com/celebrities/asi-pueblo-avila-donde-juan-val-nuria-roca-se-han-comprado-su-refugio-rural-arquitectura-tipica-pozas-ermitas-bosque",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T12:01:10-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Juan del Val y Nuria Roca reforman una casa de campo en Candeleda (Ávila) con el dinero del Premio Planeta. El pueblo destaca por sus casas entramadas y las pozas de la garganta."
+    },
+    {
+      "id": "e89a0a16b2",
+      "titulo": "Había leído que la demo de Stranger Than Heaven era un drama. La he jugado y ahora entiendo porqué lo dicen",
+      "bajada": "No me escondo. Uno de mis juegos más esperados de 2027 es Stranger than Heaven ; y lo es a causa de su apuesta por la música, una adaptación de varias épocas y lugares japoneses del siglo XX, y…",
+      "url": "https://www.vidaextra.com/rpg/habia-leido-que-demo-stranger-than-heaven-he-jugado-ahora-entiendo-porque-dicen",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-22T12:35:00-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -436,9 +494,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T09:21:30-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Kast designó a César Rodríguez Rojas como subsecretario de Vivienda, tras frustrarse la llegada de Juana Nazal. Tiene trayectoria en el sector público y privado."
+    },
+    {
+      "id": "6a4938b881",
+      "titulo": "344 episodios y sumando. La serie de animación más gamberra y ácida acaba de aterrizar (casi) completa en HBO Max",
+      "bajada": "La verdad, si me dijeran qué sería mi estrella del norte en cuanto a series de sátira sin ataduras, esa sería una que lleva ya tres décadas (29 años tiene) desmontándome de risa. Y, ahora después de…",
+      "url": "https://www.espinof.com/hbo/344-episodios-sumando-serie-animacion-gamberra-acida-acaba-aterrizar-casi-completa-hbo-max",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-22T12:21:11-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "HBO Max ya ofrece casi toda 'South Park': las 28 primeras temporadas y varios especiales. Solo falta la temporada 29, que se estrenará en 2027."
     },
     {
       "id": "d6f131c079",
@@ -451,61 +522,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-21T17:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "SensaCine sortea una entrada doble de Kinépolis entre los mejores comentarios sobre 'Vengadores: Doomsday' o 'Dune: Parte tres'. Se puede participar hasta el 8 de enero."
-    },
-    {
-      "id": "9f409a4931",
-      "titulo": "Criptomonedas en Colombia: qué implica el impuesto del 5% y qué deben hacer los usuarios",
-      "bajada": "No basta con calcular cuánto se debe: los usuarios tendrán que revisar sus operaciones y demostrar de dónde vienen sus fondos. La nota Criptomonedas en Colombia: qué implica el impuesto del 5% y qué…",
-      "url": "https://www.criptonoticias.com/regulacion/criptomonedas-colombia-implica-impuesto-5-deben-hacer-usuarios/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T11:26:53-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2a94d93040",
-      "titulo": "Caso KuCoin en Europa: las empresas deciden sobre tu dinero",
-      "bajada": "La sanción europea contra el exchange llevó a otras empresas a congelar depósitos o bloquear accesos, en algunos casos por operaciones pasadas. La nota Caso KuCoin en Europa: las empresas deciden…",
-      "url": "https://www.criptonoticias.com/regulacion/kucoin-europa-sanciones-bitcoin-exchange-deciden-dinero/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T11:37:19-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b5250d6998",
-      "titulo": "Joan Manuel Serrat, cantautor (82 años): «Mi madre trabajaba como una mula en eso que oficialmente se documenta como sus labores»",
-      "bajada": "Por las tardes, mientras escuchaba las radionovelas, Ángeles Teresa confeccionaba pijamas para complementar el sueldo de su marido. Era natural de Belchite, Zaragoza, aunque vivía con su familia en…",
-      "url": "https://www.genbeta.com/actualidad/joan-manuel-serrat-cantautor-82-anos-mi-madre-trabajaba-como-mula-eso-que-oficialmente-se-documenta-como-sus-labores",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T11:01:15-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Serrat, de 82 años, recuerda que su madre cosía pijamas y criaba a sus hijos mientras oficialmente figuraba en 'sus labores'. Eso inspiró 'Cançó de bressol' (1967), sobre una nana aragonesa."
-    },
-    {
-      "id": "e383ee1869",
-      "titulo": "En Latinoamérica las tesorerías corporativas ya no pueden esperar",
-      "bajada": "Cada vez más empresas incorporan criptomonedas a sus sistemas. En la región esta evolución también está en marcha, aunque en etapa más temprana. La nota En Latinoamérica las tesorerías corporativas…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/latinoamerica-tesorerias-corporativas-ya-no-pueden-esperar/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T11:20:36-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Una ejecutiva de Standard Chartered dice que las empresas latinoamericanas incorporan activos digitales a su tesorería, con unos US$600.000 millones de actividad. Brasil lidera la región."
     },
     {
       "id": "fa90ed6e17",
@@ -516,9 +535,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-22T11:41:12-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Chris Hemsworth dice estar agotado tras encadenar proyectos como Vengadores: Doomsday y Extraction 3, y quiere tomarse un descanso en casa."
     },
     {
       "id": "8cbe5950fe",
@@ -529,7 +548,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:16:27-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Sin acceso a los mejores chips de Nvidia, empresas chinas como MiniMax y DeepSeek adaptan sus modelos de IA a chips de Huawei, aunque la oferta local aún no alcanza."
     },
@@ -542,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-22T11:07:11-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La temporada 2 de Escape From Tarkov sumará a Povodyr, un jefe sigiloso en End of Line. Su aspecto recuerda a Geralt de The Witcher 3 y se especula que lidera a los Cultistas, sin confirmarse."
     },
@@ -555,7 +574,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "España registró 8.861 notificaciones de brechas de datos entre enero y noviembre de 2026, casi las 9.454 de los cuatro años previos juntos, con fuerte alza desde julio."
     },
@@ -568,7 +587,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Proton lanzó Translate, traductor web gratuito de textos, imágenes y documentos en 75 idiomas. Dice que no guarda lo traducido ni lo usa para entrenar IA."
     },
@@ -581,35 +600,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-22T10:40:03-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "da2933290a",
-      "titulo": "Un digno final para una de las trilogías más entretenidas: 'Jumanji: Mundo abierto' es un pasatiempo eficaz donde la comedia funciona mejor que la aventura",
-      "bajada": "Este diciembre hay dos grandes sagas de cine de aventuras que han llegado a su final. La primera en llegar fue 'Dune 3' , una superproducción de Denis Villeneuve cuyo estreno se ha visto un tanto…",
-      "url": "https://www.espinof.com/criticas/digno-final-para-trilogias-entretenidas-jumanji-mundo-abierto-pasatiempo-eficaz-donde-comedia-funciona-mejor-que-aventura",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T11:01:15-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "La crítica ve en 'Jumanji: Mundo abierto', que llega a cines el 25 de diciembre, la entrega más floja de la trilogía. Es un entretenimiento correcto donde la comedia funciona mejor que la aventura."
-    },
-    {
-      "id": "032d5062b4",
-      "titulo": "Astartes II de Warhammer 40K es una maravilla tan brutal que me ha dejado con ganas de jugar 20 horas seguidas a Space Marine 2",
-      "bajada": "Ha sido un final de 2026 intenso como fan casual de Warhammer 40K. Los videojuegos me han mantenido bastante ocupado con el lanzamiento de Dawn of War IV , la llegada de las Sisters Novitiate a…",
-      "url": "https://www.vidaextra.com/series/astartes-ii-warhammer-40k-maravilla-brutal-que-me-ha-dejado-ganas-jugar-20-horas-seguidas-a-space-marine-2",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-22T10:33:11-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El autor, fan casual de Warhammer 40K, disfrutó 'Astartes II', sobre cinco marines y una astrópata atrapados en un pecio con tiránidos. Comparte en parte las quejas por su corta duración."
     },
     {
       "id": "e19ddcfe3e",
@@ -620,35 +613,61 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T09:21:12-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Xataka recuerda una frase de Asimov de 1988 sobre que el conocimiento crece más rápido que la sabiduría, y la usa para criticar que la regulación de la IA va atrasada."
     },
     {
-      "id": "53060b079c",
-      "titulo": "Hans Zimmer compuso la banda sonora de este clásico navideño, una imprescindible 'romcom' que está \"protagonizada\" por su propio ayudante, el compositor de 'Juego de Tronos'",
-      "bajada": "Cada Navidad toca sacar la lista de nuestros clásicos imprescindibles y una película que se me revaloriza más y más cada año es ' The Holiday ', de Nancy Meyers. No solo como película navideña, sino…",
-      "url": "https://www.espinof.com/bandas-sonoras/hans-zimmer-compuso-banda-sonora-este-clasico-navideno-imprescindible-romcom-que-esta-protagonizada-su-propio-ayudante-compositor-juego-tronos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-22T10:31:13-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "La música de 'The Holiday' (2006) es de Hans Zimmer. El compositor que interpreta Jack Black se inspira en Ramin Djawadi, entonces asistente de Zimmer y luego autor de la música de 'Juego de Tronos'."
-    },
-    {
-      "id": "b74e567274",
-      "titulo": "Sony gana la batalla legal y no tendrá que devolver dinero a los usuarios",
-      "bajada": "Las grandes compañías de videojuegos tienen que librar sus propias batallas en los tribunales y Sony acaba de ganar una verdaderamente importante. Tal y como recoge Stephen Totilo , Charles Breyer…",
-      "url": "https://www.vidaextra.com/ps5/sony-gana-batalla-legal-no-tendra-que-devolver-dinero-a-usuarios",
+      "id": "032d5062b4",
+      "titulo": "Astartes II de Warhammer 40K es una maravilla tan brutal que me ha dejado con ganas de jugar 20 horas seguidas a Space Marine 2",
+      "bajada": "Ha sido un final de 2026 intenso como fan casual de Warhammer 40K. Los videojuegos me han mantenido bastante ocupado con el lanzamiento de Dawn of War IV , la llegada de las Sisters Novitiate a…",
+      "url": "https://www.vidaextra.com/series/astartes-ii-warhammer-40k-maravilla-brutal-que-me-ha-dejado-ganas-jugar-20-horas-seguidas-a-space-marine-2",
       "fuente": "Vida Extra",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-22T09:48:20-03:00",
-      "puntaje": 52,
+      "publicado": "2026-12-22T10:33:11-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Un juez de EE. UU. desestimó la demanda de consumidores que pedían que Sony compartiera reembolsos de aranceles, por lo que no deberá devolver dinero."
+      "resumen": "El autor, fan casual de Warhammer 40K, disfrutó 'Astartes II', sobre cinco marines y una astrópata atrapados en un pecio con tiránidos. Comparte en parte las quejas por su corta duración."
+    },
+    {
+      "id": "da2933290a",
+      "titulo": "Un digno final para una de las trilogías más entretenidas: 'Jumanji: Mundo abierto' es un pasatiempo eficaz donde la comedia funciona mejor que la aventura",
+      "bajada": "Este diciembre hay dos grandes sagas de cine de aventuras que han llegado a su final. La primera en llegar fue 'Dune 3' , una superproducción de Denis Villeneuve cuyo estreno se ha visto un tanto…",
+      "url": "https://www.espinof.com/criticas/digno-final-para-trilogias-entretenidas-jumanji-mundo-abierto-pasatiempo-eficaz-donde-comedia-funciona-mejor-que-aventura",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-22T11:01:15-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "La crítica ve en 'Jumanji: Mundo abierto', que llega a cines el 25 de diciembre, la entrega más floja de la trilogía. Es un entretenimiento correcto donde la comedia funciona mejor que la aventura."
+    },
+    {
+      "id": "6c653b250e",
+      "titulo": "Texas aprueba tarifas eléctricas que impactan a mineros de BTC",
+      "bajada": "🆕 Texas aprueba nuevas tarifas de transmisión que exigen pagos fijos a mineros de Bitcoin y centros de datos de IA conectados a la red ERCOT.",
+      "url": "https://news.bit2me.com/texas-aprueba-tarifas-electricas-mineros-btc-ia/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T10:00:21-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b7498abe65",
+      "titulo": "México aprueba con condiciones la fusión de las aerolíneas Volaris y Viva Aerobus",
+      "bajada": "Las dos mayores aerolíneas low cost del país deberán cumplir exigencias en precios, conectividad y empleo para integrarse bajo Grupo Más Vuelos.",
+      "url": "http://www.df.cl/internacional/economia/mexico-aprueba-con-condiciones-la-fusion-de-las-aerolineas-volaris-y-viva",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-22T12:15:20-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "La Comisión Antimonopolio de México aprobó la fusión de Volaris y Viva Aerobus con condiciones de precios, oferta, conectividad y empleo. Ambas quedarán bajo Grupo Más Vuelos."
     },
     {
       "id": "d2b147e21b",
@@ -659,9 +678,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-22T08:04:49-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un usuario dice haber recuperado un portátil bloqueado por BitLocker con GPT-6.3 Astra, que reconstruyó la configuración de arranque sin romper el cifrado. No es un método universal."
     },
     {
       "id": "6208eb5a84",
@@ -672,25 +691,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T10:34:54-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Los bancarios piden al Banco Central de Argentina extenderles el asueto del 24 y 31 de diciembre dado al sector público, que el decreto los excluye. Dicen que la banca digital cubriría el servicio."
-    },
-    {
-      "id": "2be7430899",
-      "titulo": "Arenas enfrenta primera prueba legislativa: contener rechazo de la derecha a inyección de recursos para TVN",
-      "bajada": "Los aportes a TVN, incorporados en el proyecto de Reajuste del Sector Público, abrieron un flanco de resistencia en la derecha. Por ello, la principal misión del vocero será evitar un nuevo desbande…",
-      "url": "https://www.latercera.com/politica/noticia/arenas-enfrenta-primera-prueba-legislativa-contener-rechazo-de-la-derecha-a-inyeccion-de-recursos-para-tvn/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Cooperativa",
-        "Diario Financiero"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-21T16:00:00-03:00",
       "puntaje": 45,
       "destacada": false,
-      "resumen": "El ministro Arenas busca contener el rechazo de parte de la derecha a los US$15 millones para TVN en el reajuste del sector público; si cae, el proyecto iría a comisión mixta."
+      "resumen": "Los bancarios piden al Banco Central de Argentina extenderles el asueto del 24 y 31 de diciembre dado al sector público, que el decreto los excluye. Dicen que la banca digital cubriría el servicio."
     }
   ]
 }
