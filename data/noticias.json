@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T16:21:51-03:00",
+  "actualizado": "2026-12-23T17:21:43-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -11,16 +11,32 @@
       "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "otras_fuentes": [
-        "DW Español",
         "Espinof",
         "Fotogramas",
-        "El País América",
         "3DJuegos",
+        "El País América",
         "Diario Financiero"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T22:51:56-03:00",
-      "puntaje": 90,
+      "puntaje": 87,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a49434d611",
+      "titulo": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
+      "bajada": "El Gobierno francés modificó el calendario de las elecciones presidenciales de 2027, cuya primera vuelta se celebrará el 11 de abril y la segunda el 25 de abril, una semana antes de las fechas…",
+      "url": "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "El País América",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T12:35:03-03:00",
+      "puntaje": 86,
       "destacada": true,
       "resumen": ""
     },
@@ -36,23 +52,23 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T20:50:09-03:00",
-      "puntaje": 76,
+      "puntaje": 80,
       "destacada": true,
       "resumen": "El Gobierno entregó la vocería de la emergencia por Los Bronces al ministro Mas, pero persisten señales contradictorias entre autoridades y críticas al manejo."
     },
     {
-      "id": "8857a32ade",
-      "titulo": "Francia adelanta sus elecciones presidenciales de 2027 al 11 y 25 de abril",
-      "bajada": "Con las fechas originales, la segunda vuelta habría ocurrido un día después de las tradicionales marchas sindicales del 1 de mayo en Francia, algo que generó preocupaciones entre los críticos.",
-      "url": "http://www.df.cl/internacional/politica/francia-adelanta-sus-elecciones-presidenciales-de-2027-al-11-y-25-de-abril",
-      "fuente": "Diario Financiero",
+      "id": "38d7882601",
+      "titulo": "En directo: Zelenski arremete contra la \"estúpida maldad\" de Rusia tras una oleada de ataques previa al alto el fuego",
+      "bajada": "El presidente ucraniano, Volodímir Zelenski, arremetió el miércoles contra Rusia tras el lanzamiento de cerca de 30 misiles balísticos en un ataque que se prolongó durante horas, dos días antes del…",
+      "url": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
+      "fuente": "France 24",
       "otras_fuentes": [
-        "El País América",
-        "DW Español"
+        "DW Español",
+        "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T13:19:59-03:00",
-      "puntaje": 76,
+      "publicado": "2026-12-23T10:30:04-03:00",
+      "puntaje": 78,
       "destacada": true,
       "resumen": ""
     },
@@ -68,22 +84,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-23T05:13:00-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "fb8ab44e00",
-      "titulo": "Sernageomin ordena clausura de Los Bronces hasta que cumplan exigencias solicitadas",
-      "bajada": "El ministro de Minería, Daniel Mas, afirmó que \"Sernageomin decide clausurar la operación de la mina por seguridad hasta que se cumplan todas las disposiciones que había impuesto para operar con…",
-      "url": "https://www.latercera.com/pulso/noticia/sernageomin-ordena-clausura-de-los-bronces-hasta-que-cumplan-exigencias-solicitadas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T15:37:13-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -98,22 +99,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T20:20:07-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Expertos advierten riesgos de la IA de uso dual civil-militar: filtraciones de datos de defensa y ataques a infraestructura compartida. Piden separar servidores, datos y modelos."
     },
     {
-      "id": "f21a667c3a",
-      "titulo": "Dejan Soskic, candidato a primer ministro en Serbia",
-      "bajada": "El economista y exgobernador del Banco Central Dejan Soskic es el elegido para encabezar el nuevo Gobierno serbio, tras la histórica victoria electoral del movimiento estudiantil contra la corrupción.",
-      "url": "https://www.dw.com/es/dejan-soskic-candidato-a-primer-ministro-en-serbia/a-80288045?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "7091d0417e",
+      "titulo": "Bloqueos de calles en Beirut por protestas de seguidores de Hezbolá",
+      "bajada": "La muerte de un simpatizante de Hezbolá aviva las protestas contra el Gobierno libanés. Los manifestantes bloquean carreteras en Beirut mientras crece la presión sobre las autoridades para desarmar…",
+      "url": "https://www.dw.com/es/bloqueos-de-calles-en-beirut-por-protestas-de-seguidores-de-hezbolá/a-80286121?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [
-        "El País América"
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T11:12:00-03:00",
-      "puntaje": 72,
+      "publicado": "2026-12-23T08:27:00-03:00",
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -128,9 +129,37 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:27:52-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "Kast postergó su visita a Isla de Pascua para seguir desde Santiago la crisis por los derrames de Los Bronces, que mantiene en alerta sanitaria a la Región Metropolitana."
+    },
+    {
+      "id": "80eb44647c",
+      "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
+      "bajada": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia.",
+      "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T12:08:05-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4fd48324a2",
+      "titulo": "Por el Mapocho se protesta en el Támesis: manifestantes llegan a la matriz de Anglo American en Londres",
+      "bajada": "Más de 70 personas se instalaron a las afueras de las oficinas, grupo que incluyó tanto a chilenos como a ambientalistas británicos.",
+      "url": "http://www.df.cl/empresas/medio-ambiente/por-el-mapocho-se-protesta-en-el-tamesis-manifestantes-llegan-a-la-matriz",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T17:21:04-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "Más de 70 personas, en su mayoría chilenos, protestaron frente a la sede de Anglo American en Londres por la contaminación del río Mapocho."
     },
     {
       "id": "e124f425ed",
@@ -143,23 +172,34 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-23T10:24:13-03:00",
-      "puntaje": 69,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Según Bloomberg Intelligence, las bolsas latinoamericanas rinden en promedio 1,5% en el rally navideño, frente a 0,5% en EE.UU. El S&P 500 acumula tres años seguidos de pérdidas en ese periodo."
     },
     {
-      "id": "645bf4a936",
-      "titulo": "Al menos cinco muertos en un ataque ruso a un barrio histórico de Kiev",
-      "bajada": "Rusia y Ucrania intensifican sus ataques poco antes de que entre en vigor el alto el fuego navideño de dos días.",
-      "url": "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T14:00:00-03:00",
-      "puntaje": 69,
-      "destacada": true,
+      "id": "b83b407204",
+      "titulo": "Pasajeros durmiendo a la intemperie y más de 50 buses por día, paso fronterizo de Colchane al borde del colapso en vísperas de Navidad",
+      "bajada": "El aumento de viajeros desde Bolivia, las restricciones horarias y una falla en un equipo de inspección del SAG complicaron el ingreso a Chile por Tarapacá. Transportistas denuncian cobros de hasta…",
+      "url": "http://www.df.cl/regiones/tarapaca/mas-de-50-buses-en-un-dia-y-pasajeros-durmiendo-a-la-intemperie-el-colapso",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T17:07:22-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b290a192de",
+      "titulo": "\"Mercado a un Metro\" despliega ferias navideñas en 27 estaciones con productos hechos a mano",
+      "bajada": "Eduardo Martínez, subgerente de Relaciones con la Comunidad de Metro de Santiago , detalló en Cooperativa cómo el proyecto \"Mercado a un Metro\" ofrece ferias navideñas para emprendedores en 27…",
+      "url": "https://www.cooperativa.cl/noticias/economia/pymes/mercado-a-un-metro-despliega-ferias-navidenas-en-27-estaciones-con/2026-12-23/165038.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T16:50:38-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -171,7 +211,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T18:53:53-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "El Senado aprobó por unanimidad un acuerdo que pide a Kast exigir reparación e indemnizaciones por los vertimientos de Anglo American en Los Bronces."
     },
@@ -184,9 +224,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La diputada Ramírez (PDG) dijo en comisión que la ministra Toledo había renunciado, dato falso entregado por una asesora de su bancada. La comisión investiga la crisis de Los Bronces."
     },
     {
       "id": "b0b37be96d",
@@ -199,20 +239,59 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:50:24-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4fd48324a2",
-      "titulo": "Por el Mapocho se protesta en el Támesis: manifestantes llegan a la matriz de Anglo American en Londres",
-      "bajada": "Más de 70 personas se instalaron a las afueras de las oficinas, grupo que incluyó tanto a chilenos como a ambientalistas británicos.",
-      "url": "http://www.df.cl/empresas/medio-ambiente/por-el-mapocho-se-protesta-en-el-tamesis-manifestantes-llegan-a-la-matriz",
+      "id": "c9b4b3a8fd",
+      "titulo": "Emiratos Árabes Unidos se deshace de su participación en criptomonedas vinculadas a Trump",
+      "bajada": "Un aporte inicial de US$ 500 millones de EAU en la firma cripto de Trump pasa a fines benéficos bajo supervisión de Tom Harkin.",
+      "url": "http://www.df.cl/internacional/economia/emiratos-arabes-unidos-se-deshace-de-su-participacion-en-criptomonedas",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T16:07:49-03:00",
-      "puntaje": 65,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T16:43:33-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "64259a36e3",
+      "titulo": "Gobierno de Milei concluye la privatización de la empresa de agua AySA y exige inversiones de US$ 2.000 millones en cinco años",
+      "bajada": "La firma de agua y saneamiento fue adjudicada por US$ 340 millones a un consorcio por 30 años, prorrogables por otros 10.",
+      "url": "http://www.df.cl/internacional/politica/gobierno-de-milei-concluye-la-privatizacion-de-la-empresa-de-agua-aysa-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T16:30:15-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b7f93204da",
+      "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
+      "bajada": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA. Un fallo detectado en la aplicación oficial provoca que Windows destine múltiples…",
+      "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T17:01:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "53ddd583ab",
+      "titulo": "Nissan sube más de un 10% por las negociaciones con Honda y Toyota",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/toyota-y-nissan-negocian-suministro-de-motores-hibridos-y-alianza-de-capital-3973862",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T14:47:32-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -225,46 +304,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T15:00:19-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "El diputado republicano fue elegido presidente por 7 votos contra 6 en la comisión sobre el derrame ácido de Los Bronces. Esperan recibir a la ministra del Medio Ambiente y a Orrego."
     },
     {
-      "id": "68a6f2c5c7",
-      "titulo": "Inspecciones desde Biobío para fruta fresca que se exporta a Estados Unidos crece 28,6% en el inicio de la temporada 2026-2027",
-      "bajada": "El sitio SAG/USDA-Aphis/Frutas de Chile instalado en Cabrero ya supera las 903 mil cajas revisadas, donde los arándanos continúan liderando los despachos a Norteamérica. Pese al buen inicio, la…",
-      "url": "http://www.df.cl/regiones/inspecciones-desde-biobio-para-fruta-fresca-que-se-exporta-a-estados-unidos",
-      "fuente": "Diario Financiero",
+      "id": "0745535ff2",
+      "titulo": "Resumen cripto del 23 de diciembre: jornada en verde, Near Protocol +7 %",
+      "bajada": "🆕 Jornada en verde: 9 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,08%) y Bitcoin gana un 3,94% hasta 44.1…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-23/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T15:38:04-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f5b037daa6",
-      "titulo": "Dólar cierra con leve baja mientras el petróleo cae fuerte y agentes revisan los últimos datos de inflación en EEUU",
-      "bajada": "Si bien un indicador del dólar global ganó terreno, el precio del crudo Brent retrocedía 3,6%. El tipo de cambio chileno venía de subir con fuerza este martes, afectado por la crisis que se originó…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-nhvjy",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T16:09:05-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "85d20c793a",
-      "titulo": "IPSA borra sus alzas del día en la subasta de cierre y termina plano aun cuando el petróleo sufre una fuerte caída",
-      "bajada": "La bolsa chilena venía de cerrar este martes con un leve repunte de último minuto, en medio de bajos montos transados. Los flujos siguieron débiles hoy, de cara al cierre anticipado de este jueves y…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-p3cmy",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T16:17:16-03:00",
-      "puntaje": 63,
+      "categoria": "cripto",
+      "publicado": "2026-12-23T17:00:16-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -279,20 +332,46 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-23T12:05:02-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Wall Street cerrará tres horas antes el 24 de diciembre y no operará el 25. Los mercados retomarán la actividad el domingo 27 por la noche."
     },
     {
-      "id": "e0bbd2e9fc",
-      "titulo": "Asilo y ciudadanía: cómo ha cambiado Europa para los migrantes",
-      "bajada": "Las normas de asilo, retorno y acceso a la ciudadanía se endurecen en varios países europeos. DW analiza qué perspectivas tienen hoy los migrantes en los distintos países de la UE.",
-      "url": "https://www.dw.com/es/asilo-y-ciudadanía-cómo-ha-cambiado-europa-para-los-migrantes/a-80288764?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "d8dfb59681",
+      "titulo": "Regulador minero de Chile amplía el cierre de la mina de cobre de Anglo American",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/regulador-minero-de-chile-amplia-el-cierre-de-la-mina-de-cobre-de-anglo-american-3973888",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T14:59:00-03:00",
-      "puntaje": 61,
+      "categoria": "acciones",
+      "publicado": "2026-12-23T16:08:03-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "70f2e05cff",
+      "titulo": "Lo de Forza Horizon 6 es impresionante. Ha alcanzado un gran logro en Steam y no es el único juego que cierra el 2026 con motivos para descorchar el champán",
+      "bajada": "Playground Games tiene buenos motivos para celebrar una fiesta. Forza Horizon 6 ha gozado de un rendimiento comercial tan espectacular que ha logrado establecerse como el videojuego de 2026 que más…",
+      "url": "https://www.3djuegos.com/juegos/forza-horizon-6/noticias/forza-horizon-6-impresionante-ha-alcanzado-gran-logro-steam-no-unico-juego-que-cierra-2026-motivos-para-descorchar-champan",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T17:00:27-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d4ef7629a7",
+      "titulo": "Rockstar Games explica el final de GTA 6",
+      "bajada": "ATENCIÓN SPOILERS : este post contiene detalles acerca del tramo final de GTA 6. Si eres de los que ha llegado hasta el final de GTA 6 seguro que eres consciente de que la aventura de Rockstar Game…",
+      "url": "https://www.vidaextra.com/accion/rockstar-games-explica-final-gta-6",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T17:00:27-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -305,9 +384,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T15:42:38-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Almonty subió cerca de 15% tras confirmar que la mina Sangdong opera de forma estable las 24 horas. Próximos hitos: la Fase II en 2027 y la restricción al tungsteno chino en defensa de EE.UU."
     },
     {
       "id": "c7c1f9a9eb",
@@ -318,9 +397,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La sonda OSIRIS-APEX, rumbo al asteroide Apofis, observó la Tierra desde 16 millones de km y detectó más infrarrojo por el reflejo solar en el mar. Llegará a Apofis en 2029."
     },
     {
       "id": "6b299608af",
@@ -331,7 +410,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:30-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Richard Gere contó, por el reestreno de «Días del cielo», que se enamoró de su compañera de reparto Brooke Adams antes de filmar la película."
+    },
+    {
+      "id": "670b431aed",
+      "titulo": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
+      "bajada": "Standard Chartered está a punto de entrar en el top cinco de bancos con servicios de activos digitales en el BeInCrypto 100 Live Index, habiendo cerrado casi el 90% de la brecha en solo 22 días. El…",
+      "url": "https://es.beincrypto.com/standard-chartered-principales-5-bancos-cripto-recortes-empleo/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T15:52:38-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -344,9 +436,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T16:00:22-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La SEC indicó que ciertos préstamos DeFi autónomos, sin control central, no requieren registro de valores. Los protocolos con administradores o claves siguen sujetos a registro."
     },
     {
       "id": "25b46e62ce",
@@ -357,46 +449,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T16:16:27-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
     },
     {
-      "id": "29638f3d5d",
-      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
-      "bajada": "Aún no hemos terminado 2026, pero el CES 2027 ya asoma a la vuelta de la esquina. Aunque la gran mayoría de fabricantes se guardan sus novedades hasta entonces, también es que nos den algunas…",
-      "url": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T15:16:28-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
-    },
-    {
-      "id": "53e5b7d031",
-      "titulo": "Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra",
-      "bajada": "Antonio Banderas en estado puro. Siete años después se estrenó una secuela también exitosa que será emitida justo a continuación",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238626/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0a6e541b5c",
-      "titulo": "Ir a Corleone por 'El Padrino' y acabar con 500 euros menos. El alcalde de la ciudad siciliana está hasta el gorro de los turistas cinéfilos",
-      "bajada": "¡Mamma mia! Benvenuti a Corleone, una pequeña ciudad cerca de Palermo, en la bella Sicilia, repleta de iglesias y cataratas, arte, cultura, comida y tradición. Es más: cerca está plagada de…",
-      "url": "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
+      "id": "c4d9e136e8",
+      "titulo": "Marvel acaba de convertir uno de los momentos más felices de 'Endgame' en el origen de la gran tragedia de 'Vengadores: Doomsday' y no se lo voy a perdonar",
+      "bajada": "El final de ' Vengadores: Endgame ' parecía intocable. Después de más de una década acompañando a Steve Rogers en el Universo Cinematográfico de Marvel, los espectadores le dijimos adiós al Capitán…",
+      "url": "https://www.espinof.com/estrenos/marvel-acaba-convertir-uno-momentos-felices-endgame-origen-gran-tragedia-vengadores-doomsday-no-se-voy-a-perdonar",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-23T16:30:25-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -411,9 +477,48 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T08:21:05-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Un estudio de METR concluye que los controles internos de Anthropic no bastan para detectar agentes de IA que podrían sabotear su supervisión sin ser vistos."
+    },
+    {
+      "id": "29638f3d5d",
+      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
+      "bajada": "Aún no hemos terminado 2026, pero el CES 2027 ya asoma a la vuelta de la esquina. Aunque la gran mayoría de fabricantes se guardan sus novedades hasta entonces, también es que nos den algunas…",
+      "url": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T15:16:28-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
+    },
+    {
+      "id": "53e5b7d031",
+      "titulo": "Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra",
+      "bajada": "Antonio Banderas en estado puro. Siete años después se estrenó una secuela también exitosa que será emitida justo a continuación",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238626/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T16:00:00-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "La máscara del zorro (1998) reunió a más de 4 millones de espectadores en España. Hoy la emite AXN Movies a las 23:53 y la repetirá el sábado 26 a las 12:10."
+    },
+    {
+      "id": "0a6e541b5c",
+      "titulo": "Ir a Corleone por 'El Padrino' y acabar con 500 euros menos. El alcalde de la ciudad siciliana está hasta el gorro de los turistas cinéfilos",
+      "bajada": "¡Mamma mia! Benvenuti a Corleone, una pequeña ciudad cerca de Palermo, en la bella Sicilia, repleta de iglesias y cataratas, arte, cultura, comida y tradición. Es más: cerca está plagada de…",
+      "url": "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T16:00:29-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El alcalde de Corleone multará con 500 euros a turistas que se tomen selfies ante las tumbas de mafiosos, incluso en tours. 'El Padrino' no se rodó allí."
     },
     {
       "id": "775a59c5a8",
@@ -424,9 +529,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:32:08-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un paper de Anthropic sobre proteger Bitcoin de la computación cuántica subió BTC 9% el 22 de diciembre, hasta USD 49.000. El alza duró horas y volvió a rondar USD 46.000."
     },
     {
       "id": "669a199e32",
@@ -437,7 +542,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T14:18:03-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
     },
@@ -450,9 +555,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T15:30:27-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El remake de KOTOR no llegará a Game Pass el día del estreno, según Saber Interactive. El logo apareció en un tráiler filtrado y el CEO dice no saber cómo ocurrió."
     },
     {
       "id": "e9d237fdf5",
@@ -463,22 +568,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T14:47:59-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Una filtración de Evan Blass muestra el posible Moto G88, sucesor del G87, con un módulo de cámara cuadrado y metálico. Aún no hay especificaciones."
-    },
-    {
-      "id": "a92c765c08",
-      "titulo": "Los retiros por temor a ciberataques comienzan a agotar billetes en bancos",
-      "bajada": "De los cajeros vacíos a los rescates financieros: las amenazas digitales abren un debate sobre quién termina asumiendo los daños. La nota Los retiros por temor a ciberataques comienzan a agotar…",
-      "url": "https://www.criptonoticias.com/finanzas/retiros-temor-ciberataques-comienzan-a-agotar-billetes-bancos/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T14:53:39-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Tras una recomendación del Gobierno de Canadá de tener efectivo en casa por riesgo de ciberataques, bancos de varios países vieron escasez de billetes. Los incidentes informados al BCE se duplicaron."
     },
     {
       "id": "fc9587086a",
@@ -489,7 +581,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T15:29:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -502,110 +594,19 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T15:30:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "759e16baf4",
-      "titulo": "Una investigación de Forbes señala que 'Vengadores: Doomsday' podría haber costado más de 1.250 millones: si es correcto, necesita una de las mayores recaudaciones de la historia para ser rentable",
-      "bajada": "\"Varios documentos corporativos, junto con una reveladora orden judicial\" han permitido llevar a cabo una estimación",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238597/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T15:30:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "87ab6801e3",
-      "titulo": "PlayStation celebra la Navidad con ofertas. Varios juegos físicos de PS5 reciben un descuento, pero por tiempo limitado",
-      "bajada": "Si te falta comprar el regalo de Navidad para un familiar que disfruta de los videojuegos (o simplemente quieres hacerte un 'auto-regalo' para celebrar todo lo que has logrado en 2026), la nueva…",
-      "url": "https://www.3djuegos.com/ps5/noticias/playstation-celebra-navidad-ofertas-varios-juegos-fisicos-ps5-reciben-descuento-tiempo-limitado",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T14:46:26-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "PlayStation rebaja entre 20 y 40 euros juegos físicos de PS5, como God of War Ragnarök y Astro Bot, y 30 euros el DualSense Edge. La oferta dura hasta el 5 de enero de 2027."
-    },
-    {
-      "id": "2f988186b6",
-      "titulo": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
-      "bajada": "El mercado proyecta un dólar cercano a los COP$3.500 al cierre de 2027, pero la suficiencia del ajuste fiscal, las tasas de interés en EE. UU. y los precios del petróleo podrían encarecer la divisa.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/dolar-en-colombia-en-2027-tras-la-ley-de-rescate-cuanto-proyectan-los-analistas-y-de-que-depende-que-suba/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T13:21:44-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Analistas proyectan que el dólar cierre 2027 cerca de COP$3.528, un alza leve frente a 2026. Su rumbo dependerá del ajuste fiscal, las tasas de EE. UU. y el petróleo."
-    },
-    {
-      "id": "96bf698533",
-      "titulo": "La Ley de Propiedad Horizontal lo deja claro: el artículo que indica el número mínimo de juntas que cada comunidad de vecinos debe celebrar al año",
-      "bajada": "En las convocatorias de las juntas de vecinos es habitual encontrar dos horas de inicio separadas por treinta minutos. El motivo está en el artículo 16 de la Ley de Propiedad Horizontal . Si a la…",
-      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-deja-claro-articulo-que-indica-numero-minimo-juntas-que-cada-comunidad-vecinos-debe-celebrar-al-ano",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T14:00:29-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "La ley exige al menos una junta anual para aprobar cuentas y presupuesto. Si el presidente no convoca una extraordinaria, el 25% de propietarios o de cuotas puede pedirla."
-    },
-    {
-      "id": "55e9f4e14e",
-      "titulo": "El anime Sekiro: No Defeat recibe nuevo tráiler antes de su lanzamiento en enero",
-      "bajada": "Crunchyroll ha confirmado la fecha de lanzamiento de Sekiro: No Defeat. Leer más",
-      "url": "https://www.eurogamer.es/el-anime-sekiro-no-defeat-recibe-nuevo-trailer-antes-de-su-lanzamiento-en-enero",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T14:17:30-03:00",
       "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Valor de Ley, remake de los Coen, tiene 95% en Rotten Tomatoes frente a 88% del original con John Wayne. Fue nominada a diez Oscar sin ganar."
     },
     {
-      "id": "a5a3829454",
-      "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-      "bajada": "La Agencia Tributaria ha ingresado más de 330.000 millones hasta el undécimo mes del año y calcula que ha dejado de recaudar 4.000 millones por las ayudas en carburantes, gas y luz",
-      "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T12:49:22-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5e8cebd45b",
-      "titulo": "Grayscale propone una ruta para reducir los riesgos cuánticos de Bitcoin",
-      "bajada": "El informe de la empresa detalla cuatro fases de migración criptográfica para el protocolo y prevé especificaciones completas para enero de 2027. La nota Grayscale propone una ruta para reducir los…",
-      "url": "https://www.criptonoticias.com/tecnologia/grayscale-propone-ruta-reducir-riesgos-cuanticos-bitcoin/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T13:49:14-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Grayscale plantea cuatro fases para proteger bitcoin de la computación cuántica. Quienes tienen autocustodia pueden actuar hoy; las especificaciones llegan a fines de enero de 2027."
-    },
-    {
-      "id": "e9b67fb728",
-      "titulo": "Los precios del petróleo caerán en 2027 ante posible fin del conflicto de Medio Oriente, según proyectan los bancos de Wall Street",
-      "bajada": "Los analistas prevén una mayor oferta de crudo, pero una persistente escasez de capacidad de refinado.",
-      "url": "http://www.df.cl/internacional/ft/los-precios-del-petroleo-caeran-en-2027-ante-posible-fin-del-conflicto-de",
+      "id": "c482583cce",
+      "titulo": "Trump evalúa vetar las restricciones a los chips aprobadas por el Congreso de EEUU mientras China estudia represalias",
+      "bajada": "El mandatario tiene hasta el 1 de enero para pronunciarse sobre la legislación, aprobada por unanimidad en el Capitolio, en momentos en que se acerca el vencimiento de la tregua comercial entre…",
+      "url": "http://www.df.cl/internacional/economia/trump-evalua-vetar-las-restricciones-a-los-chips-aprobadas-por-el-congreso",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-23T15:45:34-03:00",
+      "publicado": "2026-12-23T16:43:44-03:00",
       "puntaje": 52,
       "destacada": false,
       "resumen": ""
@@ -619,7 +620,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T14:33:28-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Mirosevic convocó a la Comisión de Constitución para el 24 de diciembre y despachar el proyecto que exime a las policías de las notificaciones judiciales, pese a críticas del oficialismo."
     },
@@ -632,7 +633,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T11:02:57-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Herramientas de IA ya graban, transcriben y resumen reuniones sin intervención humana. Exigen revisar la precisión y cuidar la privacidad; lo próximo serán agentes que ejecuten tareas."
     },
@@ -645,7 +646,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:47:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
     },
@@ -658,7 +659,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T10:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Meta lanzó Muse Network: los agentes de IA de personas cercanas pueden comparar calendarios y coordinar planes, y cada usuario decide qué datos ve cada conexión. Meta admite riesgo de engaños."
     },
@@ -671,7 +672,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
     },
@@ -684,7 +685,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T05:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     }
