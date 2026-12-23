@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T14:21:48-03:00",
+  "actualizado": "2026-12-23T14:51:04-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -15,15 +15,31 @@
         "Espinof",
         "Fotogramas",
         "El País América",
-        "3DJuegos",
         "Diario Financiero",
-        "SensaCine"
+        "3DJuegos"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T22:51:56-03:00",
-      "puntaje": 97,
+      "puntaje": 95,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "a49434d611",
+      "titulo": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
+      "bajada": "El Gobierno francés modificó el calendario de las elecciones presidenciales de 2027, cuya primera vuelta se celebrará el 11 de abril y la segunda el 25 de abril, una semana antes de las fechas…",
+      "url": "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "El País América",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T12:35:03-03:00",
+      "puntaje": 90,
+      "destacada": true,
+      "resumen": "El Elíseo adelantó una semana las presidenciales de 2027: primera vuelta el 11 de abril y segunda el 25, para no coincidir con las movilizaciones del 1 de mayo."
     },
     {
       "id": "a54da415de",
@@ -40,9 +56,25 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-22T16:00:20-03:00",
-      "puntaje": 90,
+      "puntaje": 88,
       "destacada": true,
       "resumen": "Bitcoin subió 2,1% y superó los 45.000 dólares con el rally tecnológico, tras la apertura de Trump a vender chips a China. Los ETF siguen acumulando salidas de capital."
+    },
+    {
+      "id": "38d7882601",
+      "titulo": "En directo: Zelenski arremete contra la \"estúpida maldad\" de Rusia tras una oleada de ataques previa al alto el fuego",
+      "bajada": "El presidente ucraniano, Volodímir Zelenski, arremetió el miércoles contra Rusia tras el lanzamiento de cerca de 30 misiles balísticos en un ataque que se prolongó durante horas, dos días antes del…",
+      "url": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T10:30:04-03:00",
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "435d6b7b69",
@@ -56,7 +88,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T20:50:09-03:00",
-      "puntaje": 80,
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
@@ -71,7 +103,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:27:52-03:00",
-      "puntaje": 74,
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
     },
@@ -86,24 +118,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T16:00:06-03:00",
-      "puntaje": 73,
+      "puntaje": 71,
       "destacada": true,
       "resumen": "El dólar subió $11,45 y cerró en $1.017,20, borrando la caída de tres días. El Brent avanzó 3,19% a US$93,4 el barril y el WTI, 2,71%, a US$83."
-    },
-    {
-      "id": "a5c4ea5cd3",
-      "titulo": "Ucrania celebra la Navidad entre alertas aéreas y amenazas de ataques rusos",
-      "bajada": "Ucrania se prepara para celebrar la Navidad en medio de los ataques rusos. En Zaporiyia, un árbol navideño fue protegido con una red antidrones, mientras que en Kiev los habitantes intentan mantener…",
-      "url": "https://www.france24.com/es/video/20261222-ucrania-celebra-la-navidad-entre-alertas-a%C3%A9reas-y-amenazas-de-ataques-rusos",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-22T17:24:31-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "86794a4dcf",
@@ -116,37 +133,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T18:53:53-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a49434d611",
-      "titulo": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
-      "bajada": "El Gobierno francés modificó el calendario de las elecciones presidenciales de 2027, cuya primera vuelta se celebrará el 11 de abril y la segunda el 25 de abril, una semana antes de las fechas…",
-      "url": "https://www.france24.com/es/francia/20261223-francia-adelanta-las-presidenciales-de-2027-para-evitar-coincidir-con-el-1-de-mayo",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T12:35:03-03:00",
       "puntaje": 71,
-      "destacada": true,
-      "resumen": "El Elíseo adelantó una semana las presidenciales de 2027: primera vuelta el 11 de abril y segunda el 25, para no coincidir con las movilizaciones del 1 de mayo."
-    },
-    {
-      "id": "c7b0ab82ec",
-      "titulo": "¿Cómo operará Wall Street el 24 y 25 de diciembre? Así funcionarán el S&P 500, Nasdaq y Dow Jones",
-      "bajada": "La Bolsa de Nueva York y el Nasdaq reducirán en tres horas su jornada de negociación en Nochebuena. Los cambios también afectarán a los mercados de opciones y las sesiones extendidas.",
-      "url": "https://www.bloomberglinea.com/mercados/como-operara-wall-street-el-24-y-25-de-diciembre-asi-funcionaran-el-sp-500-nasdaq-y-dow-jones/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T12:05:02-03:00",
-      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -162,7 +149,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T22:01:29-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c7b0ab82ec",
+      "titulo": "¿Cómo operará Wall Street el 24 y 25 de diciembre? Así funcionarán el S&P 500, Nasdaq y Dow Jones",
+      "bajada": "La Bolsa de Nueva York y el Nasdaq reducirán en tres horas su jornada de negociación en Nochebuena. Los cambios también afectarán a los mercados de opciones y las sesiones extendidas.",
+      "url": "https://www.bloomberglinea.com/mercados/como-operara-wall-street-el-24-y-25-de-diciembre-asi-funcionaran-el-sp-500-nasdaq-y-dow-jones/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T12:05:02-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -175,7 +177,46 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:56:47-03:00",
-      "puntaje": 66,
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "03de898d8e",
+      "titulo": "Consejeros del Banco Central asumen impacto económico por Los Bronces, pero llaman a priorizar el bienestar de la ciudadanía",
+      "bajada": "Los economistas señalaron que el ente emisor seguirá monitoreando los efectos de la paralización de las faenas en la producción de cobre para incorporarlos en el próximo Informe de Política Monetaria.",
+      "url": "http://www.df.cl/economia-y-politica/macro/consejeros-del-banco-central-anticipan-impacto-economico-por-los-bronces",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T14:37:46-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ad5d3c9520",
+      "titulo": "España conforma el nuevo Poder Legislativo con el PP y Vox a la cabeza",
+      "bajada": "El Congreso de los Diputados y el Senado de España escogieron a sus nuevos dirigentes y posesionaron a sus integrantes después de los resultados de las elecciones del 29 de noviembre. Tanto en la…",
+      "url": "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T14:05:11-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "419fa5d2c3",
+      "titulo": "TDLC sanciona a la ANFP a pagar cerca de $ 1.000 millones a Deportes Santa Cruz por indemnización de perjuicios",
+      "bajada": "El tribunal acogió parcialmente la demanda del club de la Región de O'Higgins por los perjuicios derivados del cobro de una cuota de inscripción para competir en Primera B, declarado contrario a la…",
+      "url": "http://www.df.cl/empresas/industria/tdlc-sanciona-a-la-anfp-a-pagar-cerca-de-1-000-millones-a-deportes-santa",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T14:16:40-03:00",
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
@@ -191,7 +232,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-23T05:30:00-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "Clint Eastwood murió a los 96 años. Spielberg, Schwarzenegger, Morgan Freeman y otras figuras lo despiden en redes, destacando su talento y su calidez humana."
     },
@@ -204,46 +245,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:30:42-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "03de898d8e",
-      "titulo": "Consejeros del Banco Central asumen impacto económico por Los Bronces, pero llaman a priorizar el bienestar de la ciudadanía",
-      "bajada": "Los economistas señalaron que el ente emisor seguirá monitoreando los efectos de la paralización de las faenas en la producción de cobre para incorporarlos en el próximo Informe de Política Monetaria.",
-      "url": "http://www.df.cl/economia-y-politica/macro/consejeros-del-banco-central-anticipan-impacto-economico-por-los-bronces",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T14:04:35-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ad5d3c9520",
-      "titulo": "España conforma el nuevo Poder Legislativo con el PP y Vox a la cabeza",
-      "bajada": "El Congreso de los Diputados y el Senado de España escogieron a sus nuevos dirigentes y posesionaron a sus integrantes después de los resultados de las elecciones del 29 de noviembre. Tanto en la…",
-      "url": "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T14:05:11-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "419fa5d2c3",
-      "titulo": "TDLC sanciona a la ANFP a pagar cerca de $ 1.000 millones a Deportes Santa Cruz por indemnización de perjuicios",
-      "bajada": "El tribunal acogió parcialmente la demanda del club de la Región de O'Higgins por los perjuicios derivados del cobro de una cuota de inscripción para competir en Primera B, declarado contrario a la…",
-      "url": "http://www.df.cl/empresas/industria/tdlc-sanciona-a-la-anfp-a-pagar-cerca-de-1-000-millones-a-deportes-santa",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T14:16:40-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
@@ -256,7 +258,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:17:52-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -269,7 +271,46 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T13:59:10-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "669a199e32",
+      "titulo": "Gobierno de Milei aclara que no usará el swap con China para el pago de deuda de enero: de donde saldrán los fondos",
+      "bajada": "El Secretario de Finanzas, Federico Furiase, aseguró que no se utilizarán los US$1.788 millones que el Banco Central argentino le solicitó a su par de la República Popular China (PBOC) para los…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T14:18:03-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "65f5ee909f",
+      "titulo": "La plataforma cripto Bitget obtiene la autorización MiCA",
+      "bajada": "La empresa ha sido autorizada por la Autoridad del Mercado Financiero de Austria y ha establecido su sede en Viena",
+      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/la-plataforma-cripto-bitget-obtiene-la-autorizacion-mica.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T14:22:45-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e9d237fdf5",
+      "titulo": "Filtrado el próximo superventas de Motorola con diseño renovado: así es el Moto G88",
+      "bajada": "Motorola prepara cambios interesantes para una de sus líneas de móviles más vendidas, al menos a nivel de apariencia. El conocido filtrador Evan Blass ha compartido una imagen que correspondería al…",
+      "url": "https://hipertextual.com/mobile/filtrado-el-moto-g88-el-proximo-superventas-de-motorola/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T14:47:59-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -284,9 +325,22 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T08:21:05-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
       "resumen": "Un estudio de METR concluye que los controles internos de Anthropic no bastan para detectar agentes de IA que podrían sabotear su supervisión sin ser vistos."
+    },
+    {
+      "id": "7b39dd1c77",
+      "titulo": "Unicat refuerza la prevención de riesgos laborales con una amplia gama de equipos de protección individual",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/unicat-refuerza-la-prevencion-de-riesgos-laborales-con-una-amplia-gama-de-equipos-de-proteccion-individual-3973856",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T14:16:24-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7be077a056",
@@ -297,59 +351,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T13:15:22-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "422a28c678",
-      "titulo": "Megafusión tabacalera: Altria y Japan Tobacco elevan a US$ 38.300 millones su oferta por Imperial Brands",
-      "bajada": "Las compañías ofrecen 40 libras esterlinas por acción, una prima de 32%, y pidieron extender el plazo del 24 de diciembre. Imperial ya rechazó cuatro propuestas anteriores.",
-      "url": "http://www.df.cl/internacional/multinacionales/megafusion-tabacalera-altria-y-japan-tobacco-elevan-a-us-38-300-millones",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T13:44:13-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a6d335d117",
-      "titulo": "Santa Lucía negocia la compra de Medvida Partners de Elliott",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/santa-lucia-negocia-la-compra-de-medvida-partners-de-elliott-3973837",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T13:54:38-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "afafb5b899",
-      "titulo": "La deuda para financiar la IA crecería 40% en 2027 y podría escalar a US$940.000 millones",
-      "bajada": "Morgan Stanley prevé que 2027 marque el pico de emisiones de los gigantes de la nube en este ciclo de inversión, mientras los chips ganan protagonismo como respaldo del financiamiento.",
-      "url": "https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T13:36:17-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "96bf698533",
-      "titulo": "La Ley de Propiedad Horizontal lo deja claro: el artículo que indica el número mínimo de juntas que cada comunidad de vecinos debe celebrar al año",
-      "bajada": "En las convocatorias de las juntas de vecinos es habitual encontrar dos horas de inicio separadas por treinta minutos. El motivo está en el artículo 16 de la Ley de Propiedad Horizontal . Si a la…",
-      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-deja-claro-articulo-que-indica-numero-minimo-juntas-que-cada-comunidad-vecinos-debe-celebrar-al-ano",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T14:00:29-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -362,7 +364,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T13:21:44-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "96bf698533",
+      "titulo": "La Ley de Propiedad Horizontal lo deja claro: el artículo que indica el número mínimo de juntas que cada comunidad de vecinos debe celebrar al año",
+      "bajada": "En las convocatorias de las juntas de vecinos es habitual encontrar dos horas de inicio separadas por treinta minutos. El motivo está en el artículo 16 de la Ley de Propiedad Horizontal . Si a la…",
+      "url": "https://www.genbeta.com/vivienda/ley-propiedad-horizontal-deja-claro-articulo-que-indica-numero-minimo-juntas-que-cada-comunidad-vecinos-debe-celebrar-al-ano",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T14:00:29-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -375,7 +390,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T14:17:30-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -388,7 +403,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T12:49:22-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -401,7 +416,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T13:30:26-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -414,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:42:36-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -427,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:49:14-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -440,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:50:24-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -453,59 +468,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T14:00:28-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "afa61a8081",
-      "titulo": "Más de 1 millón de copias vendidas y una inspiración inesperada. El secreto de este simulador de librerías está en Pokémon",
-      "bajada": "En un momento en el que la vida diaria alcanza ritmos frenéticos, no es raro que alguien sueñe con mudarse a un pequeño pueblo y montar una librería . Esa es la premisa de Tiny Bookshop , un…",
-      "url": "https://www.3djuegos.com/juegos/tiny-bookshop/noticias/1-millon-copias-vendidas-inspiracion-inesperada-secreto-este-simulador-librerias-esta-pokemon",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T14:00:29-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4faa53de0f",
-      "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
-      "bajada": "Nothing podría estar preparando una muy ambiciosa expansión de su catálogo de dispositivos. Un vídeo promocional de la compañía ha revelado los presuntos planes de la compañía para incursionar en…",
-      "url": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T13:13:16-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Un video de Nothing sugiere que en 2027 ampliaría su catálogo con un móvil pequeño, un reloj, un portátil y un plegable. No hay confirmación oficial ni detalles formales todavía."
-    },
-    {
-      "id": "683e2b86be",
-      "titulo": "Cecotec lanza la Cremmaet Cube Stretta: una cafetera superautomática que cabe en cualquier hueco gracias a sus 16,5 cm de ancho",
-      "bajada": "Dar el salto de las cafeteras de cápsulas al café en grano recién molido suele tener un gran freno: el espacio. Las cafeteras superautomáticas tradicionales acostumbran a ser aparatos voluminosos…",
-      "url": "https://www.xataka.com/otros-dispositivos/cecotec-lanza-cremmaet-cube-stretta-cafetera-superautomatica-que-cualquier-hueco-gracias-a-sus-16-5-cm-ancho",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T13:16:28-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Cecotec presentó la cafetera superautomática Cremmaet Cube Stretta, muy angosta, con molinillo y bomba de 19 bares. La versión estándar ya está disponible; la Steam aún no tiene stock."
-    },
-    {
-      "id": "775a59c5a8",
-      "titulo": "El mercado de Bitcoin confía más en Anthropic que en los desarrolladores",
-      "bajada": "Bastó un paper de la empresa detrás de Claude para que el precio de BTC aumentara y recuperara los 47.000 dólares. La nota El mercado de Bitcoin confía más en Anthropic que en los desarrolladores se…",
-      "url": "https://www.criptonoticias.com/mercados/mercado-bitcoin-confia-mas-anthropic-desarrolladores/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T13:32:08-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -518,33 +481,59 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T14:00:28-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "7f94d9cc67",
-      "titulo": "Un camión eléctrico promete baterías de un millón de kilómetros. Es chino y ya ha recorrido 70.000 kilómetros por Europa",
-      "bajada": "El pasado mes de febrero, SuperPanther echaba a andar en Europa . Era la culminación de un trabajo que había comenzado cuatro años antes cuando la start-up se presentó al mundo. Con capital chino…",
-      "url": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
+      "id": "afa61a8081",
+      "titulo": "Más de 1 millón de copias vendidas y una inspiración inesperada. El secreto de este simulador de librerías está en Pokémon",
+      "bajada": "En un momento en el que la vida diaria alcanza ritmos frenéticos, no es raro que alguien sueñe con mudarse a un pequeño pueblo y montar una librería . Esa es la premisa de Tiny Bookshop , un…",
+      "url": "https://www.3djuegos.com/juegos/tiny-bookshop/noticias/1-millon-copias-vendidas-inspiracion-inesperada-secreto-este-simulador-librerias-esta-pokemon",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T14:00:29-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4faa53de0f",
+      "titulo": "¿Nothing rompe el mercado con un portátil y un plegable? La marca podría expandirse a nuevos productos",
+      "bajada": "Nothing podría estar preparando una muy ambiciosa expansión de su catálogo de dispositivos. Un vídeo promocional de la compañía ha revelado los presuntos planes de la compañía para incursionar en…",
+      "url": "https://hipertextual.com/mobile/nothing-podria-lanzar-su-propio-portatil-y-movil-plegable/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T13:13:16-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Un video de Nothing sugiere que en 2027 ampliaría su catálogo con un móvil pequeño, un reloj, un portátil y un plegable. No hay confirmación oficial ni detalles formales todavía."
+    },
+    {
+      "id": "683e2b86be",
+      "titulo": "Cecotec lanza la Cremmaet Cube Stretta: una cafetera superautomática que cabe en cualquier hueco gracias a sus 16,5 cm de ancho",
+      "bajada": "Dar el salto de las cafeteras de cápsulas al café en grano recién molido suele tener un gran freno: el espacio. Las cafeteras superautomáticas tradicionales acostumbran a ser aparatos voluminosos…",
+      "url": "https://www.xataka.com/otros-dispositivos/cecotec-lanza-cremmaet-cube-stretta-cafetera-superautomatica-que-cualquier-hueco-gracias-a-sus-16-5-cm-ancho",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-23T13:00:28-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-23T13:16:28-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "La china SuperPanther, que arma camiones eléctricos en Austria, suma 70.000 km de pruebas en Europa con DHL. Dice que sus baterías LFP durarían 1,2 millones de km y apunta a 1.000 camiones en 2027."
+      "resumen": "Cecotec presentó la cafetera superautomática Cremmaet Cube Stretta, muy angosta, con molinillo y bomba de 19 bares. La versión estándar ya está disponible; la Steam aún no tiene stock."
     },
     {
-      "id": "0c64c9b5ff",
-      "titulo": "El director de 'Obsession' estrena el brutal tráiler de su nueva comedia de terror. Podemos estar tranquilos, porque no decepciona",
-      "bajada": "Al principio de 2026, la mayoría de nosotros no tenía ni la más lejana idea de quién era Curry Barker. De hecho, cuando había alguna noticia sobre su película era definida como \"una de terror…",
-      "url": "https://www.espinof.com/trailers/director-obsession-estrena-brutal-trailer-su-nueva-comedia-terror-podemos-estar-tranquilos-porque-no-decepciona",
-      "fuente": "Espinof",
+      "id": "775a59c5a8",
+      "titulo": "El mercado de Bitcoin confía más en Anthropic que en los desarrolladores",
+      "bajada": "Bastó un paper de la empresa detrás de Claude para que el precio de BTC aumentara y recuperara los 47.000 dólares. La nota El mercado de Bitcoin confía más en Anthropic que en los desarrolladores se…",
+      "url": "https://www.criptonoticias.com/mercados/mercado-bitcoin-confia-mas-anthropic-desarrolladores/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T13:36:54-03:00",
-      "puntaje": 57,
+      "categoria": "cripto",
+      "publicado": "2026-12-23T13:32:08-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -557,7 +546,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:00:23-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Desarrolladores de Bitcoin presentaron Waystone, propuesta poscuántica que elimina el mecanismo Tripwire, criticado por la comunidad, y añade direcciones P2MR de adopción opcional."
     },
@@ -570,9 +559,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T13:16:28-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "PlatinumGames paralizó Project G.G., el juego de Kamiya sobre superhéroes gigantes. Su presidente dijo que no está cancelado, pero no hay nada decidido y priorizan proyectos más pequeños."
+    },
+    {
+      "id": "0c64c9b5ff",
+      "titulo": "El director de 'Obsession' estrena el brutal tráiler de su nueva comedia de terror. Podemos estar tranquilos, porque no decepciona",
+      "bajada": "Al principio de 2026, la mayoría de nosotros no tenía ni la más lejana idea de quién era Curry Barker. De hecho, cuando había alguna noticia sobre su película era definida como \"una de terror…",
+      "url": "https://www.espinof.com/trailers/director-obsession-estrena-brutal-trailer-su-nueva-comedia-terror-podemos-estar-tranquilos-porque-no-decepciona",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T13:36:54-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "44c0bcb0f1",
@@ -583,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T13:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -596,7 +598,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T13:00:28-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Espinof recomienda El Grinch (2000), con Jim Carrey y ganadora del Óscar a mejor maquillaje, como película navideña para quienes no soportan la fecha; está en varias plataformas."
     },
@@ -609,7 +611,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T11:02:57-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Herramientas de IA ya graban, transcriben y resumen reuniones sin intervención humana. Exigen revisar la precisión y cuidar la privacidad; lo próximo serán agentes que ejecuten tareas."
     },
@@ -622,7 +624,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T10:13:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -635,22 +637,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T11:46:28-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Poncle, creador de Vampire Survivors, prepara Jujutsu Kaisen Rumble: Survivaton, con más de 20 personajes. Se confirmaron Panda y Aoi Todo; el lanzamiento será en 2027."
-    },
-    {
-      "id": "325ce2d92c",
-      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
-      "bajada": "Meta estrena Muse Network: tu agente de IA se coordina con los de familia y amigos. Qué comparte, cómo se protege y por qué hay recelos. La noticia Meta lanza Muse Network: los agentes de IA de…",
-      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T10:00:00-03:00",
       "puntaje": 50,
       "destacada": false,
-      "resumen": "Meta lanzó Muse Network: los agentes de IA de personas cercanas pueden comparar calendarios y coordinar planes, y cada usuario decide qué datos ve cada conexión. Meta admite riesgo de engaños."
+      "resumen": "Poncle, creador de Vampire Survivors, prepara Jujutsu Kaisen Rumble: Survivaton, con más de 20 personajes. Se confirmaron Panda y Aoi Todo; el lanzamiento será en 2027."
     },
     {
       "id": "4d6f045a29",
@@ -661,9 +650,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:47:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
+    },
+    {
+      "id": "325ce2d92c",
+      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
+      "bajada": "Meta estrena Muse Network: tu agente de IA se coordina con los de familia y amigos. Qué comparte, cómo se protege y por qué hay recelos. La noticia Meta lanza Muse Network: los agentes de IA de…",
+      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T10:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Meta lanzó Muse Network: los agentes de IA de personas cercanas pueden comparar calendarios y coordinar planes, y cada usuario decide qué datos ve cada conexión. Meta admite riesgo de engaños."
     },
     {
       "id": "01a67a74b7",
@@ -674,7 +676,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
     },
@@ -687,7 +689,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T08:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "OpenAI presentó GPT-6.2 Cyber, que halla fallos en software compilado y firmware, los parchea y verifica los arreglos. Solo tienen acceso clientes selectos de Daybreak Red."
     }
