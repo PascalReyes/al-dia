@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T17:21:43-03:00",
+  "actualizado": "2026-12-23T18:22:12-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -15,11 +15,12 @@
         "Fotogramas",
         "3DJuegos",
         "El País América",
-        "Diario Financiero"
+        "Diario Financiero",
+        "France 24"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T22:51:56-03:00",
-      "puntaje": 87,
+      "puntaje": 97,
       "destacada": true,
       "resumen": ""
     },
@@ -36,7 +37,23 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T12:35:03-03:00",
-      "puntaje": 86,
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": "Francia adelantó una semana las presidenciales de 2027: primera vuelta el 11 de abril y segunda el 25, para que no coincidan con las marchas sindicales del 1 de mayo."
+    },
+    {
+      "id": "645bf4a936",
+      "titulo": "Al menos cinco muertos en un ataque ruso a un barrio histórico de Kiev",
+      "bajada": "Rusia y Ucrania intensifican sus ataques poco antes de que entre en vigor el alto el fuego navideño de dos días.",
+      "url": "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "El País América",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T14:00:00-03:00",
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
@@ -52,23 +69,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T20:50:09-03:00",
-      "puntaje": 80,
+      "puntaje": 79,
       "destacada": true,
       "resumen": "El Gobierno entregó la vocería de la emergencia por Los Bronces al ministro Mas, pero persisten señales contradictorias entre autoridades y críticas al manejo."
     },
     {
-      "id": "38d7882601",
-      "titulo": "En directo: Zelenski arremete contra la \"estúpida maldad\" de Rusia tras una oleada de ataques previa al alto el fuego",
-      "bajada": "El presidente ucraniano, Volodímir Zelenski, arremetió el miércoles contra Rusia tras el lanzamiento de cerca de 30 misiles balísticos en un ataque que se prolongó durante horas, dos días antes del…",
-      "url": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
-      "fuente": "France 24",
+      "id": "9894f3e084",
+      "titulo": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
+      "bajada": "Pekín, la UE y Japón se lanzan contra una nueva regulación de Washington para restringir las exportaciones de semiconductores aprobada en medio del escándalo Nvidia",
+      "url": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "DW Español",
-        "El País América"
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T10:30:04-03:00",
-      "puntaje": 78,
+      "publicado": "2026-12-23T01:30:01-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -84,7 +100,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-23T05:13:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -99,24 +115,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T20:20:07-03:00",
-      "puntaje": 69,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Expertos advierten riesgos de la IA de uso dual civil-militar: filtraciones de datos de defensa y ataques a infraestructura compartida. Piden separar servidores, datos y modelos."
-    },
-    {
-      "id": "7091d0417e",
-      "titulo": "Bloqueos de calles en Beirut por protestas de seguidores de Hezbolá",
-      "bajada": "La muerte de un simpatizante de Hezbolá aviva las protestas contra el Gobierno libanés. Los manifestantes bloquean carreteras en Beirut mientras crece la presión sobre las autoridades para desarmar…",
-      "url": "https://www.dw.com/es/bloqueos-de-calles-en-beirut-por-protestas-de-seguidores-de-hezbolá/a-80286121?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T08:27:00-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "0c1df012ec",
@@ -129,22 +130,59 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:27:52-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Kast postergó su visita a Isla de Pascua para seguir desde Santiago la crisis por los derrames de Los Bronces, que mantiene en alerta sanitaria a la Región Metropolitana."
     },
     {
-      "id": "80eb44647c",
-      "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
-      "bajada": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia.",
-      "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
+      "id": "60175dff00",
+      "titulo": "Informe desde Madrid: Cayetana Álvarez de Toledo es la nueva presidenta del congreso de España",
+      "bajada": "Comienza una nueva legislatura del Parlamento con la elección de Cayetana Álvarez de Toledo, del Partido Popular (PP) como nueva presidenta del Congreso, la tercera autoridad del Estado español…",
+      "url": "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a",
+      "fuente": "France 24",
+      "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T12:08:05-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-23T11:30:05-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f2226d94e0",
+      "titulo": "Asenav realiza botadura del RAstar 3200W, el primer remolcador escolta que el astillero chileno construye para SAAM Towage",
+      "bajada": "Tras siete meses de trabajo, el RAstar 3200W tocó por primera vez las aguas del río Calle Calle y dio inicio a la etapa final de su construcción. La embarcación, de 32 metros de eslora, se…",
+      "url": "http://www.df.cl/regiones/los-rios/empresas/remolcador-escolta-construido-en-asenav-tendra-como-destino-puertos-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T17:59:06-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "85d20c793a",
+      "titulo": "IPSA borra sus alzas del día en la subasta de cierre y termina plano aun cuando el petróleo sufre una fuerte caída",
+      "bajada": "Los flujos siguieron débiles hoy, de cara al cierre anticipado de este jueves y el feriado del día siguiente por Navidad. Al cierre de Wall Street, el Nasdaq recuperó 1,1%, el S&P 500 aumentó 0,8% y…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-p3cmy",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T18:11:04-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9c60779b60",
+      "titulo": "Enap reporta alza en el precio de las gasolinas y caída en el valor del diésel a partir de este jueves",
+      "bajada": "De acuerdo con el informe de precios de la Enap se espera una mayor subida para el valor de la gasolina de 97 octanos.",
+      "url": "https://www.latercera.com/pulso/noticia/el-valor-de-las-bencinas-y-diesel-a-partir-de-este-jueves-24-de-dicimebre-de-2026/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T17:18:55-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -157,63 +195,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T17:21:04-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "puntaje": 62,
+      "destacada": false,
       "resumen": "Más de 70 personas, en su mayoría chilenos, protestaron frente a la sede de Anglo American en Londres por la contaminación del río Mapocho."
     },
     {
-      "id": "e124f425ed",
-      "titulo": "El rally de Santa Claus ha sido tres veces más generoso con América Latina que con Wall Street",
-      "bajada": "Solo los mercados emergentes de Asia superan a América Latina en rentabilidad durante el rally navideño, mientras Wall Street busca romper una racha de tres años consecutivos de pérdidas en esta…",
-      "url": "https://www.bloomberglinea.com/mercados/el-rally-de-santa-claus-ha-sido-tres-veces-mas-generoso-con-america-latina-que-con-wall-street/",
+      "id": "d4e60cb8cc",
+      "titulo": "Wall Street sube y recupera terreno antes de Navidad con el impulso de las tecnológicas",
+      "bajada": "La recuperación de las acciones tecnológicas y el repunte del consumo estadounidense impulsaron a Wall Street, pese a las expectativas de nuevas alzas de tasas de la Fed en 2027.",
+      "url": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
       "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
+      "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-23T10:24:13-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": "Según Bloomberg Intelligence, las bolsas latinoamericanas rinden en promedio 1,5% en el rally navideño, frente a 0,5% en EE.UU. El S&P 500 acumula tres años seguidos de pérdidas en ese periodo."
-    },
-    {
-      "id": "b83b407204",
-      "titulo": "Pasajeros durmiendo a la intemperie y más de 50 buses por día, paso fronterizo de Colchane al borde del colapso en vísperas de Navidad",
-      "bajada": "El aumento de viajeros desde Bolivia, las restricciones horarias y una falla en un equipo de inspección del SAG complicaron el ingreso a Chile por Tarapacá. Transportistas denuncian cobros de hasta…",
-      "url": "http://www.df.cl/regiones/tarapaca/mas-de-50-buses-en-un-dia-y-pasajeros-durmiendo-a-la-intemperie-el-colapso",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T17:07:22-03:00",
-      "puntaje": 65,
+      "publicado": "2026-12-23T18:02:50-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "b290a192de",
-      "titulo": "\"Mercado a un Metro\" despliega ferias navideñas en 27 estaciones con productos hechos a mano",
-      "bajada": "Eduardo Martínez, subgerente de Relaciones con la Comunidad de Metro de Santiago , detalló en Cooperativa cómo el proyecto \"Mercado a un Metro\" ofrece ferias navideñas para emprendedores en 27…",
-      "url": "https://www.cooperativa.cl/noticias/economia/pymes/mercado-a-un-metro-despliega-ferias-navidenas-en-27-estaciones-con/2026-12-23/165038.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T16:50:38-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "86794a4dcf",
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "bajada": "La iniciativa, impulsada por la presidenta de la Cámara Alta, Paulina Núñez, solicita al Ejecutivo un estudio técnico independiente para determinar la magnitud de la afectación y busca esclarecer…",
-      "url": "https://www.latercera.com/politica/noticia/los-bronces-senado-aprueba-por-unanimidad-acuerdo-que-pide-al-presidente-kast-exigir-reparacion-ambiental-e-indemnizaciones-a-los-afectados/",
+      "id": "6b2f8378ed",
+      "titulo": "Toledo defiende gestión ante crisis ambiental de Los Bronces: “Se alega que el gobierno llegó tarde. Eso no es cierto”",
+      "bajada": "En medio de los emplazamientos de parlamentarios de oposición para que deje el cargo, la ministra del Medio Ambiente destacó la celeridad con que la SMA formuló cargos contra Anglo American y…",
+      "url": "https://www.latercera.com/politica/noticia/toledo-defiende-gestion-ante-crisis-ambiental-de-los-bronces-se-alega-que-el-gobierno-llego-tarde-eso-no-es-cierto/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-22T18:53:53-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-23T00:42:20-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": "El Senado aprobó por unanimidad un acuerdo que pide a Kast exigir reparación e indemnizaciones por los vertimientos de Anglo American en Los Bronces."
+      "resumen": ""
     },
     {
       "id": "daa956c226",
@@ -224,9 +234,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "La diputada Ramírez (PDG) dijo en comisión que la ministra Toledo había renunciado, dato falso entregado por una asesora de su bancada. La comisión investiga la crisis de Los Bronces."
+    },
+    {
+      "id": "3267fe4309",
+      "titulo": "¿Por qué las acciones de CoreWeave suben hoy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-coreweave-suben-hoy-93CH-3973906",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T17:24:43-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b0b37be96d",
@@ -239,7 +262,20 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:50:24-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "45e04d0a8f",
+      "titulo": "Tesla entrega el primer Cybercab a un comprador privado",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/tesla-entrega-el-primer-cybercab-a-un-comprador-privado-3973904",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T17:17:14-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -252,7 +288,33 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T16:43:33-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Inversionistas ligados a Emiratos Árabes vendieron su 49% en World Liberty Financial, cripto de la familia Trump, y lo donaron a un fideicomiso benéfico."
+    },
+    {
+      "id": "3af304985d",
+      "titulo": "Cristián Araya presidirá comisión investigadora por crisis de Los Bronces e instancia determina a sus primeros invitados",
+      "bajada": "La instancia, en la que fueron refundidas tres comisiones sobre la materia, quedó conformada por mayoría de diputados oficialistas. En su primera sesión esperan recibir al gobernador Claudio Orrego…",
+      "url": "https://www.latercera.com/politica/noticia/cristian-araya-presidira-comision-investigadora-por-crisis-de-los-bronces-e-instancia-determina-a-sus-primeros-invitados/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-23T15:00:19-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El diputado republicano fue elegido presidente por 7 votos contra 6 en la comisión sobre el derrame ácido de Los Bronces. Esperan recibir a la ministra del Medio Ambiente y a Orrego."
+    },
+    {
+      "id": "f05c1eac93",
+      "titulo": "Honda o Toyota: ¿Puede Nissan cerrar un acuerdo esta vez y cuál es más probable?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/honda-o-toyota-puede-nissan-cerrar-un-acuerdo-esta-vez-y-cual-es-mas-probable-3973892",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T16:27:36-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -265,9 +327,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T16:30:15-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Argentina adjudicó AySA por US$ 340 millones a un consorcio liderado por Rowing, por 30 años. Deberá invertir US$ 2.000 millones en cinco años y ampliar agua y cloacas."
     },
     {
       "id": "b7f93204da",
@@ -278,35 +340,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T17:01:00-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un fallo en la app de NVIDIA hace que cada captura con el Overlay reindexe la galería en Windows, disparando el uso de CPU y las escrituras en el SSD. Se evita desactivando el overlay."
     },
     {
-      "id": "53ddd583ab",
-      "titulo": "Nissan sube más de un 10% por las negociaciones con Honda y Toyota",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/toyota-y-nissan-negocian-suministro-de-motores-hibridos-y-alianza-de-capital-3973862",
-      "fuente": "Investing.com",
+      "id": "7eab211b8d",
+      "titulo": "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium",
+      "bajada": "Shiba Inu (SHIB) ha completado su primer pago x402 sin gas en Shibarium, avanzando en los pagos por blockchain diseñados para aplicaciones y agentes de IA. La transferencia fue de 1.000 SHIB. Aunque…",
+      "url": "https://es.beincrypto.com/shiba-inu-shib-pago-sin-gas-x402/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T14:47:32-03:00",
-      "puntaje": 60,
+      "categoria": "cripto",
+      "publicado": "2026-12-23T17:17:42-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "3af304985d",
-      "titulo": "Cristián Araya presidirá comisión investigadora por crisis de Los Bronces e instancia determina a sus primeros invitados",
-      "bajada": "La instancia, en la que fueron refundidas tres comisiones sobre la materia, quedó conformada por mayoría de diputados oficialistas. En su primera sesión esperan recibir al gobernador Claudio Orrego…",
-      "url": "https://www.latercera.com/politica/noticia/cristian-araya-presidira-comision-investigadora-por-crisis-de-los-bronces-e-instancia-determina-a-sus-primeros-invitados/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-23T15:00:19-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "El diputado republicano fue elegido presidente por 7 votos contra 6 en la comisión sobre el derrame ácido de Los Bronces. Esperan recibir a la ministra del Medio Ambiente y a Orrego."
     },
     {
       "id": "0745535ff2",
@@ -317,35 +366,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T17:00:16-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas. Near lideró con +7,08%; Bitcoin avanzó 3,94% hasta 44.125 € y Ethereum 2,32% hasta 1.418 €."
     },
     {
-      "id": "c7b0ab82ec",
-      "titulo": "¿Cómo operará Wall Street el 24 y 25 de diciembre? Así funcionarán el S&P 500, Nasdaq y Dow Jones",
-      "bajada": "La Bolsa de Nueva York y el Nasdaq reducirán en tres horas su jornada de negociación en Nochebuena. Los cambios también afectarán a los mercados de opciones y las sesiones extendidas.",
-      "url": "https://www.bloomberglinea.com/mercados/como-operara-wall-street-el-24-y-25-de-diciembre-asi-funcionaran-el-sp-500-nasdaq-y-dow-jones/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T12:05:02-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Wall Street cerrará tres horas antes el 24 de diciembre y no operará el 25. Los mercados retomarán la actividad el domingo 27 por la noche."
-    },
-    {
-      "id": "d8dfb59681",
-      "titulo": "Regulador minero de Chile amplía el cierre de la mina de cobre de Anglo American",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/regulador-minero-de-chile-amplia-el-cierre-de-la-mina-de-cobre-de-anglo-american-3973888",
-      "fuente": "Investing.com",
+      "id": "750a4d41ac",
+      "titulo": "Denis Villeneuve marca distancias con la inteligencia artificial: \"No hay IA en las películas de 'Dune'\"",
+      "bajada": "La inteligencia artificial sigue abriéndose camino en Hollywood y provocando un debate que cada vez implica a más profesionales de la industria. Uno de los últimos en pronunciarse ha sido Denis…",
+      "url": "https://www.espinof.com/directores-y-guionistas/denis-villeneuve-marca-distancias-inteligencia-artificial-no-hay-ia-peliculas-dune",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T16:08:03-03:00",
-      "puntaje": 59,
+      "categoria": "cine",
+      "publicado": "2026-12-23T17:30:33-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -358,9 +392,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según GamesIndustry.biz, Forza Horizon 6 es el lanzamiento de 2026 con más ingresos en Steam. El informe también destaca a Crimson Desert, Resident Evil 9 y Slay the Spire 2."
     },
     {
       "id": "d4ef7629a7",
@@ -371,22 +405,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a6ab05f22f",
-      "titulo": "Almonty Industries se dispara al alcanzar la mina Sangdong su estado estable",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/almonty-industries-se-dispara-al-alcanzar-la-mina-sangdong-su-estado-estable-3973881",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T15:42:38-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Almonty subió cerca de 15% tras confirmar que la mina Sangdong opera de forma estable las 24 horas. Próximos hitos: la Fase II en 2027 y la restricción al tungsteno chino en defensa de EE.UU."
+      "resumen": "En entrevista con VGC, Rob Nelson, de Rockstar North, explica por qué GTA 6 oculta qué decisiones definen cada final y cómo influyó la experiencia del postgame de GTA 4."
     },
     {
       "id": "c7c1f9a9eb",
@@ -397,7 +418,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "La sonda OSIRIS-APEX, rumbo al asteroide Apofis, observó la Tierra desde 16 millones de km y detectó más infrarrojo por el reflejo solar en el mar. Llegará a Apofis en 2029."
     },
@@ -410,61 +431,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:30-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Richard Gere contó, por el reestreno de «Días del cielo», que se enamoró de su compañera de reparto Brooke Adams antes de filmar la película."
     },
     {
-      "id": "670b431aed",
-      "titulo": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
-      "bajada": "Standard Chartered está a punto de entrar en el top cinco de bancos con servicios de activos digitales en el BeInCrypto 100 Live Index, habiendo cerrado casi el 90% de la brecha en solo 22 días. El…",
-      "url": "https://es.beincrypto.com/standard-chartered-principales-5-bancos-cripto-recortes-empleo/",
-      "fuente": "BeInCrypto",
+      "id": "86794a4dcf",
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "bajada": "La iniciativa, impulsada por la presidenta de la Cámara Alta, Paulina Núñez, solicita al Ejecutivo un estudio técnico independiente para determinar la magnitud de la afectación y busca esclarecer…",
+      "url": "https://www.latercera.com/politica/noticia/los-bronces-senado-aprueba-por-unanimidad-acuerdo-que-pide-al-presidente-kast-exigir-reparacion-ambiental-e-indemnizaciones-a-los-afectados/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T15:52:38-03:00",
-      "puntaje": 56,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-22T18:53:53-03:00",
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2fcde65a58",
-      "titulo": "SEC excluye ciertos préstamos DeFi del registro oficial",
-      "bajada": "🆕 El personal técnico de la SEC aclara que ciertos protocolos de préstamos DeFi no constituyen ofertas de valores, reduciendo la carga regulatoria del sector.",
-      "url": "https://news.bit2me.com/sec-excluye-prestamos-defi-registro-valores/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T16:00:22-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "La SEC indicó que ciertos préstamos DeFi autónomos, sin control central, no requieren registro de valores. Los protocolos con administradores o claves siguen sujetos a registro."
-    },
-    {
-      "id": "25b46e62ce",
-      "titulo": "GTA 6 no es solo un gran mundo abierto, también es una mina de oro de secretos y guiños. Estos son 100 detalles ocultos de lo nuevo de Rockstar",
-      "bajada": "GTA 6 se ha convertido en el juego del año y ya se sienta en el podio de obras como The Witcher 3, Breath of the Wild o Clair Obscur: Expedition 33. Tras años de espera, Rockstar ha vuelto a…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T16:16:27-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
-    },
-    {
-      "id": "c4d9e136e8",
-      "titulo": "Marvel acaba de convertir uno de los momentos más felices de 'Endgame' en el origen de la gran tragedia de 'Vengadores: Doomsday' y no se lo voy a perdonar",
-      "bajada": "El final de ' Vengadores: Endgame ' parecía intocable. Después de más de una década acompañando a Steve Rogers en el Universo Cinematográfico de Marvel, los espectadores le dijimos adiós al Capitán…",
-      "url": "https://www.espinof.com/estrenos/marvel-acaba-convertir-uno-momentos-felices-endgame-origen-gran-tragedia-vengadores-doomsday-no-se-voy-a-perdonar",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T16:30:25-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El Senado aprobó por unanimidad un acuerdo que pide a Kast exigir reparación e indemnizaciones por los vertimientos de Anglo American en Los Bronces."
     },
     {
       "id": "755ec583b6",
@@ -477,9 +459,74 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T08:21:05-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un estudio de METR concluye que los controles internos de Anthropic no bastan para detectar agentes de IA que podrían sabotear su supervisión sin ser vistos."
+    },
+    {
+      "id": "2fcde65a58",
+      "titulo": "SEC excluye ciertos préstamos DeFi del registro oficial",
+      "bajada": "🆕 El personal técnico de la SEC aclara que ciertos protocolos de préstamos DeFi no constituyen ofertas de valores, reduciendo la carga regulatoria del sector.",
+      "url": "https://news.bit2me.com/sec-excluye-prestamos-defi-registro-valores/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T16:00:22-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "La SEC indicó que ciertos préstamos DeFi autónomos, sin control central, no requieren registro de valores. Los protocolos con administradores o claves siguen sujetos a registro."
+    },
+    {
+      "id": "25b46e62ce",
+      "titulo": "GTA 6 no es solo un gran mundo abierto, también es una mina de oro de secretos y guiños. Estos son 100 detalles ocultos de lo nuevo de Rockstar",
+      "bajada": "GTA 6 se ha convertido en el juego del año y ya se sienta en el podio de obras como The Witcher 3, Breath of the Wild o Clair Obscur: Expedition 33. Tras años de espera, Rockstar ha vuelto a…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T16:16:27-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
+    },
+    {
+      "id": "c4d9e136e8",
+      "titulo": "Marvel acaba de convertir uno de los momentos más felices de 'Endgame' en el origen de la gran tragedia de 'Vengadores: Doomsday' y no se lo voy a perdonar",
+      "bajada": "El final de ' Vengadores: Endgame ' parecía intocable. Después de más de una década acompañando a Steve Rogers en el Universo Cinematográfico de Marvel, los espectadores le dijimos adiós al Capitán…",
+      "url": "https://www.espinof.com/estrenos/marvel-acaba-convertir-uno-momentos-felices-endgame-origen-gran-tragedia-vengadores-doomsday-no-se-voy-a-perdonar",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T16:30:25-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "En 'Vengadores: Doomsday', la decisión de Steve Rogers al final de 'Endgame' provoca un accidente que mata a la familia de Doctor Doom y lo impulsa a cruzar universos."
+    },
+    {
+      "id": "670b431aed",
+      "titulo": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
+      "bajada": "Standard Chartered está a punto de entrar en el top cinco de bancos con servicios de activos digitales en el BeInCrypto 100 Live Index, habiendo cerrado casi el 90% de la brecha en solo 22 días. El…",
+      "url": "https://es.beincrypto.com/standard-chartered-principales-5-bancos-cripto-recortes-empleo/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T15:52:38-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "669a199e32",
+      "titulo": "Gobierno de Milei aclara que no usará el swap con China para el pago de deuda de enero: de donde saldrán los fondos",
+      "bajada": "El secretario de Finanzas, Federico Furiase, aseguró que no se utilizarán los US$1.788 millones que el Banco Central argentino le solicitó a su par de la República Popular China (PBOC) para los…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T14:18:03-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
     },
     {
       "id": "29638f3d5d",
@@ -490,9 +537,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T15:16:28-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
+    },
+    {
+      "id": "41c3e49812",
+      "titulo": "\"No tengo ni idea de cómo ocurrió\". Los creadores del remake de Star Wars: KOTOR están tan desconcertados como tú por lo sucedido con Game Pass",
+      "bajada": "Saber Interactive lo deja claro: Star Wars: Knights of the Old Republic Remake no llegará de lanzamiento a Game Pass . El dato pone un punto y final definitivo a una de las confusiones más extrañas…",
+      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/no-tengo-idea-como-ocurrio-creadores-remake-star-wars-kotor-estan-desconcertados-como-tu-sucedido-game-pass",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T15:30:27-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El remake de KOTOR no llegará a Game Pass el día del estreno, según Saber Interactive. El logo apareció en un tráiler filtrado y el CEO dice no saber cómo ocurrió."
     },
     {
       "id": "53e5b7d031",
@@ -503,7 +563,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La máscara del zorro (1998) reunió a más de 4 millones de espectadores en España. Hoy la emite AXN Movies a las 23:53 y la repetirá el sábado 26 a las 12:10."
     },
@@ -516,48 +576,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El alcalde de Corleone multará con 500 euros a turistas que se tomen selfies ante las tumbas de mafiosos, incluso en tours. 'El Padrino' no se rodó allí."
-    },
-    {
-      "id": "775a59c5a8",
-      "titulo": "El mercado de Bitcoin confía más en Anthropic que en los desarrolladores",
-      "bajada": "Bastó un paper de la empresa detrás de Claude para que el precio de BTC aumentara y recuperara los 47.000 dólares. La nota El mercado de Bitcoin confía más en Anthropic que en los desarrolladores se…",
-      "url": "https://www.criptonoticias.com/mercados/mercado-bitcoin-confia-mas-anthropic-desarrolladores/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T13:32:08-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Un paper de Anthropic sobre proteger Bitcoin de la computación cuántica subió BTC 9% el 22 de diciembre, hasta USD 49.000. El alza duró horas y volvió a rondar USD 46.000."
-    },
-    {
-      "id": "669a199e32",
-      "titulo": "Gobierno de Milei aclara que no usará el swap con China para el pago de deuda de enero: de donde saldrán los fondos",
-      "bajada": "El secretario de Finanzas, Federico Furiase, aseguró que no se utilizarán los US$1.788 millones que el Banco Central argentino le solicitó a su par de la República Popular China (PBOC) para los…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T14:18:03-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
-    },
-    {
-      "id": "41c3e49812",
-      "titulo": "\"No tengo ni idea de cómo ocurrió\". Los creadores del remake de Star Wars: KOTOR están tan desconcertados como tú por lo sucedido con Game Pass",
-      "bajada": "Saber Interactive lo deja claro: Star Wars: Knights of the Old Republic Remake no llegará de lanzamiento a Game Pass . El dato pone un punto y final definitivo a una de las confusiones más extrañas…",
-      "url": "https://www.3djuegos.com/juegos/star-wars-kotor-remake/noticias/no-tengo-idea-como-ocurrio-creadores-remake-star-wars-kotor-estan-desconcertados-como-tu-sucedido-game-pass",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T15:30:27-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El remake de KOTOR no llegará a Game Pass el día del estreno, según Saber Interactive. El logo apareció en un tráiler filtrado y el CEO dice no saber cómo ocurrió."
     },
     {
       "id": "e9d237fdf5",
@@ -568,7 +589,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T14:47:59-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Una filtración de Evan Blass muestra el posible Moto G88, sucesor del G87, con un módulo de cámara cuadrado y metálico. Aún no hay especificaciones."
     },
@@ -581,48 +602,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T15:29:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "10f2b43734",
-      "titulo": "Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original",
-      "bajada": "Los hermanos Coen consiguieron mejorar un clásico de John Wayne hace cuatro años",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238673/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T15:30:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Valor de Ley, remake de los Coen, tiene 95% en Rotten Tomatoes frente a 88% del original con John Wayne. Fue nominada a diez Oscar sin ganar."
-    },
-    {
-      "id": "c482583cce",
-      "titulo": "Trump evalúa vetar las restricciones a los chips aprobadas por el Congreso de EEUU mientras China estudia represalias",
-      "bajada": "El mandatario tiene hasta el 1 de enero para pronunciarse sobre la legislación, aprobada por unanimidad en el Capitolio, en momentos en que se acerca el vencimiento de la tregua comercial entre…",
-      "url": "http://www.df.cl/internacional/economia/trump-evalua-vetar-las-restricciones-a-los-chips-aprobadas-por-el-congreso",
-      "fuente": "Diario Financiero",
+      "id": "a5a3829454",
+      "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+      "bajada": "La Agencia Tributaria ha ingresado más de 330.000 millones hasta el undécimo mes del año y calcula que ha dejado de recaudar 4.000 millones por las ayudas en carburantes, gas y luz",
+      "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
+      "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-23T16:43:44-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "584ec315d3",
-      "titulo": "Senador Mirosevic prometió despachar proyecto de seguridad este 24 de diciembre",
-      "bajada": "El senador liberal y presidente de la Comisión de Constitución, Vlado Mirosevic, ratificó su intención de convocar a sesión y despachar a ley el proyecto que exime a las policías de realizar…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/senador-mirosevic-prometio-despachar-proyecto-de-seguridad-este-24-de/2026-12-23/143328.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-23T14:33:28-03:00",
+      "publicado": "2026-12-23T12:49:22-03:00",
       "puntaje": 48,
       "destacada": false,
-      "resumen": "Mirosevic convocó a la Comisión de Constitución para el 24 de diciembre y despachar el proyecto que exime a las policías de las notificaciones judiciales, pese a críticas del oficialismo."
+      "resumen": ""
     },
     {
       "id": "ede0874ab8",
@@ -633,7 +628,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T11:02:57-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Herramientas de IA ya graban, transcriben y resumen reuniones sin intervención humana. Exigen revisar la precisión y cuidar la privacidad; lo próximo serán agentes que ejecuten tareas."
     },
@@ -646,22 +641,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:47:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
-    },
-    {
-      "id": "325ce2d92c",
-      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
-      "bajada": "Meta estrena Muse Network: tu agente de IA se coordina con los de familia y amigos. Qué comparte, cómo se protege y por qué hay recelos. La noticia Meta lanza Muse Network: los agentes de IA de…",
-      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T10:00:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Meta lanzó Muse Network: los agentes de IA de personas cercanas pueden comparar calendarios y coordinar planes, y cada usuario decide qué datos ve cada conexión. Meta admite riesgo de engaños."
     },
     {
       "id": "01a67a74b7",
@@ -672,7 +654,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
     },
@@ -685,9 +667,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T05:00:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Miles de españoles recibieron avisos de accesos no autorizados en dos meses. DNI y teléfono, cruzados con IA, facilitan estafas personalizadas; se propone protección en cuatro niveles."
+    },
+    {
+      "id": "325ce2d92c",
+      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
+      "bajada": "Meta estrena Muse Network: tu agente de IA se coordina con los de familia y amigos. Qué comparte, cómo se protege y por qué hay recelos. La noticia Meta lanza Muse Network: los agentes de IA de…",
+      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T10:00:00-03:00",
+      "puntaje": 32,
+      "destacada": false,
+      "resumen": "Meta lanzó Muse Network: los agentes de IA de personas cercanas pueden comparar calendarios y coordinar planes, y cada usuario decide qué datos ve cada conexión. Meta admite riesgo de engaños."
     }
   ]
 }
