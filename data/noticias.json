@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T19:21:37-03:00",
+  "actualizado": "2026-12-23T19:49:28-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -20,7 +20,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T22:51:56-03:00",
-      "puntaje": 93,
+      "puntaje": 92,
       "destacada": true,
       "resumen": ""
     },
@@ -41,22 +41,6 @@
       "resumen": ""
     },
     {
-      "id": "4ec2f2cccc",
-      "titulo": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
-      "bajada": "La diplomática de Guyana es elegida por aclamación para un mandato interino de solo dos meses tras el fracaso de las negociaciones para sustituir a Guterres",
-      "url": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T17:16:02-03:00",
-      "puntaje": 80,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
       "id": "a49434d611",
       "titulo": "Francia adelanta las presidenciales de 2027 para evitar coincidir con el 1º de mayo",
       "bajada": "El Gobierno francés modificó el calendario de las elecciones presidenciales de 2027, cuya primera vuelta se celebrará el 11 de abril y la segunda el 25 de abril, una semana antes de las fechas…",
@@ -69,9 +53,25 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T12:35:03-03:00",
-      "puntaje": 79,
+      "puntaje": 78,
       "destacada": true,
       "resumen": "Francia adelantó una semana las presidenciales de 2027: primera vuelta el 11 de abril y segunda el 25, para que no coincidan con las marchas sindicales del 1 de mayo."
+    },
+    {
+      "id": "4ec2f2cccc",
+      "titulo": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
+      "bajada": "La diplomática de Guyana es elegida por aclamación para un mandato interino de solo dos meses tras el fracaso de las negociaciones para sustituir a Guterres",
+      "url": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T17:16:02-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "645bf4a936",
@@ -85,8 +85,38 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T14:00:00-03:00",
-      "puntaje": 78,
+      "puntaje": 76,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "64259a36e3",
+      "titulo": "Gobierno de Milei concluye la privatización de la empresa de agua AySA y exige inversiones de US$ 2.000 millones en cinco años",
+      "bajada": "La firma de agua y saneamiento fue adjudicada por US$ 340 millones a un consorcio por 30 años, prorrogables por otros 10.",
+      "url": "http://www.df.cl/internacional/politica/gobierno-de-milei-concluye-la-privatizacion-de-la-empresa-de-agua-aysa-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T16:30:15-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "Argentina adjudicó AySA por US$ 340 millones a un consorcio liderado por Rowing, por 30 años. Deberá invertir US$ 2.000 millones en cinco años y ampliar agua y cloacas."
+    },
+    {
+      "id": "60f847c24b",
+      "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+      "bajada": "El secretario del Tesoro, Scott Bessent, anunció el acuerdo",
+      "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T18:22:24-03:00",
+      "puntaje": 73,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -100,39 +130,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T17:18:55-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": "Según Enap, desde este jueves la bencina de 93 sube $7,1 por litro y la de 97 $33,5, mientras el diésel baja $32,9. Las alzas están dentro del techo legal."
-    },
-    {
-      "id": "64259a36e3",
-      "titulo": "Gobierno de Milei concluye la privatización de la empresa de agua AySA y exige inversiones de US$ 2.000 millones en cinco años",
-      "bajada": "La firma de agua y saneamiento fue adjudicada por US$ 340 millones a un consorcio por 30 años, prorrogables por otros 10.",
-      "url": "http://www.df.cl/internacional/politica/gobierno-de-milei-concluye-la-privatizacion-de-la-empresa-de-agua-aysa-y",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T16:30:15-03:00",
       "puntaje": 72,
       "destacada": true,
-      "resumen": "Argentina adjudicó AySA por US$ 340 millones a un consorcio liderado por Rowing, por 30 años. Deberá invertir US$ 2.000 millones en cinco años y ampliar agua y cloacas."
-    },
-    {
-      "id": "9894f3e084",
-      "titulo": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
-      "bajada": "Pekín, la UE y Japón se lanzan contra una nueva regulación de Washington para restringir las exportaciones de semiconductores aprobada en medio del escándalo Nvidia",
-      "url": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T01:30:01-03:00",
-      "puntaje": 68,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Según Enap, desde este jueves la bencina de 93 sube $7,1 por litro y la de 97 $33,5, mientras el diésel baja $32,9. Las alzas están dentro del techo legal."
     },
     {
       "id": "0009a7a743",
@@ -142,8 +142,8 @@
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-23T19:13:05-03:00",
-      "puntaje": 65,
+      "publicado": "2026-12-23T19:23:00-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -159,37 +159,37 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-23T05:13:00-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "225c1c60f5",
-      "titulo": "Tarapacá vuelve a entrar en recesión técnica, dos regiones se mantienen y cuatro dejan el ciclo negativo",
-      "bajada": "Durante este tercer trimestre, la Región de Antofagasta aceleró su caída y anotó cinco trimestres a la baja y resalta el desplome en la Región de Atacama, según datos del Banco Central.",
-      "url": "https://www.latercera.com/pulso/noticia/tarapaca-vuelve-a-entrar-en-recesion-tecnica-dos-regiones-se-mantienen-y-cuatro-dejan-el-ciclo-negativo/",
+      "id": "115302df64",
+      "titulo": "Las razones del vicepresidente del Banco Central para votar por un alza de la tasa mayor a la del consenso",
+      "bajada": "En la última reunión de política monetaria, el consejo del Banco Central decidió sorpresivamente y en su mayoría subir la tasa en 25 puntos base, pero Alberto Naudón votó por un incremento de 50…",
+      "url": "https://www.latercera.com/pulso/noticia/las-razones-del-vicepresidente-del-banco-central-para-votar-por-un-alza-de-la-tasa-mayor-a-la-del-consenso/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-23T10:24:33-03:00",
-      "puntaje": 64,
+      "publicado": "2026-12-23T09:39:01-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1cc5d8fbac",
-      "titulo": "Investigadores toman muestras en la desembocadura del río Maipo tras contaminación de aguas del Mapocho",
-      "bajada": "El alcalde Marco Antonio González, una de las autoridades locales que estuvo presente durante las gestiones, comentó que, “nuestra primera preocupación en Algarrobo es el agua para consumo humano, y…",
-      "url": "http://www.df.cl/regiones/valparaiso/empresas/investigadores-toman-muestras-en-la-desembocadura-del-maipo-tras",
-      "fuente": "Diario Financiero",
+      "id": "3267fe4309",
+      "titulo": "¿Por qué las acciones de CoreWeave suben hoy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-coreweave-suben-hoy-93CH-3973906",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T18:52:17-03:00",
-      "puntaje": 64,
+      "categoria": "acciones",
+      "publicado": "2026-12-23T17:24:43-03:00",
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "CoreWeave subió cerca de 6,7%, a US$ 55,78, tras la caída del martes. Influyeron el regreso de Altimeter a una posición larga y una inversión de US$ 6.100 millones."
     },
     {
       "id": "0bf19aa3d6",
@@ -200,7 +200,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T19:02:03-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
@@ -215,9 +215,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:27:52-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
       "resumen": "Kast postergó su visita a Isla de Pascua para seguir desde Santiago la crisis por los derrames de Los Bronces, que mantiene en alerta sanitaria a la Región Metropolitana."
+    },
+    {
+      "id": "4f1c31edac",
+      "titulo": "OpenAI busca espacio de oficinas en Toronto para expandirse en Canadá",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/openai-busca-espacio-de-oficinas-en-toronto-para-expandirse-en-canada-93CH-3974007",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T19:07:31-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "5d75504a01",
@@ -228,7 +241,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T18:49:52-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -241,22 +254,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T18:02:50-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Wall Street cerró al alza impulsada por tecnológicas, sobre todo Nvidia, tras datos de consumo y una leve moderación de la inflación subyacente en EE.UU."
-    },
-    {
-      "id": "85d20c793a",
-      "titulo": "IPSA borra sus alzas del día en la subasta de cierre y termina plano aun cuando el petróleo sufre una fuerte caída",
-      "bajada": "Los flujos siguieron débiles hoy, de cara al cierre anticipado de este jueves y el feriado del día siguiente por Navidad. Al cierre de Wall Street, el Nasdaq recuperó 1,1%, el S&P 500 aumentó 0,8% y…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-p3cmy",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T18:11:04-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "El IPSA cerró plano en 10.516 puntos tras perder sus alzas en la subasta final. El Brent cayó cerca de 3,4%, a unos US$ 90,7, y Wall Street subió."
     },
     {
       "id": "1f24d22d5e",
@@ -267,7 +267,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T18:11:12-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -280,22 +280,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "La diputada Ramírez (PDG) dijo en comisión que la ministra Toledo había renunciado, dato falso entregado por una asesora de su bancada. La comisión investiga la crisis de Los Bronces."
-    },
-    {
-      "id": "3267fe4309",
-      "titulo": "¿Por qué las acciones de CoreWeave suben hoy?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-coreweave-suben-hoy-93CH-3973906",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T17:24:43-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "CoreWeave subió cerca de 6,7%, a US$ 55,78, tras la caída del martes. Influyeron el regreso de Altimeter a una posición larga y una inversión de US$ 6.100 millones."
     },
     {
       "id": "b0b37be96d",
@@ -308,33 +295,7 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:50:24-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b7f93204da",
-      "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
-      "bajada": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA. Un fallo detectado en la aplicación oficial provoca que Windows destine múltiples…",
-      "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T17:01:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Un fallo en la app de NVIDIA hace que cada captura con el Overlay reindexe la galería en Windows, disparando el uso de CPU y las escrituras en el SSD. Se evita desactivando el overlay."
-    },
-    {
-      "id": "7eab211b8d",
-      "titulo": "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium",
-      "bajada": "Shiba Inu (SHIB) ha completado su primer pago x402 sin gas en Shibarium, avanzando en los pagos por blockchain diseñados para aplicaciones y agentes de IA. La transferencia fue de 1.000 SHIB. Aunque…",
-      "url": "https://es.beincrypto.com/shiba-inu-shib-pago-sin-gas-x402/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T17:17:42-03:00",
-      "puntaje": 54,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -347,9 +308,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T17:00:16-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas. Near lideró con +7,08%; Bitcoin avanzó 3,94% hasta 44.125 € y Ethereum 2,32% hasta 1.418 €."
+    },
+    {
+      "id": "b7f93204da",
+      "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
+      "bajada": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA. Un fallo detectado en la aplicación oficial provoca que Windows destine múltiples…",
+      "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T17:01:00-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Un fallo en la app de NVIDIA hace que cada captura con el Overlay reindexe la galería en Windows, disparando el uso de CPU y las escrituras en el SSD. Se evita desactivando el overlay."
+    },
+    {
+      "id": "7eab211b8d",
+      "titulo": "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium",
+      "bajada": "Shiba Inu (SHIB) ha completado su primer pago x402 sin gas en Shibarium, avanzando en los pagos por blockchain diseñados para aplicaciones y agentes de IA. La transferencia fue de 1.000 SHIB. Aunque…",
+      "url": "https://es.beincrypto.com/shiba-inu-shib-pago-sin-gas-x402/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T17:17:42-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "750a4d41ac",
@@ -360,7 +347,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T17:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Villeneuve dijo al LA Times que Dune: Parte Tres no usa IA, aunque sí muchas imágenes por computador. No la rechaza como herramienta, pero teme que reemplace la creatividad humana."
     },
@@ -373,48 +360,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T19:07:09-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4169dbf130",
-      "titulo": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
-      "bajada": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control. Según el informe, los mecanismos de seguridad de la compañía no son suficientemente…",
-      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T15:59:00-03:00",
       "puntaje": 52,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "70f2e05cff",
-      "titulo": "Lo de Forza Horizon 6 es impresionante. Ha alcanzado un gran logro en Steam y no es el único juego que cierra el 2026 con motivos para descorchar el champán",
-      "bajada": "Playground Games tiene buenos motivos para celebrar una fiesta. Forza Horizon 6 ha gozado de un rendimiento comercial tan espectacular que ha logrado establecerse como el videojuego de 2026 que más…",
-      "url": "https://www.3djuegos.com/juegos/forza-horizon-6/noticias/forza-horizon-6-impresionante-ha-alcanzado-gran-logro-steam-no-unico-juego-que-cierra-2026-motivos-para-descorchar-champan",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Según GamesIndustry.biz, Forza Horizon 6 es el lanzamiento de 2026 con más ingresos en Steam. El informe también destaca a Crimson Desert, Resident Evil 9 y Slay the Spire 2."
-    },
-    {
-      "id": "d4ef7629a7",
-      "titulo": "Rockstar Games explica el final de GTA 6",
-      "bajada": "ATENCIÓN SPOILERS : este post contiene detalles acerca del tramo final de GTA 6. Si eres de los que ha llegado hasta el final de GTA 6 seguro que eres consciente de que la aventura de Rockstar Game…",
-      "url": "https://www.vidaextra.com/accion/rockstar-games-explica-final-gta-6",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "En entrevista con VGC, Rob Nelson, de Rockstar North, explica por qué GTA 6 oculta qué decisiones definen cada final y cómo influyó la experiencia del postgame de GTA 4."
     },
     {
       "id": "755ec583b6",
@@ -432,6 +380,45 @@
       "resumen": "Un estudio de METR concluye que los controles internos de Anthropic no bastan para detectar agentes de IA que podrían sabotear su supervisión sin ser vistos."
     },
     {
+      "id": "4169dbf130",
+      "titulo": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
+      "bajada": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control. Según el informe, los mecanismos de seguridad de la compañía no son suficientemente…",
+      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T15:59:00-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "70f2e05cff",
+      "titulo": "Lo de Forza Horizon 6 es impresionante. Ha alcanzado un gran logro en Steam y no es el único juego que cierra el 2026 con motivos para descorchar el champán",
+      "bajada": "Playground Games tiene buenos motivos para celebrar una fiesta. Forza Horizon 6 ha gozado de un rendimiento comercial tan espectacular que ha logrado establecerse como el videojuego de 2026 que más…",
+      "url": "https://www.3djuegos.com/juegos/forza-horizon-6/noticias/forza-horizon-6-impresionante-ha-alcanzado-gran-logro-steam-no-unico-juego-que-cierra-2026-motivos-para-descorchar-champan",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T17:00:27-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Según GamesIndustry.biz, Forza Horizon 6 es el lanzamiento de 2026 con más ingresos en Steam. El informe también destaca a Crimson Desert, Resident Evil 9 y Slay the Spire 2."
+    },
+    {
+      "id": "d4ef7629a7",
+      "titulo": "Rockstar Games explica el final de GTA 6",
+      "bajada": "ATENCIÓN SPOILERS : este post contiene detalles acerca del tramo final de GTA 6. Si eres de los que ha llegado hasta el final de GTA 6 seguro que eres consciente de que la aventura de Rockstar Game…",
+      "url": "https://www.vidaextra.com/accion/rockstar-games-explica-final-gta-6",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T17:00:27-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "En entrevista con VGC, Rob Nelson, de Rockstar North, explica por qué GTA 6 oculta qué decisiones definen cada final y cómo influyó la experiencia del postgame de GTA 4."
+    },
+    {
       "id": "4e9bea25bb",
       "titulo": "Por qué La Moneda concentró en Mas la vocería y dejó a sus ministros políticos en segunda línea",
       "bajada": "La emergencia ha tenido al titular de Minería como principal interlocutor, mientras el ministro vocero Gonzalo Arenas y el titular de Interior, Claudio Alvarado, han participado de las…",
@@ -440,7 +427,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:30:42-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -453,7 +440,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La sonda OSIRIS-APEX, rumbo al asteroide Apofis, observó la Tierra desde 16 millones de km y detectó más infrarrojo por el reflejo solar en el mar. Llegará a Apofis en 2029."
     },
@@ -466,7 +453,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:30-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Richard Gere contó, por el reestreno de «Días del cielo», que se enamoró de su compañera de reparto Brooke Adams antes de filmar la película."
     },
@@ -479,20 +466,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:10:12-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "670b431aed",
-      "titulo": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
-      "bajada": "Standard Chartered está a punto de entrar en el top cinco de bancos con servicios de activos digitales en el BeInCrypto 100 Live Index, habiendo cerrado casi el 90% de la brecha en solo 22 días. El…",
-      "url": "https://es.beincrypto.com/standard-chartered-principales-5-bancos-cripto-recortes-empleo/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T15:52:38-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -505,7 +479,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T16:00:22-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La SEC indicó que ciertos préstamos DeFi autónomos, sin control central, no requieren registro de valores. Los protocolos con administradores o claves siguen sujetos a registro."
     },
@@ -518,7 +492,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T16:16:27-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
     },
@@ -531,7 +505,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:30:25-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "En 'Vengadores: Doomsday', la decisión de Steve Rogers al final de 'Endgame' provoca un accidente que mata a la familia de Doctor Doom y lo impulsa a cruzar universos."
     },
@@ -544,7 +518,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T14:18:03-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
     },
@@ -557,22 +531,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T15:16:28-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
     },
     {
-      "id": "0a6e541b5c",
-      "titulo": "Ir a Corleone por 'El Padrino' y acabar con 500 euros menos. El alcalde de la ciudad siciliana está hasta el gorro de los turistas cinéfilos",
-      "bajada": "¡Mamma mia! Benvenuti a Corleone, una pequeña ciudad cerca de Palermo, en la bella Sicilia, repleta de iglesias y cataratas, arte, cultura, comida y tradición. Es más: cerca está plagada de…",
-      "url": "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
-      "fuente": "Espinof",
+      "id": "670b431aed",
+      "titulo": "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
+      "bajada": "Standard Chartered está a punto de entrar en el top cinco de bancos con servicios de activos digitales en el BeInCrypto 100 Live Index, habiendo cerrado casi el 90% de la brecha en solo 22 días. El…",
+      "url": "https://es.beincrypto.com/standard-chartered-principales-5-bancos-cripto-recortes-empleo/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 49,
+      "categoria": "cripto",
+      "publicado": "2026-12-23T15:52:38-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "El alcalde de Corleone multará con 500 euros a turistas que se tomen selfies ante las tumbas de mafiosos, incluso en tours. 'El Padrino' no se rodó allí."
+      "resumen": ""
     },
     {
       "id": "e9d237fdf5",
@@ -583,7 +557,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T14:47:59-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Una filtración de Evan Blass muestra el posible Moto G88, sucesor del G87, con un módulo de cámara cuadrado y metálico. Aún no hay especificaciones."
     },
@@ -596,7 +570,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T15:30:27-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El remake de KOTOR no llegará a Game Pass el día del estreno, según Saber Interactive. El logo apareció en un tráiler filtrado y el CEO dice no saber cómo ocurrió."
     },
@@ -609,9 +583,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "La máscara del zorro (1998) reunió a más de 4 millones de espectadores en España. Hoy la emite AXN Movies a las 23:53 y la repetirá el sábado 26 a las 12:10."
+    },
+    {
+      "id": "0a6e541b5c",
+      "titulo": "Ir a Corleone por 'El Padrino' y acabar con 500 euros menos. El alcalde de la ciudad siciliana está hasta el gorro de los turistas cinéfilos",
+      "bajada": "¡Mamma mia! Benvenuti a Corleone, una pequeña ciudad cerca de Palermo, en la bella Sicilia, repleta de iglesias y cataratas, arte, cultura, comida y tradición. Es más: cerca está plagada de…",
+      "url": "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T16:00:29-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "El alcalde de Corleone multará con 500 euros a turistas que se tomen selfies ante las tumbas de mafiosos, incluso en tours. 'El Padrino' no se rodó allí."
     },
     {
       "id": "fc9587086a",
@@ -622,7 +609,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T15:29:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -635,9 +622,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T12:49:22-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "c9b4b3a8fd",
+      "titulo": "Emiratos Árabes Unidos se deshace de su participación en criptomonedas vinculadas a Trump",
+      "bajada": "Un aporte inicial de US$ 500 millones de EAU en la firma cripto de Trump pasa a fines benéficos bajo supervisión de Tom Harkin.",
+      "url": "http://www.df.cl/internacional/economia/emiratos-arabes-unidos-se-deshace-de-su-participacion-en-criptomonedas",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T16:43:33-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Inversionistas ligados a Emiratos Árabes vendieron su 49% en World Liberty Financial, cripto de la familia Trump, y lo donaron a un fideicomiso benéfico."
     },
     {
       "id": "ede0874ab8",
@@ -648,22 +648,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T11:02:57-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Herramientas de IA ya graban, transcriben y resumen reuniones sin intervención humana. Exigen revisar la precisión y cuidar la privacidad; lo próximo serán agentes que ejecuten tareas."
-    },
-    {
-      "id": "4d6f045a29",
-      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
-      "bajada": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto…",
-      "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T09:47:00-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
     },
     {
       "id": "01a67a74b7",
@@ -677,6 +664,19 @@
       "puntaje": 39,
       "destacada": false,
       "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
+    },
+    {
+      "id": "4d6f045a29",
+      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
+      "bajada": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto…",
+      "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T09:47:00-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
     },
     {
       "id": "c5cc7d3bc6",
