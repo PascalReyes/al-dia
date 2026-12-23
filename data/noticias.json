@@ -1,9 +1,29 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T09:21:45-03:00",
+  "actualizado": "2026-12-23T10:21:43-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "a54da415de",
+      "titulo": "Bitcoin recupera los 45.000 dólares tras el rally tecnológico",
+      "bajada": "🆕 Bitcoin supera los 45.000 dólares con un repunte del 2,1%, impulsado por el sector de semiconductores y las negociaciones comerciales entre EE. UU. y China.",
+      "url": "https://news.bit2me.com/bitcoin-recupera-45000-dolares-rally-tecnologico/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [
+        "Cinco Días",
+        "Bloomberg Línea",
+        "El País América",
+        "BeInCrypto",
+        "Diario Financiero",
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-22T16:00:20-03:00",
+      "puntaje": 93,
+      "destacada": true,
+      "resumen": "Bitcoin subió 2,1% y superó los 45.000 dólares con el rally tecnológico, tras la apertura de Trump a vender chips a China. Los ETF siguen acumulando salidas de capital."
+    },
     {
       "id": "87cf8806b1",
       "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
@@ -20,26 +40,25 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T22:51:56-03:00",
-      "puntaje": 89,
+      "puntaje": 86,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "a54da415de",
-      "titulo": "Bitcoin recupera los 45.000 dólares tras el rally tecnológico",
-      "bajada": "🆕 Bitcoin supera los 45.000 dólares con un repunte del 2,1%, impulsado por el sector de semiconductores y las negociaciones comerciales entre EE. UU. y China.",
-      "url": "https://news.bit2me.com/bitcoin-recupera-45000-dolares-rally-tecnologico/",
-      "fuente": "Bit2Me News",
+      "id": "7f4009f2ef",
+      "titulo": "Dólar en América Latina en 2027: cómo la IA y el petróleo pueden dividir a las monedas",
+      "bajada": "Las inversiones tecnológicas en Estados Unidos y una eventual caída del crudo podrían ampliar las diferencias entre las monedas latinoamericanas. Ebury actualizó sus proyecciones para cinco mercados…",
+      "url": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-en-2027-como-la-ia-y-el-petroleo-pueden-dividir-a-las-monedas/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [
-        "Cinco Días",
-        "Bloomberg Línea",
-        "Diario Financiero"
+        "Expansión",
+        "Investing.com"
       ],
       "categoria": "acciones",
-      "publicado": "2026-12-22T16:00:20-03:00",
-      "puntaje": 82,
+      "publicado": "2026-12-22T10:59:50-03:00",
+      "puntaje": 77,
       "destacada": true,
-      "resumen": "Bitcoin subió 2,1% y superó los 45.000 dólares con el rally tecnológico, tras la apertura de Trump a vender chips a China. Los ETF siguen acumulando salidas de capital."
+      "resumen": ""
     },
     {
       "id": "755ab66beb",
@@ -53,25 +72,69 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T11:44:57-03:00",
-      "puntaje": 81,
+      "puntaje": 77,
       "destacada": true,
       "resumen": "El ministro de Minería visitó Los Bronces y dijo que la emergencia sigue sin control. El CEO de Anglo American llegó a Chile a disculparse; el avance se informará a diario."
     },
     {
-      "id": "4b092eea3b",
-      "titulo": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
-      "bajada": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China.",
-      "url": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "86794a4dcf",
+      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
+      "bajada": "La iniciativa, impulsada por la presidenta de la Cámara Alta, Paulina Núñez, solicita al Ejecutivo un estudio técnico independiente para determinar la magnitud de la afectación y busca esclarecer…",
+      "url": "https://www.latercera.com/politica/noticia/los-bronces-senado-aprueba-por-unanimidad-acuerdo-que-pide-al-presidente-kast-exigir-reparacion-ambiental-e-indemnizaciones-a-los-afectados/",
+      "fuente": "La Tercera",
       "otras_fuentes": [
-        "Expansión",
-        "El País América"
+        "Cooperativa"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-22T10:01:18-03:00",
-      "puntaje": 76,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-22T18:53:53-03:00",
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": "El Senado pidió por unanimidad a Kast exigir reparación ambiental y compensaciones a los afectados por los vertimientos de Los Bronces (Anglo American)."
+    },
+    {
+      "id": "40f2b32f06",
+      "titulo": "El dólar se dispara y recupera todo lo que retrocedió en los últimos días",
+      "bajada": "En tanto, el precio del barril de Brent, de referencia para Chile, subió 3,19% a US$93,4 y el del WTI aumentó 2,71% a US$83 por barril.",
+      "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-22-de-diciembre-de-2026/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cinco Días"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T16:00:06-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "fb52619f20",
+      "titulo": "Aguas Andinas enfrenta sobrecostos por emergencia de Los Bronces y buscará cobrarlos a la minera sin traspasarlos a los usuarios",
+      "bajada": "Si bien la sanitaria reconoció que no es posible descartar un eventual racionamiento, aseguró que actualmente cuenta con una oferta suficiente para cubrir la demanda.",
+      "url": "http://www.df.cl/empresas/industria/aguas-andinas-enfrenta-sobrecostos-por-emergencia-de-los-bronces-y-buscara",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T19:49:00-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6d3c043862",
+      "titulo": "Banco Central consideró mantener la tasa en su reunión de diciembre y minuta revela los argumentos del vicepresidente para votar por un alza de 50 puntos base",
+      "bajada": "La minuta de la RPM señaló que se determinó que “la sucesión de shocks había prolongado considerablemente el periodo de desviación de la inflación respecto de la meta”",
+      "url": "http://www.df.cl/economia-y-politica/macro/banco-central-considero-mantener-la-tasa-en-su-reunion-de-diciembre-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T09:10:18-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "La minuta indica que el Banco Central subió la tasa a 4,75%, aunque se evaluó mantenerla. El vicepresidente Naudón votó por 50 puntos base y hubo disenso por primera vez desde 2024."
     },
     {
       "id": "59a3316160",
@@ -84,36 +147,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T17:21:58-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Macron se reunió con el presidente Joseph Aoun, ratificó el respaldo de Francia al Líbano, apoyó al ejército libanés y pidió que Israel se retire del territorio."
     },
     {
-      "id": "c440d8f500",
-      "titulo": "El Ibex rebota en su quinta jornada al alza y toca los 19.400 puntos",
-      "bajada": "Asia, en cambio, cierra a la baja por culpa de la IA mientras que el petróleo recorta un 3%",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T06:51:31-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4e1e8e7259",
-      "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
-      "bajada": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
-      "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "27069d6325",
+      "titulo": "CAP refinancia y eleva a US$ 100 millones crédito con agencia estatal canadiense",
+      "bajada": "En paralelo, su filial Compañía Minera del Pacífico obtuvo financiamiento por US$ 150 millones a cinco años para avanzar en su plan de inversiones.",
+      "url": "http://www.df.cl/empresas/mineria/cap-refinancia-y-eleva-a-us-100-millones-credito-con-agencia-estatal",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-22T12:55:09-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T09:56:13-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -129,50 +177,100 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-22T11:07:30-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "504f2ba52b",
-      "titulo": "Gremio de la gran minería: “La conducta de nuestras empresas debe ser coherente con los estándares de desempeño ambiental”",
-      "bajada": "Consejo Minero afirmó que “la prioridad hoy debe estar puesta en el control de la emergencia y en la adopción de todas las medidas necesarias para resguardar a las personas, proteger el medio…",
-      "url": "https://www.latercera.com/pulso/noticia/gremio-de-la-gran-mineria-la-conducta-de-nuestras-empresas-debe-ser-coherente-con-los-estandares-de-desempeno-ambiental/",
-      "fuente": "La Tercera",
+      "id": "8c31486b04",
+      "titulo": "Merz rechaza impulsar un proceso para ilegalizar el partido AfD",
+      "bajada": "El canciller alemán descarta crear una comisión para evaluar la prohibición del partido de ultraderecha AfD, pese al respaldo de 12 de los 16 estados federados. Advierte de que el debate podría…",
+      "url": "https://www.dw.com/es/merz-rechaza-impulsar-un-proceso-para-ilegalizar-el-partido-afd/a-80279558?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T09:10:14-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "6d3c043862",
-      "titulo": "Banco Central consideró mantener la tasa en su reunión de diciembre y minuta revela los argumentos del vicepresidente para votar por un alza de 50 puntos base",
-      "bajada": "La minuta de la RPM señaló que se determinó que “la sucesión de shocks había prolongado considerablemente el periodo de desviación de la inflación respecto de la meta”",
-      "url": "http://www.df.cl/economia-y-politica/macro/banco-central-considero-mantener-la-tasa-en-su-reunion-de-diciembre-y",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T09:10:18-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4c26f3ae85",
-      "titulo": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo y abre una nueva era espacial",
-      "bajada": "¡Ahora sí, SpaceX ha hecho historia! El vuelo 16 de Starship ha completado con éxito sus tres puntos clave: recuperar el propulsor, desplegar los 24 satélites V3 de Starlink que llevaba a bordo y…",
-      "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T16:54:00-03:00",
-      "puntaje": 64,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-22T11:20:00-03:00",
+      "puntaje": 62,
       "destacada": false,
-      "resumen": "SpaceX completó el vuelo 16 de Starship: desplegó 24 satélites Starlink V3 y capturó la nave Ship 43 con la torre. El propulsor Super Heavy falló y fue destruido sobre el mar."
+      "resumen": ""
+    },
+    {
+      "id": "4e1e8e7259",
+      "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
+      "bajada": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
+      "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-22T12:55:09-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "325ce2d92c",
+      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
+      "bajada": "Meta estrena Muse Network: tu agente de IA se coordina con los de familia y amigos. Qué comparte, cómo se protege y por qué hay recelos. La noticia Meta lanza Muse Network: los agentes de IA de…",
+      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T10:00:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bc8dbea3fc",
+      "titulo": "Milei vuelve a postergar el aumento de impuestos a los combustibles para contener la inflación",
+      "bajada": "El Gobierno trasladó al 1° de febrero de 2027 la aplicación de los incrementos pendientes en los gravámenes que pesan sobre las naftas y el gasoil.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-vuelve-a-postergar-el-aumento-de-impuestos-a-los-combustibles-para-contener-la-inflacion/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T09:34:40-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4d6f045a29",
+      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
+      "bajada": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto…",
+      "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T09:47:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d597f03152",
+      "titulo": "Arturo Pérez-Reverte (74 años), sobre el control de los datos: \"Lo grave es que saben qué vas a hacer en el futuro, por qué vas a votar. Lo saben\"",
+      "bajada": "A Arturo Pérez-Reverte le preocupa que las plataformas digitales sepan incluso en qué momento del día se pone a ver los vídeos de Jordi Wild. Durante su tercera visita a The Wild Project , en…",
+      "url": "https://www.genbeta.com/actualidad/arturo-perez-reverte-74-anos-control-datos-grave-que-saben-que-vas-a-hacer-futuro-que-vas-a-votar-saben",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T10:00:31-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6a246f38db",
+      "titulo": "USDS, OUSD y RLUSD aumentan su capitalización mientras USDT pierde casi USD 5.000 millones",
+      "bajada": "El crecimiento de las alternativas a Tether esconde un movimiento que podría cambiar el reparto de liquidez del mercado. La nota USDS, OUSD y RLUSD aumentan su capitalización mientras USDT pierde…",
+      "url": "https://www.criptonoticias.com/mercados/usds-ousd-rlusd-crecen-mientras-usdt-pierde-capitalizacion/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T10:18:14-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "89afa1028d",
@@ -185,7 +283,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-23T05:30:00-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "Clint Eastwood murió a los 96 años. Spielberg, Schwarzenegger, Morgan Freeman y otras figuras lo despiden en redes, destacando su talento y su calidez humana."
     },
@@ -198,20 +296,59 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T08:30:18-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "6090cc1583",
-      "titulo": "Mas le dijo al CEO de Anglo American que se perdió la confianza en la compañía y habla de un “primer acuerdo” de reparación para los agricultores",
-      "bajada": "El ministro de Minería calificó de \"inaceptable\" lo que ha hecho la minera y aseguró que la empresa está disponible para compensar en el corto plazo. Las 19 bocatomas siguen cerradas para el riego.",
-      "url": "https://www.latercera.com/pulso/noticia/mas-le-dijo-al-ceo-de-anglo-american-que-se-perdio-la-confianza-en-la-compania-y-habla-de-un-primer-acuerdo-de-reparacion-para-los-agricultores/",
-      "fuente": "La Tercera",
+      "id": "34738434fe",
+      "titulo": "¿Por qué se dispara hoy la acción de Xerox?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-xerox-93CH-3973558",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T08:33:23-03:00",
-      "puntaje": 63,
+      "categoria": "acciones",
+      "publicado": "2026-12-23T09:11:32-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fd7bab7bd4",
+      "titulo": "Andreas Hofer, arquitecto: “Tenemos las herramientas y el suelo para transformar la periferia en zonas habitables”",
+      "bajada": "Andreas Hofer (Lucerna, Suiza) es arquitecto, especialista en vivienda cooperativa y director de la Exposición Internacional de Construcción de la Región de Stuttgart ( IBA´27 ). También una de las…",
+      "url": "https://www.xataka.com/magnet/andreas-hofer-arquitecto-tenemos-herramientas-suelo-para-transformar-periferia-zonas-habitables",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T09:53:52-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6d2a42effb",
+      "titulo": "Este juego de Naruto lleva más de 10 años triunfando en China y los fans por fin podrán jugarlo en Occidente muy pronto",
+      "bajada": "Durante más de una década, los fans de Naruto que se encuentran fuera de las fronteras de China tan solo han podido disfrutar de las virtudes de Naruto Mobile a través de las distintas cinemáticas…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/este-juego-naruto-lleva-10-anos-triunfando-china-fans-fin-podran-jugarlo-occidente-muy-pronto",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T10:16:29-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8d6f7e7b8e",
+      "titulo": "¿El fin de una era? Platinum Games paraliza el desarrollo de Project G.G., el último proyecto de Kamiya antes de marcharse",
+      "bajada": "En PlatinumGames se ha producido una situación de lo más sorprendente tras comunicar de manera oficial que ha decidido paralizar el desarrollo de Project G.G. , el juego de acción de superhéroes que…",
+      "url": "https://www.vidaextra.com/accion/fin-era-platinum-games-paraliza-desarrollo-project-g-g-ultimo-proyecto-kamiya-antes-marcharse",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T10:00:31-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -226,48 +363,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-23T06:34:00-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "En The Witcher 4, Ciri tendrá arcos no lineales en Kovir y Cintra. El orden de sus prioridades y sus decisiones afectarán a ambas regiones, con consecuencias sutiles o grandes."
-    },
-    {
-      "id": "cf7f35d55a",
-      "titulo": "Morgan Stanley rebaja Reckitt tras su advertencia de beneficios",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/morgan-stanley-rebaja-reckitt-tras-su-advertencia-de-beneficios-3973525",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T08:56:08-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "01a67a74b7",
-      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
-      "bajada": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los…",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "27872a4f01",
-      "titulo": "Erste mejora Broadcom, SpaceX e Inditex y ve positivo 2027 para bolsas",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/erste-mejora-broadcom-spacex-e-inditex-y-ve-positivo-2027-para-bolsas-3973496",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T08:37:50-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "f5b037daa6",
@@ -278,7 +376,46 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T08:44:41-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "El dólar abrió el miércoles cerca de $1.018, tras el fuerte alza del día previo ligada a la crisis de Los Bronces. El Brent caía cerca de 3,6% y se esperaban datos de inflación de EEUU."
+    },
+    {
+      "id": "01a67a74b7",
+      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+      "bajada": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los…",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T09:00:30-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
+    },
+    {
+      "id": "c2a800b6c0",
+      "titulo": "Súper oferta: el MacBook Neo baja su precio por Navidad hasta su mínimo histórico",
+      "bajada": "La llegada del MacBook Neo supuso toda una revolución. Un producto de Apple bien construido, que optimiza los componentes y con un precio muy bajo para lo que nos tiene acostumbrado Apple. Por eso…",
+      "url": "https://hipertextual.com/ofertas-descuentos/macbook-neo-oferta/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T09:25:53-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bd53969b23",
+      "titulo": "Es oficial. La nueva película de Tom Cruise se estrena en streaming apenas dos meses después de su fracaso en cines",
+      "bajada": "El actor Tom Cruise llegó a ganarse la etiqueta de salvador de las salas de cine gracias al éxito de 'Top Gun: Maverick' , pero luego sus trabajos posteriores no han tenido el mismo tirón entre el…",
+      "url": "https://www.espinof.com/estrenos/oficial-nueva-pelicula-tom-cruise-se-estrena-streaming-apenas-dos-meses-despues-su-fracaso-cines",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T10:00:31-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -291,35 +428,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Culturista japonés de 90 años ganó el Campeonato Máster en la categoría de 85 años o más, su título nacional número 19. Desde los 50 no come carne, pescado ni lácteos."
+    },
+    {
+      "id": "9bd24d7531",
+      "titulo": "En 2009 quiso plantarle cara a World of Warcraft con el motor de Crysis. Ahora anuncia su cierre en una parte del mundo",
+      "bajada": "Si sois cercanos a los MMO, recordaréis que hubo un tiempo en el que prácticamente cada año recibíamos un nuevo aspirante a destronar a World of Warcraft . Algunos de ellos apenas sobrevivieron unos…",
+      "url": "https://www.3djuegos.com/juegos/aion/noticias/2009-quiso-plantarle-cara-a-world-of-warcraft-motor-crysis-ahora-anuncia-su-cierre-parte-mundo",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T09:30:31-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "755ec583b6",
-      "titulo": "Los controles internos de Anthropic resultan insuficientes para poder detectar a los agentes de IA \"rebeldes\"",
-      "bajada": "Investigadores de METR afirmaron en un estudio que los modelos más avanzados de la tecnológica son capaces de sabotear sus mecanismos de supervisión interna.",
-      "url": "http://www.df.cl/internacional/ft/los-controles-internos-de-anthropic-resultan-insuficientes-para-poder",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T08:21:05-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Según METR, los agentes internos de Anthropic podrían burlar su supervisión sin ser detectados. La empresa admite no tener plena certeza de que no lo intenten."
-    },
-    {
-      "id": "2026141088",
-      "titulo": "Samsung promete romper el techo del OLED con 5.200 nits y su primer panel QD-OLED de 83 pulgadas",
-      "bajada": "Samsung ya se está preparando para el CES y nos ha dado alguna pista de qué es lo que nos vamos a encontrar por su parte. De momento ha anunciado su nueva generación de paneles QD-OLED , que…",
-      "url": "https://www.xataka.com/televisores/samsung-promete-romper-techo-oled-5-200-nits-su-primer-panel-qd-oled-83-pulgadas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T07:39:08-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Samsung Display anuncia paneles QD-OLED con pico de 5.200 nits (antes 4.500) y su primer panel de 83 pulgadas. Los televisores llegarían en el primer semestre de 2027."
     },
     {
       "id": "1cb60f67dc",
@@ -330,7 +454,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T07:59:17-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -343,22 +467,48 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T08:44:28-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4782925587",
-      "titulo": "Más de 60 millones de plantas, ocho veces menos memoria: una nueva demo gráfica muestra cómo deberían ser los juegos realistas en el futuro",
-      "bajada": "A medida que la tecnología va evolucionando, los videojuegos son capaces de alcanzar cotas de realismo que hace unos años parecían impensables. Sin embargo, todavía existen ciertos desafíos técnicos…",
-      "url": "https://www.vidaextra.com/pc/60-millones-plantas-ocho-veces-memoria-nueva-demo-grafica-muestra-como-deberian-ser-juegos-realistas-futuro",
-      "fuente": "Vida Extra",
+      "id": "93185008fc",
+      "titulo": "¿Por qué están bajando los precios del gas en Europa? Los comentarios de Trump sobre Irán son solo la mitad de la historia",
+      "bajada": "Los precios del gas en Europa tuvieron fuertes oscilaciones el miércoles, mientras los traders evaluaban los comentarios de Trump sobre Irán y nuevos ataques contra buques cisterna en los mercados…",
+      "url": "https://es.beincrypto.com/precios-del-gas-europeo-trump-ataques-a-tanqueros-de-iran/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 59,
+      "categoria": "cripto",
+      "publicado": "2026-12-23T09:00:00-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "5835750620",
+      "titulo": "De 'Vengadores: Doomsday' a 'Fjord': Sebastian Stan protagoniza la nueva portada de enero de Fotogramas",
+      "bajada": "Además, Pedro Pascal, Nathan Fielder, el rodaje en exclusiva de la serie de Harry Potter y los estrenos más esperados de 2027, ¡ya en quioscos!",
+      "url": "https://www.fotogramas.es/noticias-cine/a74780346/sebastian-stan-actor-portada-fotogramas-enero-2027-revista/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-23T09:30:50-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2026141088",
+      "titulo": "Samsung promete romper el techo del OLED con 5.200 nits y su primer panel QD-OLED de 83 pulgadas",
+      "bajada": "Samsung ya se está preparando para el CES y nos ha dado alguna pista de qué es lo que nos vamos a encontrar por su parte. De momento ha anunciado su nueva generación de paneles QD-OLED , que…",
+      "url": "https://www.xataka.com/televisores/samsung-promete-romper-techo-oled-5-200-nits-su-primer-panel-qd-oled-83-pulgadas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T07:39:08-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Samsung Display anuncia paneles QD-OLED con pico de 5.200 nits (antes 4.500) y su primer panel de 83 pulgadas. Los televisores llegarían en el primer semestre de 2027."
     },
     {
       "id": "78c62851a7",
@@ -369,20 +519,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T08:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "OpenAI presentó GPT-6.2 Cyber, que halla fallos en software compilado y firmware, los parchea y verifica los arreglos. Solo tienen acceso clientes selectos de Daybreak Red."
     },
     {
-      "id": "af4fe71ab5",
-      "titulo": "Path of Exile 2 tiene una configuración 'sin botones' con la que sólo tienes que recorrer el mapa y recoger el botín",
-      "bajada": "Llevo unas cuantas semanas jugando de forma obsesiva a Path of Exile 2 en la piel de una Cazadora a la que acompañan varios espíritus animales porque buscaba, precisamente, un estilo de juego…",
-      "url": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/path-of-exile-2-tiene-configuracion-botones-que-solo-tienes-que-recorrer-mapa-recoger-botin",
-      "fuente": "3DJuegos",
+      "id": "3793b88aa1",
+      "titulo": "Wall Street publica sus pronósticos para 2027, ¿pero qué tanto ha acertado en el pasado? Esto dice un estudio",
+      "bajada": "Un estudio sobre 15 referentes de la industria financiera revela las dificultades de los analistas para anticipar los giros de los mercados y explora por qué los inversionistas siguen pendientes de…",
+      "url": "https://www.bloomberglinea.com/mercados/wall-street-publica-sus-pronosticos-para-2027-pero-que-tanto-ha-acertado-en-el-pasado-esto-dice-un-estudio/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T08:50:26-03:00",
-      "puntaje": 58,
+      "categoria": "acciones",
+      "publicado": "2026-12-23T08:02:35-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -395,35 +545,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9b379e817f",
-      "titulo": "Le pidieron a GPT-6.3 Astra que descifrara el manuscrito Voynich. Se rindió dos veces antes que inventarse una solución",
-      "bajada": "El 12 de diciembre , el desarrollador Alex Bouchard puso a GPT-6.3 Astra a descifrar el libro más misterioso del mundo: el manuscrito Voynich. El modelo llevaba apenas dos días en la calle y, pese a…",
-      "url": "https://www.xataka.com/investigacion/le-pidieron-a-gpt-6-3-astra-que-descifrara-manuscrito-voynich-se-rindio-dos-veces-inventarse-solucion",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T08:00:27-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Un desarrollador pidió a GPT-6.3 Astra descifrar el manuscrito Voynich. El modelo se rindió dos veces y prefirió no inventar una solución falsa."
-    },
-    {
-      "id": "562478ef19",
-      "titulo": "\"Sabíamos que íbamos a necesitar varios intentos\": Marathon recupera jugadores gracias al PVE y el resto de mejoras, y Bungie lo celebra",
-      "bajada": "Después de un lanzamiento que no terminó de convencer a los jugadores y que quedó lejos de lo que esperaban Bungie y PlayStation, Marathon parece haber encontrado un camino hacia la superficie con…",
-      "url": "https://www.vidaextra.com/fps/sabiamos-que-ibamos-a-necesitar-varios-intentos-marathon-recupera-jugadores-gracias-al-pve-resto-mejoras-bungie-celebra",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T08:32:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Bill Conti compuso la música de 'Rocky', incluido 'Gonna Fly Now', por unos 25.000 dólares tras el rechazo de David Shire. Al director Avildsen no le convenció al principio."
     },
     {
       "id": "176a558bbf",
@@ -434,7 +558,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T11:36:50-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Citi: la Ley de Rescate asegura buena parte del ajuste fiscal de 2027, pero su efecto se diluye desde 2028 y la deuda neta llegaría a 72,9% del PIB en 2030, sobre el límite de 71%."
     },
@@ -447,51 +571,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T08:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un autor invitado defiende migrar Bitcoin ya a defensas poscuánticas en la red principal. Nueve desarrolladores preparan borradores de propuesta antes de enero de 2027."
-    },
-    {
-      "id": "2de6a13fea",
-      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
-      "bajada": "El proyecto dio un paso clave para su promulgación tras recibir votos favorables a las modificaciones del Senado. Para el mercado, el foco ahora está en la implementación.",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/camara-de-diputados-aprueba-modificaciones-del-senado-y-despacha-mk4-a-ley",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera",
-        "Ex-Ante"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-22T20:01:45-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "El Congreso despachó la reforma MK4, sobre mercado de capitales y vivienda, tras aprobar Diputados los cambios del Senado. Falta su promulgación."
-    },
-    {
-      "id": "759b17227a",
-      "titulo": "Peter Schiff prevé un apocalipsis laboral por IA en 2027; Goldman dice que será más tarde",
-      "bajada": "La inteligencia artificial (IA) ya podría estar dando más tiempo para el almuerzo a los trabajadores de oficina. Peter Schiff espera que en 2027 empiece a costarles sus empleos. Goldman Sachs…",
-      "url": "https://es.beincrypto.com/peter-schiff-apocalipsis-laboral-ia-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T07:33:24-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8258959c32",
-      "titulo": "Ha fallecido Clint Eastwood, pero siempre lo recordaremos por estos 5 clásicos inmortales de la historia del cine",
-      "bajada": "No se puede decir de otro modo. Hoy todo el cine está profundamente triste porque una leyenda ya no está entre nosotros. Clint Eastwood , una de las imágenes más icónicas del western y uno de los…",
-      "url": "https://www.espinof.com/listas/ha-fallecido-clint-eastwood-siempre-recordaremos-estos-5-clasicos-inmortales-historia-cine",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T08:00:27-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "cd3fc273f5",
@@ -502,22 +584,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T06:30:18-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "aa4bbedcfb",
-      "titulo": "Mercadona estrena nuevo modelo de supermercado en un barrio popular por su tapeo tras una inversión de 9 millones de euros",
-      "bajada": "La calle Ponzano, en Chamberí, es conocida por sus tabernas de tapas. El 26 de noviembre abrió un nuevo supermercado Mercadona en la calle Ríos Rosas (números 3 y 5), en este distrito de Madrid. La…",
-      "url": "https://www.genbeta.com/espana/mercadona-estrena-nuevo-modelo-supermercado-barrio-popular-su-tapeo-inversion-9-millones-euros",
-      "fuente": "Genbeta",
+      "id": "759b17227a",
+      "titulo": "Peter Schiff prevé un apocalipsis laboral por IA en 2027; Goldman dice que será más tarde",
+      "bajada": "La inteligencia artificial (IA) ya podría estar dando más tiempo para el almuerzo a los trabajadores de oficina. Peter Schiff espera que en 2027 empiece a costarles sus empleos. Goldman Sachs…",
+      "url": "https://es.beincrypto.com/peter-schiff-apocalipsis-laboral-ia-2027/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T07:00:32-03:00",
-      "puntaje": 54,
+      "categoria": "cripto",
+      "publicado": "2026-12-23T07:33:24-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Mercadona abrió en Chamberí (Madrid) su nuevo formato Tienda 9, con inversión de 9 M€, más espacio para productos frescos y un obrador centralizado."
+      "resumen": ""
     },
     {
       "id": "d323ea403c",
@@ -528,63 +610,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T07:00:20-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Aave evalúa usar hasta 53 M$ de su tesorería (39.639 ETH) para cubrir deuda incobrable en Ethereum tras el hackeo del puente de Kelp. El déficit en Arbitrum sigue pendiente."
-    },
-    {
-      "id": "b6871619d9",
-      "titulo": "Los directores de 'Vengadores: Doomsday' afirman que no es una película convencional y está hecha \"para los fans\". Creo que eso no vale para entregar cualquier cosa",
-      "bajada": "Puede que una de las cosas que más me estén irritando del bronco debate generado en torno a 'Vengadores: Doomsday' sea el uso de la frase \"Está hecha para los fans\" cuando se quiere defender el…",
-      "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-defienden-que-vengadores-doomsday-no-convencional-que-esta-hecha-para-fans-creo-que-eso-no-justifica-su-dudosa-calidad",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T07:30:27-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8cbe5950fe",
-      "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
-      "bajada": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento…",
-      "url": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "BeInCrypto"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-22T10:16:27-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1d39424030",
-      "titulo": "Cómo Cregis Ayudó a DukPay a Sacar las Aprobaciones de Stablecoin de los Chats Grupales",
-      "bajada": "DukPay una vez confirmaba transferencias grandes en chats grupales. Así es como Cregis ayudó a convertir el back office de su stablecoin en reglas de sistema. El post Cómo Cregis Ayudó a DukPay a…",
-      "url": "https://es.beincrypto.com/aprobaciones-stablecoin-cregis-dukpay/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T06:37:02-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "46de3995b0",
-      "titulo": "Por qué Ethereum podría estar ganando terreno relativo frente a Bitcoin",
-      "bajada": "Los ETF spot de Bitcoin en Estados Unidos registraron más de 902 millones de dólares en salidas netas la semana pasada, mientras que los ETF de Ethereum tuvieron unas entradas netas de…",
-      "url": "https://es.beincrypto.com/ethereum-supera-bitcoin-temores-cuanticos-flujos-etf/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T06:23:08-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "52286b6808",
@@ -597,7 +625,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T13:36:43-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Kast encargó al ministro de Minería, Daniel Mas, la vocería por los derrames de Los Bronces en el Mapocho. Hay tensión en La Moneda; el deshielo seguiría hasta fines de enero."
     },
@@ -610,9 +638,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T04:42:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El senador Monteverde dice que Milei, si es reelecto, impulsaría reformas tributaria, laboral y previsional, aunque necesitaría más legisladores. Atribuye el alza del riesgo país al temor a un cambio."
     },
     {
       "id": "c5cc7d3bc6",
@@ -623,9 +651,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T05:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tras dos meses de hackeos récord, delincuentes cruzan datos filtrados con IA para ataques más personalizados. Se recomienda verificación en dos pasos, gestor de contraseñas y desconfiar de urgencias."
     },
     {
       "id": "f736eed4c5",
@@ -636,22 +664,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T01:39:56-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "86794a4dcf",
-      "titulo": "Los Bronces: Senado aprueba por unanimidad acuerdo que pide al Presidente Kast exigir reparación ambiental e indemnizaciones a los afectados",
-      "bajada": "La iniciativa, impulsada por la presidenta de la Cámara Alta, Paulina Núñez, solicita al Ejecutivo un estudio técnico independiente para determinar la magnitud de la afectación y busca esclarecer…",
-      "url": "https://www.latercera.com/politica/noticia/los-bronces-senado-aprueba-por-unanimidad-acuerdo-que-pide-al-presidente-kast-exigir-reparacion-ambiental-e-indemnizaciones-a-los-afectados/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-22T18:53:53-03:00",
       "puntaje": 46,
       "destacada": false,
-      "resumen": "El Senado pidió por unanimidad a Kast exigir reparación ambiental y compensaciones a los afectados por los vertimientos de Los Bronces (Anglo American)."
+      "resumen": "Cozzi (RN) rechaza conflicto de interés en la comisión por Los Bronces y dice que renunció a sus causas. El Poder Judicial lo registra como abogado de Anglo American en al menos dos procesos."
     },
     {
       "id": "9f75878e78",
@@ -662,7 +677,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T00:18:07-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -677,22 +692,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-22T10:49:24-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "6124bbb1be",
-      "titulo": "Google reconoce que su IA está cambiando internet para mal",
-      "bajada": "Google reconoció que los buscadores con IA están perjudicando el tráfico de la web. El gigante tecnológico dijo que cada vez menos usuarios hacen clic en los enlaces originales cuando un buscador…",
-      "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-22T18:50:00-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "Google reconoció en un blog que la IA en buscadores reduce las visitas a las webs de origen, pero luego borró la publicación por considerarla demasiado general."
     }
   ]
 }
