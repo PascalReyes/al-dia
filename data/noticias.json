@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T00:15:25-03:00",
+  "actualizado": "2026-12-23T00:21:32-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -38,9 +38,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T12:51:47-03:00",
-      "puntaje": 81,
+      "puntaje": 80,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Seis integrantes del equipo médico de Maradona fueron condenados a entre 3 y 10 años de prisión; el neurocirujano Luque recibió la pena mayor. La defensa apelará."
     },
     {
       "id": "87cf8806b1",
@@ -86,7 +86,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T11:44:57-03:00",
-      "puntaje": 73,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "El ministro de Minería visitó Los Bronces y dijo que la emergencia sigue sin control. El CEO de Anglo American llegó a Chile a disculparse; el avance se informará a diario."
     },
@@ -101,7 +101,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-22T14:17:00-03:00",
-      "puntaje": 73,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -117,9 +117,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-22T20:01:45-03:00",
-      "puntaje": 72,
+      "puntaje": 71,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Congreso despachó la reforma MK4, sobre mercado de capitales y vivienda, tras aprobar Diputados los cambios del Senado. Falta su promulgación."
     },
     {
       "id": "c77fbf7d1e",
@@ -135,7 +135,7 @@
       "publicado": "2026-12-22T12:47:15-03:00",
       "puntaje": 70,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El bono niñez se incluyó en la ley de reajuste y la comisión mixta lo aprobó. Los beneficiarios suben de 2,3 a 2,9 millones de niños, con cobertura hasta los 16 años."
     },
     {
       "id": "52286b6808",
@@ -163,22 +163,7 @@
       "publicado": "2026-12-22T18:53:53-03:00",
       "puntaje": 67,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8338957a30",
-      "titulo": "Fontaine enfatiza su compromiso con la autonomía del BC y realza el liderazgo que este debe ejercer sobre las expectativas",
-      "bajada": "En su presentación ante la Comisión de Hacienda del Senado, el economista nominado por el gobierno para integrar el Consejo del Banco Central, afirmó que la autonomía del Banco Central \"es un…",
-      "url": "https://www.latercera.com/pulso/noticia/fontaine-enfatiza-su-compromiso-con-la-autonomia-del-bc-y-realza-el-liderazgo-que-este-debe-ejercer-sobre-las-expectativas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-22T13:26:36-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": "Fontaine, nominado para reemplazar a Rosanna Costa en el Banco Central, fue aprobado por unanimidad en la Comisión de Hacienda del Senado. Falta la votación de la sala."
+      "resumen": "El Senado pidió por unanimidad a Kast exigir reparación ambiental y compensaciones a los afectados por los vertimientos de Los Bronces (Anglo American)."
     },
     {
       "id": "2f9e517e8b",
@@ -224,6 +209,21 @@
       "resumen": "Ebury prevé que la IA y un petróleo más barato favorezcan al peso chileno y al mexicano en 2027; Colombia y Brasil sufrirían por su dependencia del crudo. Pesan las tasas de la Fed."
     },
     {
+      "id": "8338957a30",
+      "titulo": "Fontaine enfatiza su compromiso con la autonomía del BC y realza el liderazgo que este debe ejercer sobre las expectativas",
+      "bajada": "En su presentación ante la Comisión de Hacienda del Senado, el economista nominado por el gobierno para integrar el Consejo del Banco Central, afirmó que la autonomía del Banco Central \"es un…",
+      "url": "https://www.latercera.com/pulso/noticia/fontaine-enfatiza-su-compromiso-con-la-autonomia-del-bc-y-realza-el-liderazgo-que-este-debe-ejercer-sobre-las-expectativas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-22T13:26:36-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": "Fontaine, nominado para reemplazar a Rosanna Costa en el Banco Central, fue aprobado por unanimidad en la Comisión de Hacienda del Senado. Falta la votación de la sala."
+    },
+    {
       "id": "6c653b250e",
       "titulo": "Texas aprueba tarifas eléctricas que impactan a mineros de BTC",
       "bajada": "🆕 Texas aprueba nuevas tarifas de transmisión que exigen pagos fijos a mineros de Bitcoin y centros de datos de IA conectados a la red ERCOT.",
@@ -236,7 +236,7 @@
       "publicado": "2026-12-22T10:00:21-03:00",
       "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Texas aprobó nuevas tarifas de transmisión en ERCOT basadas en picos mensuales. Conexiones nuevas de 75 MW o más pagarán por al menos el 85% de su demanda pico durante 15 años."
     },
     {
       "id": "7051f691dd",
@@ -247,9 +247,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-22T23:31:18-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "XPeng abre su robotaxi de nivel 4 a particulares en zonas de Guangzhou, vía WeChat y con operador de seguridad a bordo, tras más de 10.000 viajes de prueba."
     },
     {
       "id": "25e4ab909c",
@@ -262,7 +262,7 @@
       "publicado": "2026-12-22T22:52:55-03:00",
       "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La CFE adjudicó 12 proyectos renovables a privados en su segunda ronda de inversión mixta, de cerca de 5 GW. Los contratos parten en enero de 2027."
     },
     {
       "id": "bab46405e4",
@@ -292,30 +292,17 @@
       "publicado": "2026-12-22T20:53:27-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Coles espera mayores ventas en el primer semestre porque el ciberataque a Woolworths frenó a su rival. Estima unos 360 millones de dólares australianos extra."
     },
     {
-      "id": "47805a9239",
-      "titulo": "Parlamentarios oficialistas y de oposición valoran anuncio de Quiroz de no recurrir al TC por casinos online en Ley de Reajuste",
-      "bajada": "Legisladores de ambas veredas abordaron las controversias por la prohibición de las apuestas en línea y coincidieron en la necesidad de evitar eventuales acciones ante el Tribunal Constitucional…",
-      "url": "https://www.latercera.com/politica/noticia/parlamentarios-oficialistas-y-de-oposicion-valoran-anuncio-de-quiroz-de-no-recurrir-al-tc-por-casinos-online-en-ley-de-reajuste/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-22T21:12:09-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "El Senado aprobó el informe de comisión mixta del reajuste. Quiroz anunció que no irá al TC ni vetará la prohibición de casinos online, lo que acelera la promulgación de la ley."
-    },
-    {
-      "id": "06a353745e",
-      "titulo": "GTCR cerca de adquirir Applied Systems de Hellman & Friedman",
+      "id": "8605942934",
+      "titulo": "+110%, +78%, +70%: Las selecciones de IA que no esperaron al rally de Navidad",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/gtcr-cerca-de-adquirir-applied-systems-de-hellman--friedman-3973246",
+      "url": "https://es.investing.com/news/stock-market-news/110-78-70-las-selecciones-de-ia-que-no-esperaron-al-rally-de-navidad-3973259",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-22T22:43:20-03:00",
+      "publicado": "2026-12-22T22:48:31-03:00",
       "puntaje": 58,
       "destacada": false,
       "resumen": ""
@@ -334,6 +321,19 @@
       "resumen": "El diputado republicano Schubert dice que los ministros de Hacienda pueden decir que no a otros ministros. Habla en medio de críticas a Quiroz tras el cambio de gabinete de Kast."
     },
     {
+      "id": "47805a9239",
+      "titulo": "Parlamentarios oficialistas y de oposición valoran anuncio de Quiroz de no recurrir al TC por casinos online en Ley de Reajuste",
+      "bajada": "Legisladores de ambas veredas abordaron las controversias por la prohibición de las apuestas en línea y coincidieron en la necesidad de evitar eventuales acciones ante el Tribunal Constitucional…",
+      "url": "https://www.latercera.com/politica/noticia/parlamentarios-oficialistas-y-de-oposicion-valoran-anuncio-de-quiroz-de-no-recurrir-al-tc-por-casinos-online-en-ley-de-reajuste/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-22T21:12:09-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El Senado aprobó el informe de comisión mixta del reajuste. Quiroz anunció que no irá al TC ni vetará la prohibición de casinos online, lo que acelera la promulgación de la ley."
+    },
+    {
       "id": "cb2d025e6c",
       "titulo": "Efecto del voto obligatorio: sube el mínimo de militantes exigidos a los partidos por región",
       "bajada": "Se recalculó el número de afiliados que un partido debe tener en cada región para existir en ella, en base a la última elección de diputados, con voto obligatorio. En circunscripciones como la…",
@@ -344,7 +344,7 @@
       "publicado": "2026-12-22T20:43:30-03:00",
       "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La ley publicada el 17 de diciembre eleva el mínimo de afiliados por región; solo FA, PNL y PC lo cumplen en la RM (18.241). Los demás tienen 18 meses para reunirlos."
     },
     {
       "id": "4c26f3ae85",
@@ -362,19 +362,6 @@
       "resumen": "SpaceX completó el vuelo 16 de Starship: desplegó 24 satélites Starlink V3 y capturó la nave Ship 43 con la torre. El propulsor Super Heavy falló y fue destruido sobre el mar."
     },
     {
-      "id": "a680f7d287",
-      "titulo": "Anthropic podría no ser capaz de detener a su propia IA si se descontrola",
-      "bajada": "Las garantías internas de Anthropic pueden no detectar ni detener a agentes de IA descontrolados con amplio acceso a los sistemas de la empresa, según una evaluación publicada el martes. Los…",
-      "url": "https://es.beincrypto.com/informe-seguridad-agente-ia-desviada-anthropic/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-22T20:47:26-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "5c883c9c72",
       "titulo": "Bitcoin sorprende con un repunte del 7% tras publicación de Anthropic sobre defensas poscuánticas",
       "bajada": "La protección contra la cuántica podría tener un precio inesperado: menos transacciones, más recursos y nuevos desafíos de seguridad. La nota Bitcoin sorprende con un repunte del 7% tras publicación…",
@@ -385,7 +372,7 @@
       "publicado": "2026-12-22T20:50:00-03:00",
       "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Anthropic publicó análisis hechos con Claude sobre cambiar la criptografía vulnerable a computación cuántica en Bitcoin y Zcash. BTC subió cerca de 7%."
     },
     {
       "id": "fc0fdceafe",
@@ -412,6 +399,19 @@
       "puntaje": 49,
       "destacada": false,
       "resumen": "Martin Wolf destaca la resiliencia económica y de la democracia en EE.UU., pero advierte que crecen las guerras, la tiranía y los riesgos de la IA de cara a 2027."
+    },
+    {
+      "id": "a680f7d287",
+      "titulo": "Anthropic podría no ser capaz de detener a su propia IA si se descontrola",
+      "bajada": "Las garantías internas de Anthropic pueden no detectar ni detener a agentes de IA descontrolados con amplio acceso a los sistemas de la empresa, según una evaluación publicada el martes. Los…",
+      "url": "https://es.beincrypto.com/informe-seguridad-agente-ia-desviada-anthropic/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-22T20:47:26-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1e010d816c",
@@ -463,19 +463,6 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-22T17:39:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fce9cae92f",
-      "titulo": "De noche no emite ni un destello y de día cualquiera lo tomaría por una foto revelada de toda la vida",
-      "bajada": "Un marco de fotos digital que no muestra ni un rayo de luz es una rareza en una categoría dominada por los paneles LCD. En eso se basa el Reflection Frame 10\" Walnut y de su gemelo, el Reflection…",
-      "url": "https://www.eurogamer.es/de-noche-no-emite-ni-un-destello-y-de-dia-cualquiera-lo-tomaria-por-una-foto-revelada-de-toda-la-vida",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-22T19:00:00-03:00",
       "puntaje": 45,
       "destacada": false,
       "resumen": ""
@@ -494,27 +481,14 @@
       "resumen": "En 1973 PBS emitió 'An American Family', considerado el primer reality: ante unos 10 millones de personas mostró el divorcio de los Loud y dejó a la familia muy afectada."
     },
     {
-      "id": "28093e82b8",
-      "titulo": "Ahora puedes ejecutar Linux de forma nativa en tu MacBook Neo sin renunciar a macOS",
-      "bajada": "Si tienes un MacBook Neo y le das vueltas a la idea de probar Linux, Aurora Silicon quiere ser tu salvación. La beta pública de este proyecto ya se encuentra disponible y permite elegir entre seis…",
-      "url": "https://hipertextual.com/apple/macbook-neo-linux-aurora-silicon/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T17:45:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Aurora Silicon, en beta pública, instala una de seis distribuciones Linux junto a macOS en Macs con Apple Silicon. Aún no admite monitores externos ni AirDrop."
-    },
-    {
-      "id": "68162d086b",
-      "titulo": "El S&P 500 enfrenta su peor racha de pérdidas en 85 años",
-      "bajada": "El S&P 500 corre el riesgo de tener su primera racha bajista de septiembre a diciembre desde 1941, ya que la volatilidad en el trading deja a los inversores atentos a las últimas sesiones de 2026 en…",
-      "url": "https://es.beincrypto.com/sp-500-racha-de-cuatro-meses-perdidos/",
-      "fuente": "BeInCrypto",
+      "id": "c841f98647",
+      "titulo": "El paternalismo divide a quienes buscan proteger a Bitcoin de un robo de firmas",
+      "bajada": "Algunos desarrolladores quieren que las direcciones nuevas admitan la firma actual, mientras que otros prefieren omitirla por una firma más fuerte. La nota El paternalismo divide a quienes buscan…",
+      "url": "https://www.criptonoticias.com/tecnologia/paternalismo-criptografia-bitcoin-cuantica-desarrolladores/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-22T18:13:26-03:00",
+      "publicado": "2026-12-22T18:27:43-03:00",
       "puntaje": 44,
       "destacada": false,
       "resumen": ""
@@ -533,6 +507,19 @@
       "resumen": "Britney Spears defendió a Justin Timberlake en redes en medio de la polémica por la docuserie de Apple TV y reconoció que quizá no debió contar detalles tan íntimos en sus memorias."
     },
     {
+      "id": "fce9cae92f",
+      "titulo": "De noche no emite ni un destello y de día cualquiera lo tomaría por una foto revelada de toda la vida",
+      "bajada": "Un marco de fotos digital que no muestra ni un rayo de luz es una rareza en una categoría dominada por los paneles LCD. En eso se basa el Reflection Frame 10\" Walnut y de su gemelo, el Reflection…",
+      "url": "https://www.eurogamer.es/de-noche-no-emite-ni-un-destello-y-de-dia-cualquiera-lo-tomaria-por-una-foto-revelada-de-toda-la-vida",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-22T19:00:00-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "4449cc983c",
       "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
       "bajada": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a…",
@@ -544,6 +531,19 @@
       "puntaje": 43,
       "destacada": false,
       "resumen": "Motorola desarrolla el Moto AI Pin, accesorio tipo colgante con cámara de 16 megapíxeles y asistente Qira. Según una filtración de documentos de Lenovo, se presentaría en el CES 2027."
+    },
+    {
+      "id": "28093e82b8",
+      "titulo": "Ahora puedes ejecutar Linux de forma nativa en tu MacBook Neo sin renunciar a macOS",
+      "bajada": "Si tienes un MacBook Neo y le das vueltas a la idea de probar Linux, Aurora Silicon quiere ser tu salvación. La beta pública de este proyecto ya se encuentra disponible y permite elegir entre seis…",
+      "url": "https://hipertextual.com/apple/macbook-neo-linux-aurora-silicon/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T17:45:00-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Aurora Silicon, en beta pública, instala una de seis distribuciones Linux junto a macOS en Macs con Apple Silicon. Aún no admite monitores externos ni AirDrop."
     },
     {
       "id": "19380b8ef8",
@@ -572,32 +572,6 @@
       "resumen": "Investigadores de UC Santa Cruz e Intel corrieron un modelo de lenguaje en chips neuromórficos Loihi 2, con cálculos más simples y cerca de 96% menos energía que en GPU. Podría llegar a móviles."
     },
     {
-      "id": "98082921f2",
-      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
-      "bajada": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones tripuladas podría estar mucho más cerca…",
-      "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Un equipo francés analizó más de 700 cráteres con imágenes de sondas de la NASA y la ESA y halló 29 posibles glaciares enterrados cerca de Alba Patera, protegidos por polvo y roca."
-    },
-    {
-      "id": "044ad420ca",
-      "titulo": "Los jubilados cambian Santa Pola por la isla habitada más pequeña de España: en invierno viven 50 vecinos dentro de una muralla, se fundó en 1770 y su mar fue la primera reserva marina del país",
-      "bajada": "Desde el puerto de Santa Pola salen los barcos hacia esta isla. Una vez en ella, solo hay que caminar para llegar a sus diferentes calas y callejas del amurallado pueblo. Como muchos lugares de la…",
-      "url": "https://www.genbeta.com/espana/jubilados-cambian-santa-pola-isla-habitada-pequena-espana-invierno-viven-50-vecinos-dentro-muralla-se-fundo-1770-su-mar-fue-primera-reserva-marina-pais",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-22T16:01:12-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Nueva Tabarca, frente a Alicante, es la única isla habitada de la Comunidad Valenciana. Familias genovesas se instalaron en 1770 y su mar fue declarado en 1986 la primera reserva marina de España."
-    },
-    {
       "id": "b7498abe65",
       "titulo": "México aprueba con condiciones la fusión de las aerolíneas Volaris y Viva Aerobus",
       "bajada": "Las dos mayores aerolíneas low cost del país deberán cumplir exigencias en precios, conectividad y empleo para integrarse bajo Grupo Más Vuelos.",
@@ -611,6 +585,32 @@
       "puntaje": 40,
       "destacada": false,
       "resumen": "La Comisión Antimonopolio de México aprobó la fusión de Volaris y Viva Aerobus con condiciones de precios, oferta, conectividad y empleo. Ambas quedarán bajo Grupo Más Vuelos."
+    },
+    {
+      "id": "98082921f2",
+      "titulo": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba escondido a plena vista en el ecuador",
+      "bajada": "Durante mucho tiempo hemos estado buscando agua en Marte, mirando casi siempre hacia sus polos. Sin embargo, el verdadero salvavidas para las futuras misiones tripuladas podría estar mucho más cerca…",
+      "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T16:01:12-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Un equipo francés analizó más de 700 cráteres con imágenes de sondas de la NASA y la ESA y halló 29 posibles glaciares enterrados cerca de Alba Patera, protegidos por polvo y roca."
+    },
+    {
+      "id": "044ad420ca",
+      "titulo": "Los jubilados cambian Santa Pola por la isla habitada más pequeña de España: en invierno viven 50 vecinos dentro de una muralla, se fundó en 1770 y su mar fue la primera reserva marina del país",
+      "bajada": "Desde el puerto de Santa Pola salen los barcos hacia esta isla. Una vez en ella, solo hay que caminar para llegar a sus diferentes calas y callejas del amurallado pueblo. Como muchos lugares de la…",
+      "url": "https://www.genbeta.com/espana/jubilados-cambian-santa-pola-isla-habitada-pequena-espana-invierno-viven-50-vecinos-dentro-muralla-se-fundo-1770-su-mar-fue-primera-reserva-marina-pais",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-22T16:01:12-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Nueva Tabarca, frente a Alicante, es la única isla habitada de la Comunidad Valenciana. Familias genovesas se instalaron en 1770 y su mar fue declarado en 1986 la primera reserva marina de España."
     },
     {
       "id": "76b2d24db2",
@@ -675,7 +675,7 @@
       "publicado": "2026-12-22T14:00:00-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un sismo sacudió Granada y parte de Málaga el martes, con epicentro en Cacín. La Junta activó la preemergencia y no constan daños estructurales graves."
     },
     {
       "id": "e19ddcfe3e",
@@ -688,7 +688,7 @@
       "publicado": "2026-12-22T09:21:12-03:00",
       "puntaje": 35,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tras ciberataques a empresas e instituciones en España, Xataka recuerda la advertencia de Asimov sobre el desfase entre ciencia y sabiduría. Europa aplazó su ley de IA."
     },
     {
       "id": "00c4a69929",
