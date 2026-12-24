@@ -1,24 +1,69 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T18:21:40-03:00",
+  "actualizado": "2026-12-24T19:21:39-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "149538d790",
-      "titulo": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
-      "bajada": "Donald Trump asegura que Cuba es “un Estado absolutamente fallido” y advierte que algo “dramático y positivo” ocurrirá en la isla, apuntando a un cambio de régimen. Sus funcionarios se han hecho eco…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
-      "fuente": "France 24",
+      "id": "e48cae696b",
+      "titulo": "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en la Franja”",
+      "bajada": "Los 500 cristianos que quedan en la Franja se preparan para celebrar su cuarta Navidad en medio de las ruinas y la incertidumbre",
+      "url": "https://elpais.com/internacional/2026-12-24/gabriel-romanelli-parroco-de-gaza-no-hay-horizonte-de-esperanza-en-gaza.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "El País América",
         "DW Español"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T22:24:56-03:00",
-      "puntaje": 73,
+      "publicado": "2026-12-24T01:30:01-03:00",
+      "puntaje": 72,
       "destacada": true,
-      "resumen": "Tras llamar a Cuba “Estado fallido”, Trump suma presión; medios de EE.UU. reportan planes de operaciones. Analistas dicen que Cuba no calza con esa definición y temen caos si hay intervención."
+      "resumen": ""
+    },
+    {
+      "id": "3aaa137b35",
+      "titulo": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
+      "bajada": "Uno de los trabajadores de la mina se ahogó al intentar salir. Las lluvias torrenciales en el norte de La Paz han causado siete muertos",
+      "url": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T11:20:09-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "67f35e7f9d",
+      "titulo": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+      "bajada": "El presidente de Estados Unidos sopesa nuevas opciones diversas para forzar el cambio político en la isla, según ‘The Wall Street Journal’",
+      "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T12:02:58-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f53a4926cf",
+      "titulo": "Gobierno se querella por Ley de Seguridad del Estado contra Anglo American por contaminación de agua y aconseja no consumir y vender lechugas regadas por el río Mapocho",
+      "bajada": "El ministro de Minería, Daniel Mas, informó que “en las últimas 24 horas no hemos tenido vertimientos. La faena hoy está en posición de estabilidad”.",
+      "url": "http://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T15:56:45-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "a71fbda16e",
@@ -31,22 +76,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T06:30:00-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c35deafd87",
-      "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-      "bajada": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
-      "url": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T10:06:52-03:00",
-      "puntaje": 71,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -62,8 +92,8 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T10:06:22-03:00",
-      "puntaje": 70,
-      "destacada": true,
+      "puntaje": 67,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -77,7 +107,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T19:54:58-03:00",
-      "puntaje": 69,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "El tribunal visitó la faena de Anglo American para verificar si siguen las descargas al estero San Francisco. Las cautelares pedidas por el CDE se resolverán después."
     },
@@ -92,7 +122,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T20:58:00-03:00",
-      "puntaje": 69,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -107,22 +137,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T07:47:53-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "Las bolsas mundiales suben antes de Navidad tras extender EE.UU. y China su tregua comercial por seis meses. El MSCI ACWI sube 0,2% y el IPSA cerró casi plano."
-    },
-    {
-      "id": "9c782eee3e",
-      "titulo": "El Gran Bazar de Teherán vuelve a llenarse un año después, pero los bolsillos siguen muy golpeados",
-      "bajada": "Las calles del Gran Bazar de Teherán vuelven a llenarse, en contraste con finales de 2025, cuando el país se paralizó por las protestas contra la inflación y el desplome de la moneda local. La…",
-      "url": "https://www.france24.com/es/video/20261224-el-gran-bazar-de-teher%C3%A1n-vuelve-a-llenarse-un-a%C3%B1o-despu%C3%A9s-pero-los-bolsillos-siguen-muy-golpeados",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T17:22:40-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "ecd44aaf27",
@@ -133,9 +150,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:28:54-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Según Forum, la antigüedad promedio del parque automotor subió de 10 a 12,8 años entre 2017 y 2025, mientras las ventas de autos nuevos se estancan en torno a 300 mil al año."
     },
     {
       "id": "dedebb4200",
@@ -146,35 +163,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:29:46-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "02fc8ba942",
-      "titulo": "Los proyectos del exdueño de Le Fournil para 2027: “Cantina Ceacheí”, “Vecino” y “Bar La Coctelera”",
-      "bajada": "Tras concretar su salida de Krossbar en 2026, y amortiguar el impacto gracias al fuerte crecimiento de la familia Lautaro, Jérôme Reynes proyecta para 2027 un ambicioso plan de expansión.",
-      "url": "https://www.latercera.com/pulso/noticia/los-proyectos-del-exdueno-de-le-fournil-para-2027-cantina-ceachei-vecino-y-bar-la-coctelera/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T17:30:35-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "006d86d972",
-      "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
-      "bajada": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T17:00:00-03:00",
       "puntaje": 59,
-      "destacada": true,
-      "resumen": "Producción récord de 981.000 barriles diarios en octubre y más de US$101.000 millones aprobados bajo el RIGI; para 2027 se proyecta subir ~39% las exportaciones de crudo."
+      "destacada": false,
+      "resumen": "Vertidos de Los Bronces al Mapocho obligaron a cerrar 19 bocatomas de riego. La Región Metropolitana aporta cerca del 27% de las hortalizas del país y podrían subir los precios."
     },
     {
       "id": "b8d4d23997",
@@ -187,9 +178,22 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T01:30:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
+      "puntaje": 56,
+      "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "006d86d972",
+      "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
+      "bajada": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T17:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Producción récord de 981.000 barriles diarios en octubre y más de US$101.000 millones aprobados bajo el RIGI; para 2027 se proyecta subir ~39% las exportaciones de crudo."
     },
     {
       "id": "94af810cf5",
@@ -200,7 +204,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T18:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Nacida en Houston, aprendió inglés en la escuela porque en casa solo se hablaba español. Pese a su carrera en Hollywood, se sigue identificando como latina."
+    },
+    {
+      "id": "c3577a5ef0",
+      "titulo": "El blindaje de La Moneda a la ministra Toledo en su semana crítica",
+      "bajada": "Pese a las críticas internas que generó el manejo inicial de la emergencia de Los Bronces, La Moneda ha desplegado a sus ministros para respaldar… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/politica/blindaje-gobierno-toledo-en-semana-critica/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T12:43:13-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -213,22 +230,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T17:00:21-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c3577a5ef0",
-      "titulo": "El blindaje de La Moneda a la ministra Toledo en su semana crítica",
-      "bajada": "Pese a las críticas internas que generó el manejo inicial de la emergencia de Los Bronces, La Moneda ha desplegado a sus ministros para respaldar… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/politica/blindaje-gobierno-toledo-en-semana-critica/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Siete de las diez mayores criptomonedas subieron. Pump.fun lideró con +6,75 % y Bitcoin avanzó 2,29 %, hasta unos 45.144 euros."
     },
     {
       "id": "3d435b1d71",
@@ -239,7 +243,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T16:39:09-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -252,61 +256,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T17:00:29-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La redacción repasa un 2026 con grandes lanzamientos y cierres de estudios, celebra sus 21 años y agradece a sus lectores."
-    },
-    {
-      "id": "42e30577d7",
-      "titulo": "Mas confirma salida de Chile del CEO de Anglo American y condena manifestaciones fuera de la casa de Quiroz",
-      "bajada": "“La policía se personó en el lugar, hay un detenido y hoy día es parte de la investigación del Ministerio Público. Corresponde a todas las instituciones competentes esclarecer lo ocurrido”, señaló…",
-      "url": "https://www.latercera.com/politica/noticia/mas-confirma-salida-de-chile-del-ceo-de-anglo-american-y-condena-manifestaciones-fuera-de-la-casa-de-quiroz/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:46:34-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
-    },
-    {
-      "id": "9f895999a2",
-      "titulo": "Las Bolsas cierran Nochebuena con alzas suaves y el Ibex los 19.500 puntos",
-      "bajada": "El selectivo español ha avanzado un 0,34% con una subida semanal del 2,8%. La tregua comercial entre Estados Unidos y China ha sido el motor del optimismo",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T15:37:48-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "875e5e75a0",
-      "titulo": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
-      "bajada": "Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las puertas con la…",
-      "url": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "En EE.UU. el botón de cerrar puertas no opera desde hace unos 30 años: la ley ADA exige un tiempo mínimo de apertura. Se mantiene porque da sensación de control al usuario."
-    },
-    {
-      "id": "e4e114744b",
-      "titulo": "La nieve y el hielo del invierno no solo son un problema para los coches, también para los trenes de alta velocidad. Japón tiene una solución tan sencilla como espectacular",
-      "bajada": "Desde su puesta en marcha en 1964, uno de los rasgos principales del Shinkansen (tren bala) japonés es su alta velocidad. Los primeros trenes del Tokaido alcanzaban los 210 kilómetros por hora en…",
-      "url": "https://www.genbeta.com/innovacion-y-tecnologia/nieve-hielo-invierno-no-solo-problema-para-coches-tambien-para-trenes-alta-velocidad-japon-tiene-solucion-sencilla-como-espectacular",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El Shinkansen enfrenta la nieve con aspersores junto a las vías y agua caliente en algunas líneas. En el Tokaido se reduce la velocidad durante nevadas para evitar daños por caída de hielo."
     },
     {
       "id": "adf2ec2201",
@@ -317,7 +269,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
     },
@@ -330,7 +282,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La reforma del PDG crea un retiro permanente para desempleados de larga duración. Se envió a Hacienda, donde la derecha tiene 8 de 13 votos, para frenarla."
     },
@@ -343,9 +295,61 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:32:20-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
+    },
+    {
+      "id": "42e30577d7",
+      "titulo": "Mas confirma salida de Chile del CEO de Anglo American y condena manifestaciones fuera de la casa de Quiroz",
+      "bajada": "“La policía se personó en el lugar, hay un detenido y hoy día es parte de la investigación del Ministerio Público. Corresponde a todas las instituciones competentes esclarecer lo ocurrido”, señaló…",
+      "url": "https://www.latercera.com/politica/noticia/mas-confirma-salida-de-chile-del-ceo-de-anglo-american-y-condena-manifestaciones-fuera-de-la-casa-de-quiroz/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:46:34-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
+    },
+    {
+      "id": "9f895999a2",
+      "titulo": "Las Bolsas cierran Nochebuena con alzas suaves y el Ibex los 19.500 puntos",
+      "bajada": "El selectivo español ha avanzado un 0,34% con una subida semanal del 2,8%. La tregua comercial entre Estados Unidos y China ha sido el motor del optimismo",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T15:37:48-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "875e5e75a0",
+      "titulo": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
+      "bajada": "Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las puertas con la…",
+      "url": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T16:00:27-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "En EE.UU. el botón de cerrar puertas no opera desde hace unos 30 años: la ley ADA exige un tiempo mínimo de apertura. Se mantiene porque da sensación de control al usuario."
+    },
+    {
+      "id": "e4e114744b",
+      "titulo": "La nieve y el hielo del invierno no solo son un problema para los coches, también para los trenes de alta velocidad. Japón tiene una solución tan sencilla como espectacular",
+      "bajada": "Desde su puesta en marcha en 1964, uno de los rasgos principales del Shinkansen (tren bala) japonés es su alta velocidad. Los primeros trenes del Tokaido alcanzaban los 210 kilómetros por hora en…",
+      "url": "https://www.genbeta.com/innovacion-y-tecnologia/nieve-hielo-invierno-no-solo-problema-para-coches-tambien-para-trenes-alta-velocidad-japon-tiene-solucion-sencilla-como-espectacular",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T16:00:27-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El Shinkansen enfrenta la nieve con aspersores junto a las vías y agua caliente en algunas líneas. En el Tokaido se reduce la velocidad durante nevadas para evitar daños por caída de hielo."
     },
     {
       "id": "86d61e26d5",
@@ -356,7 +360,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:07:12-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Las acciones de WhiteFiber cayeron cerca de 10 % tras anticipar ingresos de nube muy bajo lo previsto y recortar su gasto de capital en ese negocio."
     },
@@ -369,7 +373,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:39:07-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Orange y Morrison firmaron los acuerdos para una empresa conjunta 50/50 con cinco centros de datos en Francia. Se espera cerrarla en el primer semestre de 2027."
     },
@@ -382,9 +386,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:39:12-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Ford ahora advierte que gases tóxicos pueden entrar a la cabina en marcha. Amplía el retiro de unos 704.000 Escape y Bronco Sport por una soldadura agrietada."
+    },
+    {
+      "id": "3965978948",
+      "titulo": "He vuelto a ver 'Harry Potter y la piedra filosofal' y la serie de HBO lo tiene muy fácil para ser mejor que la película con Daniel Radcliffe en un aspecto clave",
+      "bajada": "Quedan ya apenas unas horas para el estreno de la esperadísima serie de 'Harry Potter' de HBO . Las primeras reacciones a la misma han sido bastante positivas , pero en Warner han preferido apostar…",
+      "url": "https://www.espinof.com/estrenos/he-vuelto-a-ver-harry-potter-piedra-filosofal-serie-hbo-tiene-muy-facil-para-ser-mejor-que-pelicula-daniel-radcliffe-aspecto-clave",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-24T16:00:27-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "El autor revisó la película y cree que sus efectos han envejecido mal; con 170 millones de presupuesto, la serie de HBO tiene margen para superarla, aunque aún no hay críticas."
     },
     {
       "id": "76702befaa",
@@ -395,7 +412,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T15:00:30-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El gasto navideño en panettone en España llegó a unos 45 millones de euros en 2025, 39 % más que en 2022, aunque el roscón sigue arriba con 63 millones."
     },
@@ -408,7 +425,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T15:20:39-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Desde 2027, plataformas que operen con criptoactivos en Argentina deberán recopilar y compartir datos de clientes con la ARCA, según una nueva resolución."
     },
@@ -421,7 +438,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T15:30:29-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "En 1996 SEGA regaló la demo Christmas NiGHTS, que cambiaba según la fecha: en diciembre decoraba el mundo con motivos navideños y sumaba un minijuego para desbloquear a Sonic."
     },
@@ -434,22 +451,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T16:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3965978948",
-      "titulo": "He vuelto a ver 'Harry Potter y la piedra filosofal' y la serie de HBO lo tiene muy fácil para ser mejor que la película con Daniel Radcliffe en un aspecto clave",
-      "bajada": "Quedan ya apenas unas horas para el estreno de la esperadísima serie de 'Harry Potter' de HBO . Las primeras reacciones a la misma han sido bastante positivas , pero en Warner han preferido apostar…",
-      "url": "https://www.espinof.com/estrenos/he-vuelto-a-ver-harry-potter-piedra-filosofal-serie-hbo-tiene-muy-facil-para-ser-mejor-que-pelicula-daniel-radcliffe-aspecto-clave",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "El autor revisó la película y cree que sus efectos han envejecido mal; con 170 millones de presupuesto, la serie de HBO tiene margen para superarla, aunque aún no hay críticas."
+      "resumen": "La actriz dedicó su premio a Goya Toledo, amiga de más de tres décadas, y elogió su trabajo en Los años desnudos."
     },
     {
       "id": "c0f8b1c5e1",
@@ -460,9 +464,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Al cierre de 2026, las acciones globales están más baratas frente a sus ganancias, las utilidades se mantuvieron fuertes y los bonos ofrecen rendimientos atractivos."
     },
     {
       "id": "6c1a6d5612",
@@ -473,7 +477,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "X-Humanoid, en Pekín, mostró una línea piloto donde humanoides completan siete operaciones de montaje de otros humanoides. Su directivo admite que la producción masiva aún está lejos."
     },
@@ -486,22 +490,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Investigadores de la Universidad de Georgia hallaron que el ciervo de cola blanca brilla bajo luz ultravioleta en la cola y glándulas. Aún no se sabe por qué: ¿pareja o seguirse al huir?"
-    },
-    {
-      "id": "ba6dcc5866",
-      "titulo": "Este mítico manga de los años 90 cumple 30 años y regresa con una secuela en forma de videojuego con el protagonista de Chainsaw Man",
-      "bajada": "El anime nunca pasa de moda y, si echamos la vista atrás, podemos encontrar grandes obras. Algunas son más conocidas que otras, como es el caso de One Piece o Evangelion , pero eso no significa que…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/este-mitico-manga-anos-90-cumple-30-anos-regresa-secuela-forma-videojuego-protagonista-chainsaw-man",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T14:46:25-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Hoshin Engi, manga de 1996, tendrá un roguelike llamado Re:surrection para PC, PS5 y Switch en 2027. Kikunosuke Toya, voz de Denji, será el protagonista."
     },
     {
       "id": "2ceee8b2d4",
@@ -512,7 +503,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T15:00:30-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Sakurai cuenta que presentar el primer Smash Bros. para Nintendo 64 fue difícil, porque se alejaba de la lucha clásica y a jugadores y equipo les costó entenderlo."
     },
@@ -527,7 +518,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T12:53:48-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Apollo negocia vender a Pimco una cartera de unos US$ 300 millones en financiamiento de fichajes de clubes de la Premier League. El regulador inglés advierte por la concentración del mercado."
     },
@@ -540,9 +531,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:00:32-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Una sociedad histórica halló en el lago Superior la goleta Tom Boy, hundida en 1880 con unos 2.000 barriles de pólvora, mientras buscaba un caza F-101 perdido en 1962."
+    },
+    {
+      "id": "ba6dcc5866",
+      "titulo": "Este mítico manga de los años 90 cumple 30 años y regresa con una secuela en forma de videojuego con el protagonista de Chainsaw Man",
+      "bajada": "El anime nunca pasa de moda y, si echamos la vista atrás, podemos encontrar grandes obras. Algunas son más conocidas que otras, como es el caso de One Piece o Evangelion , pero eso no significa que…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/este-mitico-manga-anos-90-cumple-30-anos-regresa-secuela-forma-videojuego-protagonista-chainsaw-man",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T14:46:25-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Hoshin Engi, manga de 1996, tendrá un roguelike llamado Re:surrection para PC, PS5 y Switch en 2027. Kikunosuke Toya, voz de Denji, será el protagonista."
     },
     {
       "id": "8b5475d327",
@@ -553,7 +557,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T13:43:59-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -566,22 +570,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La guía recomienda revisar la custodia de los activos y el nivel de riesgo antes de 2027. Cita a Chainalysis: los robos de criptomonedas habrían superado los US$ 10.000 millones en 2026."
-    },
-    {
-      "id": "a03fc94b62",
-      "titulo": "Aire acondicionado en lugar de la carcasa del PC: un YouTuber reconstruye su PC Gaming y la GPU se enfría 30 grados Celsius",
-      "bajada": "Cuando el youtuber TrashBench publica un nuevo vídeo , suele tratar sobre experimentos de refrigeración bastante curiosos. El pasado octubre, por ejemplo, el australiano reconvirtió la unidad…",
-      "url": "https://www.vidaextra.com/pc/aire-acondicionado-lugar-carcasa-pc-youtuber-reconstruye-su-pc-gaming-gpu-se-enfria-30-grados-celsius",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T14:00:33-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "78d99b6994",
@@ -592,9 +583,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Jon Hamm contó que los cigarrillos de hierbas usados en Mad Men le dañaron la voz y que en 2013 se operó de un pólipo en una cuerda vocal, aunque admite que no puede atribuirlo a una sola causa."
+    },
+    {
+      "id": "206c9d455a",
+      "titulo": "Puedes conseguir gratis uno de los mejores JRPG de la última década como regalo de Navidad, pero debes darte prisa: tienes 24 horas",
+      "bajada": "Ya hace varios años que Epic Games comenzó con su tradición de regalarnos un juego gratis cada día durante las Navidades, y tenemos bastante claro cómo suele trabajar la compañía. La lógica, hay que…",
+      "url": "https://www.3djuegos.com/juegos/sea-of-stars/noticias/puedes-conseguir-gratis-uno-mejores-jrpg-ultima-decada-como-regalo-navidad-debes-darte-prisa-tienes-24-horas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T13:46:27-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "57c56d61d1",
@@ -605,7 +609,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Guillermo del Toro iba a dirigir El Hobbit, pero la crisis financiera de MGM paralizó la producción y dejó el proyecto en 2010. Dice que fue doloroso, pero sin resentimiento."
     },
@@ -618,7 +622,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T10:43:22-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Según Bulat, los recursos del Gobierno argentino serían cerca de US$40.000 millones, no los 120.000 que se citan. Prevé que el desempleo no baje en 2027 y un riesgo país de 800 a 900 puntos."
     }
