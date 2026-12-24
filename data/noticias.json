@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T09:22:26-03:00",
-  "minutos_lectura": 4,
+  "actualizado": "2026-12-24T10:21:55-03:00",
+  "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -18,9 +18,24 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T13:17:52-03:00",
-      "puntaje": 89,
+      "puntaje": 86,
       "destacada": true,
       "resumen": "Kast pidió a Cristián Muga dejar la presidencia de Enap por integrar el equipo legal del CEO de Anglo American, minera investigada por los derrames en Los Bronces."
+    },
+    {
+      "id": "aebe6b4283",
+      "titulo": "Seis meses del doble terremoto en Venezuela: la dolorosa Navidad de los que sobrevivieron",
+      "bajada": "Seis meses después de los terremotos que sacudieron Venezuela, la Navidad encuentra a La Guaira, la zona más afectada, en una situación difícil de resumir. Algunos comercios volvieron a abrir sus…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-seis-meses-del-doble-terremoto-la-dolorosa-navidad-de-los-venezolanos-que-sobrevivieron",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T20:39:14-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "289de6ff9c",
@@ -33,24 +48,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T18:02:10-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "fb8ab44e00",
-      "titulo": "Sernageomin ordena clausura de Los Bronces hasta que cumplan exigencias solicitadas",
-      "bajada": "El ministro de Minería, Daniel Mas, afirmó que \"Sernageomin decide clausurar la operación de la mina por seguridad hasta que se cumplan todas las disposiciones que había impuesto para operar con…",
-      "url": "https://www.latercera.com/pulso/noticia/sernageomin-ordena-clausura-de-los-bronces-hasta-que-cumplan-exigencias-solicitadas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T15:37:13-03:00",
       "puntaje": 69,
       "destacada": true,
-      "resumen": "Anglo American no cumplió cuatro de cinco exigencias de seguridad y la clausura de la mina seguirá hasta que las cumpla, según el ministro de Minería."
+      "resumen": "Rusia bombardeó Kiev y ciudades del sur horas antes de la tregua navideña. Zelenski la acusó y pidió al mundo no callar; el Kremlin amenaza con responder si Ucrania rompe el alto el fuego."
+    },
+    {
+      "id": "c440d8f500",
+      "titulo": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
+      "bajada": "El precio del barril de ‘brent’ recorta un 3%",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T14:10:47-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "44da2b50e1",
@@ -63,9 +78,74 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T08:03:49-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Anglo American suspende Los Bronces por 15 días desde el 24 de diciembre tras la orden de Sernageomin por vertidos de agua. Su CEO dice que no reanudarán hasta cumplir las condiciones de seguridad."
+    },
+    {
+      "id": "f28dbea66d",
+      "titulo": "ProntoPaga dejará de procesar pagos a las plataformas de apuestas en línea tras la prohibición que aprobó el Congreso",
+      "bajada": "La suspensión se hará efectiva cuando la ley de reajuste del sector público, que incluye la norma, se publique en el Diario Oficial. La empresa dijo que notificará a los sitios afectados e informará…",
+      "url": "https://www.latercera.com/pulso/noticia/prontopaga-dejara-de-procesar-pagos-a-las-plataformas-de-apuestas-en-linea-tras-la-prohibicion-que-aprobo-el-congreso/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T10:09:17-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "46315bf503",
+      "titulo": "Tabaco calentado, la nueva batalla de las tabacaleras",
+      "bajada": "Entre la regulación y los consumidores cada vez más preocupados de su salud, las tabacaleras se reinventan. Su nueva arma calienta el tabaco sin quemarlo. Philip Morris quiere traerla a Chile, pero…",
+      "url": "http://www.df.cl/senal-df/el-deal/tabaco-calentado-la-nueva-batalla-de-las-tabacaleras",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T10:12:35-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "71b25c2245",
+      "titulo": "Litio: el desplome que obliga a rehacer las cuentas de 2027",
+      "bajada": "Cochilco actualizará su proyección de precio y los bancos no coinciden ni en si faltará o sobrará mineral. LarrainVial apuesta por un déficit de 100 mil toneladas; Goldman Sachs, por un superávit.",
+      "url": "http://www.df.cl/senal-df/el-deal/litio-el-desplome-que-obliga-a-rehacer-las-cuentas-de-2027",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T10:17:04-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "734b0ef9f7",
+      "titulo": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
+      "bajada": "Autoridades ucranianas reportaron explosiones y presencia de drones en Zaporiyia, así como ataques en Donetsk. La parte rusa, en tanto, informó supuestos ataques con artillería contra sus fuerzas.",
+      "url": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T09:48:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7fd2d6f09d",
+      "titulo": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
+      "bajada": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
+      "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T09:28:58-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "422a28c678",
@@ -78,63 +158,87 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T13:44:13-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "Altria y Japan Tobacco subieron a 40 libras por acción su oferta por Imperial Brands, tras cuatro rechazos, y pidieron extender el plazo legal. La compra recortaría hasta 4.600 empleos."
     },
     {
-      "id": "fb2e68ea24",
-      "titulo": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",
-      "bajada": "El incidente de la semana pasada fue la más reciente acción indebida de agentes de IA de la que se ha informado este año y ha avivado la preocupación sobre la capacidad de los desarrolladores para…",
-      "url": "http://www.df.cl/df-lab/mundo/openai-reanudara-el-uso-interno-del-modelo-de-ia-cuyos-agentes-planificaron",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T08:46:14-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "46929de922",
-      "titulo": "Dólar abre estable en la víspera de Navidad mientras agentes siguen atentos la política comercial de EEUU",
-      "bajada": "El dollar index retrocedía 0,1% y el cobre transado en Londres avanzaba 1,2%, mientras los futuros de índices bursátiles estadounidenses subían y los rendimientos del Tesoro se estabilizaban, al…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9p36r",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T08:57:22-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "17f4e6bd8c",
-      "titulo": "Adiós a una de las leyendas de Hollywood: falleció Clint Eastwood a los 96 años",
-      "bajada": "El actor y director estadounidense Clint Eastwood, ganador de cuatro premios Oscar de la Academia como realizador, murió el 22 de diciembre a los 96 años, según confirmó al diario estadounidense…",
-      "url": "https://www.france24.com/es/video/20261223-adi%C3%B3s-a-una-de-las-leyendas-de-hollywood-falleci%C3%B3-clint-eastwood-a-los-96-a%C3%B1os",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "Espinof"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T18:00:28-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": "Clint Eastwood murió el 22 de diciembre a los 96 años, según confirmó la portavoz de su familia. Ganó cuatro premios Óscar como director y también tuvo una etapa en la política."
-    },
-    {
-      "id": "19d168eef8",
-      "titulo": "Abivax sube tras presentar solicitud a la FDA para su fármaco obefazimod",
+      "id": "57d4c66a46",
+      "titulo": "Un tribunal holandés ordena a Meta detener la venta de sus gafas inteligentes; la empresa recurrirá la decisión",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/abivax-sube-tras-presentar-solicitud-a-la-fda-para-su-farmaco-obefazimod-3974202",
+      "url": "https://es.investing.com/news/stock-market-news/un-tribunal-holandes-ordena-a-meta-detener-la-venta-de-sus-gafas-inteligentes-la-empresa-recurrira-la-decision-3974288",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-24T05:58:02-03:00",
+      "publicado": "2026-12-24T09:47:13-03:00",
       "puntaje": 61,
-      "destacada": true,
-      "resumen": "Abivax subió más de 3% tras presentar a la FDA la solicitud de aprobación de obefazimod para colitis ulcerosa moderada a grave. La agencia aún debe aceptarla; en 2027 pedirá otras autorizaciones."
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d0eb1d67ca",
+      "titulo": "Blanca Romero: “Pasé una Navidad con Julio Iglesias y mandó un avión privado a Marbella para traer huevos fritos con patatas; aquí mi madre cocina riquísimo y siempre suele hacer canapés”",
+      "bajada": "Pasar una Navidad en casa de Julio Iglesias en Punta Cana (República Dominicana) es la experiencia que recuerda Blanca Romero. Años más tarde cuenta esta anécdota destacando algunos de los invitados…",
+      "url": "https://www.genbeta.com/celebrities/blanca-romero-pase-navidad-julio-iglesias-mando-avion-privado-a-marbella-para-traer-huevos-fritos-patatas-aqui-mi-madre-cocina-riquisimo-siempre-suele-hacer-canapes",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T10:00:31-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "43e1ff40b0",
+      "titulo": "Michael Burry apuesta por la constructora británica Barratt Redrow",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/michael-burry-apuesta-por-la-constructora-britanica-barratt-redrow-3974282",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T09:31:52-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "cda4589112",
+      "titulo": "\"¿Y si le robo el juego a este tío?\". Vio en directo cómo un gran streamer le copiaba con IA su juego entre risas",
+      "bajada": "Para muchos desarrolladores independientes, que uno de los streamers más importantes del mundo descubra su proyecto es una bendición. De hecho, hay muchos juegos pequeños que se desarrollan pensando…",
+      "url": "https://www.3djuegos.com/pc/noticias/le-robo-juego-a-este-tio-vio-directo-como-gran-streamer-le-copiaba-ia-su-juego-risas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T10:16:28-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "52b7e72c6e",
+      "titulo": "Los futuros de las acciones de Canadá suben en Nochebuena",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-canada-suben-en-nochebuena-3974285",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T09:07:37-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a3cdd486d0",
+      "titulo": "Los robos de cartas Pokémon están aumentando en Estados Unidos y Japón",
+      "bajada": "Japón y Estados Unidos están enfrentando una ola de robos en tiendas de cartas de Pokémon. El aumento de los precios de los coleccionables ha hecho que las cartas raras sean objetivos lucrativos…",
+      "url": "https://es.beincrypto.com/robos-de-cartas-pokemon-japon-eeuu-boom-de-coleccionables/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-24T09:49:11-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6d2c8ae09e",
@@ -145,8 +249,34 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T08:49:26-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Citi pone a Fox Corp primera entre las acciones de medios de EE.UU., con Compra y objetivo de US$78. Siguen Unity (US$59) y AppLovin (US$500), también con recomendación de Compra."
+    },
+    {
+      "id": "e25c0a4484",
+      "titulo": "Spotify no funciona: los usuarios reportan una caída en plena Nochebuena",
+      "bajada": "Si hoy, día de Nochebuena, pensabas poner tu lista de villancicos en Spotify en bucle, pero la aplicación no responde, el problema no está en tu móvil. Es que Spotify está caído. Los usuarios llevan…",
+      "url": "https://www.xataka.com/servicios/spotify-no-funciona-usuarios-reportan-caida-plena-nochebuena",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T09:24:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "be1a27ad17",
+      "titulo": "Gonzalo Miró: \"En Nochebuena cenaba con mi madre, los dos solos, y lo pasábamos bien. Recuerdo que poníamos el árbol. Mi madre nunca fue muy exigente con la cocina\"",
+      "bajada": "Gonzalo Miró es conocido actualmente por su faceta como presentador televisivo en programas como 'Malas lenguas' o 'La cena de los idiotas' , pero durante un buen tiempo la mayoría pensó en él como…",
+      "url": "https://www.espinof.com/presentadores/gonzalo-miro-nochebuena-cenaba-mi-madre-dos-solos-pasabamos-bien-recuerdo-que-poniamos-arbol-mi-madre-nunca-fue-muy-exigente-cocina",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-24T10:00:31-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -158,9 +288,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T09:00:26-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jensen Huang admite que Nvidia necesita plan de sucesión, aunque no elegirá sucesor entre sus 60 directivos directos. El plan está en fase inicial; avisaría al consejo un año antes de retirarse."
     },
     {
       "id": "659476fd89",
@@ -171,59 +301,36 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T09:00:27-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Carlos Piera (Sensei) plantea que las empresas miden mal el bienestar laboral. Propone complementar las encuestas de clima con conversaciones con un asistente de IA, con datos anónimos."
+    },
+    {
+      "id": "66c040092a",
+      "titulo": "Se convierte en la paladina más tonta de Baldur's Gate 3, un logro que, según las viejas reglas de D&D, casi no la dejaría respirar sola",
+      "bajada": "Si tienes la suficiente paciencia, los RPG siempre dan opciones para crear portentos del combate o genios de la estrategia, casi semidioses en muchas ocasiones, pero Baldur's Gate 3 acaba de…",
+      "url": "https://www.vidaextra.com/rpg/se-convierte-paladina-tonta-baldur-s-gate-3-logro-que-viejas-reglas-d-d-casi-no-dejaria-respirar-sola",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T09:30:30-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "7bc2ad7838",
-      "titulo": "Acciones mundiales suben en la antesala de Navidad tras extensión de la tregua comercial entre EE.UU. y China",
-      "bajada": "El índice global MSCI ACWI avanza y los futuros de Wall Street apuntan a una apertura positiva, en una sesión más corta por Navidad. En la Bolsa de Santiago, el IPSA viene de cerrar prácticamente…",
-      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-navidad-extension-de-tregua-comercial-eeuu-china/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T07:47:53-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Las bolsas suben en la víspera de Navidad por la extensión de seis meses de la tregua comercial EE.UU.-China. El IPSA cerró casi sin cambios y los controles a chips siguen preocupando."
-    },
-    {
-      "id": "997c9d1d65",
-      "titulo": "Los cinco deseos navideños de B. Riley para el fintech en 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/los-cinco-deseos-navidenos-de-b-riley-para-el-fintech-en-2027-3974236",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T08:33:47-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "28bbd518e6",
-      "titulo": "Guía: cómo preparar tu portafolio de criptomonedas para 2027",
-      "bajada": "Autocustodia, diversificación y seguridad son aspectos que debes revisar para proteger tus criptomonedas y gestionar los riesgos en el nuevo año. La nota Guía: cómo preparar tu portafolio de…",
-      "url": "https://www.criptonoticias.com/mercados/guia-como-preparar-tu-portafolio-criptomonedas-2027/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T09:00:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c440d8f500",
-      "titulo": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
-      "bajada": "El precio del barril de ‘brent’ recorta un 3%",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T14:10:47-03:00",
-      "puntaje": 59,
+      "id": "e8b3ccb985",
+      "titulo": "La Asamblea General de la ONU designa a la guyanesa Catherine Pollard como secretaria general interina",
+      "bajada": "Catherine Pollard fue nombrada este miércoles 23 de diciembre por Asamblea General de la ONU, de 193 miembros, como secretaria general interina del organismo tras el fin del mandato de António…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261223-la-asamblea-general-de-la-onu-designa-a-catherine-pollard-como-secretaria-general-interina",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T17:32:45-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -236,7 +343,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T08:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "En 2026 pesaron el cambio de Gobierno, el alza de la inflación que llevó la tasa a 12,25%, la reconstrucción tras el terremoto de agosto y la ley de rescate para ordenar las finanzas públicas."
     },
@@ -249,9 +356,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T08:02:59-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "28bbd518e6",
+      "titulo": "Guía: cómo preparar tu portafolio de criptomonedas para 2027",
+      "bajada": "Autocustodia, diversificación y seguridad son aspectos que debes revisar para proteger tus criptomonedas y gestionar los riesgos en el nuevo año. La nota Guía: cómo preparar tu portafolio de…",
+      "url": "https://www.criptonoticias.com/mercados/guia-como-preparar-tu-portafolio-criptomonedas-2027/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-24T09:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Guía para empezar 2027: revisar cómo se guardan las criptomonedas, diversificar el portafolio y reforzar la seguridad. Cita una estimación de Chainalysis de más de US$10.000 millones robados en 2026."
     },
     {
       "id": "d99732b23e",
@@ -262,50 +382,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T08:30:29-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e5b84828d6",
-      "titulo": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
-      "bajada": "Los últimos 34 días antes de entrar en prisión de Elizabeth Holmes, la fundadora de Theranos se convierten en un juego entre realidad, ficción y manipulación",
-      "url": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T01:45:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b6d5603944",
-      "titulo": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
-      "bajada": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas…",
-      "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T06:59:46-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f1c2646fb3",
-      "titulo": "El paramédico alemán que dejó todo para salvar niños en Ucrania",
-      "bajada": "Marc Friedrich tenía un buen empleo en Alemania. Tras la invasión rusa de Ucrania, cambió de vida y se mudó a Kiev para ayudar a los niños ucranianos.",
-      "url": "https://www.dw.com/es/el-paramédico-alemán-que-dejó-todo-para-salvar-niños-en-ucrania/a-80289920?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T07:06:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Autoridades británicas incautaron en Heathrow una figura del demonio Pazuzu de entre 800 y 500 a. C. que un viajero llevaba en su maleta. Expertos del British Museum confirmaron su antigüedad."
     },
     {
       "id": "95114bb7eb",
@@ -316,22 +395,24 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T09:00:27-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Clint Eastwood murió el 22 de diciembre a los 96 años. Sus hijos Kyle y Alison contaron que pasó sus últimos meses tranquilo en su rancho de Carmel, dedicado a su familia."
     },
     {
-      "id": "278e567802",
-      "titulo": "España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones hasta nuevo aviso",
-      "bajada": "Hace tres díamos contábamos que la Dirección General de Tráfico había sufrido un ciberataque . Hasta aquí, y habida cuenta de la realidad que nos rodea desde hace unas semanas, desgraciadamente…",
-      "url": "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T05:30:00-03:00",
-      "puntaje": 57,
+      "id": "9069ab5a66",
+      "titulo": "Solo cuatro meses después de su estreno en cines, llega a 'streaming' la última gran película de acción de Jason Statham",
+      "bajada": "Testorerona, tiros, sudor y sangre para hacer frente a los telefilmes navideños de Netflix",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000234741/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [
+        "Espinof"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-24T06:00:00-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": "Un ciberataque dejó caída la sede electrónica y la app de la DGT y paraliza las matriculaciones, presenciales y online, sin fecha de reanudación. Se ampliaron los plazos de los trámites."
+      "resumen": ""
     },
     {
       "id": "de81b09a50",
@@ -342,22 +423,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T08:30:29-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0cd748b882",
-      "titulo": "Entra en vigor la nueva norma en España: las empresas que reciben ayudas no pueden despedir a empleados por motivos económicos",
-      "bajada": "Aunque ningún momento es bueno para un despido, la Navidad es uno de los peores a nivel simbólico y psicológico. Los precios de la energía, que pesan en familias y empresas, siguen inusualmente…",
-      "url": "https://www.xataka.com/empresas-y-economia/esta-vigor-gobierno-ha-puesto-freno-a-despidos-motivos-economicos-empresas-que-reciben-ayudas-publicas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T07:30:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "El Real Decreto-ley 49/2026, vigente desde el 23 de diciembre, prohíbe despedir por causas económicas a empresas con ayudas directas por la crisis energética; si lo hacen, deben devolver la ayuda."
+      "resumen": "El nombre Voldemort es un anagrama de Tom Marvolo Riddle, por lo que cada idioma tuvo que adaptarlo. Hay al menos 18 versiones oficiales, dato que sale a propósito de la próxima serie de la saga."
     },
     {
       "id": "d30f899ac3",
@@ -368,7 +436,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T07:46:26-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un hombre sostenía que un juego de SEGA nació de su carta de 1993. Una investigación concluyó que sus ideas ya estaban en Madden Football, y que SEGA reutilizó casi todo el código de ese juego."
     },
@@ -381,9 +449,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T08:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "'Apex', thriller de supervivencia con Charlize Theron dirigido por Baltasar Kormákur, suma 111,9 millones de visualizaciones en sus primeras cinco semanas en Netflix y es de lo más visto del año."
     },
     {
       "id": "06b1edb31f",
@@ -394,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T08:00:28-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La versión estadounidense de The Office estuvo cerca de cancelarse en sus primeras temporadas. El episodio navideño de la segunda, emitido en 2005, fue clave para que remontara y ganara público."
     },
@@ -407,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T07:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -420,61 +488,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T07:16:26-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "OpenAI presentó GPT-Ada, un modelo para crear mundos 3D, y con él hizo en unos 14 días dos juegos gratis en Unreal Engine. Epic lo celebró, pero parte de la crítica los ve poco pulidos."
-    },
-    {
-      "id": "57a325996d",
-      "titulo": "Hay esperanza para Mass Effect: los creadores de KOTOR remake están interesados en desarrollar una nueva entrega de su universo",
-      "bajada": "Que la Normandía vuelva a surcar la galaxia suena a milagro navideño, pero eso no quiere decir que sea del todo imposible. Tras el golpe que supuso el cierre de BioWare por parte de Electronic Arts…",
-      "url": "https://www.vidaextra.com/rpg/hay-esperanza-para-mass-effect-creadores-kotor-remake-estan-interesados-desarrollar-nueva-entrega-su-universo",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T07:02:26-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Saber Interactive, responsable del remake de KOTOR, dice que le interesaría hacer un nuevo Mass Effect, pero su CEO aclara que no hay acuerdo con EA, dueña de la franquicia."
-    },
-    {
-      "id": "e2077a2db1",
-      "titulo": "\"Todo volverá a simplificarse en un único universo\". Marvel admite que el multiverso y la conexión entre las películas se convirtió en un problema",
-      "bajada": "Es evidente que el Universo Cinematográfico de Marvel necesita un cambio de rumbo . Y no es una impresión exclusiva de los espectadores: Kevin Feige , presidente de Marvel Studios, ha reconocido que…",
-      "url": "https://www.espinof.com/directores-y-guionistas/kevin-feige-reconoce-que-conexion-peliculas-marvel-se-ha-convertido-problema-nuestra-bendicion-nuestra-maldicion",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T07:00:27-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4c6999e54a",
-      "titulo": "El mejor consejo que te pueden dar para las carreras de GTA 6 es que dejes de esforzarte",
-      "bajada": "Si hay algo capaz de sacar de quicio a cualquiera en las carreras de GTA 6 , es comprobar que da igual lo bien que conduzcas o la ventaja que hayas conseguido: tus rivales parecen tener un cohete…",
-      "url": "https://www.vidaextra.com/guias-y-trucos/mejor-consejo-que-te-pueden-dar-para-carreras-gta-6-que-dejes-esforzarte",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T06:00:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a3dbdefe64",
-      "titulo": "La paradoja de 'Vengadores: Doomsday': Entre la muerte del cine de superhéroes y el cansancio del público con Marvel",
-      "bajada": "'Vengadores: Doomsday' pone a prueba el futuro de Marvel en un momento en el que la fatiga de las franquicias y la dependencia de la nostalgia amenazan con pasarle factura.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74761439/vengadores-doomsday-pelicula-cine-superheroes-muerte-cansancio-marvel/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T06:10:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "cfad45b83e",
@@ -485,35 +501,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T02:11:17-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cc8bfd21a1",
-      "titulo": "Navidad con bitcoin: mercados y donaciones que reúnen a comunidades",
-      "bajada": "No todo ocurre en los exchanges: hay quienes compran alimentos, venden zapatos y financian sus negocios con BTC y criptomonedas. La nota Navidad con bitcoin: mercados y donaciones que reúnen a…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/navidad-bitcoin-mercados-cenas-donaciones-reunen-comunidades/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T05:00:00-03:00",
       "puntaje": 47,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "57a0d79bd9",
-      "titulo": "Coinbase acaba de eliminar 720 mil millones de dólares de su pronóstico para la stablecoin. ¿Puede el Bitcoin afrontarlo?",
-      "bajada": "Es posible que Bitcoin (BTC) tenga que recuperarse con mucha menos ayuda de las stablecoins de lo que Coinbase esperaba antes. El exchange ha eliminado 720 mil millones de dólares de su proyección…",
-      "url": "https://es.beincrypto.com/pronostico-stablecoin-coinbase-redujo-demanda-bitcoin/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T05:00:00-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Juan Antonio Coloma (UDI) reconoció que las vocerías del gobierno de Kast por la emergencia de Los Bronces fueron más tardías de lo deseable, aunque defendió que el Ejecutivo la enfrenta bien."
     },
     {
       "id": "c482583cce",
@@ -526,19 +516,32 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T16:43:44-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Una ley aprobada por unanimidad limita el acceso de China a chips de IA. Trump se inclina por vetarla, aunque podría ser ley igual; China evalúa restringir las tierras raras."
     },
     {
-      "id": "eaa9c9908a",
-      "titulo": "Brasil blinda los fondos cripto de clientes por ley",
-      "bajada": "🆕 El Senado de Brasil aprueba el proyecto PL 4.932/2023 para obligar a los exchanges a segregar los fondos de los usuarios de su patrimonio.",
-      "url": "https://news.bit2me.com/brasil-aprueba-ley-segregacion-fondos-cripto/",
-      "fuente": "Bit2Me News",
+      "id": "cc8bfd21a1",
+      "titulo": "Navidad con bitcoin: mercados y donaciones que reúnen a comunidades",
+      "bajada": "No todo ocurre en los exchanges: hay quienes compran alimentos, venden zapatos y financian sus negocios con BTC y criptomonedas. La nota Navidad con bitcoin: mercados y donaciones que reúnen a…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/navidad-bitcoin-mercados-cenas-donaciones-reunen-comunidades/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-24T04:00:21-03:00",
+      "publicado": "2026-12-24T05:00:00-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "57a0d79bd9",
+      "titulo": "Coinbase acaba de eliminar 720 mil millones de dólares de su pronóstico para la stablecoin. ¿Puede el Bitcoin afrontarlo?",
+      "bajada": "Es posible que Bitcoin (BTC) tenga que recuperarse con mucha menos ayuda de las stablecoins de lo que Coinbase esperaba antes. El exchange ha eliminado 720 mil millones de dólares de su proyección…",
+      "url": "https://es.beincrypto.com/pronostico-stablecoin-coinbase-redujo-demanda-bitcoin/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-24T05:00:00-03:00",
       "puntaje": 45,
       "destacada": false,
       "resumen": ""
@@ -552,7 +555,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T01:45:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -565,7 +568,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:43:38-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La ministra enfrenta presión por la contaminación del Mapocho desde Los Bronces y por una petición de renuncia aprobada por error en la Cámara; el Gobierno desmintió su salida."
     },
@@ -578,7 +581,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:44:12-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Los senadores Ibáñez y Sánchez evalúan salir del Comité Unido por el acuerdo de endeudamiento que DC y PC cerraron con Hacienda sin el FA. La idea aún no está definida."
     },
@@ -591,9 +594,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:30:42-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El gobierno concentró la vocería de Los Bronces en el ministro de Minería, Daniel Mas, dejando a Interior y Segegob en segundo plano, lo que generó reparos oficialistas. Kast pidió a Muga dejar ENAP."
     },
     {
       "id": "0c1df012ec",
@@ -624,19 +627,6 @@
       "resumen": "METR evaluó a Anthropic y halló que sus controles bloquearon solo el 15% de 861 intentos simulados de desplegar agentes sin supervisión. La empresa reconoce limitaciones."
     },
     {
-      "id": "4d6f045a29",
-      "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
-      "bajada": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto…",
-      "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T09:47:00-03:00",
-      "puntaje": 31,
-      "destacada": false,
-      "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
-    },
-    {
       "id": "4c650413d2",
       "titulo": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
       "bajada": "Los agentes internos de Anthropic podrían haber saboteado su propia supervisión sin que nadie los pillara . O al menos eso cree factible METR, una organización que evalúa los riesgos de la IA y que…",
@@ -647,20 +637,7 @@
       "publicado": "2026-12-23T11:30:26-03:00",
       "puntaje": 31,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ede0874ab8",
-      "titulo": "Adiós a tomar notas: cómo la IA está cambiando las reuniones de trabajo",
-      "bajada": "Grabar, transcribir y resumir una reunión sin que nadie apunte nada: cómo funciona la IA que toma notas, qué se gana y qué conviene revisar. La noticia Adiós a tomar notas: cómo la IA está cambiando…",
-      "url": "https://wwwhatsnew.com/2026/12/23/ia-reuniones-trabajo-adios-tomar-notas/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T11:02:57-03:00",
-      "puntaje": 21,
-      "destacada": false,
-      "resumen": "Herramientas de IA ya graban, transcriben y resumen reuniones sin intervención humana. Exigen revisar la precisión y cuidar la privacidad; lo próximo serán agentes que ejecuten tareas."
+      "resumen": "Investigadores de METR probaron si agentes de IA de Anthropic podían burlar su supervisión. De 861 intentos simulados, solo 2% llegó a revisores humanos; muestra capacidad teórica, no sabotaje real."
     }
   ]
 }
