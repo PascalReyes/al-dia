@@ -1,9 +1,25 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T14:38:57-03:00",
+  "actualizado": "2026-12-24T15:21:52-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "a7b183c24c",
+      "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "bajada": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a desconfiar de…",
+      "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "Xataka",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T10:06:22-03:00",
+      "puntaje": 79,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "35b83a3e50",
       "titulo": "Las Salinas responde a la SMA y sostiene que los cargos apuntan a la forma de reportar datos y no a una afectación a vecinos",
@@ -15,24 +31,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T14:23:46-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a7b183c24c",
-      "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-      "bajada": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a desconfiar de…",
-      "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T10:06:22-03:00",
       "puntaje": 71,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Las Salinas, filial de Copec, enfrenta cuatro cargos de la SMA por olores y ácido sulfhídrico en Viña del Mar. Tiene 15 días hábiles para presentar un programa de cumplimiento."
     },
     {
       "id": "c0f201ad76",
@@ -45,9 +46,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T12:56:24-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Fintual sumó al exsuperintendente de Pensiones como asesor de su proyecto de nueva AFP, que ya fue presentado a la Superintendencia y espera su certificado provisional de autorización."
     },
     {
       "id": "149538d790",
@@ -60,24 +61,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T22:24:56-03:00",
-      "puntaje": 70,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "Tras llamar a Cuba “Estado fallido”, Trump suma presión; medios de EE.UU. reportan planes de operaciones. Analistas dicen que Cuba no calza con esa definición y temen caos si hay intervención."
-    },
-    {
-      "id": "b8d4d23997",
-      "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-      "bajada": "Captoplastic desarrolla un proyecto piloto con el Canal de Isabel II de Madrid para capturar de la red entre 100 y 150 kilos de residuos al mes",
-      "url": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-      "fuente": "El País",
-      "otras_fuentes": [
-        "Genbeta"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T01:30:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "aebe6b4283",
@@ -90,9 +76,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T20:39:14-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "A seis meses del doble terremoto, sobrevivientes de La Guaira viven en campamentos esperando viviendas, perciben menos ayuda y familias de niños desaparecidos siguen sin respuestas."
+    },
+    {
+      "id": "b8d4d23997",
+      "titulo": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
+      "bajada": "Captoplastic desarrolla un proyecto piloto con el Canal de Isabel II de Madrid para capturar de la red entre 100 y 150 kilos de residuos al mes",
+      "url": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Genbeta"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T01:30:00-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "fb8ab44e00",
@@ -106,7 +107,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T15:37:13-03:00",
-      "puntaje": 68,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Anglo American incumplió cuatro de cinco exigencias de seguridad. La clausura rige hasta que cumpla todas; Codelco y otras mineras envían bombas y equipos por la emergencia ambiental."
     },
@@ -119,8 +120,60 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "25c683f194",
+      "titulo": "Gobierno adelantó anuncios sobre el fondo de emergencia laboral de 550 millones de dólares",
+      "bajada": "El ministro del Trabajo , Diego Schalper , adelantó este jueves que la próxima semana su cartera puede entregar los primeros anuncios respecto al destino del fondo de emergencia de 550 millones de…",
+      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/gobierno-adelanto-anuncios-sobre-el-fondo-de-emergencia-laboral-de-550/2026-12-24/143707.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T14:37:07-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "48c28cc627",
+      "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+      "bajada": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
+      "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T14:52:38-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1e2fdba34f",
+      "titulo": "El dólar sube en la antesala de la Navidad y termina con su racha a la baja en la semana",
+      "bajada": "El dólar venía de registrar dos semanas seguidas a la baja, pero en el balance de esta sube casi $6.",
+      "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-24-de-diciembre-de-2026/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T15:12:35-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "19b061a50f",
+      "titulo": "Despacho navideño: Avanzó proyecto que libra a Carabineros de notificaciones judiciales",
+      "bajada": "La comisión de Constitución del Senado despachó a la sala el proyecto de ley que libra a Carabineros de realizar notificaciones judiciales en la historiada sesión de este 24 de diciembre que le…",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/despacho-navideno-avanzo-proyecto-que-libra-a-carabineros-de/2026-12-24/141704.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T14:17:04-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -132,61 +185,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:46:34-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "adf2ec2201",
-      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
-      "bajada": "Las manifestaciones por la crisis ambiental escalaron hasta el domicilio del ministro de Hacienda, donde un grupo de ciclistas realizó rayados. El episodio activó una reevaluación de los perfiles de…",
-      "url": "https://www.latercera.com/politica/noticia/protestas-por-los-bronces-carabineros-aumentara-la-proteccion-de-quiroz-y-toledo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4460d19e06",
-      "titulo": "PDG concreta ingreso de nuevo retiro de pensiones y oficialismo lo deriva a Comisión de Hacienda para ponerle atajo",
-      "bajada": "La jugada tenía un par de explicaciones. En Hacienda, la derecha tiene mayor poder para frenar estas reformas, al estar representada por ocho diputados de un total de 13 integrantes. Esto reafirma…",
-      "url": "https://www.latercera.com/politica/noticia/pdg-concreta-ingreso-de-nuevo-retiro-de-pensiones-y-oficialismo-lo-deriva-a-comision-de-hacienda-para-ponerle-atajo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "32fb905c1b",
-      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
-      "bajada": "Convocados para votar el proyecto que suprime la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros, los senadores y los representantes del Ejecutivo, sostuvieron…",
-      "url": "https://www.latercera.com/politica/noticia/pan-de-pascua-el-grinch-y-la-escolta-de-moreira-a-ministros-alvarado-y-arrau-la-trastienda-de-la-sesion-navidena-que-cito-mirosevic/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4071b8e038",
-      "titulo": "Navidad antes de tiempo en Brasil: los trabajadores tienen ahora derecho a dos días de descanso a la semana",
-      "bajada": "Desde el 16 de diciembre, Brasil limita la semana laboral a 42 horas y garantiza dos días de descanso, sin reducción salarial. En Río de Janeiro, esta reforma histórica llega en plena fiebre de las…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-navidad-antes-de-tiempo-en-brasil-los-trabajadores-tienen-ahora-derecho-a-dos-d%C3%ADas-de-descanso-a-la-semana",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T13:49:19-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
     },
     {
       "id": "fd339df980",
@@ -199,33 +200,72 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T22:00:42-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Gobierno clausuró Los Bronces porque Anglo American no cumplió las medidas de mitigación por los vertidos al Mapocho. El Congreso pidió la renuncia de la ministra de Medio Ambiente."
     },
     {
-      "id": "ee9f20397f",
-      "titulo": "Acciones de WhiteFiber caen un 10% tras advertencia sobre servicios en la nube",
+      "id": "adf2ec2201",
+      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
+      "bajada": "Las manifestaciones por la crisis ambiental escalaron hasta el domicilio del ministro de Hacienda, donde un grupo de ciclistas realizó rayados. El episodio activó una reevaluación de los perfiles de…",
+      "url": "https://www.latercera.com/politica/noticia/protestas-por-los-bronces-carabineros-aumentara-la-proteccion-de-quiroz-y-toledo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:30:00-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Tras la protesta en la casa del ministro Quiroz, Carabineros reevalúa los perfiles de riesgo del gabinete y reforzará la protección de Quiroz y Toledo; evalúa más escoltas para Mas."
+    },
+    {
+      "id": "ad2852757b",
+      "titulo": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/acciones-de-whitefiber-caen-un-10-tras-advertencia-sobre-servicios-en-la-nube-3974427",
+      "url": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-24T13:12:25-03:00",
-      "puntaje": 62,
+      "publicado": "2026-12-24T14:39:07-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "b94684b4c1",
-      "titulo": "Bitcoin rebota sobre los US$ 48.400 impulsado por el petróleo a la baja y el rally tecnológico",
-      "bajada": "Pese al avance, aún acumula casi un 50% de caída anual en medio de dudas cuánticas y baja liquidez.",
-      "url": "http://www.df.cl/internacional/multinacionales/bitcoin-rebota-sobre-los-us-48-400-impulsado-por-el-petroleo-a-la-baja-y",
-      "fuente": "Diario Financiero",
+      "id": "84007421c0",
+      "titulo": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T14:04:45-03:00",
-      "puntaje": 62,
+      "categoria": "acciones",
+      "publicado": "2026-12-24T14:39:12-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "76702befaa",
+      "titulo": "La invención del panettone: la obsesión de España por el dulce italiano ya le pisa los talones al tradicional roscón",
+      "bajada": "En la última década, el panetone ha inundado el mercado español, provocando una guerra entre los fabricantes italianos y cambiando sustancialmente algunos de los hábitos más asentados de la Navidad…",
+      "url": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T15:00:30-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "60735935ea",
+      "titulo": "Argentina incorporará criptomonedas y wallets a sus controles fiscales desde el 2027",
+      "bajada": "No se trata de que cada usuario declare sus criptomonedas, sino de que los intermediarios recopilen y compartan información financiera. La nota Argentina incorporará criptomonedas y wallets a sus…",
+      "url": "https://www.criptonoticias.com/regulacion/argentina-incorporara-criptomonedas-wallets-controles-fiscales/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-24T15:20:39-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -240,7 +280,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-23T15:59:00-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "METR evaluó a Anthropic y halló que sus controles bloquearon solo el 15% de 861 intentos simulados de desplegar agentes sin supervisión. La empresa reconoce limitaciones."
     },
@@ -255,33 +295,33 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-23T18:02:50-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Wall Street subió el 23 de diciembre con las tecnológicas, en especial Nvidia (+4,35%). La inflación subyacente llegó a 3,4%, sobre lo esperado, y se anticipan más alzas de tasas de la Fed."
     },
     {
-      "id": "c0f8b1c5e1",
-      "titulo": "Los regalos que dejan los mercados debajo del árbol de Navidad y cómo aprovecharlos en 2027",
-      "bajada": "Desde acciones que subieron más de un 600% hasta oportunidades en renta fija que no se veían en décadas, los mercados dejaron varias sorpresas bajo el árbol de Navidad.",
-      "url": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
-      "fuente": "Bloomberg Línea",
+      "id": "b94684b4c1",
+      "titulo": "Bitcoin rebota sobre los US$ 48.400 impulsado por el petróleo a la baja y el rally tecnológico",
+      "bajada": "Pese al avance, aún acumula casi un 50% de caída anual en medio de dudas cuánticas y baja liquidez.",
+      "url": "http://www.df.cl/internacional/multinacionales/bitcoin-rebota-sobre-los-us-48-400-impulsado-por-el-petroleo-a-la-baja-y",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 61,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T14:04:45-03:00",
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Bitcoin subió hasta 3,3% por la baja del petróleo y el alza de acciones tecnológicas, pero acumula una caída cercana al 50% en el año. Expiran opciones por unos US$9.400 millones en Navidad."
     },
     {
-      "id": "6c1a6d5612",
-      "titulo": "Un centro de Pekín enseña una línea piloto en la que robots humanoides montan piezas de otros humanoides: siete operaciones y un largo camino hasta la fábrica",
-      "bajada": "El centro X-Humanoid de Pekín mostró en directo siete operaciones de montaje hechas por robots. Su director técnico admite que la serie queda lejos. La noticia Un centro de Pekín enseña una línea…",
-      "url": "https://wwwhatsnew.com/2026/12/24/china-robots-humanoides-montan-humanoides-linea-piloto-x-humanoid/",
-      "fuente": "WWWhat's new",
+      "id": "86d61e26d5",
+      "titulo": "¿Por qué caen hoy las acciones de WhiteFiber?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-whitefiber-93CH-3974437",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 61,
+      "categoria": "acciones",
+      "publicado": "2026-12-24T14:07:12-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -294,9 +334,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:07:29-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Energy Fuels subió cerca de 2% tras la extensión de la tregua comercial EE.UU.-China hasta julio de 2027, que incluye no limitar las exportaciones chinas de tierras raras."
     },
     {
       "id": "444086deef",
@@ -307,7 +347,46 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Investigadores de la Universidad de Georgia hallaron que el ciervo de cola blanca brilla bajo luz ultravioleta en la cola y glándulas. Aún no se sabe por qué: ¿pareja o seguirse al huir?"
+    },
+    {
+      "id": "2ceee8b2d4",
+      "titulo": "Explicar qué hacía único a Super Smash Bros. fue una pesadilla para Sakurai, porque quiso que fuera diferente de Street Fighter",
+      "bajada": "La idea de juntar a personajes como Mario, Link, Samus y Pikachu para que se diesen de tortas en un juego de lucha era algo completamente diferente a cualquier otra cosa que había desarrollado…",
+      "url": "https://www.vidaextra.com/accion/explicar-que-unico-a-super-smash-bros-fue-pesadilla-para-sakurai-porque-quiso-que-fuera-diferente-street-fighter",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T15:00:30-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6c1a6d5612",
+      "titulo": "Un centro de Pekín enseña una línea piloto en la que robots humanoides montan piezas de otros humanoides: siete operaciones y un largo camino hasta la fábrica",
+      "bajada": "El centro X-Humanoid de Pekín mostró en directo siete operaciones de montaje hechas por robots. Su director técnico admite que la serie queda lejos. La noticia Un centro de Pekín enseña una línea…",
+      "url": "https://wwwhatsnew.com/2026/12/24/china-robots-humanoides-montan-humanoides-linea-piloto-x-humanoid/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-24T14:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "X-Humanoid, en Pekín, mostró una línea piloto donde humanoides completan siete operaciones de montaje de otros humanoides. Su directivo admite que la producción masiva aún está lejos."
+    },
+    {
+      "id": "ba6dcc5866",
+      "titulo": "Este mítico manga de los años 90 cumple 30 años y regresa con una secuela en forma de videojuego con el protagonista de Chainsaw Man",
+      "bajada": "El anime nunca pasa de moda y, si echamos la vista atrás, podemos encontrar grandes obras. Algunas son más conocidas que otras, como es el caso de One Piece o Evangelion , pero eso no significa que…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/este-mitico-manga-anos-90-cumple-30-anos-regresa-secuela-forma-videojuego-protagonista-chainsaw-man",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T14:46:25-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -322,22 +401,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T12:53:48-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Apollo negocia vender a Pimco una cartera de unos US$ 300 millones en financiamiento de fichajes de clubes de la Premier League. El regulador inglés advierte por la concentración del mercado."
-    },
-    {
-      "id": "46929de922",
-      "titulo": "Dólar sube un poco en la víspera de Navidad mientras agentes siguen atentos la política comercial de EEUU",
-      "bajada": "El dollar index retrocedía 0,3% y el cobre transado en Londres avanzaba 1,2%, mientras los futuros de índices bursátiles estadounidenses subían y los rendimientos del Tesoro se estabilizaban, al…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9p36r",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T13:39:17-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "3fe7bd8f0f",
@@ -348,9 +414,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:00:32-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Una sociedad histórica halló en el lago Superior la goleta Tom Boy, hundida en 1880 con unos 2.000 barriles de pólvora, mientras buscaba un caza F-101 perdido en 1962."
     },
     {
       "id": "78d99b6994",
@@ -361,35 +427,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8b5475d327",
-      "titulo": "Conoce a los ganadores de los BeInCrypto Traders' Choice Awards 2026",
-      "bajada": "Las clasificaciones de los exchanges suelen centrarse en el volumen de trading, la liquidez y las comisiones. Aunque todos son métricas útiles, nos dicen muy poco sobre cómo se comporta una…",
-      "url": "https://es.beincrypto.com/conoce-a-los-ganadores-de-los-premios-eleccion-de-traders-beincrypto-2026/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T13:43:59-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a03fc94b62",
-      "titulo": "Aire acondicionado en lugar de la carcasa del PC: un YouTuber reconstruye su PC Gaming y la GPU se enfría 30 grados Celsius",
-      "bajada": "Cuando el youtuber TrashBench publica un nuevo vídeo , suele tratar sobre experimentos de refrigeración bastante curiosos. El pasado octubre, por ejemplo, el australiano reconvirtió la unidad…",
-      "url": "https://www.vidaextra.com/pc/aire-acondicionado-lugar-carcasa-pc-youtuber-reconstruye-su-pc-gaming-gpu-se-enfria-30-grados-celsius",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T14:00:33-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Jon Hamm contó que los cigarrillos de hierbas usados en Mad Men le dañaron la voz y que en 2013 se operó de un pólipo en una cuerda vocal, aunque admite que no puede atribuirlo a una sola causa."
     },
     {
       "id": "42002a3fc8",
@@ -400,20 +440,20 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T12:08:11-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Anglo American paralizó Los Bronces por 15 días hábiles. Cada mes detenida implicaría unos US$179 millones menos en ingresos; la reanudación depende de la remediación y los permisos."
     },
     {
-      "id": "5658fbd8f7",
-      "titulo": "EE. UU. finalmente concreta cómo se regularán las stablecoins bajo la ley Genius",
-      "bajada": "No todos los emisores tendrán que acudir al regulador federal: el nuevo marco abre una vía para operar bajo supervisión estatal. La nota EE. UU. finalmente concreta cómo se regularán las stablecoins…",
-      "url": "https://www.criptonoticias.com/regulacion/ee-uu-finalmente-concreta-como-se-regularan-stablecoins/",
-      "fuente": "CriptoNoticias",
+      "id": "8b5475d327",
+      "titulo": "Conoce a los ganadores de los BeInCrypto Traders' Choice Awards 2026",
+      "bajada": "Las clasificaciones de los exchanges suelen centrarse en el volumen de trading, la liquidez y las comisiones. Aunque todos son métricas útiles, nos dicen muy poco sobre cómo se comporta una…",
+      "url": "https://es.beincrypto.com/conoce-a-los-ganadores-de-los-premios-eleccion-de-traders-beincrypto-2026/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-24T13:28:18-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-24T13:43:59-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -426,22 +466,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T13:46:27-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Epic Games regala Sea of Stars, JRPG en 2D de Sabotage Studio, hasta el 25 de diciembre a las 16:59 (hora peninsular española). Habrá más juegos gratis en la promoción navideña."
     },
     {
-      "id": "57c56d61d1",
-      "titulo": "\"Es como si acabaras de enviudar y todo el mundo te preguntara cómo murió tu esposa\": el proyecto cancelado de 'El Hobbit' que nunca superará Guillermo Del Toro",
-      "bajada": "En 2010, el director mexicano hizo unas declaraciones al respecto de uno de los momentos más difíciles de toda su carrera profesional",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238585/",
-      "fuente": "SensaCine",
+      "id": "a03fc94b62",
+      "titulo": "Aire acondicionado en lugar de la carcasa del PC: un YouTuber reconstruye su PC Gaming y la GPU se enfría 30 grados Celsius",
+      "bajada": "Cuando el youtuber TrashBench publica un nuevo vídeo , suele tratar sobre experimentos de refrigeración bastante curiosos. El pasado octubre, por ejemplo, el australiano reconvirtió la unidad…",
+      "url": "https://www.vidaextra.com/pc/aire-acondicionado-lugar-carcasa-pc-youtuber-reconstruye-su-pc-gaming-gpu-se-enfria-30-grados-celsius",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 57,
+      "categoria": "gaming",
+      "publicado": "2026-12-24T14:00:33-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un youtuber instaló un PC con Core i9-14900K y RTX 3080 en una carcasa de aire acondicionado con refrigeración líquida: la GPU bajó unos 30 °C, pero los juegos solo ganaron un 5% de rendimiento."
     },
     {
       "id": "faf042d3e9",
@@ -452,7 +492,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T13:00:31-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Verlas de nuevo da un refugio mental: al conocer la trama, el cerebro gasta menos energía en un mes saturado. Compartirlas también refuerza los vínculos."
     },
@@ -465,22 +505,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T13:00:32-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Soledad Navarro dejó su trabajo en un hospital británico a los 50 años y entró a easyJet sin experiencia previa. Hoy vuela desde Málaga y ha ido superando su miedo a volar."
     },
     {
-      "id": "89634c740b",
-      "titulo": "Jim O'Neill: “China probablemente superará a EEUU, pero ya no creo que llegue a ser considerablemente más grande, al menos mientras viva”",
-      "bajada": "El creador del acrónimo BRIC y execonomista jefe de Goldman Sachs destacó el desempeño de China e India en el bloque, mientras advirtió que la dependencia de las materias primas limita el potencial…",
-      "url": "http://www.df.cl/senal-df/el-deal/jim-o-neill-china-probablemente-superara-a-eeuu-pero-ya-no-creo-que",
-      "fuente": "Diario Financiero",
+      "id": "5658fbd8f7",
+      "titulo": "EE. UU. finalmente concreta cómo se regularán las stablecoins bajo la ley Genius",
+      "bajada": "No todos los emisores tendrán que acudir al regulador federal: el nuevo marco abre una vía para operar bajo supervisión estatal. La nota EE. UU. finalmente concreta cómo se regularán las stablecoins…",
+      "url": "https://www.criptonoticias.com/regulacion/ee-uu-finalmente-concreta-como-se-regularan-stablecoins/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T14:36:16-03:00",
-      "puntaje": 56,
+      "categoria": "cripto",
+      "publicado": "2026-12-24T13:28:18-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "EE.UU. definió cuándo un régimen estatal equivale al federal: emisores de stablecoins de hasta US$10.000 millones podrán optar por supervisión estatal. La ley GENIUS rige el 18-01-2027."
     },
     {
       "id": "904b206584",
@@ -491,35 +531,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T13:16:25-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Ghostpunch, de Rat in a Bag, es un terror con elementos roguelite y casa destructible. Superó 100.000 deseados en Steam en mes y medio y saldría en PC en el tercer trimestre de 2027."
-    },
-    {
-      "id": "e543c1a9ba",
-      "titulo": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
-      "bajada": "El 23 de diciembre, SpaceX reconoció que en octubre limitó la velocidad de Starlink en Ucrania, después de comprobar que estaban conectándose a su red con drones . Según la compañía de Elon Musk, el…",
-      "url": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T12:30:32-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "SpaceX dice que en octubre limitó Starlink al detectar drones, pues el contrato con la Fuerza Aérea de EE.UU. no los cubría. Kiev lo niega y afirma que sí estaban incluidos."
-    },
-    {
-      "id": "1a6c5ce866",
-      "titulo": "Rockstar tiene en su mano hacer el mejor DLC de la historia en GTA VI, pero tiene un gran problema en forma de dilema",
-      "bajada": "Aviso: spoilers del final de GTA VI Ha pasado ya más de un mes desde que la industria del entretenimiento presentó GTA VI como el nuevo referente del medio y, para sorpresa de nadie, muchos ya han…",
-      "url": "https://www.vidaextra.com/accion/rockstar-tiene-su-mano-hacer-mejor-dlc-historia-gta-vi-tiene-gran-problema-forma-dilema",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T13:00:31-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Un DLC con Niko Bellic en GTA VI sería atractivo, pero choca con que el personaje dijo no haber matado desde 2012. Rockstar tendría que cuadrar esa historia con mucho cuidado."
     },
     {
       "id": "1af71a6607",
@@ -530,7 +544,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T13:00:32-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Scott Lang muere al sacrificarse en la película. Fans creen que la receta que le dicta a su hija Cassie esconde la ruta de escape al Reino Cuántico, lo que enlazaría con Secret Wars."
     },
@@ -543,9 +557,24 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T10:43:22-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Según Bulat, los recursos del Gobierno argentino serían cerca de US$40.000 millones, no los 120.000 que se citan. Prevé que el desempleo no baje en 2027 y un riesgo país de 800 a 900 puntos."
+    },
+    {
+      "id": "c2f6d35680",
+      "titulo": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
+      "bajada": "El mandatario hizo el anuncio una semana después de reunirse con su par Xi Jinping, y mientras decide si promulgará nuevas restricciones a las exportaciones de chips a China.",
+      "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T20:58:00-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "364f5f5bac",
@@ -556,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T11:40:07-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El índice de miedo y codicia cerró 2026 con 41 días seguidos en miedo extremo. Con bitcoin cerca de US$46.790, el medio aclara que el indicador mide sentimiento y no asegura que el precio tocó fondo."
     },
@@ -569,35 +598,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T11:41:46-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "0ced93b0ff",
-      "titulo": "PopDEX Trading Cup supera los $1 mil millones en volumen de trading",
-      "bajada": "PopDEX, un exchange descentralizado perpetuo completamente on-chain, sigue acelerando el crecimiento de su ecosistema mientras su competencia de trading de fin de año y su Programa de Embajadores…",
-      "url": "https://es.beincrypto.com/popdex-trading-cup-supera-1-mil-millones-volumen-trading/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T11:42:46-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ecb77359f8",
-      "titulo": "Simu Liu, actor de Shang Chi en el universo cinematográfico de Marvel: \"Acabé explicándole League of Legends a Angelina Jolie\"",
-      "bajada": "Simu Liu saltó a la fama hace siete años cuando Marvel anunció que había sido el elegido para interpretar a Shang-Chi en su universo cinematográfico. Su vida ha cambiado de forma considerable desde…",
-      "url": "https://www.3djuegos.com/juegos/league-of-legends/noticias/simu-liu-actor-shang-chi-universo-cinematografico-marvel-acabe-explicandole-league-of-legends-a-angelina-jolie",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T11:46:24-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Simu Liu, actor de Shang-Chi, contó que tras la Comic-Con 2019 explicó League of Legends a Angelina Jolie en una cena, aunque no juega. Hoy trabaja en llevar Sleeping Dogs al cine."
     },
     {
       "id": "869cba92e0",
@@ -608,35 +611,33 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T11:30:30-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "DiCaprio ayudó a comprar la isla Guafo (Chile, 21.200 hectáreas) con Re:wild para evitar su explotación. Se tramita su declaración como Área Protegida Privada, con resolución prevista para 2027."
     },
     {
-      "id": "9069ab5a66",
-      "titulo": "Solo cuatro meses después de su estreno en cines, llega a 'streaming' la última gran película de acción de Jason Statham",
-      "bajada": "Testorerona, tiros, sudor y sangre para hacer frente a los telefilmes navideños de Netflix",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000234741/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "Espinof"
-      ],
+      "id": "be1a27ad17",
+      "titulo": "Gonzalo Miró: \"En Nochebuena cenaba con mi madre, los dos solos, y lo pasábamos bien. Recuerdo que poníamos el árbol. Mi madre nunca fue muy exigente con la cocina\"",
+      "bajada": "Gonzalo Miró es conocido actualmente por su faceta como presentador televisivo en programas como 'Malas lenguas' o 'La cena de los idiotas' , pero durante un buen tiempo la mayoría pensó en él como…",
+      "url": "https://www.espinof.com/presentadores/gonzalo-miro-nochebuena-cenaba-mi-madre-dos-solos-pasabamos-bien-recuerdo-que-poniamos-arbol-mi-madre-nunca-fue-muy-exigente-cocina",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-24T06:00:00-03:00",
-      "puntaje": 46,
+      "publicado": "2026-12-24T10:00:31-03:00",
+      "puntaje": 44,
       "destacada": false,
-      "resumen": "La nueva película de acción de Jason Statham, El motín, llega a Movistar Plus+ cuatro meses después de su estreno en cines. Un exmilitar acusado injustamente descubre una conspiración."
+      "resumen": ""
     },
     {
-      "id": "f0afb53e93",
-      "titulo": "El BOE activa los últimos decretos de protección social",
-      "bajada": "La revalorización de las pensiones, la prórroga de las ayudas al transporte en 2027, los nuevos permisos laborales y la Tarjeta Europea de Discapacidad entran en vigor",
-      "url": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
-      "fuente": "El País",
+      "id": "95114bb7eb",
+      "titulo": "\"Estaba feliz, relajado\": así pasó sus últimos días Clint Eastwood, según sus hijos Kyle y Alison",
+      "bajada": "Después de más de siete décadas dedicadas al cine, Clint Eastwood parecía haber encontrado por fin el momento de parar y disfrutar de todo aquello que durante tantos años había quedado en un segundo…",
+      "url": "https://www.espinof.com/directores-y-guionistas/estaba-feliz-relajado-asi-paso-sus-ultimos-dias-clint-eastwood-sus-hijos-kyle-alison",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T08:02:59-03:00",
-      "puntaje": 46,
+      "categoria": "cine",
+      "publicado": "2026-12-24T09:00:27-03:00",
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     }
