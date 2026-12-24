@@ -1,26 +1,43 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-23T22:21:26-03:00",
+  "actualizado": "2026-12-23T23:21:13-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "87cf8806b1",
-      "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
-      "bajada": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años.",
-      "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "34046e1148",
+      "titulo": "Ramírez enfatiza que salida del presidente de Enap se da por un “evidente conflicto de interés”",
+      "bajada": "La mañana de este miércoles se conoció que Cristián Muga forma parte del equipo jurídico del director ejecutivo global de Anglo American, Duncan Wanblad.",
+      "url": "https://www.latercera.com/politica/noticia/ramirez-enfatiza-que-salida-del-presidente-de-enap-se-da-por-un-evidente-conflicto-de-interes/",
+      "fuente": "La Tercera",
       "otras_fuentes": [
-        "Espinof",
+        "Ex-Ante",
+        "Diario Financiero",
+        "France 24"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-23T13:17:52-03:00",
+      "puntaje": 91,
+      "destacada": true,
+      "resumen": "Kast pidió a Cristián Muga dejar la presidencia de Enap por integrar el equipo legal del CEO de Anglo American, minera investigada por los derrames en Los Bronces."
+    },
+    {
+      "id": "89866aa8db",
+      "titulo": "Muere Clint Eastwood a los 96 años, el legendario actor y director de 'Sin perdón' ganador de 4 Óscar que revolucionó el cine del oeste",
+      "bajada": "El legendario Clint Eastwood ha muerto a los 96 años de edad. Así lo ha confirmado su portavoz Susie Arons, quien ha destacado que la leyenda de Hollywood \" falleció en paz en su rancho de Carmel…",
+      "url": "https://www.espinof.com/actores-y-actrices/muere-clint-eastwood-a-96-anos-legendario-actor-director-perdon-ganador-4-oscar-que-revoluciono-cine-oeste",
+      "fuente": "Espinof",
+      "otras_fuentes": [
         "Fotogramas",
         "3DJuegos",
         "El País América",
         "Diario Financiero",
+        "BBC Mundo",
         "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-22T22:51:56-03:00",
-      "puntaje": 90,
+      "publicado": "2026-12-22T23:25:00-03:00",
+      "puntaje": 87,
       "destacada": true,
       "resumen": ""
     },
@@ -37,99 +54,23 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T17:16:02-03:00",
-      "puntaje": 89,
+      "puntaje": 87,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "38d7882601",
-      "titulo": "Ataques con misiles rusos contra Ucrania dejaron al menos 20 muertos horas antes del alto el fuego navideño",
-      "bajada": "La primera de tres treguas de fin de año acordadas por rusos y ucranianos, con mediación de Estados Unidos, entró en vigor en la medianoche del 23 de diciembre después de una intensa jornada de…",
-      "url": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
-      "fuente": "France 24",
+      "id": "645bf4a936",
+      "titulo": "Al menos cinco muertos en un ataque ruso a un barrio histórico de Kiev",
+      "bajada": "Rusia y Ucrania intensifican sus ataques poco antes de que entre en vigor el alto el fuego navideño de dos días.",
+      "url": "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "DW Español",
-        "El País América"
+        "El País América",
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T10:30:04-03:00",
-      "puntaje": 79,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "34046e1148",
-      "titulo": "Ramírez enfatiza que salida del presidente de Enap se da por un “evidente conflicto de interés”",
-      "bajada": "La mañana de este miércoles se conoció que Cristián Muga forma parte del equipo jurídico del director ejecutivo global de Anglo American, Duncan Wanblad.",
-      "url": "https://www.latercera.com/politica/noticia/ramirez-enfatiza-que-salida-del-presidente-de-enap-se-da-por-un-evidente-conflicto-de-interes/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "Diario Financiero"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-23T13:17:52-03:00",
-      "puntaje": 75,
-      "destacada": true,
-      "resumen": "Kast pidió a Cristián Muga dejar la presidencia de Enap por integrar el equipo legal del CEO de Anglo American, minera investigada por los derrames en Los Bronces."
-    },
-    {
-      "id": "fb8ab44e00",
-      "titulo": "Sernageomin ordena clausura de Los Bronces hasta que cumplan exigencias solicitadas",
-      "bajada": "El ministro de Minería, Daniel Mas, afirmó que \"Sernageomin decide clausurar la operación de la mina por seguridad hasta que se cumplan todas las disposiciones que había impuesto para operar con…",
-      "url": "https://www.latercera.com/pulso/noticia/sernageomin-ordena-clausura-de-los-bronces-hasta-que-cumplan-exigencias-solicitadas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T15:37:13-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": "Anglo American no cumplió cuatro de cinco exigencias de seguridad y la clausura de la mina seguirá hasta que las cumpla, según el ministro de Minería."
-    },
-    {
-      "id": "60f847c24b",
-      "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
-      "bajada": "El secretario del Tesoro, Scott Bessent, anunció el acuerdo",
-      "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T18:22:24-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c482583cce",
-      "titulo": "Trump evalúa vetar las restricciones a los chips aprobadas por el Congreso de EEUU mientras China estudia represalias",
-      "bajada": "El mandatario tiene hasta el 1 de enero para pronunciarse sobre la legislación, aprobada por unanimidad en el Capitolio, en momentos en que se acerca el vencimiento de la tregua comercial entre…",
-      "url": "http://www.df.cl/internacional/economia/trump-evalua-vetar-las-restricciones-a-los-chips-aprobadas-por-el-congreso",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T16:43:44-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": "Una ley aprobada por unanimidad limita el acceso de China a chips de IA. Trump se inclina por vetarla, aunque podría ser ley igual; China evalúa restringir las tierras raras."
-    },
-    {
-      "id": "f172cc9a04",
-      "titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
-      "bajada": "El ataque a Binance supone más de la mitad del total de los activos sustraídos. La IA permite a los ‘hackers’ ejecutar ataques a gran escala",
-      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T01:30:01-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-23T14:00:00-03:00",
+      "puntaje": 80,
       "destacada": true,
       "resumen": ""
     },
@@ -144,8 +85,83 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T12:08:05-03:00",
-      "puntaje": 64,
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "fd339df980",
+      "titulo": "Chile clausura la mina Los Bronces, de Anglo American, tras los vertidos en el río Mapocho",
+      "bajada": "El Gobierno de Chile clausuró la mina de cobre Los Bronces, propiedad del gigante británico Anglo American, después de conocer que no se habían realizado las tareas de mitigación impuestas por el…",
+      "url": "https://www.france24.com/es/video/20261224-chile-clausura-la-mina-los-bronces-de-anglo-american-tras-los-vertidos-en-el-r%C3%ADo-mapocho",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T22:00:42-03:00",
+      "puntaje": 71,
       "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fb8ab44e00",
+      "titulo": "Sernageomin ordena clausura de Los Bronces hasta que cumplan exigencias solicitadas",
+      "bajada": "El ministro de Minería, Daniel Mas, afirmó que \"Sernageomin decide clausurar la operación de la mina por seguridad hasta que se cumplan todas las disposiciones que había impuesto para operar con…",
+      "url": "https://www.latercera.com/pulso/noticia/sernageomin-ordena-clausura-de-los-bronces-hasta-que-cumplan-exigencias-solicitadas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T15:37:13-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "Anglo American no cumplió cuatro de cinco exigencias de seguridad y la clausura de la mina seguirá hasta que las cumpla, según el ministro de Minería."
+    },
+    {
+      "id": "e4c09dce02",
+      "titulo": "El informe final de inflación de Estados Unidos de 2026 no pinta bien para Bitcoin y acciones",
+      "bajada": "Bitcoin cayó por debajo de 47.000 dólares el miércoles, ya que los futuros de acciones de EE. UU. perdieron las ganancias anteriores tras la publicación de datos de inflación más altos de lo…",
+      "url": "https://es.beincrypto.com/inflacion-eeuu-bitcoin-acciones-rally-navidad/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T12:46:23-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c482583cce",
+      "titulo": "Trump evalúa vetar las restricciones a los chips aprobadas por el Congreso de EEUU mientras China estudia represalias",
+      "bajada": "El mandatario tiene hasta el 1 de enero para pronunciarse sobre la legislación, aprobada por unanimidad en el Capitolio, en momentos en que se acerca el vencimiento de la tregua comercial entre…",
+      "url": "http://www.df.cl/internacional/economia/trump-evalua-vetar-las-restricciones-a-los-chips-aprobadas-por-el-congreso",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T16:43:44-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": "Una ley aprobada por unanimidad limita el acceso de China a chips de IA. Trump se inclina por vetarla, aunque podría ser ley igual; China evalúa restringir las tierras raras."
+    },
+    {
+      "id": "f172cc9a04",
+      "titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
+      "bajada": "El ataque a Binance supone más de la mitad del total de los activos sustraídos. La IA permite a los ‘hackers’ ejecutar ataques a gran escala",
+      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T01:30:01-03:00",
+      "puntaje": 63,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -157,7 +173,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:43:38-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "La ministra enfrenta presión por la contaminación del Mapocho desde Los Bronces y por una petición de renuncia aprobada por error en la Cámara; el Gobierno desmintió su salida."
     },
@@ -170,8 +186,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:44:12-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "Los senadores Ibáñez y Sánchez evalúan salir del Comité Unido por el acuerdo de endeudamiento que DC y PC cerraron con Hacienda sin el FA. La idea aún no está definida."
     },
     {
@@ -183,7 +199,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T21:39:23-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -196,74 +212,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T21:40:05-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ecf55cc918",
-      "titulo": "El análisis de Moody’s sobre los efectos de la megareforma en los diversos sectores económicos",
-      "bajada": "Respecto de la integración del sistema tributario, la agencia señaló que mientras la integración \"presenta un impacto neutral a levemente positivo, el impuesto sustitutivo podría tener un efecto…",
-      "url": "https://www.latercera.com/pulso/noticia/el-analisis-de-moodys-sobre-los-efectos-de-la-megareforma-en-los-diversos-sectores-economicos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T20:40:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Moody's ve un efecto positivo en las empresas por la baja del impuesto corporativo a 23%, favorable a minería e infraestructura, pero adverso para las salmoneras."
-    },
-    {
-      "id": "8d6cb3b347",
-      "titulo": "Mario Marcel: “Hay un sesgo de sectores de derecha de creer que porque son pro mercado el mercado tiene que ser pro gobierno, eso es un error”",
-      "bajada": "El exministro de Hacienda vinculó ese análisis con el actuar del gobierno. \"Se subestimó lo que podía ser el impacto sobre la demanda interna del bencinazo, se supuso que el tema del discurso…",
-      "url": "https://www.latercera.com/pulso/noticia/mario-marcel-hay-un-sesgo-de-sectores-de-derecha-de-creer-que-porque-son-pro-mercado-el-mercado-tiene-que-ser-pro-gobierno-eso-es-un-error/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T20:40:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "El exministro atribuye la desaceleración a la caída de la demanda tras el alza de combustibles y a un discurso catastrofista, y critica que la derecha espere un mercado afín al gobierno."
-    },
-    {
-      "id": "c14dd2008a",
-      "titulo": "CMF sorprende y vuelve a poner a poner en consulta norma que regula el sistema de finanzas abiertas",
-      "bajada": "Desde FinteChile señalan que \"vemos con preocupación que, tras siete años de trabajo y cuatro consultas públicas, las reglas del Sistema de Finanzas Abiertas vuelvan a discutirse\". En tanto, de la…",
-      "url": "https://www.latercera.com/pulso/noticia/cmf-sorprende-y-vuelve-a-poner-a-poner-en-consulta-norma-que-regula-el-sistema-de-finanzas-abiertas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T20:40:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "La CMF sometió por quinta vez a consulta las reglas de Finanzas Abiertas, con inicio en julio de 2027, historial de 12 meses y menos datos; FinteChile se muestra inquieta."
-    },
-    {
-      "id": "225c1c60f5",
-      "titulo": "Tarapacá vuelve a entrar en recesión técnica, dos regiones se mantienen y cuatro dejan el ciclo negativo",
-      "bajada": "Durante este tercer trimestre, la Región de Antofagasta aceleró su caída y anotó cinco trimestres a la baja y resalta el desplome en la Región de Atacama, según datos del Banco Central.",
-      "url": "https://www.latercera.com/pulso/noticia/tarapaca-vuelve-a-entrar-en-recesion-tecnica-dos-regiones-se-mantienen-y-cuatro-dejan-el-ciclo-negativo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T10:24:33-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Con el PIB nacional cayendo 1,1% en el tercer trimestre por la minería, Tarapacá se contrajo 3,1%. Antofagasta y Atacama tuvieron fuertes bajas; otras cuatro regiones salieron de recesión."
-    },
-    {
-      "id": "d0d33c0bdb",
-      "titulo": "El peor diciembre de Taiwán en 26 años podría señalar problemas para Nvidia",
-      "bajada": "La bolsa de Taiwán se dirige a su peor diciembre desde 2000, lo que aumenta las preocupaciones de que los inversores de Nvidia podrían enfrentar otra ola de ventas antes de 2027. El Taiex, el índice…",
-      "url": "https://es.beincrypto.com/acciones-nvidia-caida-mercado-taiwan-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T21:31:33-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -279,7 +228,74 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-23T05:13:00-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c14dd2008a",
+      "titulo": "CMF sorprende y vuelve a poner en consulta norma que regula el sistema de finanzas abiertas",
+      "bajada": "Desde FinteChile señalan que \"vemos con preocupación que, tras siete años de trabajo y cuatro consultas públicas, las reglas del Sistema de Finanzas Abiertas vuelvan a discutirse\". En tanto, de la…",
+      "url": "https://www.latercera.com/pulso/noticia/cmf-sorprende-y-vuelve-a-poner-a-poner-en-consulta-norma-que-regula-el-sistema-de-finanzas-abiertas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T20:40:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "La CMF sometió por quinta vez a consulta las reglas de Finanzas Abiertas, con inicio en julio de 2027, historial de 12 meses y menos datos; FinteChile se muestra inquieta."
+    },
+    {
+      "id": "ecf55cc918",
+      "titulo": "El análisis de Moody’s sobre los efectos de la megareforma en los diversos sectores económicos",
+      "bajada": "Respecto de la integración del sistema tributario, la agencia señaló que mientras la integración \"presenta un impacto neutral a levemente positivo, el impuesto sustitutivo podría tener un efecto…",
+      "url": "https://www.latercera.com/pulso/noticia/el-analisis-de-moodys-sobre-los-efectos-de-la-megareforma-en-los-diversos-sectores-economicos/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T20:40:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Moody's ve un efecto positivo en las empresas por la baja del impuesto corporativo a 23%, favorable a minería e infraestructura, pero adverso para las salmoneras."
+    },
+    {
+      "id": "8d6cb3b347",
+      "titulo": "Mario Marcel: “Hay un sesgo de sectores de derecha de creer que porque son pro mercado el mercado tiene que ser pro gobierno, eso es un error”",
+      "bajada": "El exministro de Hacienda vinculó ese análisis con el actuar del gobierno. \"Se subestimó lo que podía ser el impacto sobre la demanda interna del bencinazo, se supuso que el tema del discurso…",
+      "url": "https://www.latercera.com/pulso/noticia/mario-marcel-hay-un-sesgo-de-sectores-de-derecha-de-creer-que-porque-son-pro-mercado-el-mercado-tiene-que-ser-pro-gobierno-eso-es-un-error/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T20:40:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El exministro atribuye la desaceleración a la caída de la demanda tras el alza de combustibles y a un discurso catastrofista, y critica que la derecha espere un mercado afín al gobierno."
+    },
+    {
+      "id": "225c1c60f5",
+      "titulo": "Tarapacá vuelve a entrar en recesión técnica, dos regiones se mantienen y cuatro dejan el ciclo negativo",
+      "bajada": "Durante este tercer trimestre, la Región de Antofagasta aceleró su caída y anotó cinco trimestres a la baja y resalta el desplome en la Región de Atacama, según datos del Banco Central.",
+      "url": "https://www.latercera.com/pulso/noticia/tarapaca-vuelve-a-entrar-en-recesion-tecnica-dos-regiones-se-mantienen-y-cuatro-dejan-el-ciclo-negativo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T10:24:33-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Con el PIB nacional cayendo 1,1% en el tercer trimestre por la minería, Tarapacá se contrajo 3,1%. Antofagasta y Atacama tuvieron fuertes bajas; otras cuatro regiones salieron de recesión."
+    },
+    {
+      "id": "d0d33c0bdb",
+      "titulo": "El peor diciembre de Taiwán en 26 años podría señalar problemas para Nvidia",
+      "bajada": "La bolsa de Taiwán se dirige a su peor diciembre desde 2000, lo que aumenta las preocupaciones de que los inversores de Nvidia podrían enfrentar otra ola de ventas antes de 2027. El Taiex, el índice…",
+      "url": "https://es.beincrypto.com/acciones-nvidia-caida-mercado-taiwan-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T21:31:33-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -292,7 +308,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T21:19:21-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -305,7 +321,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T17:24:43-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "CoreWeave subió cerca de 6,7%, a US$ 55,78, tras la caída del martes. Influyeron el regreso de Altimeter a una posición larga y una inversión de US$ 6.100 millones."
     },
@@ -318,22 +334,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-23T19:07:31-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "OpenAI busca arrendar más de 8.000 pies cuadrados en Toronto, según fuentes de Bloomberg. Contrata ingenieros de soporte y especialistas en riesgo; no hay cifras financieras."
-    },
-    {
-      "id": "7596404eb7",
-      "titulo": "FMI celebra la aprobación de la Ley de Rescate Fiscal de Colombia",
-      "bajada": "La ley para reducir el déficit fiscal contempla recortes de gasto público y subidas de impuestos, lo que la hace polémica para los expertos colombianos.",
-      "url": "https://www.dw.com/es/fmi-celebra-la-aprobación-de-la-ley-de-rescate-fiscal-de-colombia/a-80290288?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T21:28:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b0b37be96d",
@@ -346,7 +349,7 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-23T13:50:24-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -359,7 +362,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T19:00:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7596404eb7",
+      "titulo": "FMI celebra la aprobación de la Ley de Rescate Fiscal de Colombia",
+      "bajada": "La ley para reducir el déficit fiscal contempla recortes de gasto público y subidas de impuestos, lo que la hace polémica para los expertos colombianos.",
+      "url": "https://www.dw.com/es/fmi-celebra-la-aprobación-de-la-ley-de-rescate-fiscal-de-colombia/a-80290288?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T21:28:00-03:00",
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -374,7 +390,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T08:21:05-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Un estudio de METR concluye que los controles internos de Anthropic no bastan para detectar agentes de IA que podrían sabotear su supervisión sin ser vistos."
     },
@@ -389,20 +405,20 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:27:52-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Kast postergó su visita a Isla de Pascua para seguir desde Santiago la crisis por los derrames de Los Bronces, que mantiene en alerta sanitaria a la Región Metropolitana."
     },
     {
-      "id": "4e9bea25bb",
-      "titulo": "Por qué La Moneda concentró en Mas la vocería y dejó a sus ministros políticos en segunda línea",
-      "bajada": "La emergencia ha tenido al titular de Minería como principal interlocutor, mientras el ministro vocero, Gonzalo Arenas, y el titular de Interior, Claudio Alvarado, han participado de las…",
-      "url": "https://www.latercera.com/politica/noticia/por-que-la-moneda-concentro-en-mas-la-voceria-y-dejo-a-sus-ministros-politicos-en-segunda-linea/",
+      "id": "4634964582",
+      "titulo": "Arrau destaca proyecto que busca reducir notificaciones judiciales de Carabineros y sostiene que “avanzar a la digitalización es más bien un ahorro”",
+      "bajada": "El ministro de Seguridad, asistió durante la mañana de este miércoles a la Comisión de Constitución del Senado, que continúa con la discusión del proyecto.",
+      "url": "https://www.latercera.com/politica/noticia/arrau-destaca-proyecto-que-busca-reducir-notificaciones-judiciales-de-carabineros-y-sostiene-que-avanzar-a-la-digitalizacion-es-mas-bien-un-ahorro/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-23T13:30:42-03:00",
-      "puntaje": 46,
+      "publicado": "2026-12-23T13:10:12-03:00",
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -415,7 +431,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T17:01:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un fallo en la app de NVIDIA hace que cada captura con el Overlay reindexe la galería en Windows, disparando el uso de CPU y las escrituras en el SSD. Se evita desactivando el overlay."
     },
@@ -428,7 +444,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T17:17:42-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -441,22 +457,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T15:59:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "METR evaluó a Anthropic y halló que sus controles bloquearon solo el 15% de 861 intentos simulados de desplegar agentes sin supervisión. La empresa reconoce limitaciones."
-    },
-    {
-      "id": "0745535ff2",
-      "titulo": "Resumen cripto del 23 de diciembre: jornada en verde, Near Protocol +7 %",
-      "bajada": "🆕 Jornada en verde: 9 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,08%) y Bitcoin gana un 3,94% hasta 44.1…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-23/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T17:00:16-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas. Near lideró con +7,08%; Bitcoin avanzó 3,94% hasta 44.125 € y Ethereum 2,32% hasta 1.418 €."
     },
     {
       "id": "750a4d41ac",
@@ -467,9 +470,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T17:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Villeneuve dijo al LA Times que Dune: Parte Tres no usa IA, aunque sí muchas imágenes por computador. No la rechaza como herramienta, pero teme que reemplace la creatividad humana."
+    },
+    {
+      "id": "669a199e32",
+      "titulo": "Gobierno de Milei aclara que no usará el swap con China para el pago de deuda de enero: de donde saldrán los fondos",
+      "bajada": "El secretario de Finanzas, Federico Furiase, aseguró que no se utilizarán los US$1.788 millones que el Banco Central argentino le solicitó a su par de la República Popular China (PBOC) para los…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T14:18:03-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
     },
     {
       "id": "c7c1f9a9eb",
@@ -480,7 +496,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La sonda OSIRIS-APEX, rumbo al asteroide Apofis, observó la Tierra desde 16 millones de km y detectó más infrarrojo por el reflejo solar en el mar. Llegará a Apofis en 2029."
     },
@@ -493,7 +509,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T16:00:30-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Richard Gere contó, por el reestreno de «Días del cielo», que se enamoró de su compañera de reparto Brooke Adams antes de filmar la película."
     },
@@ -506,7 +522,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Según GamesIndustry.biz, Forza Horizon 6 es el lanzamiento de 2026 con más ingresos en Steam. El informe también destaca a Crimson Desert, Resident Evil 9 y Slay the Spire 2."
     },
@@ -519,22 +535,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "En entrevista con VGC, Rob Nelson, de Rockstar North, explica por qué GTA 6 oculta qué decisiones definen cada final y cómo influyó la experiencia del postgame de GTA 4."
     },
     {
-      "id": "669a199e32",
-      "titulo": "Gobierno de Milei aclara que no usará el swap con China para el pago de deuda de enero: de donde saldrán los fondos",
-      "bajada": "El secretario de Finanzas, Federico Furiase, aseguró que no se utilizarán los US$1.788 millones que el Banco Central argentino le solicitó a su par de la República Popular China (PBOC) para los…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
-      "fuente": "Bloomberg Línea",
+      "id": "29638f3d5d",
+      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
+      "bajada": "Aún no hemos terminado 2026, pero el CES 2027 ya asoma a la vuelta de la esquina. Aunque la gran mayoría de fabricantes se guardan sus novedades hasta entonces, también es que nos den algunas…",
+      "url": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T14:18:03-03:00",
-      "puntaje": 43,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T15:16:28-03:00",
+      "puntaje": 41,
       "destacada": false,
-      "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
+      "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
     },
     {
       "id": "25b46e62ce",
@@ -545,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T16:16:27-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
     },
@@ -558,7 +574,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:30:25-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "En 'Vengadores: Doomsday', la decisión de Steve Rogers al final de 'Endgame' provoca un accidente que mata a la familia de Doctor Doom y lo impulsa a cruzar universos."
     },
@@ -571,7 +587,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-23T19:07:09-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Goldman Sachs y Morgan Stanley prevén un Brent cerca de US$70-75 en 2027. JPMorgan advierte que la poca capacidad de refinación podría mantener altos los combustibles."
     },
@@ -584,22 +600,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-23T14:47:59-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Una filtración de Evan Blass muestra el posible Moto G88, sucesor del G87, con un módulo de cámara cuadrado y metálico. Aún no hay especificaciones."
-    },
-    {
-      "id": "29638f3d5d",
-      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
-      "bajada": "Aún no hemos terminado 2026, pero el CES 2027 ya asoma a la vuelta de la esquina. Aunque la gran mayoría de fabricantes se guardan sus novedades hasta entonces, también es que nos den algunas…",
-      "url": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T15:16:28-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
     },
     {
       "id": "53e5b7d031",
@@ -610,7 +613,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La máscara del zorro (1998) reunió a más de 4 millones de espectadores en España. Hoy la emite AXN Movies a las 23:53 y la repetirá el sábado 26 a las 12:10."
     },
@@ -623,20 +626,23 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El alcalde de Corleone multará con 500 euros a turistas que se tomen selfies ante las tumbas de mafiosos, incluso en tours. 'El Padrino' no se rodó allí."
     },
     {
-      "id": "fc9587086a",
-      "titulo": "Clint Eastwood, cuatro miradas sobre un clásico: los directores Álex de la Iglesia, Daniel Monzón, Rodrigo Cortés y Daniel Calparsoro se despiden de la última leyenda de Hollywood",
-      "bajada": "Cuatro de las miradas fundamentales de nuestro cine no hablan de la obra y trayectoria del que fue, sin duda, el último clásico de Hollywood.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74780698/clint-eastwood-alex-de-la-iglesia-daniel-monzon-rodrigo-cortes-daniel-calparsoro-despedida-clasico-hollywood-peliculas-influencia/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
+      "id": "89afa1028d",
+      "titulo": "Adiós a Clint Eastwood. Steven Spielberg, Arnold Schwarzenegger y más figuras del cine se despiden de la estrella: \"Dicen que nunca hay que conocer a los héroes. No conocieron a Clint\"",
+      "bajada": "Todos sabíamos que iba a pasar tarde o temprano, pero eso no hace que la muerte de Clint Eastwood a los 96 años nos haya dolido menos. Era uno de los iconos más grandes de la historia del cine…",
+      "url": "https://www.espinof.com/divulgacion/dicen-que-nunca-hay-que-conocer-a-heroes-no-conocieron-a-clint-steven-spielberg-arnold-schwarzenegger-hilary-swank-se-despiden-clint-eastwood",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "Fotogramas",
+        "3DJuegos"
+      ],
       "categoria": "cine",
-      "publicado": "2026-12-23T15:29:00-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-23T05:30:00-03:00",
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
@@ -649,7 +655,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:47:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
     },
@@ -662,7 +668,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
     },
@@ -688,7 +694,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-23T11:02:57-03:00",
-      "puntaje": 28,
+      "puntaje": 27,
       "destacada": false,
       "resumen": "Herramientas de IA ya graban, transcriben y resumen reuniones sin intervención humana. Exigen revisar la precisión y cuidar la privacidad; lo próximo serán agentes que ejecuten tareas."
     }
