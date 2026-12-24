@@ -1,56 +1,70 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T12:21:40-03:00",
+  "actualizado": "2026-12-24T13:21:41-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "34046e1148",
-      "titulo": "Ramírez enfatiza que salida del presidente de Enap se da por un “evidente conflicto de interés”",
-      "bajada": "La mañana de este miércoles se conoció que Cristián Muga forma parte del equipo jurídico del director ejecutivo global de Anglo American, Duncan Wanblad.",
-      "url": "https://www.latercera.com/politica/noticia/ramirez-enfatiza-que-salida-del-presidente-de-enap-se-da-por-un-evidente-conflicto-de-interes/",
+      "id": "fb8ab44e00",
+      "titulo": "Sernageomin ordena clausura de Los Bronces hasta que cumplan exigencias solicitadas",
+      "bajada": "El ministro de Minería, Daniel Mas, afirmó que \"Sernageomin decide clausurar la operación de la mina por seguridad hasta que se cumplan todas las disposiciones que había impuesto para operar con…",
+      "url": "https://www.latercera.com/pulso/noticia/sernageomin-ordena-clausura-de-los-bronces-hasta-que-cumplan-exigencias-solicitadas/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Ex-Ante",
-        "France 24",
         "Diario Financiero",
-        "El País América"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-23T13:17:52-03:00",
-      "puntaje": 95,
-      "destacada": true,
-      "resumen": "Kast pidió a Cristián Muga dejar la presidencia de Enap por integrar el equipo legal del CEO de Anglo American, minera investigada por los derrames en Los Bronces."
-    },
-    {
-      "id": "7811176306",
-      "titulo": "En medio de presiones: Toledo vuelve a defender su gestión y refuerza que crisis es “de exclusiva responsabilidad” de Anglo American",
-      "bajada": "La titular de Medio Ambiente, desde los pasillos del Congreso, descartó que el retiro de decretos que realizó al asumir el cargo esté vinculado a la actual crisis ambiental derivada del derrame de…",
-      "url": "https://www.latercera.com/politica/noticia/en-medio-de-presiones-toledo-vuelve-a-defender-su-gestion-y-refuerza-que-crisis-es-de-exclusiva-responsabilidad-de-anglo-american/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
         "Cooperativa"
       ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-23T13:25:09-03:00",
-      "puntaje": 74,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T15:37:13-03:00",
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "149538d790",
-      "titulo": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
-      "bajada": "Donald Trump asegura que Cuba es “un Estado absolutamente fallido” y advierte que algo “dramático y positivo” ocurrirá en la isla, apuntando a un cambio de régimen. Sus funcionarios se han hecho eco…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
-      "fuente": "France 24",
+      "id": "52503d3459",
+      "titulo": "Los entretelones de la tensa reunión entre el CEO de Anglo American y el ministro Daniel Mas",
+      "bajada": "El cara a cara entre el ministro Daniel Mas y el director ejecutivo de Anglo American, Duncan Wanblad, dejó al descubierto la profundidad del quiebre… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/negocios/anglo-american-mas-tensa-cita-los-bronces/",
+      "fuente": "Ex-Ante",
       "otras_fuentes": [
+        "France 24",
         "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-23T22:24:56-03:00",
-      "puntaje": 73,
+      "publicado": "2026-12-23T19:28:13-03:00",
+      "puntaje": 80,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "cfad45b83e",
+      "titulo": "Presidente de la UDI reconoce que ante emergencia ambiental las vocerías del gobierno “fueron más tardías de lo que hubiésemos querido”",
+      "bajada": "El exdiputado gremialista Juan Antonio Coloma, además, afirmó que se pretende usar declaraciones antiguas del Presidente José Antonio Kast para responsabilizar al Ejecutivo de la crisis…",
+      "url": "https://www.latercera.com/politica/noticia/coloma-udi-reconoce-que-ante-emergencia-ambiental-las-vocerias-del-gobierno-fueron-mas-tardias-de-lo-que-hubiesemos-querido/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T02:11:17-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "Juan Antonio Coloma (UDI) reconoció que las vocerías del gobierno de Kast por la emergencia de Los Bronces fueron más tardías de lo deseable, aunque defendió que el Ejecutivo la enfrenta bien."
+    },
+    {
+      "id": "aebe6b4283",
+      "titulo": "Seis meses del doble terremoto en Venezuela: la dolorosa Navidad de los que sobrevivieron",
+      "bajada": "Seis meses después de los terremotos que sacudieron Venezuela, la Navidad encuentra a La Guaira, la zona más afectada, en una situación difícil de resumir. Algunos comercios volvieron a abrir sus…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-seis-meses-del-doble-terremoto-la-dolorosa-navidad-de-los-venezolanos-que-sobrevivieron",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T20:39:14-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "A seis meses del doble terremoto, sobrevivientes de La Guaira viven en campamentos esperando viviendas, perciben menos ayuda y familias de niños desaparecidos siguen sin respuestas."
     },
     {
       "id": "289de6ff9c",
@@ -63,9 +77,52 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T18:02:10-03:00",
-      "puntaje": 69,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "Rusia bombardeó Kiev y ciudades del sur horas antes de la tregua navideña. Zelenski la acusó y pidió al mundo no callar; el Kremlin amenaza con responder si Ucrania rompe el alto el fuego."
+    },
+    {
+      "id": "7811176306",
+      "titulo": "En medio de presiones: Toledo vuelve a defender su gestión y refuerza que crisis es “de exclusiva responsabilidad” de Anglo American",
+      "bajada": "La titular de Medio Ambiente, desde los pasillos del Congreso, descartó que el retiro de decretos que realizó al asumir el cargo esté vinculado a la actual crisis ambiental derivada del derrame de…",
+      "url": "https://www.latercera.com/politica/noticia/en-medio-de-presiones-toledo-vuelve-a-defender-su-gestion-y-refuerza-que-crisis-es-de-exclusiva-responsabilidad-de-anglo-american/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-23T13:25:09-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "La ministra Toledo atribuye el derrame de Los Bronces solo a Anglo American, pese a que la Cámara pidió al Presidente Kast su salida. Sigue en el cargo y no hay decisión del Gobierno."
+    },
+    {
+      "id": "149538d790",
+      "titulo": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
+      "bajada": "Donald Trump asegura que Cuba es “un Estado absolutamente fallido” y advierte que algo “dramático y positivo” ocurrirá en la isla, apuntando a un cambio de régimen. Sus funcionarios se han hecho eco…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-amenaza-a-cuba-por-ser-un-estado-fallido-realmente-lo-es",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-23T22:24:56-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "Tras llamar a Cuba “Estado fallido”, Trump suma presión; medios de EE.UU. reportan planes de operaciones. Analistas dicen que Cuba no calza con esa definición y temen caos si hay intervención."
+    },
+    {
+      "id": "6b9c0e297c",
+      "titulo": "¿El fin de los megatacos en Pucón? Alcalde proyecta nueva ruta por ribera norte del lago Villarrica con $ 110 millones de inversión",
+      "bajada": "El trazado del nuevo camino nacerá nueve kilómetros antes de llegar a Villarrica, en las cercanías del sector de María Luisa, para bordear la ribera norte del lago y conectar directamente con el…",
+      "url": "http://www.df.cl/regiones/la-araucania/alcalde-de-pucon-proyecta-a-2031-nueva-ruta-por-ribera-norte-del-lago",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T13:19:17-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "4169dbf130",
@@ -78,7 +135,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-23T15:59:00-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "METR evaluó a Anthropic y halló que sus controles bloquearon solo el 15% de 861 intentos simulados de desplegar agentes sin supervisión. La empresa reconoce limitaciones."
     },
@@ -93,52 +150,47 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-23T18:02:50-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
+      "resumen": "Wall Street subió el 23 de diciembre con las tecnológicas, en especial Nvidia (+4,35%). La inflación subyacente llegó a 3,4%, sobre lo esperado, y se anticipan más alzas de tasas de la Fed."
+    },
+    {
+      "id": "db8400575d",
+      "titulo": "América Latina gira a la derecha, pero no suelta a China",
+      "bajada": "En 2026, varios países de América Latina giraron a la derecha. Más allá de la dimensión política, el cambio podría reconfigurar las relaciones con un actor comercial clave en la región: China. El…",
+      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261224-am%C3%A9rica-latina-gira-a-la-derecha-pero-no-suelta-a-china",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T13:03:20-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "aebe6b4283",
-      "titulo": "Seis meses del doble terremoto en Venezuela: la dolorosa Navidad de los que sobrevivieron",
-      "bajada": "Seis meses después de los terremotos que sacudieron Venezuela, la Navidad encuentra a La Guaira, la zona más afectada, en una situación difícil de resumir. Algunos comercios volvieron a abrir sus…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-seis-meses-del-doble-terremoto-la-dolorosa-navidad-de-los-venezolanos-que-sobrevivieron",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T20:39:14-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": "A seis meses del doble terremoto, sobrevivientes de La Guaira viven en campamentos esperando viviendas, perciben menos ayuda y familias de niños desaparecidos siguen sin respuestas."
-    },
-    {
-      "id": "09e8341723",
-      "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
-      "bajada": "Los tres están en la propiedad de la mina, pero no la operan. Con el CDE querellado contra dos ejecutivos de Anglo American y la fiscalía sumando imputados, la mirada se vuelve hacia el directorio…",
-      "url": "http://www.df.cl/senal-df/el-deal/codelco-mitsui-y-mitsubishi-los-socios-incomodos-de-los-bronces",
+      "id": "0eac738d00",
+      "titulo": "SMA multa a Movitex Construcción por falta grave: extrajo áridos en área protegida de Ancud por volumen superior al permitido y afectó bosque nativo",
+      "bajada": "Además de la sanción pecuniaria, que ascendió a más de $ 1.100 millones, la empresa quedó con prohibición de operar hasta obtener una Resolución de Calificación Ambiental, aprobación que no…",
+      "url": "http://www.df.cl/regiones/los-lagos/empresas/sma-aplica-multa-de-1-132-millones-a-movitex-construccion-tras-comprobar",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-24T12:20:51-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "publicado": "2026-12-24T13:10:06-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "60f847c24b",
-      "titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
-      "bajada": "El secretario del Tesoro, Scott Bessent, confía en que el pacto evite “perturbaciones innecesarias en la economía”",
-      "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T18:22:24-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "id": "6cbf8f4fdf",
+      "titulo": "La Bolsa de Santiago cierra con leves ganancias una jornada corta por la víspera de Navidad",
+      "bajada": "El resto de Latinoamérica vio alzas también modestas. Más apetito por riesgo en Wall Street, donde el Nasdaq y el Dow Jones crecían 0,8%, y el S&P 500 sumaba 0,7%. La Bolsa de Nueva York también…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-igwkw",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T13:20:08-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -150,9 +202,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T12:08:11-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Anglo American paralizó Los Bronces por 15 días hábiles. Cada mes detenida implicaría unos US$179 millones menos en ingresos; la reanudación depende de la remediación y los permisos."
     },
     {
       "id": "3f5d9d9945",
@@ -163,59 +215,46 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T12:11:14-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Sernapesca denunció penalmente a Anglo American Sur por vertimientos desde Los Bronces. Su informe advierte acidez y posibles metales en los ríos San Francisco y Mapocho."
+    },
+    {
+      "id": "faf042d3e9",
+      "titulo": "La psicología tiene claro por qué volvemos siempre a las mismas películas de Navidad y no es solo por la nostalgia",
+      "bajada": "Cuando estamos en plena época navideña, es bastante común sentarse en el sofá y buscar esas películas que asociamos directamente con la Navidad, como puede ocurrir con Harry Potter, The Holidays…",
+      "url": "https://www.xataka.com/investigacion/psicologia-tiene-claro-que-volvemos-siempre-a-mismas-peliculas-navidad-no-solo-nostalgia",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T13:00:31-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "404c410831",
-      "titulo": "Las criptos ante el reto de una fuerte escalada en 2027",
-      "bajada": "Las criptomonedas están a las puertas de cerrar su peor ejercicio desde 2022. Los analistas confían en que se produzca una recuperación gradual y fuerte el próximo año.",
-      "url": "http://www.df.cl/senal-df/criptomania/las-criptos-ante-el-reto-de-una-fuerte-escalada-en-2027",
-      "fuente": "Diario Financiero",
+      "id": "07e372785a",
+      "titulo": "Soledad, tripulante de cabina de avión: “Yo era auxiliar de enfermería y cambié de profesión a los 50 años; nunca es tarde para hacer lo que te gusta”",
+      "bajada": "Soledad Navarro llevaba cuatro años trabajando como auxiliar de enfermería en un hospital público en Reino Unido. Tras la pandemia, sintió que estaba llegando al límite en ese puesto y decidió…",
+      "url": "https://www.genbeta.com/protagonista/soledad-tripulante-cabina-avion-yo-era-auxiliar-enfermeria-cambie-profesion-a-50-anos-nunca-tarde-para-hacer-que-te-gusta",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T12:12:48-03:00",
-      "puntaje": 65,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T13:00:32-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8555bcce44",
-      "titulo": "“Olvídate del boom de inversión”: la advertencia de Nicolás Eyzaguirre por el impacto en la economía que provocará Los Bronces",
-      "bajada": "El economista también arremetió contra el ministro de Hacienda, a quien responsabiliza de gastar \"el capital político del Presidente\" José Antonio Kast.",
-      "url": "https://www.latercera.com/pulso/noticia/olvidate-del-boom-de-inversion-la-advertencia-de-nicolas-eyzaguirre-por-el-impacto-en-la-economia-que-provocara-los-bronces/",
-      "fuente": "La Tercera",
+      "id": "904b206584",
+      "titulo": "Con lo que cuesta comprarse una casa, como para regalársela a un fantasma. En este juego de terror de Steam lo echamos a puñetazos",
+      "bajada": "Si os gusta el terror, tanto en el cine como en la televisión o en los videojuegos, seguro que muchos os habréis puesto mentalmente en la tesitura que viven los protagonistas para analizar cómo…",
+      "url": "https://www.3djuegos.com/juegos/ghostpunch/noticias/casa-estara-encantada-he-pagado-yo-este-juego-steam-propone-echar-a-fantasmas-a-punetazos-ha-conquistado-a-100-000-jugadores",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T12:14:24-03:00",
-      "puntaje": 65,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a65be64f18",
-      "titulo": "Steinmeier: democracia alemana, \"más fuerte de lo que algunos piensan\"",
-      "bajada": "El presidente de Alemania dio su último discurso navideño antes de dejar el cargo en marzo. Reconoció que hay razones para preocuparse, pero también ocasiones para agradecer lo que se tiene.",
-      "url": "https://www.dw.com/es/steinmeier-democracia-alemana-más-fuerte-de-lo-que-algunos-piensan/a-80292818?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T11:38:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c440d8f500",
-      "titulo": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
-      "bajada": "El precio del barril de ‘brent’ recorta un 3%",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T14:10:47-03:00",
-      "puntaje": 62,
+      "categoria": "gaming",
+      "publicado": "2026-12-24T13:16:25-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -228,22 +267,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T10:42:13-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "El ministro Alvarado rechazó las peticiones de renuncia a la ministra Toledo por una resolución sobre un santuario pedida por Anglo American, y llamó a enfocarse en la crisis ambiental."
-    },
-    {
-      "id": "5ab69ae45b",
-      "titulo": "¿Por qué se dispara hoy la acción de XPLR Infrastructure?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-xplr-infrastructure-93CH-3974341",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T10:54:26-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "9100b0df74",
@@ -254,7 +280,72 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T11:58:38-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "La acción de Anthropic subió cerca de 3% y tocó un máximo de 52 semanas en US$160,10, tras la reiteración de compra de Jefferies (objetivo US$165) y el lanzamiento de nuevos modelos Claude."
+    },
+    {
+      "id": "5c21dfe756",
+      "titulo": "¿Por qué sube hoy la acción de IREN?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-iren-93CH-3974377",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T12:00:40-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e543c1a9ba",
+      "titulo": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
+      "bajada": "El 23 de diciembre, SpaceX reconoció que en octubre limitó la velocidad de Starlink en Ucrania, después de comprobar que estaban conectándose a su red con drones . Según la compañía de Elon Musk, el…",
+      "url": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-24T12:30:32-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1a6c5ce866",
+      "titulo": "Rockstar tiene en su mano hacer el mejor DLC de la historia en GTA VI, pero tiene un gran problema en forma de dilema",
+      "bajada": "Aviso: spoilers del final de GTA VI Ha pasado ya más de un mes desde que la industria del entretenimiento presentó GTA VI como el nuevo referente del medio y, para sorpresa de nadie, muchos ya han…",
+      "url": "https://www.vidaextra.com/accion/rockstar-tiene-su-mano-hacer-mejor-dlc-historia-gta-vi-tiene-gran-problema-forma-dilema",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T13:00:31-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c440d8f500",
+      "titulo": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
+      "bajada": "El precio del barril de ‘brent’ recorta un 3%",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T14:10:47-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1af71a6607",
+      "titulo": "La escena más devastadora de 'Vengadores: Doomsday' también nos ha dejado la teoría más loca. Así creen los fans de Marvel que nos salvaremos en 'Secret Wars'",
+      "bajada": "Tras el estreno de ' Vengadores: Doomsday ' vamos a tener intriga para rato, porque nos hemos quedado con un cliffhanger tremendo que, esperemos, se solucione el año que viene en ' Vengadores…",
+      "url": "https://www.espinof.com/divulgacion/escena-devastadora-vengadores-doomsday-tambien-nos-ha-dejado-teoria-loca-asi-creen-fans-marvel-que-nos-salvaremos-secret-wars",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-24T13:00:32-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -267,9 +358,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T12:00:30-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Xataka analiza el Xiaomi 18 Pro Max: destaca potencia, batería de unos dos días y pantalla trasera para selfies; critica los anuncios de HyperOS. Le da 9,1 sobre 10."
     },
     {
       "id": "8c3c8cc03b",
@@ -280,22 +371,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T12:00:30-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Soraya y su familia numerosa dejaron Madrid por Chillón, en Ciudad Real, para huir de la presión laboral. Allí abrieron una tienda con reparto a domicilio y dicen estar conformes con el cambio."
     },
     {
-      "id": "2c07e4d47f",
-      "titulo": "¿Se agotó el potencial de la BMV antes del rally de Navidad? Hay ganancias de +78%",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/se-agoto-el-potencial-de-la-bmv-antes-del-rally-de-navidad-hay-ganancias-de-78-3974358",
-      "fuente": "Investing.com",
+      "id": "39c7aa18ec",
+      "titulo": "Un “bazooka” menor al que anuncia Milei y por qué el desempleo no bajaría en 2027, según Bulat",
+      "bajada": "El economista de Invecq analizó en La Estrategia del Día Argentina la recompra de deuda que estudia Caputo, el impacto del nuevo respaldo de los Estados Unidos, y anticipó cómo podría evolucionar el…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/un-bazooka-menor-al-que-anuncia-milei-y-por-que-el-desempleo-no-bajaria-en-2027-segun-bulat/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T11:20:10-03:00",
-      "puntaje": 60,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T10:43:22-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según Bulat, los recursos del Gobierno argentino serían cerca de US$40.000 millones, no los 120.000 que se citan. Prevé que el desempleo no baje en 2027 y un riesgo país de 800 a 900 puntos."
     },
     {
       "id": "364f5f5bac",
@@ -306,9 +397,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T11:40:07-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El índice de miedo y codicia cerró 2026 con 41 días seguidos en miedo extremo. Con bitcoin cerca de US$46.790, el medio aclara que el indicador mide sentimiento y no asegura que el precio tocó fondo."
     },
     {
       "id": "5a3da96789",
@@ -319,7 +410,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T11:41:46-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -332,22 +423,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T11:42:46-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "39c7aa18ec",
-      "titulo": "Un “bazooka” menor al que anuncia Milei y por qué el desempleo no bajaría en 2027, según Bulat",
-      "bajada": "El economista de Invecq analizó en La Estrategia del Día Argentina la recompra de deuda que estudia Caputo, el impacto del nuevo respaldo de los Estados Unidos, y anticipó cómo podría evolucionar el…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/un-bazooka-menor-al-que-anuncia-milei-y-por-que-el-desempleo-no-bajaria-en-2027-segun-bulat/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T10:43:22-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Según Bulat, los recursos del Gobierno argentino serían cerca de US$40.000 millones, no los 120.000 que se citan. Prevé que el desempleo no baje en 2027 y un riesgo país de 800 a 900 puntos."
     },
     {
       "id": "ecb77359f8",
@@ -358,35 +436,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T11:46:24-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5091ed6cf4",
-      "titulo": "Deborah Wells, psicóloga experta en comportamiento animal: “Los perros pueden vivir las fiestas navideñas de una forma mucho menos positiva que sus dueños”",
-      "bajada": "La Navidad es la época del año favorita de muchas personas, pero para otros es un periodo de estrés constante. Incluso quienes disfrutamos de estas fechas podemos sentirnos a veces abrumados con…",
-      "url": "https://www.xataka.com/magnet/deborah-wells-psicologa-experta-comportamiento-animal-perros-pueden-vivir-fiestas-navidenas-forma-mucho-positiva-que-sus-duenos",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T11:00:25-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "La psicóloga Deborah Wells explica que los perros viven la Navidad con más estrés por los cambios de rutina y las visitas. Aconseja mantener horarios, darles un refugio y cuidar su comida."
-    },
-    {
-      "id": "d9d3366652",
-      "titulo": "Expertos en nutrición concuerdan: a partir de los 50 años, el desayuno ideal es una tostada de pan de masa madre con huevo cocido y café con leche vegetal sin azúcar",
-      "bajada": "Hay quienes llevan toda la vida desayunando unas tostadas con mantequilla y mermelada acompañadas de un café. No es necesario renunciar al pan conforme nos hacemos mayores, pero sí podemos cambiar…",
-      "url": "https://www.genbeta.com/actualidad/expertos-nutricion-concuerdan-a-partir-50-anos-desayuno-ideal-tostada-pan-masa-madre-huevo-cocido-cafe-leche-vegetal-azucar",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T11:00:26-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Pasados los 50 años, el artículo sugiere cuidar las proteínas para conservar la masa muscular: tostada con huevo cocido y café con bebida vegetal fortificada, dentro de una dieta variada."
+      "resumen": "Simu Liu, actor de Shang-Chi, contó que tras la Comic-Con 2019 explicó League of Legends a Angelina Jolie en una cena, aunque no juega. Hoy trabaja en llevar Sleeping Dogs al cine."
     },
     {
       "id": "72246b1157",
@@ -397,7 +449,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T11:16:30-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Kim Swift, diseñadora de Portal despedida de Xbox en 2024, fundó Larkspur Interactive con dos excompañeros. El estudio hará juegos multijugador y promete novedades para 2027."
     },
@@ -410,9 +462,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T11:30:30-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "DiCaprio ayudó a comprar la isla Guafo (Chile, 21.200 hectáreas) con Re:wild para evitar su explotación. Se tramita su declaración como Área Protegida Privada, con resolución prevista para 2027."
     },
     {
       "id": "af8ba8e016",
@@ -423,35 +475,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T11:00:26-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Danganronpa 2x2, remake de Goodbye Despair, sale el 14 de enero de 2027 en PS5, Xbox, PC y Switch. Alteraron la historia para que nadie sepa quién vive o muere, y suma la campaña Slayhem."
     },
     {
-      "id": "d0eb1d67ca",
-      "titulo": "Blanca Romero: “Pasé una Navidad con Julio Iglesias y mandó un avión privado a Marbella para traer huevos fritos con patatas; aquí mi madre cocina riquísimo y siempre suele hacer canapés”",
-      "bajada": "Pasar una Navidad en casa de Julio Iglesias en Punta Cana (República Dominicana) es la experiencia que recuerda Blanca Romero. Años más tarde cuenta esta anécdota destacando algunos de los invitados…",
-      "url": "https://www.genbeta.com/celebrities/blanca-romero-pase-navidad-julio-iglesias-mando-avion-privado-a-marbella-para-traer-huevos-fritos-patatas-aqui-mi-madre-cocina-riquisimo-siempre-suele-hacer-canapes",
-      "fuente": "Genbeta",
+      "id": "693c4f898b",
+      "titulo": "Pimco evalúa un acuerdo de derechos de transferencia de fútbol por US$ 300 millones con Apollo",
+      "bajada": "El paquete incluye derechos sobre pagos adeudados a clubes de la Premier League por la compra de jugadores.",
+      "url": "http://www.df.cl/internacional/ft/pimco-evalua-un-acuerdo-de-derechos-de-transferencia-de-futbol-por-usd-300",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-24T10:00:31-03:00",
-      "puntaje": 54,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T12:53:48-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "Blanca Romero contó en televisión que pasó una Navidad en casa de Julio Iglesias en Punta Cana, donde hizo traer huevos fritos en avión privado, pero prefiere las fiestas en familia."
-    },
-    {
-      "id": "cda4589112",
-      "titulo": "\"¿Y si le robo el juego a este tío?\". Vio en directo cómo un gran streamer le copiaba con IA su juego entre risas",
-      "bajada": "Para muchos desarrolladores independientes, que uno de los streamers más importantes del mundo descubra su proyecto es una bendición. De hecho, hay muchos juegos pequeños que se desarrollan pensando…",
-      "url": "https://www.3djuegos.com/pc/noticias/le-robo-juego-a-este-tio-vio-directo-como-gran-streamer-le-copiaba-ia-su-juego-risas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T10:16:28-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "El streamer xQc usó una IA para copiar en unos 20 minutos la demo de un simulador de cohetes indie en directo. Su creador teme el efecto en los indies; xQc dice que no la publicará."
+      "resumen": ""
     },
     {
       "id": "50d88b9fd6",
@@ -462,7 +501,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T10:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Para la secuela, el final de la primera película se regrabó cinco años después porque Claudia Wells dejó el proyecto por la enfermedad de su madre. Elisabeth Shue la reemplazó como Jennifer."
     },
@@ -475,35 +514,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T09:49:11-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "f0afb53e93",
-      "titulo": "El BOE activa los últimos decretos de protección social",
-      "bajada": "La revalorización de las pensiones, la prórroga de las ayudas al transporte en 2027, los nuevos permisos laborales y la Tarjeta Europea de Discapacidad entran en vigor",
-      "url": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T08:02:59-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "66c040092a",
-      "titulo": "Se convierte en la paladina más tonta de Baldur's Gate 3, un logro que, según las viejas reglas de D&D, casi no la dejaría respirar sola",
-      "bajada": "Si tienes la suficiente paciencia, los RPG siempre dan opciones para crear portentos del combate o genios de la estrategia, casi semidioses en muchas ocasiones, pero Baldur's Gate 3 acaba de…",
-      "url": "https://www.vidaextra.com/rpg/se-convierte-paladina-tonta-baldur-s-gate-3-logro-que-viejas-reglas-d-d-casi-no-dejaria-respirar-sola",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T09:30:30-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Una jugadora de Reddit dejó en cero la Inteligencia de su paladina en Baldur's Gate 3 con una penalización y su equipo. En D&D clásico sería incapacitante; en el juego no tiene consecuencias."
     },
     {
       "id": "be1a27ad17",
@@ -514,7 +527,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T10:00:31-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El presentador Gonzalo Miró recuerda que en Nochebuena cenaba a solas con su madre, la cineasta Pilar Miró, y decoraban el árbol. Ella murió en 1997, cuando él tenía 16 años."
     },
@@ -529,7 +542,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-24T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "La nueva película de acción de Jason Statham, El motín, llega a Movistar Plus+ cuatro meses después de su estreno en cines. Un exmilitar acusado injustamente descubre una conspiración."
     },
@@ -542,9 +555,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T08:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "En 2026 pesaron el cambio de Gobierno, el alza de la inflación que llevó la tasa a 12,25%, la reconstrucción tras el terremoto de agosto y la ley de rescate para ordenar las finanzas públicas."
+    },
+    {
+      "id": "f0afb53e93",
+      "titulo": "El BOE activa los últimos decretos de protección social",
+      "bajada": "La revalorización de las pensiones, la prórroga de las ayudas al transporte en 2027, los nuevos permisos laborales y la Tarjeta Europea de Discapacidad entran en vigor",
+      "url": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T08:02:59-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "28bbd518e6",
@@ -555,61 +581,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T09:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Guía para empezar 2027: revisar cómo se guardan las criptomonedas, diversificar el portafolio y reforzar la seguridad. Cita una estimación de Chainalysis de más de US$10.000 millones robados en 2026."
-    },
-    {
-      "id": "95114bb7eb",
-      "titulo": "\"Estaba feliz, relajado\": así pasó sus últimos días Clint Eastwood, según sus hijos Kyle y Alison",
-      "bajada": "Después de más de siete décadas dedicadas al cine, Clint Eastwood parecía haber encontrado por fin el momento de parar y disfrutar de todo aquello que durante tantos años había quedado en un segundo…",
-      "url": "https://www.espinof.com/directores-y-guionistas/estaba-feliz-relajado-asi-paso-sus-ultimos-dias-clint-eastwood-sus-hijos-kyle-alison",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T09:00:27-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Clint Eastwood murió el 22 de diciembre a los 96 años. Sus hijos Kyle y Alison contaron que pasó sus últimos meses tranquilo en su rancho de Carmel, dedicado a su familia."
-    },
-    {
-      "id": "cfad45b83e",
-      "titulo": "Presidente de la UDI reconoce que ante emergencia ambiental las vocerías del gobierno “fueron más tardías de lo que hubiésemos querido”",
-      "bajada": "El exdiputado gremialista Juan Antonio Coloma, además, afirmó que se pretende usar declaraciones antiguas del Presidente José Antonio Kast para responsabilizar al Ejecutivo de la crisis…",
-      "url": "https://www.latercera.com/politica/noticia/coloma-udi-reconoce-que-ante-emergencia-ambiental-las-vocerias-del-gobierno-fueron-mas-tardias-de-lo-que-hubiesemos-querido/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T02:11:17-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Juan Antonio Coloma (UDI) reconoció que las vocerías del gobierno de Kast por la emergencia de Los Bronces fueron más tardías de lo deseable, aunque defendió que el Ejecutivo la enfrenta bien."
-    },
-    {
-      "id": "737385f410",
-      "titulo": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
-      "bajada": "El crecimiento del empleo y los salarios, junto al efecto de la inflación, impulsa los ingresos por el impuesto de la renta hasta un nuevo máximo histórico",
-      "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T01:45:01-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ba5d71842c",
-      "titulo": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
-      "bajada": "La cesta navideña sube un 6,8%, según la OCU, y los consumidores recortan invitados y ajustan compras mientras el gasto medio en las fiestas ronda los 818 euros",
-      "url": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T01:45:01-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "589301356c",
@@ -620,9 +594,35 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:43:38-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "La ministra enfrenta presión por la contaminación del Mapocho desde Los Bronces y por una petición de renuncia aprobada por error en la Cámara; el Gobierno desmintió su salida."
+    },
+    {
+      "id": "35e86304d9",
+      "titulo": "El “divorcio” que ha pensado el Frente Amplio con el comité que los junta con el PC y la DC en el Senado",
+      "bajada": "En las últimas semanas, los dos senadores frenteamplistas, Diego Ibáñez y Beatriz Sánchez, han analizado la alternativa de abandonar el grupo que hoy lidera Yasna Provoste, según transmiten tres…",
+      "url": "https://www.latercera.com/politica/noticia/el-divorcio-que-ha-pensado-el-frente-amplio-con-el-comite-que-los-junta-con-el-pc-y-la-dc-en-el-senado/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-23T20:44:12-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0849de5c18",
+      "titulo": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
+      "bajada": "Los tres diputados que demandaron al Banco de España denuncian que nueve meses después del fallo del Supremo aún no han recibido la documentación",
+      "url": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T01:15:00-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
     }
   ]
 }
