@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T00:09:37-03:00",
+  "actualizado": "2026-12-24T00:21:34-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T13:17:52-03:00",
-      "puntaje": 88,
+      "puntaje": 87,
       "destacada": true,
       "resumen": "Kast pidió a Cristián Muga dejar la presidencia de Enap por integrar el equipo legal del CEO de Anglo American, minera investigada por los derrames en Los Bronces."
     },
@@ -68,9 +68,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T17:32:45-03:00",
-      "puntaje": 76,
+      "puntaje": 75,
       "destacada": true,
-      "resumen": ""
+      "resumen": "La ONU designó a Catherine Pollard como secretaria general interina desde el 1 de enero, tras la salida de Guterres. No podrá optar al cargo permanente; el sucesor se buscará en 2027."
     },
     {
       "id": "80eb44647c",
@@ -98,9 +98,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-23T22:00:42-03:00",
-      "puntaje": 68,
+      "puntaje": 67,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Gobierno cerró la mina por incumplir medidas de mitigación de los vertidos al Mapocho. El Congreso, además, pidió la renuncia de la ministra de Medio Ambiente por las demoras en resolver el caso."
     },
     {
       "id": "fb8ab44e00",
@@ -113,7 +113,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-23T15:37:13-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "Anglo American no cumplió cuatro de cinco exigencias de seguridad y la clausura de la mina seguirá hasta que las cumpla, según el ministro de Minería."
     },
@@ -133,21 +133,6 @@
       "resumen": ""
     },
     {
-      "id": "f172cc9a04",
-      "titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
-      "bajada": "El ataque a Binance supone más de la mitad del total de los activos sustraídos. La IA permite a los ‘hackers’ ejecutar ataques a gran escala",
-      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T01:30:01-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
       "id": "c482583cce",
       "titulo": "Trump evalúa vetar las restricciones a los chips aprobadas por el Congreso de EEUU mientras China estudia represalias",
       "bajada": "El mandatario tiene hasta el 1 de enero para pronunciarse sobre la legislación, aprobada por unanimidad en el Capitolio, en momentos en que se acerca el vencimiento de la tregua comercial entre…",
@@ -163,6 +148,34 @@
       "resumen": "Una ley aprobada por unanimidad limita el acceso de China a chips de IA. Trump se inclina por vetarla, aunque podría ser ley igual; China evalúa restringir las tierras raras."
     },
     {
+      "id": "f172cc9a04",
+      "titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
+      "bajada": "El ataque a Binance supone más de la mitad del total de los activos sustraídos. La IA permite a los ‘hackers’ ejecutar ataques a gran escala",
+      "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T01:30:01-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a5b665721e",
+      "titulo": "El rastreador de wallets cripto Cielo se une a la creciente lista de cierres de 2026",
+      "bajada": "El rastreador de wallets cripto Cielo va a cerrar, aunque afirma que miles de personas todavía lo usan cada día. Sus servicios de seguimiento y trading terminarán el 31 de diciembre. El cierre pone…",
+      "url": "https://es.beincrypto.com/cielo-cierra-rastreador-de-billeteras-cripto/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T23:41:44-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "589301356c",
       "titulo": "Peticiones de renuncia, malentendidos y rumores sobre su salida: las agobiantes horas de Toledo en el Congreso",
       "bajada": "Por segundo día consecutivo, la secretaria de Estado, quien está pasando su momento político más difícil, debió concurrir al Congreso. Aunque la UDI le hizo una suerte de acto de desagravio…",
@@ -171,8 +184,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:43:38-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "La ministra enfrenta presión por la contaminación del Mapocho desde Los Bronces y por una petición de renuncia aprobada por error en la Cámara; el Gobierno desmintió su salida."
     },
     {
@@ -184,48 +197,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-23T20:44:12-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Los senadores Ibáñez y Sánchez evalúan salir del Comité Unido por el acuerdo de endeudamiento que DC y PC cerraron con Hacienda sin el FA. La idea aún no está definida."
-    },
-    {
-      "id": "7596404eb7",
-      "titulo": "FMI celebra la aprobación de la Ley de Rescate Fiscal de Colombia",
-      "bajada": "La ley para reducir el déficit fiscal contempla recortes de gasto público y subidas de impuestos, lo que la hace polémica para los expertos colombianos.",
-      "url": "https://www.dw.com/es/fmi-celebra-la-aprobación-de-la-ley-de-rescate-fiscal-de-colombia/a-80290288?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T21:28:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "49cf213ecc",
-      "titulo": "Los bajistas dan un respiro a Enagás tras la gran caída del 7%",
-      "bajada": "Enagás vivió el pasado lunes uno de los momentos más estresantes del año en Bolsa. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/24/bajistas-dan-respiro-enagas-gran-caida-7.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T21:39:23-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "18deaca63e",
-      "titulo": "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
-      "bajada": "Goldman divide el parqué español en anticipo de la nueva 'era Feijóo' Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/24/son-valores-espanoles-bolsa-baten-multinacionales-ibex.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-23T21:40:05-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "38c1d11149",
@@ -283,30 +257,54 @@
       "resumen": "El exministro atribuye la desaceleración a la caída de la demanda tras el alza de combustibles y a un discurso catastrofista, y critica que la derecha espere un mercado afín al gobierno."
     },
     {
-      "id": "225c1c60f5",
-      "titulo": "Tarapacá vuelve a entrar en recesión técnica, dos regiones se mantienen y cuatro dejan el ciclo negativo",
-      "bajada": "Durante este tercer trimestre, la Región de Antofagasta aceleró su caída y anotó cinco trimestres a la baja y resalta el desplome en la Región de Atacama, según datos del Banco Central.",
-      "url": "https://www.latercera.com/pulso/noticia/tarapaca-vuelve-a-entrar-en-recesion-tecnica-dos-regiones-se-mantienen-y-cuatro-dejan-el-ciclo-negativo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-23T10:24:33-03:00",
-      "puntaje": 53,
+      "id": "7596404eb7",
+      "titulo": "FMI celebra la aprobación de la Ley de Rescate Fiscal de Colombia",
+      "bajada": "La ley para reducir el déficit fiscal contempla recortes de gasto público y subidas de impuestos, lo que la hace polémica para los expertos colombianos.",
+      "url": "https://www.dw.com/es/fmi-celebra-la-aprobación-de-la-ley-de-rescate-fiscal-de-colombia/a-80290288?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T21:28:00-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": "Con el PIB nacional cayendo 1,1% en el tercer trimestre por la minería, Tarapacá se contrajo 3,1%. Antofagasta y Atacama tuvieron fuertes bajas; otras cuatro regiones salieron de recesión."
+      "resumen": ""
     },
     {
-      "id": "d0d33c0bdb",
-      "titulo": "El peor diciembre de Taiwán en 26 años podría señalar problemas para Nvidia",
-      "bajada": "La bolsa de Taiwán se dirige a su peor diciembre desde 2000, lo que aumenta las preocupaciones de que los inversores de Nvidia podrían enfrentar otra ola de ventas antes de 2027. El Taiex, el índice…",
-      "url": "https://es.beincrypto.com/acciones-nvidia-caida-mercado-taiwan-2027/",
-      "fuente": "BeInCrypto",
+      "id": "49cf213ecc",
+      "titulo": "Los bajistas dan un respiro a Enagás tras la gran caída del 7%",
+      "bajada": "Enagás vivió el pasado lunes uno de los momentos más estresantes del año en Bolsa. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/24/bajistas-dan-respiro-enagas-gran-caida-7.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T21:31:33-03:00",
-      "puntaje": 52,
+      "categoria": "acciones",
+      "publicado": "2026-12-23T21:39:23-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "18deaca63e",
+      "titulo": "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
+      "bajada": "Goldman divide el parqué español en anticipo de la nueva 'era Feijóo' Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/24/son-valores-espanoles-bolsa-baten-multinacionales-ibex.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-23T21:40:05-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "96cc54a777",
+      "titulo": "Reforma al mercado de capitales (MK4): guía para entender cuáles son las nuevas reglas y los plazos de las normas aprobadas",
+      "bajada": "Desde nuevas alternativas de inversión hasta cambios tributarios, la iniciativa redibuja el mapa para la asignación de capital. En el mercado siguen de cerca los períodos de implementación, que vive…",
+      "url": "http://www.df.cl/mercados/banca-fintech/reforma-al-mercado-de-capitales-mk4-guia-para-entender-cuales-son-las",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-23T20:20:37-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -319,6 +317,19 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-23T21:19:21-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d0d33c0bdb",
+      "titulo": "El peor diciembre de Taiwán en 26 años podría señalar problemas para Nvidia",
+      "bajada": "La bolsa de Taiwán se dirige a su peor diciembre desde 2000, lo que aumenta las preocupaciones de que los inversores de Nvidia podrían enfrentar otra ola de ventas antes de 2027. El Taiex, el índice…",
+      "url": "https://es.beincrypto.com/acciones-nvidia-caida-mercado-taiwan-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-23T21:31:33-03:00",
       "puntaje": 51,
       "destacada": false,
       "resumen": ""
@@ -388,7 +399,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-23T19:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -403,7 +414,7 @@
       "publicado": "2026-12-23T13:10:12-03:00",
       "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El ministro de Seguridad defendió en el Senado un proyecto que reemplaza las notificaciones por Carabineros con un domicilio digital único, lo que ahorraría costos a los municipios."
     },
     {
       "id": "0c1df012ec",
@@ -434,19 +445,6 @@
       "resumen": "METR evaluó a Anthropic y halló que sus controles bloquearon solo el 15% de 861 intentos simulados de desplegar agentes sin supervisión. La empresa reconoce limitaciones."
     },
     {
-      "id": "0745535ff2",
-      "titulo": "Resumen cripto del 23 de diciembre: jornada en verde, Near Protocol +7 %",
-      "bajada": "🆕 Jornada en verde: 9 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,08%) y Bitcoin gana un 3,94% hasta 44.1…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-23/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-23T17:00:16-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas. Near lideró con +7,08%; Bitcoin avanzó 3,94% hasta 44.125 € y Ethereum 2,32% hasta 1.418 €."
-    },
-    {
       "id": "b7f93204da",
       "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
       "bajada": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA. Un fallo detectado en la aplicación oficial provoca que Windows destine múltiples…",
@@ -458,58 +456,6 @@
       "puntaje": 42,
       "destacada": false,
       "resumen": "Un fallo en la app de NVIDIA hace que cada captura con el Overlay reindexe la galería en Windows, disparando el uso de CPU y las escrituras en el SSD. Se evita desactivando el overlay."
-    },
-    {
-      "id": "c7c1f9a9eb",
-      "titulo": "La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata",
-      "bajada": "¿Qué verían los extraterrestres si dirigiesen sus telescopios hacia nosotros? Esta pregunta es similar a la que se hicieron recientemente los científicos de la NASA que trabajan con OSIRIS-APEX, la…",
-      "url": "https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T16:00:29-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "La sonda OSIRIS-APEX, rumbo al asteroide Apofis, observó la Tierra desde 16 millones de km y detectó más infrarrojo por el reflejo solar en el mar. Llegará a Apofis en 2029."
-    },
-    {
-      "id": "6b299608af",
-      "titulo": "Richard Gere, tras conocer a la actriz Brooke Adams en 1978: “Me enamoré perdidamente de ella antes de hacer nuestra película”",
-      "bajada": "Richard Gere estaba muy feliz de contar con Brooke Adams en el elenco de “Días del cielo”. Para él era algo especial porque estaba totalmente enamorado de ella . Así lo contó en una entrevista…",
-      "url": "https://www.genbeta.com/celebrities/richard-gere-conocer-a-actriz-brooke-adams-1978-me-enamore-perdidamente-ella-antes-hacer-nuestra-pelicula",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-23T16:00:30-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Richard Gere contó, por el reestreno de «Días del cielo», que se enamoró de su compañera de reparto Brooke Adams antes de filmar la película."
-    },
-    {
-      "id": "70f2e05cff",
-      "titulo": "Lo de Forza Horizon 6 es impresionante. Ha alcanzado un gran logro en Steam y no es el único juego que cierra el 2026 con motivos para descorchar el champán",
-      "bajada": "Playground Games tiene buenos motivos para celebrar una fiesta. Forza Horizon 6 ha gozado de un rendimiento comercial tan espectacular que ha logrado establecerse como el videojuego de 2026 que más…",
-      "url": "https://www.3djuegos.com/juegos/forza-horizon-6/noticias/forza-horizon-6-impresionante-ha-alcanzado-gran-logro-steam-no-unico-juego-que-cierra-2026-motivos-para-descorchar-champan",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Según GamesIndustry.biz, Forza Horizon 6 es el lanzamiento de 2026 con más ingresos en Steam. El informe también destaca a Crimson Desert, Resident Evil 9 y Slay the Spire 2."
-    },
-    {
-      "id": "d4ef7629a7",
-      "titulo": "Rockstar Games explica el final de GTA 6",
-      "bajada": "ATENCIÓN SPOILERS : este post contiene detalles acerca del tramo final de GTA 6. Si eres de los que ha llegado hasta el final de GTA 6 seguro que eres consciente de que la aventura de Rockstar Game…",
-      "url": "https://www.vidaextra.com/accion/rockstar-games-explica-final-gta-6",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-23T17:00:27-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "En entrevista con VGC, Rob Nelson, de Rockstar North, explica por qué GTA 6 oculta qué decisiones definen cada final y cómo influyó la experiencia del postgame de GTA 4."
     },
     {
       "id": "750a4d41ac",
@@ -538,43 +484,56 @@
       "resumen": "El Gobierno descartó usar el swap chino de US$1.788 millones para la deuda de enero. Los pagos saldrán de caja del Tesoro, organismos multilaterales y la venta de AySA."
     },
     {
-      "id": "29638f3d5d",
-      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
-      "bajada": "Aún no hemos terminado 2026, pero el CES 2027 ya asoma a la vuelta de la esquina. Aunque la gran mayoría de fabricantes se guardan sus novedades hasta entonces, también es que nos den algunas…",
-      "url": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
+      "id": "c7c1f9a9eb",
+      "titulo": "La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata",
+      "bajada": "¿Qué verían los extraterrestres si dirigiesen sus telescopios hacia nosotros? Esta pregunta es similar a la que se hicieron recientemente los científicos de la NASA que trabajan con OSIRIS-APEX, la…",
+      "url": "https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-23T15:16:28-03:00",
+      "publicado": "2026-12-23T16:00:29-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
+      "resumen": "La sonda OSIRIS-APEX, rumbo al asteroide Apofis, observó la Tierra desde 16 millones de km y detectó más infrarrojo por el reflejo solar en el mar. Llegará a Apofis en 2029."
     },
     {
-      "id": "25b46e62ce",
-      "titulo": "GTA 6 no es solo un gran mundo abierto, también es una mina de oro de secretos y guiños. Estos son 100 detalles ocultos de lo nuevo de Rockstar",
-      "bajada": "GTA 6 se ha convertido en el juego del año y ya se sienta en el podio de obras como The Witcher 3, Breath of the Wild o Clair Obscur: Expedition 33. Tras años de espera, Rockstar ha vuelto a…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar",
+      "id": "6b299608af",
+      "titulo": "Richard Gere, tras conocer a la actriz Brooke Adams en 1978: “Me enamoré perdidamente de ella antes de hacer nuestra película”",
+      "bajada": "Richard Gere estaba muy feliz de contar con Brooke Adams en el elenco de “Días del cielo”. Para él era algo especial porque estaba totalmente enamorado de ella . Así lo contó en una entrevista…",
+      "url": "https://www.genbeta.com/celebrities/richard-gere-conocer-a-actriz-brooke-adams-1978-me-enamore-perdidamente-ella-antes-hacer-nuestra-pelicula",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T16:00:30-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Richard Gere contó, por el reestreno de «Días del cielo», que se enamoró de su compañera de reparto Brooke Adams antes de filmar la película."
+    },
+    {
+      "id": "70f2e05cff",
+      "titulo": "Lo de Forza Horizon 6 es impresionante. Ha alcanzado un gran logro en Steam y no es el único juego que cierra el 2026 con motivos para descorchar el champán",
+      "bajada": "Playground Games tiene buenos motivos para celebrar una fiesta. Forza Horizon 6 ha gozado de un rendimiento comercial tan espectacular que ha logrado establecerse como el videojuego de 2026 que más…",
+      "url": "https://www.3djuegos.com/juegos/forza-horizon-6/noticias/forza-horizon-6-impresionante-ha-alcanzado-gran-logro-steam-no-unico-juego-que-cierra-2026-motivos-para-descorchar-champan",
       "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-23T16:16:27-03:00",
+      "publicado": "2026-12-23T17:00:27-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
+      "resumen": "Según GamesIndustry.biz, Forza Horizon 6 es el lanzamiento de 2026 con más ingresos en Steam. El informe también destaca a Crimson Desert, Resident Evil 9 y Slay the Spire 2."
     },
     {
-      "id": "a5a3829454",
-      "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-      "bajada": "La Agencia Tributaria ha ingresado más de 330.000 millones hasta el undécimo mes del año y calcula que ha dejado de recaudar 4.000 millones por las ayudas en carburantes, gas y luz",
-      "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
-      "fuente": "El País",
+      "id": "d4ef7629a7",
+      "titulo": "Rockstar Games explica el final de GTA 6",
+      "bajada": "ATENCIÓN SPOILERS : este post contiene detalles acerca del tramo final de GTA 6. Si eres de los que ha llegado hasta el final de GTA 6 seguro que eres consciente de que la aventura de Rockstar Game…",
+      "url": "https://www.vidaextra.com/accion/rockstar-games-explica-final-gta-6",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T12:49:22-03:00",
-      "puntaje": 39,
+      "categoria": "gaming",
+      "publicado": "2026-12-23T17:00:27-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En entrevista con VGC, Rob Nelson, de Rockstar North, explica por qué GTA 6 oculta qué decisiones definen cada final y cómo influyó la experiencia del postgame de GTA 4."
     },
     {
       "id": "e9d237fdf5",
@@ -588,6 +547,32 @@
       "puntaje": 39,
       "destacada": false,
       "resumen": "Una filtración de Evan Blass muestra el posible Moto G88, sucesor del G87, con un módulo de cámara cuadrado y metálico. Aún no hay especificaciones."
+    },
+    {
+      "id": "29638f3d5d",
+      "titulo": "Samsung anuncia sus nuevas barras de sonido para 2027: llega el primer modelo con doble subwoofer junto a novedades en la modularidad",
+      "bajada": "Aún no hemos terminado 2026, pero el CES 2027 ya asoma a la vuelta de la esquina. Aunque la gran mayoría de fabricantes se guardan sus novedades hasta entonces, también es que nos den algunas…",
+      "url": "https://www.xataka.com/sistemas-de-sonido/samsung-anuncia-sus-nuevas-barras-sonido-para-2027-llega-primer-modelo-doble-subwoofer-a-novedades-modularidad",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-23T15:16:28-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Samsung presentó su línea de barras de sonido 2027, con la HW-Q1000J de 13.2.4 canales y dos subwoofers. Saldría en el primer semestre de 2027; aún no hay precio."
+    },
+    {
+      "id": "25b46e62ce",
+      "titulo": "GTA 6 no es solo un gran mundo abierto, también es una mina de oro de secretos y guiños. Estos son 100 detalles ocultos de lo nuevo de Rockstar",
+      "bajada": "GTA 6 se ha convertido en el juego del año y ya se sienta en el podio de obras como The Witcher 3, Breath of the Wild o Clair Obscur: Expedition 33. Tras años de espera, Rockstar ha vuelto a…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-23T16:16:27-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "3DJuegos reúne 100 detalles ocultos de GTA 6: guiños, parodias y curiosidades sobre Leonida y sus personajes, en la línea de sus listas de GTA 5 y GTA 4."
     },
     {
       "id": "c4d9e136e8",
@@ -616,46 +601,46 @@
       "publicado": "2026-12-23T05:30:00-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Spielberg, Schwarzenegger, Swank, Viola Davis y Morgan Freeman, entre otros, despidieron al actor y director fallecido a los 96 años, destacando su legado y su amistad."
     },
     {
-      "id": "fc9587086a",
-      "titulo": "Clint Eastwood, cuatro miradas sobre un clásico: los directores Álex de la Iglesia, Daniel Monzón, Rodrigo Cortés y Daniel Calparsoro se despiden de la última leyenda de Hollywood",
-      "bajada": "Cuatro de las miradas fundamentales de nuestro cine no hablan de la obra y trayectoria del que fue, sin duda, el último clásico de Hollywood.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74780698/clint-eastwood-alex-de-la-iglesia-daniel-monzon-rodrigo-cortes-daniel-calparsoro-despedida-clasico-hollywood-peliculas-influencia/",
-      "fuente": "Fotogramas",
+      "id": "a5a3829454",
+      "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+      "bajada": "La Agencia Tributaria ha ingresado más de 330.000 millones hasta el undécimo mes del año y calcula que ha dejado de recaudar 4.000 millones por las ayudas en carburantes, gas y luz",
+      "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-23T15:29:00-03:00",
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-23T12:49:22-03:00",
       "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "10f2b43734",
-      "titulo": "Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original",
-      "bajada": "Los hermanos Coen consiguieron mejorar un clásico de John Wayne hace cuatro años",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238673/",
-      "fuente": "SensaCine",
+      "id": "0a6e541b5c",
+      "titulo": "Ir a Corleone por 'El Padrino' y acabar con 500 euros menos. El alcalde de la ciudad siciliana está hasta el gorro de los turistas cinéfilos",
+      "bajada": "¡Mamma mia! Benvenuti a Corleone, una pequeña ciudad cerca de Palermo, en la bella Sicilia, repleta de iglesias y cataratas, arte, cultura, comida y tradición. Es más: cerca está plagada de…",
+      "url": "https://www.espinof.com/cine-clasico/ir-a-corleone-padrino-acabar-500-euros-alcalde-ciudad-siciliana-esta-gorro-turistas-cinefilos",
+      "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-23T15:30:00-03:00",
+      "publicado": "2026-12-23T16:00:29-03:00",
       "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "01a67a74b7",
-      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
-      "bajada": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los…",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
-      "fuente": "Xataka",
+      "id": "8779c71976",
+      "titulo": "'Detective Conan' celebra su treinta aniversario en cines con 'El caso especial número 30', un misterio sesudo y disfrutón que celebra lo mejor del anime",
+      "bajada": "¡El cuerpo de un niño y el cerebro de un adulto ! Ya han pasado treinta añazos desde que de empezó a emitir el anime de ' Detective Conan ' que adapta el mítico manga de Gosho Aoyama. Tres décadas…",
+      "url": "https://www.espinof.com/criticas/detective-conan-celebra-su-30-aniversario-cines-caso-especial-numero-30-misterio-sesudo-disfruton-que-celebra-mejor-anime",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-23T09:00:30-03:00",
-      "puntaje": 35,
+      "categoria": "cine",
+      "publicado": "2026-12-23T15:00:27-03:00",
+      "puntaje": 37,
       "destacada": false,
-      "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
+      "resumen": ""
     },
     {
       "id": "4d6f045a29",
@@ -669,6 +654,19 @@
       "puntaje": 35,
       "destacada": false,
       "resumen": "Xataka creó un calendario interactivo de ciberataques confirmados en España en diciembre, con más de cien brechas. Permite buscar por entidad y filtrar por tipo de datos filtrados."
+    },
+    {
+      "id": "01a67a74b7",
+      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+      "bajada": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los…",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-23T09:00:30-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": "Mistral creó Mistral Discovery, un equipo científico de una docena de investigadores, y se alió con el CERN y ASML. Apuesta por alianzas europeas ante su menor capacidad de gasto."
     },
     {
       "id": "c5cc7d3bc6",
