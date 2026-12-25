@@ -1,21 +1,22 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T18:21:26-03:00",
+  "actualizado": "2026-12-25T19:21:19-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "70f5e2c538",
-      "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-      "bajada": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
-      "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-      "fuente": "El País América",
+      "id": "1ec19cb250",
+      "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
+      "bajada": "El presidente finlandés, Alexander Stubb, aseguró que el “riesgo de una escalada no deliberada” es real. El misil, un Kh-101, fue abatido por aviones F-18.",
+      "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "France 24"
+        "France 24",
+        "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-25T10:45:59-03:00",
-      "puntaje": 73,
+      "publicado": "2026-12-25T10:58:00-03:00",
+      "puntaje": 80,
       "destacada": true,
       "resumen": ""
     },
@@ -30,22 +31,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T21:01:00-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1ec19cb250",
-      "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
-      "bajada": "El presidente finlandés, Alexander Stubb, aseguró que el “riesgo de una escalada no deliberada” es real. El misil, un Kh-101, fue abatido por aviones F-18.",
-      "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T10:58:00-03:00",
-      "puntaje": 72,
+      "id": "08c14ac9e8",
+      "titulo": "Del mejor restaurante del mundo a Vitacura: el famoso chef Sergio Barroso regresa a Santiago (y qué aprendió de los tropiezos)",
+      "bajada": "El reconocido chef español vuelve a Santiago, después de complejas experiencias, como abrir un restaurante dos días antes del estallido. Pero ha sabido levantarse y… Lee la nota completa en Ex-Ante…",
+      "url": "https://www.ex-ante.cl/negocios/mejor-restaurante-mundo-vitacura-chef/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T19:03:19-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c2cfb33b0b",
+      "titulo": "Codelco perdería cerca de US$ 36 millones de ingresos por la paralización de Los Bronces por un mes",
+      "bajada": "La crisis ambiental de Los Bronces amenaza con abrir un nuevo flanco para Codelco: la estatal dejaría de percibir hasta US$36 millones por la paralización… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T19:04:41-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -58,7 +70,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T12:16:08-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "El Gobierno se querella contra Anglo American por contaminar el Mapocho. Salud recomienda no consumir ni vender lechugas regadas con su agua; Indap contactará a agricultores para indemnizarlos."
     },
@@ -71,9 +83,22 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T22:23:55-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "Hasina, condenada a muerte en ausencia, planea volver el 26 de diciembre tras más de dos años en India. Un asesor del gobierno dice que no entrará sin documentos válidos."
+    },
+    {
+      "id": "918ede0294",
+      "titulo": "Finlandia convoca al embajador ruso tras una violación “grave y anómala” de su espacio aéreo",
+      "bajada": "El Ministerio de Asuntos Exteriores de Finlandia convocó este viernes 25 de diciembre al embajador de Rusia para tratar la violación “grave y excepcional” del espacio aéreo del país ocurrida a…",
+      "url": "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T17:56:06-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "78fe22dc26",
@@ -86,7 +111,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T05:56:00-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -99,7 +124,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T16:22:51-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": "La bancada UDI pide al Gobierno exigir a Anglo American un fondo de compensación por el derrame al Mapocho, con prioridad para agricultores y feriantes. Se reabren de forma gradual 19 bocatomas."
     },
@@ -112,9 +137,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T18:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El hashrate de Bitcoin cerró 2026 cerca de 1 ZH/s, casi en su máximo, pese a ataques, fallos y migración de mineras a la IA. El artículo advierte que 2027 será una prueba más dura."
     },
     {
       "id": "bb9ecfd7af",
@@ -125,20 +150,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T18:04:37-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4f3b844190",
-      "titulo": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
-      "bajada": "Un estudio elaborado por Sofofa reveló que las grandes empresas sumaron 32.373 empleos asalariados formales para personas de 50 años y más en los últimos… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T16:34:42-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": true,
       "resumen": ""
     },
@@ -151,8 +163,8 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T17:00:21-03:00",
-      "puntaje": 56,
-      "destacada": true,
+      "puntaje": 53,
+      "destacada": false,
       "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas. Bitcoin avanzó 2,5 % y Ethereum 2,96 %; Pump.fun lideró las alzas con 3,13 %, mientras Stellar cayó 1,72 %."
     },
     {
@@ -164,7 +176,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Una crítica de Espinof señala un agujero de guion en 'Vengadores: Doomsday': Steve Rogers parece no haber visto nunca el rostro de Muerte. Joe Russo admitió no saber explicarlo."
     },
@@ -177,7 +189,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T16:00:26-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La edad media de las abuelas subió de 44 años antes de 1960 a 57 en 2024, según el NBER. Así, el tiempo de convivencia con los nietos antes de la discapacidad baja de 28 a 15 años."
     },
@@ -190,9 +202,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T12:55:29-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El Minvu entregó tarjetas Banco de Materiales a 24 familias de Puerto Montt con viviendas dañadas por el tornado del 17 de diciembre. Sirven para comprar materiales hasta por 50 UF."
+    },
+    {
+      "id": "ea81d0a67b",
+      "titulo": "Tres trombas marinas sorprenden en Tomé durante la mañana de Navidad y autoridades refuerzan llamado a la precaución",
+      "bajada": "Los fenómenos reportados, ocurrieron con intervalo de pocos minutos. Uno de ellos, alcanzó tierra a la altura de la playa de Pingueral, sin causar, hasta ahora el reporte de afectación en personas o…",
+      "url": "http://www.df.cl/tres-trombas-marinas-sorprenden-en-tome-durante-la-manana-de-navidad-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T13:48:45-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Tres trombas marinas se vieron en Tomé la mañana de Navidad. Una tocó tierra en Pingueral sin daños reportados. Hay alerta por un frente de mal tiempo hasta el 27."
     },
     {
       "id": "1c085769fc",
@@ -203,7 +228,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T15:30:32-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Según Selectra, calefaccionar una pieza de 6 a 11 h durante 30 días cuesta entre 20,70 y 108 euros al mes. Lo más barato es la bomba de calor; lo más caro, el calefactor eléctrico."
     },
@@ -216,35 +241,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T16:00:26-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El Reino de Goa, donde crecieron Luffy, Sabo y Ace, se inspira en Morella, pueblo de Castellón de unos 2.500 habitantes. Lo confirmó Eiichiro Oda en una publicación especial de la serie."
-    },
-    {
-      "id": "ea81d0a67b",
-      "titulo": "Tres trombas marinas sorprenden en Tomé durante la mañana de Navidad y autoridades refuerzan llamado a la precaución",
-      "bajada": "Los fenómenos reportados, ocurrieron con intervalo de pocos minutos. Uno de ellos, alcanzó tierra a la altura de la playa de Pingueral, sin causar, hasta ahora el reporte de afectación en personas o…",
-      "url": "http://www.df.cl/tres-trombas-marinas-sorprenden-en-tome-durante-la-manana-de-navidad-y",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T13:48:45-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Tres trombas marinas se vieron en Tomé la mañana de Navidad. Una tocó tierra en Pingueral sin daños reportados. Hay alerta por un frente de mal tiempo hasta el 27."
-    },
-    {
-      "id": "1b065defcd",
-      "titulo": "Clint Eastwood nos regaló uno de los romances más desgarradores de la historia del cine. Todo un dramón inolvidable con Meryl Streep",
-      "bajada": "Hoy cuesta un poco más hablar de Clint Eastwood . Durante décadas ha sido una de esas figuras del cine que parecían formar parte de nuestro paisaje, alguien que siempre iba a estar ahí, ya fuera…",
-      "url": "https://www.espinof.com/actores-y-actrices/clint-eastwood-nos-regalo-uno-romances-desgarradores-historia-cine-todo-dramon-inolvidable-meryl-streep",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T15:00:27-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": "Reseña de 'Los puentes de Madison': un amor inesperado de pocos días entre una ama de casa de Iowa y un fotógrafo de National Geographic, basado en una novela."
+      "resumen": "El Reino de Goa, donde crecieron Luffy, Sabo y Ace, se inspira en Morella, pueblo de Castellón de unos 2.500 habitantes. Lo confirmó Eiichiro Oda en una publicación especial de la serie."
     },
     {
       "id": "d3de237bdc",
@@ -255,7 +254,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T14:00:30-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Las paredes radiantes sirven como alternativa al suelo radiante en reformas, sin tocar el pavimento ni perder altura. Piden cuidar muebles, aislamiento y tuberías ocultas."
     },
@@ -268,9 +267,35 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T15:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Eduardo Manostijeras (1991) transcurre en parte en Navidad, por eso se recomienda en estas fechas aunque no sea navideña. Está disponible en Disney+ y HBO Max."
+    },
+    {
+      "id": "1b065defcd",
+      "titulo": "Clint Eastwood nos regaló uno de los romances más desgarradores de la historia del cine. Todo un dramón inolvidable con Meryl Streep",
+      "bajada": "Hoy cuesta un poco más hablar de Clint Eastwood . Durante décadas ha sido una de esas figuras del cine que parecían formar parte de nuestro paisaje, alguien que siempre iba a estar ahí, ya fuera…",
+      "url": "https://www.espinof.com/actores-y-actrices/clint-eastwood-nos-regalo-uno-romances-desgarradores-historia-cine-todo-dramon-inolvidable-meryl-streep",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T15:00:27-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Reseña de 'Los puentes de Madison': un amor inesperado de pocos días entre una ama de casa de Iowa y un fotógrafo de National Geographic, basado en una novela."
+    },
+    {
+      "id": "4f3b844190",
+      "titulo": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
+      "bajada": "Un estudio elaborado por Sofofa reveló que las grandes empresas sumaron 32.373 empleos asalariados formales para personas de 50 años y más en los últimos… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T16:34:42-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1662f46fbc",
@@ -281,7 +306,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T14:30:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Julia Roberts contó que odió filmar una escena intensa de Closer (2004) y que lloró durante todo el primer ensayo. Su director, Mike Nichols, dijo que no fingía la emoción."
     },
@@ -294,7 +319,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Mercerías, ferreterías y talleres de España ganaron cientos de miles de seguidores mostrando su oficio en redes y salvaron sus negocios, aunque expertos dicen que la viralidad no siempre vende."
     },
@@ -307,7 +332,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Kyle Eastwood visitó en noviembre el cementerio de Sad Hill, en Burgos, recreó el duelo final de la película con la asociación local y conoció el hotel donde durmió su padre durante el rodaje."
     },
@@ -320,7 +345,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:32:57-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -333,7 +358,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T13:40:29-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Epic Games regala Deathloop para PC hasta el 26 de diciembre a las 17:00 (hora peninsular). Ese mismo día llegará otro juego gratis aún no revelado."
     },
@@ -346,22 +371,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:02:37-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "5741398f27",
-      "titulo": "Cuando los efectos visuales son proezas bíblicas: así se creó la mítica separación del Mar Rojo en 'Los diez mandamientos' de Cecil B. DeMille",
-      "bajada": "Pensar en los grandes nos conduce irremediablemente a hacerlo —más pronto que tarde— en esa monumental catedral del cine bíblico estrenada en 1956 bajo el título de 'Los diez mandamientos' . Una…",
-      "url": "https://www.espinof.com/divulgacion/cuando-efectos-visuales-proezas-biblicas-asi-se-creo-mitica-separacion-mar-rojo-diez-mandamientos-cecil-b-demille-1",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "La escena de 1956 se logró filmando agua cayendo en un tanque con forma de U y proyectándola al revés, combinada con una copiadora óptica durante seis meses; John P. Fulton ganó su segundo Óscar."
     },
     {
       "id": "4a37e988a0",
@@ -372,9 +384,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
+    },
+    {
+      "id": "5741398f27",
+      "titulo": "Cuando los efectos visuales son proezas bíblicas: así se creó la mítica separación del Mar Rojo en 'Los diez mandamientos' de Cecil B. DeMille",
+      "bajada": "Pensar en los grandes nos conduce irremediablemente a hacerlo —más pronto que tarde— en esa monumental catedral del cine bíblico estrenada en 1956 bajo el título de 'Los diez mandamientos' . Una…",
+      "url": "https://www.espinof.com/divulgacion/cuando-efectos-visuales-proezas-biblicas-asi-se-creo-mitica-separacion-mar-rojo-diez-mandamientos-cecil-b-demille-1",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T13:00:26-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "La escena de 1956 se logró filmando agua cayendo en un tanque con forma de U y proyectándola al revés, combinada con una copiadora óptica durante seis meses; John P. Fulton ganó su segundo Óscar."
     },
     {
       "id": "632368e1b4",
@@ -385,7 +410,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
     },
@@ -398,7 +423,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Analistas del Banco de la República prevén inflación de 5,34% en 2027 y 4% en 2028 en Colombia, sobre la meta de 3%, con tasa de política bajando a 8,76%."
     },
@@ -411,7 +436,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:05:43-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
@@ -424,22 +449,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Una textura de piedras muy usada en juegos de los 90 fue hallada en 2021 en Alias/3, programa de diseño 3D de 1993, tras años de búsqueda de la comunidad Render96."
-    },
-    {
-      "id": "5b8103e7dd",
-      "titulo": "Los hitos de Sady Delgado, el maratonista que lleva las riendas de AquaChile y tendrá a cargo la integración de Blumar",
-      "bajada": "Sady Delgado es ingeniero civil industrial, lleva 25 años ligado a Agrosuper y encabezó Pesquera Los Fiordos antes de asumir la gerencia general de AquaChile… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/negocios/sady-delgado-gerente-lidera-aquachile/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T13:04:31-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "febf1613ca",
@@ -450,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:25-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Ao, deidad que encarna el equilibrio en Dungeons & Dragons, solo ha intervenido tres veces: dividió el mundo en dos, expulsó a los dioses por el robo de las Tablas del Destino y las reescribió."
     },
@@ -463,22 +475,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:26-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Un modder armó en siete meses una Xbox Series S portátil con pantalla AMOLED de 7 pulgadas. Corrió GTA 6 una hora tras bajar el voltaje del procesador; pesa 870 g y la batería es su límite."
-    },
-    {
-      "id": "48f026b3c8",
-      "titulo": "Los hallazgos del Tribunal Ambiental tras más de ocho horas de inspección en Los Bronces",
-      "bajada": "Los ministros constataron que solo cinco de las ocho bombas encargadas de impulsar líquidos hacia el embalse Los Bronces estaban operativas y que el tranque Pérez Caldera, cuyo deterioro estructural…",
-      "url": "http://www.df.cl/empresas/actualidad/los-hallazgos-del-tribunal-ambiental-tras-ocho-horas-y-media-de-inspeccion",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T12:16:08-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "502ab4c7a6",
@@ -489,7 +488,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T10:39:51-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Agricultura monitorea la eliminación de lechugas de 36 productores regados con agua del Mapocho, afectada por derrames de Los Bronces. Esperan muestras para reabrir 18 bocatomas."
     },
@@ -502,48 +501,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T05:00:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
-    },
-    {
-      "id": "ef4768aeaf",
-      "titulo": "Criteria: aprobación de Kast llega a su peor nivel (15%) y 73% tiene mala evaluación de su gestión en crisis de Los Bronces (Lea aquí la encuesta)",
-      "bajada": "La evaluación sobre el manejo de la crisis de Los Bronces también es mayoritariamente negativa para el ministro de Minería Daniel Mas (70% cree que es… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/politica/criteria-aprobacion-kast-pero-nivel-15/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-25T09:29:30-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a996a85263",
-      "titulo": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
-      "bajada": "El FMI y la Cepal anticipan una aceleración moderada de la economía regional en 2027. Guyana y Venezuela liderarían el crecimiento, mientras que Cuba seguiría en contracción.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T02:00:00-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4a1a1a816d",
-      "titulo": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T03:19:15-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "El Ministerio de Finanzas de China elevará el gasto público en 2027 para impulsar el crecimiento, con más deuda de gobiernos locales y apoyo a empleo, guarderías y pensiones."
     },
     {
       "id": "ae8771704f",
@@ -563,6 +523,19 @@
       "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
       "bajada": "Telefónica, Orange y Vodafone amplían sus catálogos más allá de los móviles como facturación alternativa ante el escaso margen de la conectividad",
       "url": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T01:45:01-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1a232acaeb",
+      "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+      "bajada": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
+      "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
       "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
@@ -611,6 +584,19 @@
       "resumen": "Imperial Brands recomendaría la oferta en efectivo de Altria y JT de 40 libras por acción (unos 30.200 millones), con plazo hasta el 15 de enero. JT subió 1,3%."
     },
     {
+      "id": "4a1a1a816d",
+      "titulo": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T03:19:15-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": "El Ministerio de Finanzas de China elevará el gasto público en 2027 para impulsar el crecimiento, con más deuda de gobiernos locales y apoyo a empleo, guarderías y pensiones."
+    },
+    {
       "id": "a28673fc1d",
       "titulo": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
       "bajada": "Sam Altman propone una agencia federal que fije límites de capacidad a la IA más avanzada e inspeccione a un puñado de empresas. Qué deja sin resolver. La noticia Sam Altman propone una agencia…",
@@ -619,7 +605,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 29,
+      "puntaje": 28,
       "destacada": false,
       "resumen": "Altman propuso en X una agencia federal en EE. UU. que fije límites de capacidad a los modelos de IA más avanzados. La idea aún no tiene texto legislativo ni plazos."
     }
