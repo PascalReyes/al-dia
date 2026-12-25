@@ -1,26 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T20:22:06-03:00",
+  "actualizado": "2026-12-24T21:21:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "751602c09b",
-      "titulo": "Anglo American, la minera que encara la Justicia y la ira en Chile por el desastre ambiental de Mapocho",
-      "bajada": "El director ejecutivo de Anglo American, Duncan Wanblad, compareció este miércoles 23 de diciembre ante la Fiscalía chilena para explicar los vertidos de la mina Los Bronces en un afluente de la…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-anglo-american-la-minera-que-encara-la-justicia-y-la-ira-en-chile-por-el-desastre-ambiental-de-mapocho",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América",
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-23T23:01:38-03:00",
-      "puntaje": 79,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "7bc2ad7838",
       "titulo": "Acciones mundiales suben en la antesala de Navidad tras extensión de la tregua comercial entre EE.UU. y China",
@@ -33,9 +16,25 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T07:47:53-03:00",
-      "puntaje": 78,
+      "puntaje": 75,
       "destacada": true,
       "resumen": "Las bolsas mundiales suben antes de Navidad tras extender EE.UU. y China su tregua comercial por seis meses. El MSCI ACWI sube 0,2% y el IPSA cerró casi plano."
+    },
+    {
+      "id": "cdf139118d",
+      "titulo": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
+      "bajada": "La mina Los Bronces, de la inglesa Anglo American, vierte sustancias tóxicas en el Mapocho, que abastece la capital. La desconfianza hacia las autoridades, que han actuado con lentitud, alimenta las…",
+      "url": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "La Tercera",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T10:57:49-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "e48cae696b",
@@ -48,7 +47,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T01:30:01-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -63,7 +62,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T11:20:09-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -79,24 +78,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T12:02:58-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "f53a4926cf",
-      "titulo": "Gobierno se querella por Ley de Seguridad del Estado contra Anglo American por contaminación de agua y aconseja no consumir y vender lechugas regadas por el río Mapocho",
-      "bajada": "El ministro de Minería, Daniel Mas, informó que “en las últimas 24 horas no hemos tenido vertimientos. La faena hoy está en posición de estabilidad”.",
-      "url": "http://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "Cooperativa"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T15:56:45-03:00",
-      "puntaje": 66,
+      "id": "c7b2ba9370",
+      "titulo": "Ante la presión de Trump, el presidente de Cuba dice que permanecen \"activados\" para evitar una \"sorpresa\"",
+      "bajada": "El presidente cubano, Miguel Díaz-Canel, ordenó este jueves 24 de diciembre reforzar la preparación de la defensa de la isla con el fin de \"evitar cualquier tipo de sorpresa\". El mandatario ha…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T20:38:03-03:00",
+      "puntaje": 64,
       "destacada": true,
-      "resumen": "El Gobierno se querella contra Anglo American por contaminar el Mapocho. Salud recomienda no consumir ni vender lechugas regadas con esa agua tras hallar cobre sobre lo esperado en una de 11 muestras."
+      "resumen": ""
     },
     {
       "id": "a7b183c24c",
@@ -110,9 +107,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T10:06:22-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "f53a4926cf",
+      "titulo": "Gobierno se querella por Ley de Seguridad del Estado contra Anglo American por contaminación de agua y aconseja no consumir y vender lechugas regadas por el río Mapocho",
+      "bajada": "El ministro de Minería, Daniel Mas, informó que “en las últimas 24 horas no hemos tenido vertimientos. La faena hoy está en posición de estabilidad”.",
+      "url": "http://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T15:56:45-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": "El Gobierno se querella contra Anglo American por contaminar el Mapocho. Salud recomienda no consumir ni vender lechugas regadas con esa agua tras hallar cobre sobre lo esperado en una de 11 muestras."
     },
     {
       "id": "6543be2721",
@@ -123,24 +135,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T20:00:00-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c2f6d35680",
-      "titulo": "Estados Unidos y China extienden su tregua arancelaria por seis meses",
-      "bajada": "El mandatario hizo el anuncio una semana después de reunirse con su par Xi Jinping, y mientras decide si promulgará nuevas restricciones a las exportaciones de chips a China.",
-      "url": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-23T20:58:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "Pemex busca un socio privado para una biorrefinería de combustible de aviación de unos 5.000 barriles diarios en Veracruz. Podría concretarse hacia 2027, aunque convencer a empresas será difícil."
     },
     {
       "id": "d6702850bb",
@@ -151,7 +148,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T19:15:37-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": true,
       "resumen": "Citi subió su precio objetivo de Celsius de 40 a 48 dólares y mantiene compra. La acción cae cerca de 25% en 2026; espera que las ventas repunten desde marzo de 2027 y los márgenes mejoren después."
     },
@@ -164,7 +161,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:28:54-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": true,
       "resumen": "Según Forum, la antigüedad promedio del parque automotor subió de 10 a 12,8 años entre 2017 y 2025, mientras las ventas de autos nuevos se estancan en torno a 300 mil al año."
     },
@@ -177,22 +174,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:29:46-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Vertidos de Los Bronces al Mapocho obligaron a cerrar 19 bocatomas de riego. La Región Metropolitana aporta cerca del 27% de las hortalizas del país y podrían subir los precios."
-    },
-    {
-      "id": "02fc8ba942",
-      "titulo": "Los proyectos del exdueño de Le Fournil para 2027: “Cantina Ceacheí”, “Vecino” y “Bar La Coctelera”",
-      "bajada": "Tras concretar su salida de Krossbar en 2026, y amortiguar el impacto gracias al fuerte crecimiento de la familia Lautaro, Jérôme Reynes proyecta para 2027 un ambicioso plan de expansión.",
-      "url": "https://www.latercera.com/pulso/noticia/los-proyectos-del-exdueno-de-le-fournil-para-2027-cantina-ceachei-vecino-y-bar-la-coctelera/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T17:30:35-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b8d4d23997",
@@ -205,7 +189,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T01:30:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -218,74 +202,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "94af810cf5",
-      "titulo": "Alexis Bledel (45 años): \"Mis padres no hablaban nada de inglés así que realmente estuve como en una burbuja latina cuando estudié\"",
-      "bajada": "La protagonista de 'Las chicas Gilmore' no lo tuvo fácil al llegar a Estados Unidos, pero claramente acabó sobreponiéndose, y se convirtió en uno de los iconos más grandes de la historia de la…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238793/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T18:00:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e98d884ea4",
-      "titulo": "Resumen cripto del 24 de diciembre: jornada en verde, Pump.fun +7 %",
-      "bajada": "🆕 Jornada en verde: 7 de las 10 mayores criptomonedas suben en las últimas 24 horas. Pump.fun lidera las subidas (+6,75%) y Bitcoin gana un 2,29% hasta 45.144 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-24/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T17:00:21-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Siete de las diez mayores criptomonedas subieron. Pump.fun lideró con +6,75 % y Bitcoin avanzó 2,29 %, hasta unos 45.144 euros."
-    },
-    {
-      "id": "adf2ec2201",
-      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
-      "bajada": "Las manifestaciones por la crisis ambiental escalaron hasta el domicilio del ministro de Hacienda, donde un grupo de ciclistas realizó rayados. El episodio activó una reevaluación de los perfiles de…",
-      "url": "https://www.latercera.com/politica/noticia/protestas-por-los-bronces-carabineros-aumentara-la-proteccion-de-quiroz-y-toledo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
-    },
-    {
-      "id": "4460d19e06",
-      "titulo": "PDG concreta ingreso de nuevo retiro de pensiones y oficialismo lo deriva a Comisión de Hacienda para ponerle atajo",
-      "bajada": "La jugada tenía un par de explicaciones. En Hacienda, la derecha tiene mayor poder para frenar estas reformas, al estar representada por ocho diputados de un total de 13 integrantes. Esto reafirma…",
-      "url": "https://www.latercera.com/politica/noticia/pdg-concreta-ingreso-de-nuevo-retiro-de-pensiones-y-oficialismo-lo-deriva-a-comision-de-hacienda-para-ponerle-atajo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "La reforma del PDG crea un retiro permanente para desempleados de larga duración. Se envió a Hacienda, donde la derecha tiene 8 de 13 votos, para frenarla."
-    },
-    {
-      "id": "617475e848",
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
-      "bajada": "En las últimas horas, tanto dirigentes del oficialismo como la oposición han presionado para que el gobierno avance en declarar ese estado de excepción constitucional frente a la crisis ambiental…",
-      "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:32:20-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
     },
     {
       "id": "42e30577d7",
@@ -296,9 +215,61 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:46:34-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
+    },
+    {
+      "id": "94af810cf5",
+      "titulo": "Alexis Bledel (45 años): \"Mis padres no hablaban nada de inglés así que realmente estuve como en una burbuja latina cuando estudié\"",
+      "bajada": "La protagonista de 'Las chicas Gilmore' no lo tuvo fácil al llegar a Estados Unidos, pero claramente acabó sobreponiéndose, y se convirtió en uno de los iconos más grandes de la historia de la…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238793/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-24T18:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Bledel creció en Houston en un hogar donde solo se hablaba español y aprendió inglés al entrar a la escuela. En 2026 volvió al cine con Ponderosa, su primera película desde 2019."
+    },
+    {
+      "id": "32fb905c1b",
+      "titulo": "Pan de pascua, el Grinch y la escolta de Moreira a ministros: la trastienda de la sesión “navideña” que citó Mirosevic",
+      "bajada": "Convocados para votar el proyecto que suprime la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros, los senadores y los representantes del Ejecutivo, sostuvieron…",
+      "url": "https://www.latercera.com/politica/noticia/pan-de-pascua-el-grinch-y-la-escolta-de-moreira-a-ministros-alvarado-y-arrau-la-trastienda-de-la-sesion-navidena-que-cito-mirosevic/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:30:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "adf2ec2201",
+      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
+      "bajada": "Las manifestaciones por la crisis ambiental escalaron hasta el domicilio del ministro de Hacienda, donde un grupo de ciclistas realizó rayados. El episodio activó una reevaluación de los perfiles de…",
+      "url": "https://www.latercera.com/politica/noticia/protestas-por-los-bronces-carabineros-aumentara-la-proteccion-de-quiroz-y-toledo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:30:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
+    },
+    {
+      "id": "617475e848",
+      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+      "bajada": "En las últimas horas, tanto dirigentes del oficialismo como la oposición han presionado para que el gobierno avance en declarar ese estado de excepción constitucional frente a la crisis ambiental…",
+      "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:32:20-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
     },
     {
       "id": "9f895999a2",
@@ -309,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T15:37:48-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -322,9 +293,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T16:39:09-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "e98d884ea4",
+      "titulo": "Resumen cripto del 24 de diciembre: jornada en verde, Pump.fun +7 %",
+      "bajada": "🆕 Jornada en verde: 7 de las 10 mayores criptomonedas suben en las últimas 24 horas. Pump.fun lidera las subidas (+6,75%) y Bitcoin gana un 2,29% hasta 45.144 €.",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-24/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-24T17:00:21-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Siete de las diez mayores criptomonedas subieron. Pump.fun lideró con +6,75 % y Bitcoin avanzó 2,29 %, hasta unos 45.144 euros."
     },
     {
       "id": "1d71f7cfa1",
@@ -335,22 +319,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T17:00:29-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "La redacción repasa un 2026 con grandes lanzamientos y cierres de estudios, celebra sus 21 años y agradece a sus lectores."
-    },
-    {
-      "id": "86d61e26d5",
-      "titulo": "¿Por qué caen hoy las acciones de WhiteFiber?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-whitefiber-93CH-3974437",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T14:07:12-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Las acciones de WhiteFiber cayeron cerca de 10 % tras anticipar ingresos de nube muy bajo lo previsto y recortar su gasto de capital en ese negocio."
     },
     {
       "id": "875e5e75a0",
@@ -361,7 +332,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En EE.UU. el botón de cerrar puertas no opera desde hace unos 30 años: la ley ADA exige un tiempo mínimo de apertura. Se mantiene porque da sensación de control al usuario."
     },
@@ -374,9 +345,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El Shinkansen enfrenta la nieve con aspersores junto a las vías y agua caliente en algunas líneas. En el Tokaido se reduce la velocidad durante nevadas para evitar daños por caída de hielo."
+    },
+    {
+      "id": "86d61e26d5",
+      "titulo": "¿Por qué caen hoy las acciones de WhiteFiber?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-whitefiber-93CH-3974437",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T14:07:12-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "Las acciones de WhiteFiber cayeron cerca de 10 % tras anticipar ingresos de nube muy bajo lo previsto y recortar su gasto de capital en ese negocio."
     },
     {
       "id": "ad2852757b",
@@ -387,7 +371,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:39:07-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Orange y Morrison firmaron los acuerdos para una empresa conjunta 50/50 con cinco centros de datos en Francia. Se espera cerrarla en el primer semestre de 2027."
     },
@@ -400,7 +384,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:39:12-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Ford ahora advierte que gases tóxicos pueden entrar a la cabina en marcha. Amplía el retiro de unos 704.000 Escape y Bronco Sport por una soldadura agrietada."
     },
@@ -413,7 +397,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T15:00:30-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El gasto navideño en panettone en España llegó a unos 45 millones de euros en 2025, 39 % más que en 2022, aunque el roscón sigue arriba con 63 millones."
     },
@@ -426,7 +410,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T15:20:39-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Desde 2027, plataformas que operen con criptoactivos en Argentina deberán recopilar y compartir datos de clientes con la ARCA, según una nueva resolución."
     },
@@ -439,9 +423,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T16:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Penélope Cruz dedicó su Goya a Goya Toledo, amiga hace más de 30 años, y destacó su trabajo en Los años desnudos. Toledo tiene tres nominaciones y nunca ha ganado el premio."
     },
     {
       "id": "3965978948",
@@ -452,7 +436,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El autor revisó la película y cree que sus efectos han envejecido mal; con 170 millones de presupuesto, la serie de HBO tiene margen para superarla, aunque aún no hay críticas."
     },
@@ -465,7 +449,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "X-Humanoid, en Pekín, mostró una línea piloto donde humanoides completan siete operaciones de montaje de otros humanoides. Su directivo admite que la producción masiva aún está lejos."
     },
@@ -478,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Investigadores de la Universidad de Georgia hallaron que el ciervo de cola blanca brilla bajo luz ultravioleta en la cola y glándulas. Aún no se sabe por qué: ¿pareja o seguirse al huir?"
     },
@@ -491,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T15:30:29-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "En 1996 SEGA regaló la demo Christmas NiGHTS, que cambiaba según la fecha: en diciembre decoraba el mundo con motivos navideños y sumaba un minijuego para desbloquear a Sonic."
     },
@@ -504,7 +488,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:00:32-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Una sociedad histórica halló en el lago Superior la goleta Tom Boy, hundida en 1880 con unos 2.000 barriles de pólvora, mientras buscaba un caza F-101 perdido en 1962."
     },
@@ -517,7 +501,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T14:46:25-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Hoshin Engi, manga de 1996, tendrá un roguelike llamado Re:surrection para PC, PS5 y Switch en 2027. Kikunosuke Toya, voz de Denji, será el protagonista."
     },
@@ -530,7 +514,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T15:00:30-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Sakurai cuenta que presentar el primer Smash Bros. para Nintendo 64 fue difícil, porque se alejaba de la lucha clásica y a jugadores y equipo les costó entenderlo."
     },
@@ -543,7 +527,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T13:43:59-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -556,7 +540,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "La guía recomienda revisar la custodia de los activos y el nivel de riesgo antes de 2027. Cita a Chainalysis: los robos de criptomonedas habrían superado los US$ 10.000 millones en 2026."
     },
@@ -569,22 +553,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Jon Hamm contó que los cigarrillos de hierbas usados en Mad Men le dañaron la voz y que en 2013 se operó de un pólipo en una cuerda vocal, aunque admite que no puede atribuirlo a una sola causa."
-    },
-    {
-      "id": "006d86d972",
-      "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
-      "bajada": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T17:00:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Producción récord de 981.000 barriles diarios en octubre y más de US$101.000 millones aprobados bajo el RIGI; para 2027 se proyecta subir ~39% las exportaciones de crudo."
     },
     {
       "id": "206c9d455a",
@@ -595,9 +566,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T13:46:27-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Epic Games regala la Sunset Edition de Sea of Stars, JRPG indie de 2023. La oferta termina el 25 de diciembre a las 16:59 (hora de España), por lo que hay que reclamarlo antes."
     },
     {
       "id": "57c56d61d1",
@@ -608,9 +579,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Guillermo del Toro iba a dirigir El Hobbit en dos películas, pero la crisis financiera de MGM frenó el proyecto y lo dejó en 2010. Dice que fue su decisión más difícil, pero sin resentimiento."
+    },
+    {
+      "id": "006d86d972",
+      "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
+      "bajada": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T17:00:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Producción récord de 981.000 barriles diarios en octubre y más de US$101.000 millones aprobados bajo el RIGI; para 2027 se proyecta subir ~39% las exportaciones de crudo."
     },
     {
       "id": "f0afb53e93",
@@ -621,7 +605,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T08:02:59-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b94684b4c1",
+      "titulo": "Bitcoin rebota sobre los US$ 48.400 impulsado por el petróleo a la baja y el rally tecnológico",
+      "bajada": "Pese al avance, aún acumula casi un 50% de caída anual en medio de dudas cuánticas y baja liquidez.",
+      "url": "http://www.df.cl/internacional/multinacionales/bitcoin-rebota-sobre-los-us-48-400-impulsado-por-el-petroleo-a-la-baja-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T14:04:45-03:00",
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
     }
