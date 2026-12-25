@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T15:21:30-03:00",
+  "actualizado": "2026-12-25T16:21:35-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -15,39 +15,76 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T05:56:00-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "e81f384268",
-      "titulo": "León XIV espera que la \"paz de la Navidad\" se extienda por el mundo",
-      "bajada": "El papa inauguró la Navidad, su segunda como papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basílica de San Pedro.",
-      "url": "https://www.dw.com/es/león-xiv-espera-que-la-paz-de-la-navidad-se-extienda-por-el-mundo/a-80293702?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T21:01:00-03:00",
       "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "aa2d4c0f19",
-      "titulo": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
-      "bajada": "El Segundo Tribunal Ambiental exigió a la titular de la faena de Los Bronces una serie de acciones de monitoreo tras la crisis que afectó al río Mapocho.",
-      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/",
+      "id": "83b609344f",
+      "titulo": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
+      "bajada": "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas. El posible retorno…",
+      "url": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T22:23:55-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2121695e63",
+      "titulo": "Claudio Orrego: “Si falta (usar) una herramienta legal como el estado de Catástrofe, al gobierno no le puede temblar la mano”",
+      "bajada": "El gobernador de la Región Metropolitana cuestionó el manejo inicial de La Moneda en la crisis por la contaminación del río Mapocho desde la mina Los Bronces operada por Anglo American y advirtió…",
+      "url": "https://www.latercera.com/politica/noticia/claudio-orrego-si-falta-usar-una-herramienta-legal-como-el-estado-de-catastrofe-al-gobierno-no-le-puede-temblar-la-mano/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Diario Financiero"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T15:58:33-03:00",
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T17:00:00-03:00",
       "puntaje": 63,
       "destacada": true,
-      "resumen": "Anglo American Sur deberá presentar un plan de acción en diez días hábiles y un catastro de zonas afectadas en tres, además de monitorear agua, sedimentos y fauna del Mapocho."
+      "resumen": ""
+    },
+    {
+      "id": "a764f38028",
+      "titulo": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+      "bajada": "Cada vez somos padres y madres más tarde . Y eso si llegamos a serlo algún día, claro. El fenómeno está requeteestudiado y afecta a países de todo el globo, desde la lejana Corea del Sur o Japón a…",
+      "url": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-25T16:00:26-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1c085769fc",
+      "titulo": "Calculan cuánto cuesta poner la calefacción cinco horas al día: diferencia de casi 100 euros según el sistema utilizado",
+      "bajada": "Dado el frío que está haciendo en diferentes zonas de España este mes de diciembre, hay que pensar en utilizar algún tipo de calefacción. Por ello, el comparador energético Selectra ha realizado una…",
+      "url": "https://www.genbeta.com/vivienda/calculan-cuanto-cuesta-poner-calefaccion-cinco-horas-al-dia-diferencia-casi-100-euros-sistema-utilizado",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-25T15:30:32-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7c5cf1813f",
+      "titulo": "Una de las ciudades más importantes de One Piece está inspirada en un pueblo perdido de Castellón de 2.500 habitantes",
+      "bajada": "Existen un montón de referencias a España en One Piece . Sin ir más lejos, Dressrosa es posiblemente el lugar en el que más exponentes españoles podemos ver de inspiración para la ciudad. Sin…",
+      "url": "https://www.vidaextra.com/series/ciudades-importantes-one-piece-esta-inspirada-pueblo-perdido-castellon-2-500-habitantes",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T16:00:26-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "70f5e2c538",
@@ -60,7 +97,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T10:45:59-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
@@ -73,7 +110,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:28:15-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "Rusia y Ucrania se acusan de violar la tregua navideña. Kiev informa de ataques en el oeste con dos mujeres rescatadas; Moscú dice que Ucrania atacó a sus tropas."
     },
@@ -86,7 +123,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T13:48:45-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "Tres trombas marinas se vieron en Tomé la mañana de Navidad. Una tocó tierra en Pingueral sin daños reportados. Hay alerta por un frente de mal tiempo hasta el 27."
     },
@@ -99,8 +136,21 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T13:04:31-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3ba4eda388",
+      "titulo": "Hoy en 'streaming': hace 35 años, todos los adolescentes de los 90 se enamoraron de esta película de fantasía de Tim Burton perfecta para ver en Navidad",
+      "bajada": "Hay películas que, de manera accidental, terminan siendo navideñas. Este es el caso de una de esas producciones cero festivas que, sin embargo, encajan a la perfección",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000235236/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T15:00:00-03:00",
+      "puntaje": 55,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -112,8 +162,23 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T15:00:27-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Reseña de 'Los puentes de Madison': un amor inesperado de pocos días entre una ama de casa de Iowa y un fotógrafo de National Geographic, basado en una novela."
+    },
+    {
+      "id": "e81f384268",
+      "titulo": "León XIV espera que la \"paz de la Navidad\" se extienda por el mundo",
+      "bajada": "El papa inauguró la Navidad, su segunda como papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basílica de San Pedro.",
+      "url": "https://www.dw.com/es/león-xiv-espera-que-la-paz-de-la-navidad-se-extienda-por-el-mundo/a-80293702?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T21:01:00-03:00",
+      "puntaje": 54,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -125,8 +190,8 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T14:00:30-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "Las paredes radiantes sirven como alternativa al suelo radiante en reformas, sin tocar el pavimento ni perder altura. Piden cuidar muebles, aislamiento y tuberías ocultas."
     },
     {
@@ -138,9 +203,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T12:20:40-03:00",
-      "puntaje": 55,
-      "destacada": true,
+      "puntaje": 53,
+      "destacada": false,
       "resumen": "El ministro Mas descartó vínculo entre el manganeso hallado en el Maipo y Los Bronces, pues esos estudios carecen de línea base. Agricultura ampliará a 200 muestras semanales."
+    },
+    {
+      "id": "1662f46fbc",
+      "titulo": "La intensa escena que Julia Roberts odió rodar: \"La ensayamos una vez y me pasé todo el tiempo llorando desconsoladamente\"",
+      "bajada": "El director del filme confesó que la actriz no estaba fingiendo en ese momento tan tenso",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000233403/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T14:30:00-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6754b9bec8",
@@ -151,7 +229,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:32:57-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -164,7 +242,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Mercerías, ferreterías y talleres de España ganaron cientos de miles de seguidores mostrando su oficio en redes y salvaron sus negocios, aunque expertos dicen que la viralidad no siempre vende."
     },
@@ -177,7 +255,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Kyle Eastwood visitó en noviembre el cementerio de Sad Hill, en Burgos, recreó el duelo final de la película con la asociación local y conoció el hotel donde durmió su padre durante el rodaje."
     },
@@ -190,7 +268,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T13:40:29-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Epic Games regala Deathloop para PC hasta el 26 de diciembre a las 17:00 (hora peninsular). Ese mismo día llegará otro juego gratis aún no revelado."
     },
@@ -203,51 +281,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:02:37-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "094b7b0a91",
-      "titulo": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
-      "bajada": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
-      "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24",
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T21:35:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b2b32afc8e",
-      "titulo": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-      "bajada": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o…",
-      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-25T12:00:31-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Es una arritmia causada por beber mucho alcohol en poco tiempo, que puede afectar incluso a corazones sanos. Suele resolverse sola; se aconseja hidratarse y descansar."
-    },
-    {
-      "id": "c075f65f39",
-      "titulo": "En 2007, los restaurantes de Florida comenzaron a devolver las conchas de ostras al mar en lugar de desecharlas en vertederos: 20 años después, los buceadores encuentran arrecifes repletos de cangrejos y peces",
-      "bajada": "En 2005, la Agencia de Protección Ambiental de Estados Unidos detectó uno de los problemas que dificultaban la recuperación de las ostras en la bahía de Pensacola, en Florida. Estos moluscos…",
-      "url": "https://www.genbeta.com/actualidad/2007-restaurantes-florida-comenzaron-a-devolver-conchas-ostras-al-mar-lugar-desecharlas-vertederos-20-anos-despues-buceadores-encuentran-arrecifes-repletos-cangrejos-peces",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-25T12:00:31-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "En Pensacola, Florida, restaurantes devuelven al mar las conchas de ostras en vez de botarlas. Sobre ellas se forman arrecifes que ahora albergan cangrejos, peces y camarones."
     },
     {
       "id": "5741398f27",
@@ -258,7 +294,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La escena de 1956 se logró filmando agua cayendo en un tanque con forma de U y proyectándola al revés, combinada con una copiadora óptica durante seis meses; John P. Fulton ganó su segundo Óscar."
     },
@@ -271,7 +307,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
     },
@@ -284,7 +320,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T12:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El reportaje cuestiona la dependencia de custodios, fabricantes de wallets y stablecoins en un ecosistema que promete autonomía, y señala el poco uso real de stablecoins en pagos."
     },
@@ -297,7 +333,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
     },
@@ -310,7 +346,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Una textura de piedras muy usada en juegos de los 90 fue hallada en 2021 en Alias/3, programa de diseño 3D de 1993, tras años de búsqueda de la comunidad Render96."
     },
@@ -323,22 +359,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Una crítica de Espinof señala un agujero de guion en 'Vengadores: Doomsday': Steve Rogers parece no haber visto nunca el rostro de Muerte. Joe Russo admitió no saber explicarlo."
-    },
-    {
-      "id": "48f026b3c8",
-      "titulo": "Los hallazgos del Tribunal Ambiental tras más de ocho horas de inspección en Los Bronces",
-      "bajada": "Los ministros constataron que solo cinco de las ocho bombas encargadas de impulsar líquidos hacia el embalse Los Bronces estaban operativas y que el tranque Pérez Caldera, cuyo deterioro estructural…",
-      "url": "http://www.df.cl/empresas/actualidad/los-hallazgos-del-tribunal-ambiental-tras-ocho-horas-y-media-de-inspeccion",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T12:16:08-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Tras inspeccionar Los Bronces, el Tribunal Ambiental halló solo 5 de 8 bombas operativas y un tranque con aguas de proceso. Aún debe resolver 18 medidas cautelares contra Anglo American."
     },
     {
       "id": "7fa978d410",
@@ -349,7 +372,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Analistas del Banco de la República prevén inflación de 5,34% en 2027 y 4% en 2028 en Colombia, sobre la meta de 3%, con tasa de política bajando a 8,76%."
     },
@@ -362,9 +385,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:05:43-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "48f026b3c8",
+      "titulo": "Los hallazgos del Tribunal Ambiental tras más de ocho horas de inspección en Los Bronces",
+      "bajada": "Los ministros constataron que solo cinco de las ocho bombas encargadas de impulsar líquidos hacia el embalse Los Bronces estaban operativas y que el tranque Pérez Caldera, cuyo deterioro estructural…",
+      "url": "http://www.df.cl/empresas/actualidad/los-hallazgos-del-tribunal-ambiental-tras-ocho-horas-y-media-de-inspeccion",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T12:16:08-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Tras inspeccionar Los Bronces, el Tribunal Ambiental halló solo 5 de 8 bombas operativas y un tranque con aguas de proceso. Aún debe resolver 18 medidas cautelares contra Anglo American."
     },
     {
       "id": "a28673fc1d",
@@ -375,7 +411,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Altman propuso en X una agencia federal en EE. UU. que fije límites de capacidad a los modelos de IA más avanzados. La idea aún no tiene texto legislativo ni plazos."
     },
@@ -388,7 +424,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:25-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Ao, deidad que encarna el equilibrio en Dungeons & Dragons, solo ha intervenido tres veces: dividió el mundo en dos, expulsó a los dioses por el robo de las Tablas del Destino y las reescribió."
     },
@@ -401,7 +437,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:26-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Un modder armó en siete meses una Xbox Series S portátil con pantalla AMOLED de 7 pulgadas. Corrió GTA 6 una hora tras bajar el voltaje del procesador; pesa 870 g y la batería es su límite."
     },
@@ -414,7 +450,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T10:39:51-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Agricultura monitorea la eliminación de lechugas de 36 productores regados con agua del Mapocho, afectada por derrames de Los Bronces. Esperan muestras para reabrir 18 bocatomas."
     },
@@ -427,35 +463,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T08:19:51-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "0b3abcd643",
-      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
-      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
-      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T08:46:26-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7b4ecc295e",
-      "titulo": "Vuelve a los cines una de las mejores películas románticas de la historia que también es perfecta para la Navidad",
-      "bajada": "Todos los años tenemos esfuerzos más o menos claros por elaborar un nuevo clásico navideño recurrente para carteleras y plataformas que se sumen a los títulos canónicos de siempre. Es más fácil de…",
-      "url": "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Carol, de Todd Haynes con Cate Blanchett y Rooney Mara, vuelve a cines por tiempo limitado en las fiestas. También está disponible en Amazon Prime Video."
     },
     {
       "id": "ef4768aeaf",
@@ -466,37 +476,35 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T09:29:30-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6cbf8f4fdf",
-      "titulo": "Bolsa de Santiago cierra con leve alza gracias a Latam en una jornada corta por la víspera de Navidad",
-      "bajada": "El resto de Latinoamérica vio alzas mayores en la sesión. También hubo más apetito por riesgo en Wall Street, donde, en otro cierre anticipado, el Dow Jones creció 0,9%, el S&P 500 sumó 0,7% y el…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-igwkw",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T15:50:05-03:00",
       "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "069fb5377c",
-      "titulo": "2026: el año en que la regulación de criptoactivos dejó las promesas y fijó plazos",
-      "bajada": "La UE, Estados Unidos y Brasil activaron en 2026 licencias, normas fiscales y plazos de autorización para las empresas del sector. La nota 2026: el año en que la regulación de criptoactivos dejó las…",
-      "url": "https://www.criptonoticias.com/regulacion/2026-ano-regulacion-criptoactivos-dejo-promesas-fijo-plazos/",
-      "fuente": "CriptoNoticias",
+      "id": "9dbd98a799",
+      "titulo": "Cuatro datos clave para invertir en la semana",
+      "bajada": "Información proporcionada por Alberto Rojas, Estratega Senior de Mercados Emergentes en UBS GWM",
+      "url": "http://www.df.cl/senal-df/senales-financieras/cuatro-datos-clave-para-invertir-en-la-semana-7",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T11:03:57-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "08478fb684",
+      "titulo": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
+      "bajada": "El Bank of India ha congelado las transferencias en línea tras detectar un intento de ciberataque. Es uno de al menos cinco bancos indios que han informado incidentes este mes. Según la policía, una…",
+      "url": "https://es.beincrypto.com/bancos-indios-ciberataques-reglas-fraude-rbi/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-25T07:25:21-03:00",
+      "puntaje": 39,
       "destacada": false,
-      "resumen": "En 2026 la UE, EE. UU. y Brasil fijaron plazos para regular las criptomonedas. En Europa unas 380 entidades tienen licencia MiCA y desde julio solo ellas pueden operar con clientes."
+      "resumen": ""
     },
     {
       "id": "61fd812b0c",
@@ -507,22 +515,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T05:00:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
-    },
-    {
-      "id": "c1aaf4689f",
-      "titulo": "Llega a streaming la película más mamarracha de 'One Piece'. Una aventura en la que los piratas de Luffy se convierten en ladrones por una buena causa",
-      "bajada": "Después de casi 30 años en emisión, 'One Piece' no se ha quedado tan solo en la tele, también ha saltado a la gran pantalla en quince ocasiones. En 2027 el anime de piratas estrenará una nueva…",
-      "url": "https://www.espinof.com/anime/llega-a-streaming-pelicula-mamarracha-one-piece-aventura-que-piratas-luffy-se-convierte-ladrones-buena-causa",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T07:00:27-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
     },
     {
       "id": "ae8771704f",
@@ -533,7 +528,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -546,7 +541,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -559,7 +554,33 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "4c828c3484",
+      "titulo": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T02:31:50-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f620c16c0b",
+      "titulo": "¿Por qué sube hoy la acción de Japan Tobacco?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T02:33:21-03:00",
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -572,9 +593,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T02:38:58-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Imperial Brands recomendaría la oferta en efectivo de Altria y JT de 40 libras por acción (unos 30.200 millones), con plazo hasta el 15 de enero. JT subió 1,3%."
     },
     {
       "id": "4a1a1a816d",
@@ -585,22 +606,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T03:19:15-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "El Ministerio de Finanzas de China elevará el gasto público en 2027 para impulsar el crecimiento, con más deuda de gobiernos locales y apoyo a empleo, guarderías y pensiones."
-    },
-    {
-      "id": "883bc3d63c",
-      "titulo": "2027, el año de la verdad para las inversiones en IA",
-      "bajada": "El riesgo de burbuja de valoración se disipa a medida que caen las cotizaciones de las tecnológicas. Las dudas se centran en la financiación y en la rentabilidad que ofrece la inteligencia…",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-25/2027-el-ano-de-la-verdad-para-las-inversiones-en-ia.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T01:30:00-03:00",
       "puntaje": 36,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Ministerio de Finanzas de China elevará el gasto público en 2027 para impulsar el crecimiento, con más deuda de gobiernos locales y apoyo a empleo, guarderías y pensiones."
     }
   ]
 }
