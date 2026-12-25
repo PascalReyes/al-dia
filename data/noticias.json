@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T11:21:39-03:00",
+  "actualizado": "2026-12-25T12:21:35-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "617475e848",
+      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+      "bajada": "En las últimas horas, tanto dirigentes del oficialismo como la oposición han presionado para que el gobierno avance en declarar ese estado de excepción constitucional frente a la crisis ambiental…",
+      "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:32:20-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
+    },
     {
       "id": "e81f384268",
       "titulo": "León XIV espera que la \"paz de la Navidad\" se extienda por el mundo",
@@ -15,24 +30,37 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T21:01:00-03:00",
-      "puntaje": 73,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "42002a3fc8",
-      "titulo": "Los Bronces perdería unos US$ 180 millones de ingresos por cada mes paralizado",
-      "bajada": "Los ingresos de Los Bronces por producción de cobre se reducirán por cada día que pase. En tres meses, cuando la minera deje de producir unas 45 mil toneladas de metal, los menores ingresos…",
-      "url": "https://www.latercera.com/pulso/noticia/los-bronces-perderia-unos-us-180-millones-de-ingresos-por-cada-mes-paralizado/",
-      "fuente": "La Tercera",
+      "id": "70f5e2c538",
+      "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+      "bajada": "Helsinki convoca al embajador ruso para pedirle explicaciones por un suceso que cree no fue “un acto deliberado” contra su territorio",
+      "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "Ex-Ante"
+        "DW Español"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T12:08:11-03:00",
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T10:45:59-03:00",
       "puntaje": 69,
       "destacada": true,
-      "resumen": "Anglo American suspendió Los Bronces 15 días hábiles tras orden de autoridades. Cada mes parado restaría unas 15 mil toneladas de cobre, cerca de US$ 179 millones en ingresos."
+      "resumen": ""
+    },
+    {
+      "id": "2a0c94e544",
+      "titulo": "Gobierno descarta vínculo entre niveles de manganeso detectados en el río Maipo y emergencia de Los Bronces y ampliará monitoreos agrícolas",
+      "bajada": "El ministro de Minería, Daniel Mas, sostuvo que los análisis difundidos por el gobernador de Valparaíso no cuentan con una línea base histórica para determinar si las concentraciones detectadas son…",
+      "url": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T12:20:40-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "502ab4c7a6",
@@ -43,20 +71,46 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T10:39:51-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": "Agricultura monitorea la eliminación de lechugas de 36 productores regados con agua del Mapocho, afectada por derrames de Los Bronces. Esperan muestras para reabrir 18 bocatomas."
+    },
+    {
+      "id": "b2b32afc8e",
+      "titulo": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+      "bajada": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o…",
+      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-25T12:00:31-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1ec19cb250",
-      "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
-      "bajada": "El presidente finlandés, Alexander Stubb, aseguró que el “riesgo de una escalada no deliberada” es real. El misil, un Kh-101, fue abatido por aviones F-18.",
-      "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "c075f65f39",
+      "titulo": "En 2007, los restaurantes de Florida comenzaron a devolver las conchas de ostras al mar en lugar de desecharlas en vertederos: 20 años después, los buceadores encuentran arrecifes repletos de cangrejos y peces",
+      "bajada": "En 2005, la Agencia de Protección Ambiental de Estados Unidos detectó uno de los problemas que dificultaban la recuperación de las ostras en la bahía de Pensacola, en Florida. Estos moluscos…",
+      "url": "https://www.genbeta.com/actualidad/2007-restaurantes-florida-comenzaron-a-devolver-conchas-ostras-al-mar-lugar-desecharlas-vertederos-20-anos-despues-buceadores-encuentran-arrecifes-repletos-cangrejos-peces",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T10:58:00-03:00",
-      "puntaje": 65,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-25T12:00:31-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8eb01abb5f",
+      "titulo": "Crisis de Los Bronces: La singular política comunicacional de Kast",
+      "bajada": "El Presidente ha realizado solo una declaración pública desde que estalló la crisis en Los Bronces, el 25 de noviembre. En La Moneda explican por… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/politica/los-bronces-politica-comunicacional-kast/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T14:18:41-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -69,8 +123,37 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T10:34:02-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
+      "resumen": "Finlandia derribó un objeto, probablemente un misil de crucero ruso, y convocó al embajador. Rutte calificó la violación de peligrosa; la UE y la OTAN piden reforzar el flanco oriental."
+    },
+    {
+      "id": "e401d74fe6",
+      "titulo": "De Ledger a Tether, las fallas de la industria de Bitcoin que debes cuestionar",
+      "bajada": "Doce integrantes del equipo de CriptoNoticias exponen las grietas de la autocustodia, el rol de los Estados y los vacíos en la industria. La nota De Ledger a Tether, las fallas de la industria de…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/ledger-a-tether-fallas-industria-bitcoin-debes-cuestionar/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-25T12:00:00-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "094b7b0a91",
+      "titulo": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
+      "bajada": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
+      "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T21:35:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -82,21 +165,21 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
     },
     {
-      "id": "c3577a5ef0",
-      "titulo": "El blindaje de La Moneda a la ministra Toledo en su semana crítica",
-      "bajada": "Pese a las críticas internas que generó el manejo inicial de la emergencia de Los Bronces, La Moneda ha desplegado a sus ministros para respaldar… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/politica/blindaje-gobierno-toledo-en-semana-critica/",
-      "fuente": "Ex-Ante",
+      "id": "71f1c9c2af",
+      "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+      "bajada": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
+      "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T09:31:34-03:00",
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -108,48 +191,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "71f1c9c2af",
-      "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-      "bajada": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
-      "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T09:31:34-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d89e0819b0",
-      "titulo": "En 1993 alguien utilizó una foto en un programa de diseño 3D. Aquello provocó que terminase en todos tus juegos favoritos",
-      "bajada": "Que al empezar una partida a Banjo-Kazooie te topases de lleno con un pedazo del cementerio de Mortal Kombat 3 estaba lejos de ser una casualidad, pero como ya habrás imaginado tampoco era algo…",
-      "url": "https://www.3djuegos.com/playstation/noticias/1993-alguien-utilizo-foto-programa-diseno-3d-aquello-provoco-que-terminase-todos-tus-juegos-favoritos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "38c930a6fd",
-      "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-      "bajada": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
-      "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T09:03:36-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Gobierno español aprobó por decreto un alza de 3,5% en pensiones contributivas para 2027, mayor en las mínimas. El decreto aún debe ser convalidado por el Parlamento."
     },
     {
       "id": "632368e1b4",
@@ -160,9 +204,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
+    },
+    {
+      "id": "d89e0819b0",
+      "titulo": "En 1993 alguien utilizó una foto en un programa de diseño 3D. Aquello provocó que terminase en todos tus juegos favoritos",
+      "bajada": "Que al empezar una partida a Banjo-Kazooie te topases de lleno con un pedazo del cementerio de Mortal Kombat 3 estaba lejos de ser una casualidad, pero como ya habrás imaginado tampoco era algo…",
+      "url": "https://www.3djuegos.com/playstation/noticias/1993-alguien-utilizo-foto-programa-diseno-3d-aquello-provoco-que-terminase-todos-tus-juegos-favoritos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T11:00:27-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Una textura de piedras muy usada en juegos de los 90 fue hallada en 2021 en Alias/3, programa de diseño 3D de 1993, tras años de búsqueda de la comunidad Render96."
     },
     {
       "id": "884afcb57b",
@@ -173,7 +230,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Una crítica de Espinof señala un agujero de guion en 'Vengadores: Doomsday': Steve Rogers parece no haber visto nunca el rostro de Muerte. Joe Russo admitió no saber explicarlo."
+    },
+    {
+      "id": "48f026b3c8",
+      "titulo": "Los hallazgos del Tribunal Ambiental tras más de ocho horas de inspección en Los Bronces",
+      "bajada": "Los ministros constataron que solo cinco de las ocho bombas encargadas de impulsar líquidos hacia el embalse Los Bronces estaban operativas y que el tranque Pérez Caldera, cuyo deterioro estructural…",
+      "url": "http://www.df.cl/empresas/actualidad/los-hallazgos-del-tribunal-ambiental-tras-ocho-horas-y-media-de-inspeccion",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T12:16:08-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -186,7 +256,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T10:00:31-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El filósofo Antonio Diéguez sostiene que la responsabilidad ante la IA recae en personas y empresas, y advierte que frenar modelos también podría limitar a rivales chinos y de código abierto."
     },
@@ -199,48 +269,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T10:00:31-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El centro comercial Alerce Park Aranjuez, con inversión de 45 millones de euros, abrió con todos sus locales arrendados y prevé más de 350 empleos directos; incluye Decathlon, Kiabi y Lidl."
     },
     {
-      "id": "f3d31d1597",
-      "titulo": "Discord y Xbox están rehaciendo sus apps con el mismo lenguaje. En plena crisis de RAM, es una noticia fabulosa",
-      "bajada": "La app de Xbox para PC tarda, según Xbox, 10,7 segundos en llegar a la pantalla de inicio en una ROG Ally X20 . Con el rediseño de noviembre, la espera baja a 4,6 segundos y, con la versión que…",
-      "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
-      "fuente": "Xataka",
+      "id": "0e5784b51f",
+      "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+      "bajada": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y…",
+      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-25T09:30:25-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Discord y Xbox para PC reescriben sus apps de escritorio en Rust. Xbox afirma que su versión preliminar usa hasta 70 % menos memoria, algo valioso mientras la RAM escasea."
-    },
-    {
-      "id": "9dbd98a799",
-      "titulo": "Cuatro datos clave para invertir en la semana",
-      "bajada": "Información proporcionada por Alberto Rojas, Estratega Senior de Mercados Emergentes en UBS GWM",
-      "url": "http://www.df.cl/senal-df/senales-financieras/cuatro-datos-clave-para-invertir-en-la-semana-7",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T11:03:57-03:00",
-      "puntaje": 55,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T08:05:43-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "3153b6f1d6",
-      "titulo": "A sus 94 años, un jubilado continúa trabajando de forma independiente y transforma los limones de su jardín en ingresos extra",
-      "bajada": "En el patio de la casa de Raúl Salzone, en la localidad argentina de San Martín, hay un limonero que da frutos cuatro veces al año. Son tantos los limones que recoge que este jubilado de 94 años ha…",
-      "url": "https://www.genbeta.com/actualidad/a-sus-94-anos-jubilado-continua-trabajando-forma-independiente-transforma-limones-su-jardin-ingresos-extra",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Raúl Salzone, argentino de 94 años, vende por las tardes los limones de su patio, que fructifica cuatro veces al año. El dinero le ayuda a costar medicamentos e impuestos."
     },
     {
       "id": "febf1613ca",
@@ -251,7 +295,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:25-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Ao, deidad que encarna el equilibrio en Dungeons & Dragons, solo ha intervenido tres veces: dividió el mundo en dos, expulsó a los dioses por el robo de las Tablas del Destino y las reescribió."
     },
@@ -264,9 +308,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:26-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un modder armó en siete meses una Xbox Series S portátil con pantalla AMOLED de 7 pulgadas. Corrió GTA 6 una hora tras bajar el voltaje del procesador; pesa 870 g y la batería es su límite."
+    },
+    {
+      "id": "9dbd98a799",
+      "titulo": "Cuatro datos clave para invertir en la semana",
+      "bajada": "Información proporcionada por Alberto Rojas, Estratega Senior de Mercados Emergentes en UBS GWM",
+      "url": "http://www.df.cl/senal-df/senales-financieras/cuatro-datos-clave-para-invertir-en-la-semana-7",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T11:03:57-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Un estratega de UBS destaca cuatro factores para la semana: alza de la TPM a 4,75%, nuevas reglas tributarias, Congreso demócrata en EE.UU. y Brent sobre US$90. El 30 sale el desempleo."
     },
     {
       "id": "7fa978d410",
@@ -277,22 +334,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Analistas del Banco de la República prevén inflación de 5,34% en 2027 y 4% en 2028 en Colombia, sobre la meta de 3%, con tasa de política bajando a 8,76%."
-    },
-    {
-      "id": "0e5784b51f",
-      "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
-      "bajada": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y…",
-      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T08:05:43-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "a28673fc1d",
@@ -303,61 +347,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Altman propuso en X una agencia federal en EE. UU. que fije límites de capacidad a los modelos de IA más avanzados. La idea aún no tiene texto legislativo ni plazos."
-    },
-    {
-      "id": "17bbfd80ab",
-      "titulo": "Cómo gracias a Pulp Fiction podemos viajar por la Vice City de GTA 6 escuchando Houdini de Dua Lipa",
-      "bajada": "Que GTA 6 es el videojuego más ambicioso que jamás se haya creado en el seno de Rockstar Games permea a todos los niveles dentro del proyecto, incluso en el apartado sonoro. Un total de 24 emisoras…",
-      "url": "https://www.vidaextra.com/accion/como-gracias-a-pulp-fiction-podemos-viajar-vice-city-gta-6-escuchando-houdini-dua-lipa",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Colin Anderson, de DMA Design, defendió las radios con cambio de canal en GTA citando Pulp Fiction. Por falta de presupuesto de licencias, el equipo creó música propia."
-    },
-    {
-      "id": "17b845f90a",
-      "titulo": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
-      "bajada": "La Navidad llegó con un regalo para los holders de Starknet (STRK). El token subió casi 18% en un día, más que cualquier otra criptomoneda del top 100. Los mineros de Bitcoin (BTC) podrían ser los…",
-      "url": "https://es.beincrypto.com/rally-de-precios-de-starknet-mineros-de-bitcoin-votan/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T08:19:51-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0b3abcd643",
-      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
-      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
-      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T08:46:26-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Yoko Taro dice que no recibió instrucciones de apuntar a un público concreto y que hizo lo que quería. NieR: Automata supera los 10 millones de unidades vendidas."
-    },
-    {
-      "id": "7b4ecc295e",
-      "titulo": "Vuelve a los cines una de las mejores películas románticas de la historia que también es perfecta para la Navidad",
-      "bajada": "Todos los años tenemos esfuerzos más o menos claros por elaborar un nuevo clásico navideño recurrente para carteleras y plataformas que se sumen a los títulos canónicos de siempre. Es más fácil de…",
-      "url": "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Carol, de Todd Haynes con Cate Blanchett y Rooney Mara, vuelve a cines por tiempo limitado en las fiestas. También está disponible en Amazon Prime Video."
     },
     {
       "id": "1e2fdba34f",
@@ -370,9 +362,61 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T15:12:35-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El dólar cerró en $1.015,50 el 24 de diciembre, con alza de $2 antes del feriado. En la semana sumó $5,90 y cortó dos semanas de baja."
+    },
+    {
+      "id": "0b3abcd643",
+      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
+      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
+      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T08:46:26-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Yoko Taro dice que no recibió instrucciones de apuntar a un público concreto y que hizo lo que quería. NieR: Automata supera los 10 millones de unidades vendidas."
+    },
+    {
+      "id": "17bbfd80ab",
+      "titulo": "Cómo gracias a Pulp Fiction podemos viajar por la Vice City de GTA 6 escuchando Houdini de Dua Lipa",
+      "bajada": "Que GTA 6 es el videojuego más ambicioso que jamás se haya creado en el seno de Rockstar Games permea a todos los niveles dentro del proyecto, incluso en el apartado sonoro. Un total de 24 emisoras…",
+      "url": "https://www.vidaextra.com/accion/como-gracias-a-pulp-fiction-podemos-viajar-vice-city-gta-6-escuchando-houdini-dua-lipa",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T09:00:28-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Colin Anderson, de DMA Design, defendió las radios con cambio de canal en GTA citando Pulp Fiction. Por falta de presupuesto de licencias, el equipo creó música propia."
+    },
+    {
+      "id": "7b4ecc295e",
+      "titulo": "Vuelve a los cines una de las mejores películas románticas de la historia que también es perfecta para la Navidad",
+      "bajada": "Todos los años tenemos esfuerzos más o menos claros por elaborar un nuevo clásico navideño recurrente para carteleras y plataformas que se sumen a los títulos canónicos de siempre. Es más fácil de…",
+      "url": "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T09:00:28-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Carol, de Todd Haynes con Cate Blanchett y Rooney Mara, vuelve a cines por tiempo limitado en las fiestas. También está disponible en Amazon Prime Video."
+    },
+    {
+      "id": "17b845f90a",
+      "titulo": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
+      "bajada": "La Navidad llegó con un regalo para los holders de Starknet (STRK). El token subió casi 18% en un día, más que cualquier otra criptomoneda del top 100. Los mineros de Bitcoin (BTC) podrían ser los…",
+      "url": "https://es.beincrypto.com/rally-de-precios-de-starknet-mineros-de-bitcoin-votan/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-25T08:19:51-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "08478fb684",
@@ -383,7 +427,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:25:21-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -396,7 +440,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "En 2026 la UE, EE. UU. y Brasil fijaron plazos para regular las criptomonedas. En Europa unas 380 entidades tienen licencia MiCA y desde julio solo ellas pueden operar con clientes."
     },
@@ -409,7 +453,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Bitcoin cae cerca de 50 % en 2026, su segundo año seguido en baja. Su recuperación en 2027 dependería de la seguridad poscuántica, las decisiones de la Fed y la demanda institucional."
     },
@@ -422,7 +466,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T07:00:27-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "One Piece Film: Gold llega al streaming el 25 de diciembre vía AnimeBox. La tripulación de Luffy llega a Gran Tesoro, ciudad-barco tipo Las Vegas, y se une para dar un gran golpe."
     },
@@ -435,7 +479,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T07:11:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -448,22 +492,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T05:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
-    },
-    {
-      "id": "c26799cf27",
-      "titulo": "¿Quién es la persona más rica en cripto? La respuesta depende de quién cuente",
-      "bajada": "Las 2 personas más ricas del mundo cripto construyeron sus fortunas en empresas en las que la mayoría de los inversores no pueden invertir. El fundador de Binance, Changpeng Zhao (CZ), y el…",
-      "url": "https://es.beincrypto.com/lista-ricos-cripto-propietarios-binance-tether/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T06:00:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "aa2d4c0f19",
@@ -476,9 +507,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T15:58:33-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Anglo American Sur deberá presentar un plan de acción en diez días hábiles y un catastro de zonas afectadas en tres, además de monitorear agua, sedimentos y fauna del Mapocho."
     },
     {
       "id": "00ca7a2e9e",
@@ -491,7 +522,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-24T15:05:13-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El S&P 500 subió 0,65 %, pero los chips cayeron tras anunciar Trump que firmará una ley que endurece la venta de chips de IA a China. ASML, AMD y otros bajaron cerca de 1,5 %; Nvidia subió 0,7 %."
     },
@@ -504,22 +535,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T03:19:15-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El Ministerio de Finanzas chino anunció más gasto público en 2027: estímulo al consumo y la inversión, más deuda para gobiernos locales y apoyo a empleo y pensiones."
-    },
-    {
-      "id": "81774393a7",
-      "titulo": "Decimos adiós a 2026 con la mejor película del año y unas cuantas estampidas",
-      "bajada": "Sería ideal que las últimas sorpresas cinematográficas de 2026 las hubiese dado la taquilla y no la parca, que nos ha dejado sin Clint Eastwood a punto de cerrar el curso, pero no ha sido el caso…",
-      "url": "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T05:00:26-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Vengadores: Doomsday y Dune: Parte Tres sumaron 13,4 millones de euros en España el último fin de semana de 2026. El 25 llegan Puedes verlo todo y Jumanji: Mundo abierto."
     },
     {
       "id": "ae8771704f",
@@ -530,7 +548,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -543,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -556,7 +574,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -569,7 +587,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T02:31:50-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Toyo Engineering subió casi 10% por el temor a restricciones chinas a tierras raras, tras la intención de Trump de endurecer la exportación de chips a China."
     },
@@ -582,22 +600,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T02:33:21-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Japan Tobacco subió 1,3% tras el apoyo de Imperial Brands a la oferta conjunta con Altria por unos 30.200 millones de libras. El plazo máximo es el 15 de enero de 2027."
     },
     {
-      "id": "617475e848",
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
-      "bajada": "En las últimas horas, tanto dirigentes del oficialismo como la oposición han presionado para que el gobierno avance en declarar ese estado de excepción constitucional frente a la crisis ambiental…",
-      "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/",
+      "id": "81774393a7",
+      "titulo": "Decimos adiós a 2026 con la mejor película del año y unas cuantas estampidas",
+      "bajada": "Sería ideal que las últimas sorpresas cinematográficas de 2026 las hubiese dado la taquilla y no la parca, que nos ha dejado sin Clint Eastwood a punto de cerrar el curso, pero no ha sido el caso…",
+      "url": "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T05:00:26-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Vengadores: Doomsday y Dune: Parte Tres sumaron 13,4 millones de euros en España el último fin de semana de 2026. El 25 llegan Puedes verlo todo y Jumanji: Mundo abierto."
+    },
+    {
+      "id": "42e30577d7",
+      "titulo": "Mas confirma salida de Chile del CEO de Anglo American y condena manifestaciones fuera de la casa de Quiroz",
+      "bajada": "“La policía se personó en el lugar, hay un detenido y hoy día es parte de la investigación del Ministerio Público. Corresponde a todas las instituciones competentes esclarecer lo ocurrido”, señaló…",
+      "url": "https://www.latercera.com/politica/noticia/mas-confirma-salida-de-chile-del-ceo-de-anglo-american-y-condena-manifestaciones-fuera-de-la-casa-de-quiroz/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:32:20-03:00",
-      "puntaje": 37,
+      "publicado": "2026-12-24T13:46:34-03:00",
+      "puntaje": 36,
       "destacada": false,
-      "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
+      "resumen": ""
     },
     {
       "id": "32fb905c1b",
@@ -608,35 +639,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "La comisión de Constitución del Senado despachó a sala un proyecto que quita a los jueces ordenar notificaciones vía Carabineros. Vodanovic buscará revertir en sala el artículo del domicilio digital."
-    },
-    {
-      "id": "adf2ec2201",
-      "titulo": "Protestas por Los Bronces: Carabineros aumentará la protección de Quiroz y Toledo",
-      "bajada": "Las manifestaciones por la crisis ambiental escalaron hasta el domicilio del ministro de Hacienda, donde un grupo de ciclistas realizó rayados. El episodio activó una reevaluación de los perfiles de…",
-      "url": "https://www.latercera.com/politica/noticia/protestas-por-los-bronces-carabineros-aumentara-la-proteccion-de-quiroz-y-toledo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
-    },
-    {
-      "id": "c4123e830b",
-      "titulo": "Chubb compra ASSA seguros por US$ 1.200 millones y se consolida en Centroamérica",
-      "bajada": "La operación, que se proyecta cerrar en 2027, abarca seis mercados y posiciona a la aseguradora global como líder en Panamá.",
-      "url": "http://www.df.cl/empresas/chubb-compra-assa-seguros-por-us-1-200-millones-y-se-consolida-en",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T16:10:56-03:00",
       "puntaje": 35,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La comisión de Constitución del Senado despachó a sala un proyecto que quita a los jueces ordenar notificaciones vía Carabineros. Vodanovic buscará revertir en sala el artículo del domicilio digital."
     },
     {
       "id": "6c1a6d5612",
