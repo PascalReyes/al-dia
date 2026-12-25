@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T14:21:37-03:00",
+  "actualizado": "2026-12-25T14:37:55-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -15,7 +15,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T05:56:00-03:00",
-      "puntaje": 73,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -30,7 +30,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T21:01:00-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -45,7 +45,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T15:58:33-03:00",
-      "puntaje": 66,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Anglo American Sur deberá presentar un plan de acción en diez días hábiles y un catastro de zonas afectadas en tres, además de monitorear agua, sedimentos y fauna del Mapocho."
     },
@@ -58,7 +58,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T13:48:45-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -73,7 +73,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T10:45:59-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -86,7 +86,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:28:15-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -99,7 +99,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T14:00:30-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1662f46fbc",
+      "titulo": "La intensa escena que Julia Roberts odió rodar: \"La ensayamos una vez y me pasé todo el tiempo llorando desconsoladamente\"",
+      "bajada": "El director del filme confesó que la actriz no estaba fingiendo en ese momento tan tenso",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000233403/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T14:30:00-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -125,7 +138,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:32:57-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": true,
       "resumen": ""
     },
@@ -138,8 +151,8 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T13:40:29-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -151,7 +164,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Mercerías, ferreterías y talleres de España ganaron cientos de miles de seguidores mostrando su oficio en redes y salvaron sus negocios, aunque expertos dicen que la viralidad no siempre vende."
     },
@@ -164,7 +177,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Kyle Eastwood visitó en noviembre el cementerio de Sad Hill, en Burgos, recreó el duelo final de la película con la asociación local y conoció el hotel donde durmió su padre durante el rodaje."
     },
@@ -177,22 +190,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:02:37-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5741398f27",
-      "titulo": "Cuando los efectos visuales son proezas bíblicas: así se creó la mítica separación del Mar Rojo en 'Los diez mandamientos' de Cecil B. DeMille",
-      "bajada": "Pensar en los grandes nos conduce irremediablemente a hacerlo —más pronto que tarde— en esa monumental catedral del cine bíblico estrenada en 1956 bajo el título de 'Los diez mandamientos' . Una…",
-      "url": "https://www.espinof.com/divulgacion/cuando-efectos-visuales-proezas-biblicas-asi-se-creo-mitica-separacion-mar-rojo-diez-mandamientos-cecil-b-demille-1",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T13:00:26-03:00",
       "puntaje": 55,
       "destacada": false,
-      "resumen": "La escena de 1956 se logró filmando agua cayendo en un tanque con forma de U y proyectándola al revés, combinada con una copiadora óptica durante seis meses; John P. Fulton ganó su segundo Óscar."
+      "resumen": ""
     },
     {
       "id": "094b7b0a91",
@@ -211,6 +211,19 @@
       "resumen": ""
     },
     {
+      "id": "5741398f27",
+      "titulo": "Cuando los efectos visuales son proezas bíblicas: así se creó la mítica separación del Mar Rojo en 'Los diez mandamientos' de Cecil B. DeMille",
+      "bajada": "Pensar en los grandes nos conduce irremediablemente a hacerlo —más pronto que tarde— en esa monumental catedral del cine bíblico estrenada en 1956 bajo el título de 'Los diez mandamientos' . Una…",
+      "url": "https://www.espinof.com/divulgacion/cuando-efectos-visuales-proezas-biblicas-asi-se-creo-mitica-separacion-mar-rojo-diez-mandamientos-cecil-b-demille-1",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T13:00:26-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "La escena de 1956 se logró filmando agua cayendo en un tanque con forma de U y proyectándola al revés, combinada con una copiadora óptica durante seis meses; John P. Fulton ganó su segundo Óscar."
+    },
+    {
       "id": "ef4768aeaf",
       "titulo": "Criteria: aprobación de Kast llega a su peor nivel (15%) y 73% tiene mala evaluación de su gestión en crisis de Los Bronces (Lea aquí la encuesta)",
       "bajada": "La evaluación sobre el manejo de la crisis de Los Bronces también es mayoritariamente negativa para el ministro de Minería Daniel Mas (70% cree que es… Lee la nota completa en Ex-Ante | Las noticias…",
@@ -219,7 +232,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T09:29:30-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -232,7 +245,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T12:00:31-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Es una arritmia causada por beber mucho alcohol en poco tiempo, que puede afectar incluso a corazones sanos. Suele resolverse sola; se aconseja hidratarse y descansar."
     },
@@ -245,22 +258,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T12:00:31-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "En Pensacola, Florida, restaurantes devuelven al mar las conchas de ostras en vez de botarlas. Sobre ellas se forman arrecifes que ahora albergan cangrejos, peces y camarones."
-    },
-    {
-      "id": "e401d74fe6",
-      "titulo": "De Ledger a Tether, las fallas de la industria de Bitcoin que debes cuestionar",
-      "bajada": "Doce integrantes del equipo de CriptoNoticias exponen las grietas de la autocustodia, el rol de los Estados y los vacíos en la industria. La nota De Ledger a Tether, las fallas de la industria de…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/ledger-a-tether-fallas-industria-bitcoin-debes-cuestionar/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T12:00:00-03:00",
       "puntaje": 53,
       "destacada": false,
-      "resumen": "El reportaje cuestiona la dependencia de custodios, fabricantes de wallets y stablecoins en un ecosistema que promete autonomía, y señala el poco uso real de stablecoins en pagos."
+      "resumen": "En Pensacola, Florida, restaurantes devuelven al mar las conchas de ostras en vez de botarlas. Sobre ellas se forman arrecifes que ahora albergan cangrejos, peces y camarones."
     },
     {
       "id": "4a37e988a0",
@@ -276,6 +276,19 @@
       "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
     },
     {
+      "id": "e401d74fe6",
+      "titulo": "De Ledger a Tether, las fallas de la industria de Bitcoin que debes cuestionar",
+      "bajada": "Doce integrantes del equipo de CriptoNoticias exponen las grietas de la autocustodia, el rol de los Estados y los vacíos en la industria. La nota De Ledger a Tether, las fallas de la industria de…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/ledger-a-tether-fallas-industria-bitcoin-debes-cuestionar/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-25T12:00:00-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "El reportaje cuestiona la dependencia de custodios, fabricantes de wallets y stablecoins en un ecosistema que promete autonomía, y señala el poco uso real de stablecoins en pagos."
+    },
+    {
       "id": "632368e1b4",
       "titulo": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
       "bajada": "Cloudflare dice que las llamadas a su equipo de respuesta han crecido un 3.000 % desde el 1 de diciembre y reconstruye un ataque con agentes de IA. La noticia Cloudflare dice que las llamadas a su…",
@@ -284,7 +297,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
     },
@@ -310,7 +323,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Una crítica de Espinof señala un agujero de guion en 'Vengadores: Doomsday': Steve Rogers parece no haber visto nunca el rostro de Muerte. Joe Russo admitió no saber explicarlo."
     },
@@ -323,7 +336,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T12:16:08-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Tras inspeccionar Los Bronces, el Tribunal Ambiental halló solo 5 de 8 bombas operativas y un tranque con aguas de proceso. Aún debe resolver 18 medidas cautelares contra Anglo American."
     },
@@ -338,7 +351,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T15:12:35-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El dólar cerró en $1.015,50 el 24 de diciembre, con alza de $2 antes del feriado. En la semana sumó $5,90 y cortó dos semanas de baja."
     },
@@ -367,19 +380,6 @@
       "puntaje": 46,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "502ab4c7a6",
-      "titulo": "Gobierno monitorea eliminación de lechugas de 36 productores que regaron con agua del Mapocho",
-      "bajada": "El Ministerio de Agricultura comunicó esta jornada que realiza labores de monitoreo con 36 productores de lechuga para identificar y certificar los productos regados con aguas del río Mapocho, de…",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-monitorea-eliminacion-de-lechugas-de-36-productores-que-regaron/2026-12-25/103951.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-25T10:39:51-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Agricultura monitorea la eliminación de lechugas de 36 productores regados con agua del Mapocho, afectada por derrames de Los Bronces. Esperan muestras para reabrir 18 bocatomas."
     },
     {
       "id": "a28673fc1d",
@@ -421,6 +421,32 @@
       "resumen": "Un modder armó en siete meses una Xbox Series S portátil con pantalla AMOLED de 7 pulgadas. Corrió GTA 6 una hora tras bajar el voltaje del procesador; pesa 870 g y la batería es su límite."
     },
     {
+      "id": "502ab4c7a6",
+      "titulo": "Gobierno monitorea eliminación de lechugas de 36 productores que regaron con agua del Mapocho",
+      "bajada": "El Ministerio de Agricultura comunicó esta jornada que realiza labores de monitoreo con 36 productores de lechuga para identificar y certificar los productos regados con aguas del río Mapocho, de…",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-monitorea-eliminacion-de-lechugas-de-36-productores-que-regaron/2026-12-25/103951.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-25T10:39:51-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "Agricultura monitorea la eliminación de lechugas de 36 productores regados con agua del Mapocho, afectada por derrames de Los Bronces. Esperan muestras para reabrir 18 bocatomas."
+    },
+    {
+      "id": "17bbfd80ab",
+      "titulo": "Cómo gracias a Pulp Fiction podemos viajar por la Vice City de GTA 6 escuchando Houdini de Dua Lipa",
+      "bajada": "Que GTA 6 es el videojuego más ambicioso que jamás se haya creado en el seno de Rockstar Games permea a todos los niveles dentro del proyecto, incluso en el apartado sonoro. Un total de 24 emisoras…",
+      "url": "https://www.vidaextra.com/accion/como-gracias-a-pulp-fiction-podemos-viajar-vice-city-gta-6-escuchando-houdini-dua-lipa",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T09:00:28-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Colin Anderson, de DMA Design, defendió las radios con cambio de canal en GTA citando Pulp Fiction. Por falta de presupuesto de licencias, el equipo creó música propia."
+    },
+    {
       "id": "17b845f90a",
       "titulo": "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
       "bajada": "La Navidad llegó con un regalo para los holders de Starknet (STRK). El token subió casi 18% en un día, más que cualquier otra criptomoneda del top 100. Los mineros de Bitcoin (BTC) podrían ser los…",
@@ -429,22 +455,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T08:19:51-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "0b3abcd643",
-      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
-      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
-      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T08:46:26-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Yoko Taro dice que no recibió instrucciones de apuntar a un público concreto y que hizo lo que quería. NieR: Automata supera los 10 millones de unidades vendidas."
     },
     {
       "id": "7b4ecc295e",
@@ -455,22 +468,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Carol, de Todd Haynes con Cate Blanchett y Rooney Mara, vuelve a cines por tiempo limitado en las fiestas. También está disponible en Amazon Prime Video."
     },
     {
-      "id": "08478fb684",
-      "titulo": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
-      "bajada": "El Bank of India ha congelado las transferencias en línea tras detectar un intento de ciberataque. Es uno de al menos cinco bancos indios que han informado incidentes este mes. Según la policía, una…",
-      "url": "https://es.beincrypto.com/bancos-indios-ciberataques-reglas-fraude-rbi/",
-      "fuente": "BeInCrypto",
+      "id": "069fb5377c",
+      "titulo": "2026: el año en que la regulación de criptoactivos dejó las promesas y fijó plazos",
+      "bajada": "La UE, Estados Unidos y Brasil activaron en 2026 licencias, normas fiscales y plazos de autorización para las empresas del sector. La nota 2026: el año en que la regulación de criptoactivos dejó las…",
+      "url": "https://www.criptonoticias.com/regulacion/2026-ano-regulacion-criptoactivos-dejo-promesas-fijo-plazos/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-25T07:25:21-03:00",
-      "puntaje": 42,
+      "publicado": "2026-12-25T07:00:00-03:00",
+      "puntaje": 41,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En 2026 la UE, EE. UU. y Brasil fijaron plazos para regular las criptomonedas. En Europa unas 380 entidades tienen licencia MiCA y desde julio solo ellas pueden operar con clientes."
     },
     {
       "id": "00ca7a2e9e",
@@ -501,19 +514,6 @@
       "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
     },
     {
-      "id": "c1aaf4689f",
-      "titulo": "Llega a streaming la película más mamarracha de 'One Piece'. Una aventura en la que los piratas de Luffy se convierten en ladrones por una buena causa",
-      "bajada": "Después de casi 30 años en emisión, 'One Piece' no se ha quedado tan solo en la tele, también ha saltado a la gran pantalla en quince ocasiones. En 2027 el anime de piratas estrenará una nueva…",
-      "url": "https://www.espinof.com/anime/llega-a-streaming-pelicula-mamarracha-one-piece-aventura-que-piratas-luffy-se-convierte-ladrones-buena-causa",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T07:00:27-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "One Piece Film: Gold llega al streaming el 25 de diciembre vía AnimeBox. La tripulación de Luffy llega a Gran Tesoro, ciudad-barco tipo Las Vegas, y se une para dar un gran golpe."
-    },
-    {
       "id": "074254b03a",
       "titulo": "Quién es Nathan Fielder, director del documental más revolucionario del año: \"Quiero ser el tonto, no quiero que nadie quede mal\"",
       "bajada": "'Puedes verlo todo' podría cambiar las reglas del documental y hacer historia en los Oscar. Repasamos la carrera de Nathan Fielder y su juego con la realidad.",
@@ -525,32 +525,6 @@
       "puntaje": 40,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "a996a85263",
-      "titulo": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
-      "bajada": "El FMI y la Cepal anticipan una aceleración moderada de la economía regional en 2027. Guyana y Venezuela liderarían el crecimiento, mientras que Cuba seguiría en contracción.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T02:00:00-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": "El FMI y la Cepal proyectan un crecimiento regional de 2,5% y 2,4% en 2027, bajo el promedio mundial. Guyana lideraría con 17% y Cuba seguiría en contracción, con una caída de 5,2%."
-    },
-    {
-      "id": "44acc15ab3",
-      "titulo": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T02:38:58-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": "Japan Tobacco subió 1,3% tras indicar Imperial Brands que recomendaría la oferta en efectivo de 40 libras por acción (30.200 millones). JT y Altria tienen hasta el 15 de enero para formalizarla."
     },
     {
       "id": "4a1a1a816d",
@@ -592,6 +566,19 @@
       "resumen": ""
     },
     {
+      "id": "1a232acaeb",
+      "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+      "bajada": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
+      "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T01:45:01-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "4c828c3484",
       "titulo": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
       "bajada": "",
@@ -603,6 +590,19 @@
       "puntaje": 37,
       "destacada": false,
       "resumen": "Toyo Engineering subió casi 10% por el temor a restricciones chinas a tierras raras, tras la intención de Trump de endurecer la exportación de chips a China."
+    },
+    {
+      "id": "f620c16c0b",
+      "titulo": "¿Por qué sube hoy la acción de Japan Tobacco?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T02:33:21-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": "Japan Tobacco subió 1,3% tras el apoyo de Imperial Brands a la oferta conjunta con Altria por unos 30.200 millones de libras. El plazo máximo es el 15 de enero de 2027."
     }
   ]
 }
