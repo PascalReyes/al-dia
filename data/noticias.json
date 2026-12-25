@@ -1,9 +1,48 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T07:15:19-03:00",
+  "actualizado": "2026-12-25T08:21:28-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "b0898423a1",
+      "titulo": "Rusia reabre el puente de Crimea bajo un “esquema temporal”",
+      "bajada": "Suspendido el tráfico de ferrocarriles, las autoridades rusas usan ahora ese tramo para el paso de vehículos. Hay, sin embargo, numerosas restricciones.",
+      "url": "https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T07:25:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7fa978d410",
+      "titulo": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+      "bajada": "Los analistas consultados por el Banco de la República prevén que la inflación seguirá lejos de la meta del 3%, mientras que las tasas de interés permanecerán en niveles de dos dígitos durante todo…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T08:00:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0e5784b51f",
+      "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+      "bajada": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y…",
+      "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T08:05:43-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "a15fb78862",
       "titulo": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
@@ -13,7 +52,33 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T07:10:32-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a28673fc1d",
+      "titulo": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
+      "bajada": "Sam Altman propone una agencia federal que fije límites de capacidad a la IA más avanzada e inspeccione a un puñado de empresas. Qué deja sin resolver. La noticia Sam Altman propone una agencia…",
+      "url": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-25T08:00:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f0e62ab379",
+      "titulo": "Los oftalmólogos coinciden: “Las lesiones oculares por corcho de champán son poco comunes, pero pueden ser devastadores cuando ocurren”",
+      "bajada": "La Navidad es una de las fechas del año en las que más botellas de champán abrimos. Esto implica el temido momento de quitar el corcho. Hay quien lo hace con miedo y muchísimo cuidado, pero también…",
+      "url": "https://www.xataka.com/medicina-y-salud/oftalmologos-coinciden-lesiones-oculares-corcho-champan-poco-comunes-pueden-ser-devastadores-cuando-ocurren",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-25T08:00:27-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -26,7 +91,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T06:30:00-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -39,7 +104,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T06:30:00-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -52,21 +117,34 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T06:30:00-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2e692c5759",
+      "titulo": "Una de las mayores agencias de Estados Unidos lleva a Roblox a juicio. Una vez más, el juego es acusado de exponer a los niños a depredadores sexuales",
+      "bajada": "La montaña de denuncias a Roblox no para de crecer y ahora se suma una más al montón. La Comisión Federal de Comercio (FTC por sus siglas en inglés) se ha aliado con los estados de Pensilvania y…",
+      "url": "https://www.3djuegos.com/juegos/roblox/noticias/mayores-agencias-estados-unidos-lleva-a-roblox-a-juicio-vez-juego-acusado-exponer-a-ninos-a-depredadores-sexuales",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T08:00:27-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "c5d0478438",
-      "titulo": "Los exguerrilleros de las FARC, tras el asesinato de más de 500 de sus compañeros: “No podemos pasar el pesimismo a nuestros niños”",
-      "bajada": "Para los firmantes de paz, 2026 estuvo lejos de ser un año de celebración por la década del Acuerdo. La violencia suma 535 asesinatos, mientras que las instituciones que los acompañan en su tránsito…",
-      "url": "https://elpais.com/america-colombia/2026-12-25/los-exguerrilleros-de-las-farc-tras-el-asesinato-de-mas-de-500-de-sus-companeros-no-podemos-pasar-el-pesimismo-a-nuestros-ninos.html",
-      "fuente": "El País América",
+      "id": "08478fb684",
+      "titulo": "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
+      "bajada": "El Bank of India ha congelado las transferencias en línea tras detectar un intento de ciberataque. Es uno de al menos cinco bancos indios que han informado incidentes este mes. Según la policía, una…",
+      "url": "https://es.beincrypto.com/bancos-indios-ciberataques-reglas-fraude-rbi/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T06:30:00-03:00",
-      "puntaje": 64,
-      "destacada": false,
+      "categoria": "cripto",
+      "publicado": "2026-12-25T07:25:21-03:00",
+      "puntaje": 58,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -78,9 +156,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T07:00:27-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Cerca del 60 % de los juristas en España ya usa IA, según el Libro Blanco de la Abogacía. Un socio de Lexiona dice que un burofax que tomaba horas ahora le toma cinco minutos."
     },
     {
       "id": "86b5bbb895",
@@ -91,9 +169,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T07:00:27-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "GreenPWR creó el inversor SunHopper-D, que alimenta con paneles solares la resistencia de un termo eléctrico sin baterías ni tuberías. Estima un ahorro de 60 % a 80 % en esa energía."
     },
     {
       "id": "069fb5377c",
@@ -104,9 +182,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "En 2026 la UE, EE. UU. y Brasil fijaron plazos para regular las criptomonedas. En Europa unas 380 entidades tienen licencia MiCA y desde julio solo ellas pueden operar con clientes."
     },
     {
       "id": "bd82e52667",
@@ -117,8 +195,21 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Bitcoin cae cerca de 50 % en 2026, su segundo año seguido en baja. Su recuperación en 2027 dependería de la seguridad poscuántica, las decisiones de la Fed y la demanda institucional."
+    },
+    {
+      "id": "407118a1db",
+      "titulo": "\"Ser el original es una responsabilidad\", afirma el creador que abrió la caja de pandora de los simuladores de buscar agujas en un pajar",
+      "bajada": "Cuando hace unos días hablábamos de que Steam cancelaba la próxima edición del Next Fest a causa de la desproporcionada cantidad de títulos que se postulaban a este festival de demos, todos sabemos…",
+      "url": "https://www.vidaextra.com/pc/ser-original-responsabilidad-afirma-creador-que-abrio-caja-pandora-simuladores-buscar-agujas-pajar",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T07:16:26-03:00",
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -130,9 +221,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T07:00:27-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "One Piece Film: Gold llega al streaming el 25 de diciembre vía AnimeBox. La tripulación de Luffy llega a Gran Tesoro, ciudad-barco tipo Las Vegas, y se une para dar un gran golpe."
     },
     {
       "id": "074254b03a",
@@ -143,35 +234,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T07:11:00-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "56241d135f",
-      "titulo": "\"Sin ellos, tu suscripción no vale una mierda\". Game Pass factura 5.000 millones de dólares, pero los creadores se llevan las migajas",
-      "bajada": "Imaginad que tenéis un videojuego entre manos y que mañana, antes de su estreno, Microsoft os ofreciese la posibilidad de recuperar todo el dinero invertido en su desarrollo antes siquiera de vender…",
-      "url": "https://www.3djuegos.com/pc/noticias/ellos-tu-suscripcion-no-vale-mierda-game-pass-factura-5-000-millones-dolares-creadores-se-llevan-migajas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T06:30:27-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3c31b71a2e",
-      "titulo": "El consejo de Imperial Brands, dispuesto a recomendar la última oferta de Altria y Japan Tobacco",
-      "bajada": "El plazo para formalizar una oferta en firme se amplía hasta el próximo 15 de enero. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/24/consejo-imperial-brands-dispuesto-recomendar-ultima-oferta-altria-japan-tobacco.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T07:24:45-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -186,22 +249,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T15:12:35-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c26799cf27",
-      "titulo": "¿Quién es la persona más rica en cripto? La respuesta depende de quién cuente",
-      "bajada": "Las 2 personas más ricas del mundo cripto construyeron sus fortunas en empresas en las que la mayoría de los inversores no pueden invertir. El fundador de Binance, Changpeng Zhao (CZ), y el…",
-      "url": "https://es.beincrypto.com/lista-ricos-cripto-propietarios-binance-tether/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T06:00:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El dólar cerró en $1.015,50 el 24 de diciembre, con alza de $2 antes del feriado. En la semana sumó $5,90 y cortó dos semanas de baja."
     },
     {
       "id": "8a4846dd64",
@@ -212,9 +262,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T06:00:27-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En 1882, Edward H. Johnson, ligado a Edison, instaló en Nueva York un árbol con 80 bombillas de colores, considerado el primero iluminado con electricidad, para promover el negocio eléctrico."
     },
     {
       "id": "eb1417b138",
@@ -225,64 +275,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T06:00:27-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Salou y Benidorm tienen 12 hoteles cada una en el programa del Imserso. Los hoteleros ven insuficiente la tarifa por pensionista, pero valoran que alarga la temporada y mantiene empleo."
     },
     {
-      "id": "7bc2ad7838",
-      "titulo": "Acciones mundiales suben en la antesala de Navidad tras extensión de la tregua comercial entre EE.UU. y China",
-      "bajada": "El índice global MSCI ACWI avanza y los futuros de Wall Street apuntan a una apertura positiva, en una sesión más corta por Navidad. En la Bolsa de Santiago, el IPSA viene de cerrar prácticamente…",
-      "url": "https://www.latercera.com/pulso/noticia/acciones-mundiales-navidad-extension-de-tregua-comercial-eeuu-china/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "DW Español"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T07:47:53-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Las bolsas mundiales suben antes de Navidad tras extender EE.UU. y China su tregua comercial por seis meses. El MSCI ACWI sube 0,2% y el IPSA cerró casi plano."
-    },
-    {
-      "id": "61fd812b0c",
-      "titulo": "Por qué el dólar no tocaría el techo de la banda en 2027 y los bonos que recomienda Facimex",
-      "bajada": "Adrián Yarde Buller, economista jefe de la sociedad de bolsa, habló con Bloomberg Línea en La Estrategia del Día Argentina sobre tasas, reservas, riesgo electoral y cómo armar una cartera según el…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/por-que-el-dolar-no-tocaria-el-techo-de-la-banda-en-2027-y-los-bonos-que-recomienda-facimex/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T05:00:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "cec425685a",
-      "titulo": "Pesaban casi 4 kilos, se forjaron en Toledo y por poco no provocan una desgracia. La historia de las espadas de Conan el Bárbaro",
-      "bajada": "De chaval pasé mucho tiempo meditando sobre el enigma del acero. Para quien no la tenga fresca, Conan el bárbaro (Conan the Barbarian, 1982) arranca con el padre del protagonista contándole a su…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/pesaban-casi-4-kilos-se-forjaron-toledo-poco-no-provocan-desgracia-historia-espadas-conan-barbaro",
+      "id": "56241d135f",
+      "titulo": "\"Sin ellos, tu suscripción no vale una mierda\". Game Pass factura 5.000 millones de dólares, pero los creadores se llevan las migajas",
+      "bajada": "Imaginad que tenéis un videojuego entre manos y que mañana, antes de su estreno, Microsoft os ofreciese la posibilidad de recuperar todo el dinero invertido en su desarrollo antes siquiera de vender…",
+      "url": "https://www.3djuegos.com/pc/noticias/ellos-tu-suscripcion-no-vale-mierda-game-pass-factura-5-000-millones-dolares-creadores-se-llevan-migajas",
       "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-25T05:46:29-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "09487c6827",
-      "titulo": "Vicente Vallés, 63 años, sobre la mili: “Allí aprendí a conducir camiones. Sabía conducir coches porque me saqué el carné a la primera a los 18”",
-      "bajada": "A Vicente Vallés le resulta algo difícil ser copiloto. Cuando entra en un taxi, tiene deseos de ofrecerse para conducir. Esta anécdota fue contada por el periodista en su conversación con Josemi…",
-      "url": "https://www.genbeta.com/celebrities/vicente-valles-63-anos-mili-alli-aprendi-a-conducir-camiones-sabia-conducir-coches-porque-me-saque-carne-a-primera-a-18",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-25T05:00:26-03:00",
+      "publicado": "2026-12-25T06:30:27-03:00",
       "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Game Pass facturó 5.000 millones de dólares en el ejercicio 2025, pero críticos como Pete Hines cuestionan que los desarrolladores reciban una parte justa. Proponen pagos iniciales garantizados."
     },
     {
       "id": "cdf139118d",
@@ -301,6 +309,45 @@
       "resumen": ""
     },
     {
+      "id": "c26799cf27",
+      "titulo": "¿Quién es la persona más rica en cripto? La respuesta depende de quién cuente",
+      "bajada": "Las 2 personas más ricas del mundo cripto construyeron sus fortunas en empresas en las que la mayoría de los inversores no pueden invertir. El fundador de Binance, Changpeng Zhao (CZ), y el…",
+      "url": "https://es.beincrypto.com/lista-ricos-cripto-propietarios-binance-tether/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-25T06:00:00-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "61fd812b0c",
+      "titulo": "Por qué el dólar no tocaría el techo de la banda en 2027 y los bonos que recomienda Facimex",
+      "bajada": "Adrián Yarde Buller, economista jefe de la sociedad de bolsa, habló con Bloomberg Línea en La Estrategia del Día Argentina sobre tasas, reservas, riesgo electoral y cómo armar una cartera según el…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/por-que-el-dolar-no-tocaria-el-techo-de-la-banda-en-2027-y-los-bonos-que-recomienda-facimex/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T05:00:00-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
+    },
+    {
+      "id": "cec425685a",
+      "titulo": "Pesaban casi 4 kilos, se forjaron en Toledo y por poco no provocan una desgracia. La historia de las espadas de Conan el Bárbaro",
+      "bajada": "De chaval pasé mucho tiempo meditando sobre el enigma del acero. Para quien no la tenga fresca, Conan el bárbaro (Conan the Barbarian, 1982) arranca con el padre del protagonista contándole a su…",
+      "url": "https://www.3djuegos.com/tv-series/noticias/pesaban-casi-4-kilos-se-forjaron-toledo-poco-no-provocan-desgracia-historia-espadas-conan-barbaro",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T05:46:29-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Las espadas de Conan el Bárbaro (1982) pesaban entre 2,9 y 3,9 kilos, por lo que en las peleas se usaron copias de fibra de vidrio. Una réplica de acero, hecha en Toledo, se vendió en 176.400 dólares."
+    },
+    {
       "id": "bf259e4185",
       "titulo": "Bitcoin recupera los 50,000 dólares en el esperado rally de Santa: ¿56,000 dólares es el siguiente objetivo?",
       "bajada": "Bitcoin superó los 50,000 dólares en la víspera de Navidad, reavivando las esperanzas de que el tan esperado rally de Santa Claus está llegando a los mercados cripto en todo el mundo para los…",
@@ -309,20 +356,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T04:59:17-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "7ae2031ad4",
-      "titulo": "El S&P 500 podría caer un 15% hasta su mínimo de marzo, advierte un estratega de Wall Street",
-      "bajada": "Las acciones cierran 2026 con un rally navideño, pero una estratega de Wall Street está mirando hacia atrás a marzo. Mary Ann Bartels de Sanctuary Wealth está preocupada de que el S&P 500 pueda…",
-      "url": "https://es.beincrypto.com/sp-500-reprueba-minimo-marzo-repunte/",
-      "fuente": "BeInCrypto",
+      "id": "a54549fd70",
+      "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
+      "bajada": "José María Pacheco recupera la mayoría del capital de la firma de ‘call center’ ocho años después de venderla al fondo británico ICG",
+      "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T05:00:00-03:00",
-      "puntaje": 53,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T07:17:37-03:00",
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -335,22 +382,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T05:00:26-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5fe0ad0f76",
-      "titulo": "Bethesda quitó la mecánica más odiada de Fallout 3 y New Vegas en Fallout 4, pero los jugadores la recuperaron para seguir sufriendo",
-      "bajada": "Cuando Bethesda dio el salto a Fallout 4 , tomó una decisión que fue debatida y celebrada a partes iguales: eliminar el desgaste de las armas y las armaduras de Fallout 3 y Fallout: New Vegas , una…",
-      "url": "https://www.vidaextra.com/rpg/bethesda-quito-mecanica-odiada-fallout-3-new-vegas-fallout-4-jugadores-recuperaron-para-seguir-sufriendo",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T05:00:26-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El diseñador de sonido de God of War Ragnarök grabó el latido de su hija durante el embarazo de su pareja, lo ralentizó y lo usó como el ritmo parecido a un tambor de la Chispa del Mundo."
     },
     {
       "id": "81774393a7",
@@ -361,9 +395,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T05:00:26-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Vengadores: Doomsday y Dune: Parte Tres sumaron 13,4 millones de euros en España el último fin de semana de 2026. El 25 llegan Puedes verlo todo y Jumanji: Mundo abierto."
     },
     {
       "id": "49ea8a6410",
@@ -374,7 +408,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T05:09:00-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -387,46 +421,33 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T03:19:15-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "e418d2af69",
-      "titulo": "El regreso de uno de los mejores JRPG de la historia preocupa a los jugadores. La culpa la tiene un juego que arrasó en Metacritic",
-      "bajada": "El lanzamiento de Tales of Arise marcó un antes y un después para una de las sagas más importantes de la historia del JRPG. Y no es solo porque el juego terminase convirtiéndose en la entrega más…",
-      "url": "https://www.3djuegos.com/juegos/tales-of-the-abyss-reprise/noticias/regreso-uno-mejores-jrpg-historia-preocupa-a-jugadores-culpa-tiene-juego-que-arraso-metacritic",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T04:30:32-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4c828c3484",
-      "titulo": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
+      "id": "44acc15ab3",
+      "titulo": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-25T02:31:50-03:00",
-      "puntaje": 49,
+      "publicado": "2026-12-25T02:38:58-03:00",
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "f620c16c0b",
-      "titulo": "¿Por qué sube hoy la acción de Japan Tobacco?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
-      "fuente": "Investing.com",
+      "id": "ba6bb4e4bc",
+      "titulo": "Los fans de 'Star Wars' odian 'El ascenso de Skywalker', pero George Lucas se arrepiente de otra película de la saga estrenada hace 47 años",
+      "bajada": "Es, posiblemente, la entrega más demencial de cualquier saga de ciencia ficción jamás hecha, pero hay que tenerle cariño",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237143/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T02:33:21-03:00",
-      "puntaje": 49,
+      "categoria": "cine",
+      "publicado": "2026-12-25T04:30:00-03:00",
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -439,20 +460,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1a232acaeb",
-      "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
-      "bajada": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
-      "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -465,33 +473,33 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "a996a85263",
-      "titulo": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
-      "bajada": "El FMI y la Cepal anticipan una aceleración moderada de la economía regional en 2027. Guyana y Venezuela liderarían el crecimiento, mientras que Cuba seguiría en contracción.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
-      "fuente": "Bloomberg Línea",
+      "id": "4c828c3484",
+      "titulo": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T02:00:00-03:00",
-      "puntaje": 48,
+      "categoria": "acciones",
+      "publicado": "2026-12-25T02:31:50-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "1c48e14fe0",
-      "titulo": "La competencia de los coches eléctricos chinos alcanza también a las marcas de alta gama",
-      "bajada": "Un análisis de Scope Ratings advierte de que empresas como Audi, BMW o Mercedes-Benz pierden la ventaja tecnológica que les otorgaban los motores de combustión, lo que amenaza su rentabilidad",
-      "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
-      "fuente": "El País",
+      "id": "f620c16c0b",
+      "titulo": "¿Por qué sube hoy la acción de Japan Tobacco?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T01:15:00-03:00",
-      "puntaje": 47,
+      "categoria": "acciones",
+      "publicado": "2026-12-25T02:33:21-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -504,7 +512,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -517,7 +525,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "La comisión de Constitución del Senado despachó a sala un proyecto que quita a los jueces ordenar notificaciones vía Carabineros. Vodanovic buscará revertir en sala el artículo del domicilio digital."
     },
@@ -530,7 +538,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
     },
@@ -543,7 +551,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:32:20-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
     },
@@ -556,9 +564,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:46:34-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
+    },
+    {
+      "id": "ddd13ea25d",
+      "titulo": "Brazo minero del grupo Luksic presenta plan de sondajes de prospección para su proyecto Los Volcanes por US$250 millones",
+      "bajada": "“Corresponde a una actividad, cuyo objetivo es realizar sondajes que permitan reducir las incertidumbres geológicas y evaluar el potencial de mineralización del sector”, explicó Antofagasta Minerals.",
+      "url": "https://www.latercera.com/pulso/noticia/barzo-minero-del-grupo-luksic-presenta-plan-de-sondajes-de-prospeccion-para-su-proyecto-los-volcanes-por-us250-millones/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T16:53:35-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "ecd44aaf27",
@@ -569,7 +590,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:28:54-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Según Forum, la antigüedad promedio del parque automotor subió de 10 a 12,8 años entre 2017 y 2025, mientras las ventas de autos nuevos se estancan en torno a 300 mil al año."
     },
@@ -582,22 +603,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:29:46-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Vertidos de Los Bronces al Mapocho obligaron a cerrar 19 bocatomas de riego. La Región Metropolitana aporta cerca del 27% de las hortalizas del país y podrían subir los precios."
-    },
-    {
-      "id": "94af810cf5",
-      "titulo": "Alexis Bledel (45 años): \"Mis padres no hablaban nada de inglés así que realmente estuve como en una burbuja latina cuando estudié\"",
-      "bajada": "La protagonista de 'Las chicas Gilmore' no lo tuvo fácil al llegar a Estados Unidos, pero claramente acabó sobreponiéndose, y se convirtió en uno de los iconos más grandes de la historia de la…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238793/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T18:00:00-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": "Bledel creció en Houston en un hogar donde solo se hablaba español y aprendió inglés al entrar a la escuela. En 2026 volvió al cine con Ponderosa, su primera película desde 2019."
     },
     {
       "id": "6c1a6d5612",
