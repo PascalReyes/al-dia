@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-24T23:21:21-03:00",
+  "actualizado": "2026-12-24T23:59:09-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -15,7 +15,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T16:20:27-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -30,7 +30,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T09:48:00-03:00",
-      "puntaje": 70,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -46,7 +46,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T07:47:53-03:00",
-      "puntaje": 69,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Las bolsas mundiales suben antes de Navidad tras extender EE.UU. y China su tregua comercial por seis meses. El MSCI ACWI sube 0,2% y el IPSA cerró casi plano."
     },
@@ -62,7 +62,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T10:57:49-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -78,7 +78,23 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T12:02:58-03:00",
-      "puntaje": 62,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a7b183c24c",
+      "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "bajada": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a desconfiar de…",
+      "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "Xataka",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T10:06:22-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -91,24 +107,9 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T22:00:20-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": "Venezuela no ha tenido elecciones un año tras la captura de Maduro. Delcy Rodríguez prioriza la economía; la oposición exige comicios en 2027 y EE.UU. da señales mixtas."
-    },
-    {
-      "id": "e48cae696b",
-      "titulo": "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en la Franja”",
-      "bajada": "Los 500 cristianos que quedan en la Franja se preparan para celebrar su cuarta Navidad en medio de las ruinas y la incertidumbre",
-      "url": "https://elpais.com/internacional/2026-12-24/gabriel-romanelli-parroco-de-gaza-no-hay-horizonte-de-esperanza-en-gaza.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T01:30:01-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Venezuela no ha tenido elecciones un año tras la captura de Maduro. Delcy Rodríguez prioriza la economía; la oposición exige comicios en 2027 y EE.UU. da señales mixtas."
     },
     {
       "id": "739291962c",
@@ -119,7 +120,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T21:30:53-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": true,
       "resumen": ""
     },
@@ -132,7 +133,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T20:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": true,
       "resumen": "Pemex busca un socio privado para una biorrefinería de combustible de aviación de unos 5.000 barriles diarios en Veracruz. Podría concretarse hacia 2027, aunque convencer a empresas será difícil."
     },
@@ -145,7 +146,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T19:15:37-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": true,
       "resumen": "Citi subió su precio objetivo de Celsius de 40 a 48 dólares y mantiene compra. La acción cae cerca de 25% en 2026; espera que las ventas repunten desde marzo de 2027 y los márgenes mejoren después."
     },
@@ -160,8 +161,23 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-24T01:30:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f53a4926cf",
+      "titulo": "Gobierno se querella por Ley de Seguridad del Estado contra Anglo American por contaminación de agua y aconseja no consumir y vender lechugas regadas por el río Mapocho",
+      "bajada": "El ministro de Minería, Daniel Mas, informó que “en las últimas 24 horas no hemos tenido vertimientos. La faena hoy está en posición de estabilidad”.",
+      "url": "http://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T15:56:45-03:00",
+      "puntaje": 47,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -173,7 +189,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:28:54-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Según Forum, la antigüedad promedio del parque automotor subió de 10 a 12,8 años entre 2017 y 2025, mientras las ventas de autos nuevos se estancan en torno a 300 mil al año."
     },
@@ -186,22 +202,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T17:29:46-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Vertidos de Los Bronces al Mapocho obligaron a cerrar 19 bocatomas de riego. La Región Metropolitana aporta cerca del 27% de las hortalizas del país y podrían subir los precios."
-    },
-    {
-      "id": "02fc8ba942",
-      "titulo": "Los proyectos del exdueño de Le Fournil para 2027: “Cantina Ceacheí”, “Vecino” y “Bar La Coctelera”",
-      "bajada": "Tras concretar su salida de Krossbar en 2026, y amortiguar el impacto gracias al fuerte crecimiento de la familia Lautaro, Jérôme Reynes proyecta para 2027 un ambicioso plan de expansión.",
-      "url": "https://www.latercera.com/pulso/noticia/los-proyectos-del-exdueno-de-le-fournil-para-2027-cantina-ceachei-vecino-y-bar-la-coctelera/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T17:30:35-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Jérôme Reynes prepara para 2027 tres locales: Cantina Ceacheí (cocina chilena), Vecino (centro cultural con conciertos) y Bar La Coctelera, además de un Wine Garden en Bocanáriz."
     },
     {
       "id": "c3577a5ef0",
@@ -212,7 +215,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -225,7 +228,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:46:34-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
     },
@@ -238,7 +241,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La comisión de Constitución del Senado despachó a sala un proyecto que quita a los jueces ordenar notificaciones vía Carabineros. Vodanovic buscará revertir en sala el artículo del domicilio digital."
     },
@@ -251,7 +254,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:30:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
     },
@@ -264,22 +267,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T13:32:20-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
-    },
-    {
-      "id": "94af810cf5",
-      "titulo": "Alexis Bledel (45 años): \"Mis padres no hablaban nada de inglés así que realmente estuve como en una burbuja latina cuando estudié\"",
-      "bajada": "La protagonista de 'Las chicas Gilmore' no lo tuvo fácil al llegar a Estados Unidos, pero claramente acabó sobreponiéndose, y se convirtió en uno de los iconos más grandes de la historia de la…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238793/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-24T18:00:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Bledel creció en Houston en un hogar donde solo se hablaba español y aprendió inglés al entrar a la escuela. En 2026 volvió al cine con Ponderosa, su primera película desde 2019."
     },
     {
       "id": "9f895999a2",
@@ -290,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T15:37:48-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -303,9 +293,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T17:00:21-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Siete de las diez mayores criptomonedas subieron. Pump.fun lideró con +6,75 % y Bitcoin avanzó 2,29 %, hasta unos 45.144 euros."
+    },
+    {
+      "id": "94af810cf5",
+      "titulo": "Alexis Bledel (45 años): \"Mis padres no hablaban nada de inglés así que realmente estuve como en una burbuja latina cuando estudié\"",
+      "bajada": "La protagonista de 'Las chicas Gilmore' no lo tuvo fácil al llegar a Estados Unidos, pero claramente acabó sobreponiéndose, y se convirtió en uno de los iconos más grandes de la historia de la…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238793/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-24T18:00:00-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "Bledel creció en Houston en un hogar donde solo se hablaba español y aprendió inglés al entrar a la escuela. En 2026 volvió al cine con Ponderosa, su primera película desde 2019."
     },
     {
       "id": "86d61e26d5",
@@ -316,7 +319,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-24T14:07:12-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Las acciones de WhiteFiber cayeron cerca de 10 % tras anticipar ingresos de nube muy bajo lo previsto y recortar su gasto de capital en ese negocio."
     },
@@ -329,7 +332,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "En EE.UU. el botón de cerrar puertas no opera desde hace unos 30 años: la ley ADA exige un tiempo mínimo de apertura. Se mantiene porque da sensación de control al usuario."
     },
@@ -342,7 +345,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El Shinkansen enfrenta la nieve con aspersores junto a las vías y agua caliente en algunas líneas. En el Tokaido se reduce la velocidad durante nevadas para evitar daños por caída de hielo."
     },
@@ -355,7 +358,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T16:39:09-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -368,35 +371,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T17:00:29-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "La redacción repasa un 2026 con grandes lanzamientos y cierres de estudios, celebra sus 21 años y agradece a sus lectores."
     },
     {
-      "id": "ad2852757b",
-      "titulo": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
-      "fuente": "Investing.com",
+      "id": "c0f8b1c5e1",
+      "titulo": "Los regalos que dejan los mercados debajo del árbol de Navidad y cómo aprovecharlos en 2027",
+      "bajada": "Desde acciones que subieron más de un 600% hasta oportunidades en renta fija que no se veían en décadas, los mercados dejaron varias sorpresas bajo el árbol de Navidad.",
+      "url": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-24T14:39:07-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-24T14:00:00-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": "Orange y Morrison firmaron los acuerdos para una empresa conjunta 50/50 con cinco centros de datos en Francia. Se espera cerrarla en el primer semestre de 2027."
-    },
-    {
-      "id": "84007421c0",
-      "titulo": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-24T14:39:12-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Ford ahora advierte que gases tóxicos pueden entrar a la cabina en marcha. Amplía el retiro de unos 704.000 Escape y Bronco Sport por una soldadura agrietada."
+      "resumen": ""
     },
     {
       "id": "6c1a6d5612",
@@ -412,6 +402,19 @@
       "resumen": "X-Humanoid, en Pekín, mostró una línea piloto donde humanoides completan siete operaciones de montaje de otros humanoides. Su directivo admite que la producción masiva aún está lejos."
     },
     {
+      "id": "ad2852757b",
+      "titulo": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-24T14:39:07-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Orange y Morrison firmaron los acuerdos para una empresa conjunta 50/50 con cinco centros de datos en Francia. Se espera cerrarla en el primer semestre de 2027."
+    },
+    {
       "id": "444086deef",
       "titulo": "Aparta, Rudolph, que llegan los ciervos que brillan de verdad",
       "bajada": "¡Piensa en renos brillantes! Lo más probable es que te haya venido a la mente Rudolph, el reno de Papá Noel cuya nariz roja brilla sin parar. Pero Rudolph es un reno mágico. Cuando eres un animal…",
@@ -420,7 +423,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Investigadores de la Universidad de Georgia hallaron que el ciervo de cola blanca brilla bajo luz ultravioleta en la cola y glándulas. Aún no se sabe por qué: ¿pareja o seguirse al huir?"
     },
@@ -433,7 +436,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T15:00:30-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "El gasto navideño en panettone en España llegó a unos 45 millones de euros en 2025, 39 % más que en 2022, aunque el roscón sigue arriba con 63 millones."
     },
@@ -446,7 +449,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-24T15:20:39-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Desde 2027, plataformas que operen con criptoactivos en Argentina deberán recopilar y compartir datos de clientes con la ARCA, según una nueva resolución."
     },
@@ -459,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-24T15:30:29-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "En 1996 SEGA regaló la demo Christmas NiGHTS, que cambiaba según la fecha: en diciembre decoraba el mundo con motivos navideños y sumaba un minijuego para desbloquear a Sonic."
     },
@@ -472,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T16:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Penélope Cruz dedicó su Goya a Goya Toledo, amiga hace más de 30 años, y destacó su trabajo en Los años desnudos. Toledo tiene tres nominaciones y nunca ha ganado el premio."
     },
@@ -485,7 +488,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T16:00:27-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "El autor revisó la película y cree que sus efectos han envejecido mal; con 170 millones de presupuesto, la serie de HBO tiene margen para superarla, aunque aún no hay críticas."
     },
@@ -498,35 +501,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-24T14:00:32-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Una sociedad histórica halló en el lago Superior la goleta Tom Boy, hundida en 1880 con unos 2.000 barriles de pólvora, mientras buscaba un caza F-101 perdido en 1962."
-    },
-    {
-      "id": "2ceee8b2d4",
-      "titulo": "Explicar qué hacía único a Super Smash Bros. fue una pesadilla para Sakurai, porque quiso que fuera diferente de Street Fighter",
-      "bajada": "La idea de juntar a personajes como Mario, Link, Samus y Pikachu para que se diesen de tortas en un juego de lucha era algo completamente diferente a cualquier otra cosa que había desarrollado…",
-      "url": "https://www.vidaextra.com/accion/explicar-que-unico-a-super-smash-bros-fue-pesadilla-para-sakurai-porque-quiso-que-fuera-diferente-street-fighter",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-24T15:00:30-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Sakurai cuenta que presentar el primer Smash Bros. para Nintendo 64 fue difícil, porque se alejaba de la lucha clásica y a jugadores y equipo les costó entenderlo."
-    },
-    {
-      "id": "8b5475d327",
-      "titulo": "Conoce a los ganadores de los BeInCrypto Traders' Choice Awards 2026",
-      "bajada": "Las clasificaciones de los exchanges suelen centrarse en el volumen de trading, la liquidez y las comisiones. Aunque todos son métricas útiles, nos dicen muy poco sobre cómo se comporta una…",
-      "url": "https://es.beincrypto.com/conoce-a-los-ganadores-de-los-premios-eleccion-de-traders-beincrypto-2026/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-24T13:43:59-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Una sociedad histórica halló en el lago Superior la goleta Tom Boy, hundida en 1880 con unos 2.000 barriles de pólvora, mientras buscaba un caza F-101 perdido en 1962."
     },
     {
       "id": "ba6dcc5866",
@@ -542,17 +519,43 @@
       "resumen": "Hoshin Engi, manga de 1996, tendrá un roguelike llamado Re:surrection para PC, PS5 y Switch en 2027. Kikunosuke Toya, voz de Denji, será el protagonista."
     },
     {
-      "id": "206c9d455a",
-      "titulo": "Puedes conseguir gratis uno de los mejores JRPG de la última década como regalo de Navidad, pero debes darte prisa: tienes 24 horas",
-      "bajada": "Ya hace varios años que Epic Games comenzó con su tradición de regalarnos un juego gratis cada día durante las Navidades, y tenemos bastante claro cómo suele trabajar la compañía. La lógica, hay que…",
-      "url": "https://www.3djuegos.com/juegos/sea-of-stars/noticias/puedes-conseguir-gratis-uno-mejores-jrpg-ultima-decada-como-regalo-navidad-debes-darte-prisa-tienes-24-horas",
-      "fuente": "3DJuegos",
+      "id": "2ceee8b2d4",
+      "titulo": "Explicar qué hacía único a Super Smash Bros. fue una pesadilla para Sakurai, porque quiso que fuera diferente de Street Fighter",
+      "bajada": "La idea de juntar a personajes como Mario, Link, Samus y Pikachu para que se diesen de tortas en un juego de lucha era algo completamente diferente a cualquier otra cosa que había desarrollado…",
+      "url": "https://www.vidaextra.com/accion/explicar-que-unico-a-super-smash-bros-fue-pesadilla-para-sakurai-porque-quiso-que-fuera-diferente-street-fighter",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-24T13:46:27-03:00",
+      "publicado": "2026-12-24T15:00:30-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Sakurai cuenta que presentar el primer Smash Bros. para Nintendo 64 fue difícil, porque se alejaba de la lucha clásica y a jugadores y equipo les costó entenderlo."
+    },
+    {
+      "id": "5658fbd8f7",
+      "titulo": "EE. UU. finalmente concreta cómo se regularán las stablecoins bajo la ley Genius",
+      "bajada": "No todos los emisores tendrán que acudir al regulador federal: el nuevo marco abre una vía para operar bajo supervisión estatal. La nota EE. UU. finalmente concreta cómo se regularán las stablecoins…",
+      "url": "https://www.criptonoticias.com/regulacion/ee-uu-finalmente-concreta-como-se-regularan-stablecoins/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-24T13:28:18-03:00",
       "puntaje": 37,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "a03fc94b62",
+      "titulo": "Aire acondicionado en lugar de la carcasa del PC: un YouTuber reconstruye su PC Gaming y la GPU se enfría 30 grados Celsius",
+      "bajada": "Cuando el youtuber TrashBench publica un nuevo vídeo , suele tratar sobre experimentos de refrigeración bastante curiosos. El pasado octubre, por ejemplo, el australiano reconvirtió la unidad…",
+      "url": "https://www.vidaextra.com/pc/aire-acondicionado-lugar-carcasa-pc-youtuber-reconstruye-su-pc-gaming-gpu-se-enfria-30-grados-celsius",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-24T14:00:33-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": "El youtuber TrashBench metió un PC con i9-14900K y RTX 3080 en un aire acondicionado: la GPU bajó unos 30 °C, pero el rendimiento en juegos subió solo cerca de un 5 %."
     },
     {
       "id": "57c56d61d1",
@@ -563,7 +566,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Guillermo del Toro iba a dirigir El Hobbit en dos películas, pero la crisis financiera de MGM frenó el proyecto y lo dejó en 2010. Dice que fue su decisión más difícil, pero sin resentimiento."
     },
@@ -576,22 +579,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-24T14:30:28-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "Jon Hamm contó que los cigarrillos de hierbas usados en Mad Men le dañaron la voz y que en 2013 se operó de un pólipo en una cuerda vocal, aunque admite que no puede atribuirlo a una sola causa."
-    },
-    {
-      "id": "006d86d972",
-      "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
-      "bajada": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-24T17:00:00-03:00",
       "puntaje": 36,
       "destacada": false,
-      "resumen": "Producción récord de 981.000 barriles diarios en octubre y más de US$101.000 millones aprobados bajo el RIGI; para 2027 se proyecta subir ~39% las exportaciones de crudo."
+      "resumen": "Jon Hamm contó que los cigarrillos de hierbas usados en Mad Men le dañaron la voz y que en 2013 se operó de un pólipo en una cuerda vocal, aunque admite que no puede atribuirlo a una sola causa."
     },
     {
       "id": "f0afb53e93",
@@ -605,6 +595,19 @@
       "puntaje": 35,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "006d86d972",
+      "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
+      "bajada": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-24T17:00:00-03:00",
+      "puntaje": 35,
+      "destacada": false,
+      "resumen": "Producción récord de 981.000 barriles diarios en octubre y más de US$101.000 millones aprobados bajo el RIGI; para 2027 se proyecta subir ~39% las exportaciones de crudo."
     },
     {
       "id": "0849de5c18",
