@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T10:21:21-03:00",
+  "actualizado": "2026-12-25T11:21:39-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "e81f384268",
+      "titulo": "León XIV espera que la \"paz de la Navidad\" se extienda por el mundo",
+      "bajada": "El papa inauguró la Navidad, su segunda como papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basílica de San Pedro.",
+      "url": "https://www.dw.com/es/león-xiv-espera-que-la-paz-de-la-navidad-se-extienda-por-el-mundo/a-80293702?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-24T21:01:00-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "42002a3fc8",
       "titulo": "Los Bronces perdería unos US$ 180 millones de ingresos por cada mes paralizado",
@@ -15,9 +30,61 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T12:08:11-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Anglo American suspendió Los Bronces 15 días hábiles tras orden de autoridades. Cada mes parado restaría unas 15 mil toneladas de cobre, cerca de US$ 179 millones en ingresos."
+    },
+    {
+      "id": "502ab4c7a6",
+      "titulo": "Gobierno monitorea eliminación de lechugas de 36 productores que regaron con agua del Mapocho",
+      "bajada": "El Ministerio de Agricultura comunicó esta jornada que realiza labores de monitoreo con 36 productores de lechuga para identificar y certificar los productos regados con aguas del río Mapocho, de…",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-monitorea-eliminacion-de-lechugas-de-36-productores-que-regaron/2026-12-25/103951.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-25T10:39:51-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1ec19cb250",
+      "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
+      "bajada": "El presidente finlandés, Alexander Stubb, aseguró que el “riesgo de una escalada no deliberada” es real. El misil, un Kh-101, fue abatido por aviones F-18.",
+      "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T10:58:00-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ae22d62248",
+      "titulo": "En directo: El jefe de la OTAN califica la violación del espacio aéreo de Finlandia de \"peligrosa\"",
+      "bajada": "El jefe de la OTAN, Mark Rutte, dijo el viernes que la alianza se solidariza con Finlandia, que acusó a Rusia de violar su espacio aéreo con un misil a principios de esta semana. Rutte habló después…",
+      "url": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T10:34:02-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4a37e988a0",
+      "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
+      "bajada": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las…",
+      "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-25T11:00:27-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "c3577a5ef0",
@@ -28,7 +95,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-24T12:43:13-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c02d4d2dee",
+      "titulo": "Subida de pensiones 2027: así queda la tabla con las cuantías para la pensión",
+      "bajada": "Un jubilado que actualmente cobra 1.500 euros de pensión recibirá 52,50 euros más en cada paga a partir de enero. El Gobierno ha aprobado la revalorización de las pensiones para 2027 y, tras…",
+      "url": "https://www.genbeta.com/pensiones/subida-pensiones-2027-asi-queda-tabla-cuantias-para-pension",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-25T11:00:27-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -41,7 +121,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T09:31:34-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d89e0819b0",
+      "titulo": "En 1993 alguien utilizó una foto en un programa de diseño 3D. Aquello provocó que terminase en todos tus juegos favoritos",
+      "bajada": "Que al empezar una partida a Banjo-Kazooie te topases de lleno con un pedazo del cementerio de Mortal Kombat 3 estaba lejos de ser una casualidad, pero como ya habrás imaginado tampoco era algo…",
+      "url": "https://www.3djuegos.com/playstation/noticias/1993-alguien-utilizo-foto-programa-diseno-3d-aquello-provoco-que-terminase-todos-tus-juegos-favoritos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T11:00:27-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -54,8 +147,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T09:03:36-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -67,8 +160,21 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
+    },
+    {
+      "id": "884afcb57b",
+      "titulo": "Steve Rogers no ve la tele. Al menos, 'Vengadores: Doomsday' me ha dejado con esa sensación con uno de sus mayores giros argumentales que ni siquiera sus directores entienden",
+      "bajada": "Tras la despedida a Tony Stark en ' Vengadores: Endgame ', parecía que Robert Downey Jr . había dejado para siempre en Universo Cinematográfico de Marvel. Pero entonces en Marvel Studios pegaron un…",
+      "url": "https://www.espinof.com/directores-y-guionistas/steve-rogers-no-ve-tele-al-vengadores-doomsday-me-ha-dejado-esa-sensacion-uno-sus-mayores-giros-argumentales-que-siquiera-sus-directores-entienden",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T11:00:27-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -80,9 +186,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T10:00:31-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El filósofo Antonio Diéguez sostiene que la responsabilidad ante la IA recae en personas y empresas, y advierte que frenar modelos también podría limitar a rivales chinos y de código abierto."
     },
     {
       "id": "0c2eb3142a",
@@ -93,9 +199,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T10:00:31-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El centro comercial Alerce Park Aranjuez, con inversión de 45 millones de euros, abrió con todos sus locales arrendados y prevé más de 350 empleos directos; incluye Decathlon, Kiabi y Lidl."
     },
     {
       "id": "f3d31d1597",
@@ -106,21 +212,21 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T09:30:25-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Discord y Xbox para PC reescriben sus apps de escritorio en Rust. Xbox afirma que su versión preliminar usa hasta 70 % menos memoria, algo valioso mientras la RAM escasea."
     },
     {
-      "id": "a5cadd119a",
-      "titulo": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
-      "bajada": "El borrador, que debe ser ahora revisado por el Parlamento, incluye un importante aumento en el gasto en defensa, que llegará a 13 billones de yenes.",
-      "url": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "9dbd98a799",
+      "titulo": "Cuatro datos clave para invertir en la semana",
+      "bajada": "Información proporcionada por Alberto Rojas, Estratega Senior de Mercados Emergentes en UBS GWM",
+      "url": "http://www.df.cl/senal-df/senales-financieras/cuatro-datos-clave-para-invertir-en-la-semana-7",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T08:05:00-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T11:03:57-03:00",
+      "puntaje": 55,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -132,8 +238,8 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "Raúl Salzone, argentino de 94 años, vende por las tardes los limones de su patio, que fructifica cuatro veces al año. El dinero le ayuda a costar medicamentos e impuestos."
     },
     {
@@ -145,9 +251,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:25-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Ao, deidad que encarna el equilibrio en Dungeons & Dragons, solo ha intervenido tres veces: dividió el mundo en dos, expulsó a los dioses por el robo de las Tablas del Destino y las reescribió."
     },
     {
       "id": "1dc38b6fc7",
@@ -158,35 +264,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:30:26-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a15fb78862",
-      "titulo": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-      "bajada": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar.",
-      "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T07:10:32-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b0898423a1",
-      "titulo": "Rusia reabre el puente de Crimea bajo un “esquema temporal”",
-      "bajada": "Suspendido el tráfico de ferrocarriles, las autoridades rusas usan ahora ese tramo para el paso de vehículos. Hay, sin embargo, numerosas restricciones.",
-      "url": "https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T07:25:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Un modder armó en siete meses una Xbox Series S portátil con pantalla AMOLED de 7 pulgadas. Corrió GTA 6 una hora tras bajar el voltaje del procesador; pesa 870 g y la batería es su límite."
     },
     {
       "id": "7fa978d410",
@@ -197,7 +277,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Analistas del Banco de la República prevén inflación de 5,34% en 2027 y 4% en 2028 en Colombia, sobre la meta de 3%, con tasa de política bajando a 8,76%."
     },
@@ -210,7 +290,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:05:43-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -223,35 +303,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Altman propuso en X una agencia federal en EE. UU. que fije límites de capacidad a los modelos de IA más avanzados. La idea aún no tiene texto legislativo ni plazos."
-    },
-    {
-      "id": "76ebbb15ba",
-      "titulo": "Alguien ha calculado cuánto se está invirtiendo este año en ladrillo en España y se ha encontrado con un récord de 16.300 millones",
-      "bajada": "Al repasar las inversiones inmobiliarias registradas en España entre enero y septiembre, la consultora CBRE se ha encontrado con una sorpresa: ese enorme flujo de activos supera ya los 16.300…",
-      "url": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-25T08:30:29-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Según CBRE, la inversión inmobiliaria en España superó los 16.300 millones de euros entre enero y septiembre, 25% más que el año anterior. Predomina el capital institucional."
-    },
-    {
-      "id": "0b3abcd643",
-      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
-      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
-      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T08:46:26-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Yoko Taro dice que no recibió instrucciones de apuntar a un público concreto y que hizo lo que quería. NieR: Automata supera los 10 millones de unidades vendidas."
     },
     {
       "id": "17bbfd80ab",
@@ -262,22 +316,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Colin Anderson, de DMA Design, defendió las radios con cambio de canal en GTA citando Pulp Fiction. Por falta de presupuesto de licencias, el equipo creó música propia."
-    },
-    {
-      "id": "7b4ecc295e",
-      "titulo": "Vuelve a los cines una de las mejores películas románticas de la historia que también es perfecta para la Navidad",
-      "bajada": "Todos los años tenemos esfuerzos más o menos claros por elaborar un nuevo clásico navideño recurrente para carteleras y plataformas que se sumen a los títulos canónicos de siempre. Es más fácil de…",
-      "url": "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Carol, de Todd Haynes con Cate Blanchett y Rooney Mara, vuelve a cines por tiempo limitado en las fiestas. También está disponible en Amazon Prime Video."
     },
     {
       "id": "17b845f90a",
@@ -288,38 +329,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T08:19:51-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2e692c5759",
-      "titulo": "Una de las mayores agencias de Estados Unidos lleva a Roblox a juicio. Una vez más, el juego es acusado de exponer a los niños a depredadores sexuales",
-      "bajada": "La montaña de denuncias a Roblox no para de crecer y ahora se suma una más al montón. La Comisión Federal de Comercio (FTC por sus siglas en inglés) se ha aliado con los estados de Pensilvania y…",
-      "url": "https://www.3djuegos.com/juegos/roblox/noticias/mayores-agencias-estados-unidos-lleva-a-roblox-a-juicio-vez-juego-acusado-exponer-a-ninos-a-depredadores-sexuales",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T08:00:27-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "La FTC y los estados de Pensilvania y Utah demandan a Roblox y a su CEO por no proteger a los menores ni informar con claridad sobre los riesgos para niños en la plataforma."
-    },
-    {
-      "id": "cdf139118d",
-      "titulo": "El mayor desastre ambiental de Chile en el río que atraviesa Santiago desata la alarma por el consumo de agua y hortalizas",
-      "bajada": "La mina Los Bronces, de la inglesa Anglo American, vierte sustancias tóxicas en el Mapocho, que abastece la capital. La desconfianza hacia las autoridades, que han actuado con lentitud, alimenta las…",
-      "url": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "La Tercera",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T10:57:49-03:00",
       "puntaje": 51,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "0b3abcd643",
+      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
+      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
+      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T08:46:26-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Yoko Taro dice que no recibió instrucciones de apuntar a un público concreto y que hizo lo que quería. NieR: Automata supera los 10 millones de unidades vendidas."
+    },
+    {
+      "id": "7b4ecc295e",
+      "titulo": "Vuelve a los cines una de las mejores películas románticas de la historia que también es perfecta para la Navidad",
+      "bajada": "Todos los años tenemos esfuerzos más o menos claros por elaborar un nuevo clásico navideño recurrente para carteleras y plataformas que se sumen a los títulos canónicos de siempre. Es más fácil de…",
+      "url": "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T09:00:28-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Carol, de Todd Haynes con Cate Blanchett y Rooney Mara, vuelve a cines por tiempo limitado en las fiestas. También está disponible en Amazon Prime Video."
     },
     {
       "id": "1e2fdba34f",
@@ -332,7 +370,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-24T15:12:35-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El dólar cerró en $1.015,50 el 24 de diciembre, con alza de $2 antes del feriado. En la semana sumó $5,90 y cortó dos semanas de baja."
     },
@@ -345,7 +383,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:25:21-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -358,7 +396,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "En 2026 la UE, EE. UU. y Brasil fijaron plazos para regular las criptomonedas. En Europa unas 380 entidades tienen licencia MiCA y desde julio solo ellas pueden operar con clientes."
     },
@@ -371,7 +409,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Bitcoin cae cerca de 50 % en 2026, su segundo año seguido en baja. Su recuperación en 2027 dependería de la seguridad poscuántica, las decisiones de la Fed y la demanda institucional."
     },
@@ -384,7 +422,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T07:00:27-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "One Piece Film: Gold llega al streaming el 25 de diciembre vía AnimeBox. La tripulación de Luffy llega a Gran Tesoro, ciudad-barco tipo Las Vegas, y se une para dar un gran golpe."
     },
@@ -397,7 +435,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T07:11:00-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -410,7 +448,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T05:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
     },
@@ -423,59 +461,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T06:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4a1a1a816d",
-      "titulo": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T03:19:15-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "El Ministerio de Finanzas chino anunció más gasto público en 2027: estímulo al consumo y la inversión, más deuda para gobiernos locales y apoyo a empleo y pensiones."
-    },
-    {
-      "id": "81774393a7",
-      "titulo": "Decimos adiós a 2026 con la mejor película del año y unas cuantas estampidas",
-      "bajada": "Sería ideal que las últimas sorpresas cinematográficas de 2026 las hubiese dado la taquilla y no la parca, que nos ha dejado sin Clint Eastwood a punto de cerrar el curso, pero no ha sido el caso…",
-      "url": "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T05:00:26-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Vengadores: Doomsday y Dune: Parte Tres sumaron 13,4 millones de euros en España el último fin de semana de 2026. El 25 llegan Puedes verlo todo y Jumanji: Mundo abierto."
-    },
-    {
-      "id": "49ea8a6410",
-      "titulo": "Karla Sofía Gascón, sobre ser la próxima chica Bond: \"En realidad, de lo que yo me veo más con el Robert es de mala, de villana\"",
-      "bajada": "La intérprete española, que recibió una nominación al Oscar por su papel en 'Emilia Pérez', habla sobre la posibilidad de interpretar a la próxima 'chica Bond'.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74742132/karla-sofia-gascon-actriz-chica-bond-robert-pattinson-mala-villana/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-25T05:09:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a54549fd70",
-      "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
-      "bajada": "José María Pacheco recupera la mayoría del capital de la firma de ‘call center’ ocho años después de venderla al fondo británico ICG",
-      "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T07:17:37-03:00",
-      "puntaje": 44,
+      "id": "aa2d4c0f19",
+      "titulo": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
+      "bajada": "El Segundo Tribunal Ambiental exigió a la titular de la faena de Los Bronces una serie de acciones de monitoreo tras la crisis que afectó al río Mapocho.",
+      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-24T15:58:33-03:00",
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -490,20 +491,72 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-24T15:05:13-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El S&P 500 subió 0,65 %, pero los chips cayeron tras anunciar Trump que firmará una ley que endurece la venta de chips de IA a China. ASML, AMD y otros bajaron cerca de 1,5 %; Nvidia subió 0,7 %."
+    },
+    {
+      "id": "4a1a1a816d",
+      "titulo": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T03:19:15-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El Ministerio de Finanzas chino anunció más gasto público en 2027: estímulo al consumo y la inversión, más deuda para gobiernos locales y apoyo a empleo y pensiones."
+    },
+    {
+      "id": "81774393a7",
+      "titulo": "Decimos adiós a 2026 con la mejor película del año y unas cuantas estampidas",
+      "bajada": "Sería ideal que las últimas sorpresas cinematográficas de 2026 las hubiese dado la taquilla y no la parca, que nos ha dejado sin Clint Eastwood a punto de cerrar el curso, pero no ha sido el caso…",
+      "url": "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-25T05:00:26-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "Vengadores: Doomsday y Dune: Parte Tres sumaron 13,4 millones de euros en España el último fin de semana de 2026. El 25 llegan Puedes verlo todo y Jumanji: Mundo abierto."
+    },
+    {
+      "id": "ae8771704f",
+      "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
+      "bajada": "Navarra confía en su autogobierno para preservar los límites, mientras Cataluña y el País Vasco estudian alternativas ante la posible derogación por PP y Vox",
+      "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T01:45:01-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "a996a85263",
-      "titulo": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
-      "bajada": "El FMI y la Cepal anticipan una aceleración moderada de la economía regional en 2027. Guyana y Venezuela liderarían el crecimiento, mientras que Cuba seguiría en contracción.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
-      "fuente": "Bloomberg Línea",
+      "id": "faede7c3fd",
+      "titulo": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+      "bajada": "Telefónica, Orange y Vodafone amplían sus catálogos más allá de los móviles como facturación alternativa ante el escaso margen de la conectividad",
+      "url": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
+      "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-25T02:00:00-03:00",
-      "puntaje": 43,
+      "publicado": "2026-12-25T01:45:01-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1a232acaeb",
+      "titulo": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+      "bajada": "CC OO lidera un paro este 25 de diciembre que no respaldan ni UGT ni centrales con las que está en abierto conflicto, como SLT y Fetico",
+      "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T01:45:01-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -516,7 +569,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T02:31:50-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Toyo Engineering subió casi 10% por el temor a restricciones chinas a tierras raras, tras la intención de Trump de endurecer la exportación de chips a China."
     },
@@ -529,22 +582,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T02:33:21-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Japan Tobacco subió 1,3% tras el apoyo de Imperial Brands a la oferta conjunta con Altria por unos 30.200 millones de libras. El plazo máximo es el 15 de enero de 2027."
     },
     {
-      "id": "ae8771704f",
-      "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
-      "bajada": "Navarra confía en su autogobierno para preservar los límites, mientras Cataluña y el País Vasco estudian alternativas ante la posible derogación por PP y Vox",
-      "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
-      "fuente": "El País",
+      "id": "617475e848",
+      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+      "bajada": "En las últimas horas, tanto dirigentes del oficialismo como la oposición han presionado para que el gobierno avance en declarar ese estado de excepción constitucional frente a la crisis ambiental…",
+      "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T01:45:01-03:00",
-      "puntaje": 42,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-24T13:32:20-03:00",
+      "puntaje": 37,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
     },
     {
       "id": "32fb905c1b",
@@ -573,54 +626,15 @@
       "resumen": "Ciclistas protestaron frente a la casa del ministro Quiroz y un detenido hizo rayados. Carabineros reforzará la protección de Quiroz y de la ministra Toledo."
     },
     {
-      "id": "617475e848",
-      "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
-      "bajada": "En las últimas horas, tanto dirigentes del oficialismo como la oposición han presionado para que el gobierno avance en declarar ese estado de excepción constitucional frente a la crisis ambiental…",
-      "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:32:20-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "Parlamentarios, alcaldes y el gobernador RM piden intervenir la faena tras la contaminación del Mapocho. El gobierno está dividido: Salud lo descarta por ahora."
-    },
-    {
-      "id": "42e30577d7",
-      "titulo": "Mas confirma salida de Chile del CEO de Anglo American y condena manifestaciones fuera de la casa de Quiroz",
-      "bajada": "“La policía se personó en el lugar, hay un detenido y hoy día es parte de la investigación del Ministerio Público. Corresponde a todas las instituciones competentes esclarecer lo ocurrido”, señaló…",
-      "url": "https://www.latercera.com/politica/noticia/mas-confirma-salida-de-chile-del-ceo-de-anglo-american-y-condena-manifestaciones-fuera-de-la-casa-de-quiroz/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-24T13:46:34-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "El ministro Mas confirmó que el CEO de Anglo American dejó Chile tras declarar como imputado por el Mapocho. Condenó la protesta frente a la casa del ministro Quiroz, donde hubo un detenido."
-    },
-    {
-      "id": "ecd44aaf27",
-      "titulo": "Chilenos postergan el cambio de auto: el parque envejece y su antigüedad promedio sube a 12,8 años",
-      "bajada": "Según un reporte de Forum, los vehículos de hasta cinco años bajaron de 37% a 24% del parque entre 2017 y 2025. Las ventas de autos nuevos llevan tres años en torno a 300 mil unidades y solo el…",
-      "url": "https://www.latercera.com/pulso/noticia/chilenos-postergan-el-cambio-de-auto-el-parque-envejece-y-su-antiguedad-promedio-llega-a-128-anos/",
-      "fuente": "La Tercera",
+      "id": "c4123e830b",
+      "titulo": "Chubb compra ASSA seguros por US$ 1.200 millones y se consolida en Centroamérica",
+      "bajada": "La operación, que se proyecta cerrar en 2027, abarca seis mercados y posiciona a la aseguradora global como líder en Panamá.",
+      "url": "http://www.df.cl/empresas/chubb-compra-assa-seguros-por-us-1-200-millones-y-se-consolida-en",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-24T17:28:54-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "dedebb4200",
-      "titulo": "Región Metropolitana concentra casi el 30% de las siembras de hortalizas del país",
-      "bajada": "Uno de los efectos que generaría la falta de riesgo es la pérdida de esas plantaciones y, por ende, afectar la oferta de productos, lo que podría aumentar los precios.",
-      "url": "https://www.latercera.com/pulso/noticia/region-metropolitana-concentra-casi-el-30-de-las-siembras-de-hortalizas-del-pais/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-24T17:29:46-03:00",
-      "puntaje": 36,
+      "publicado": "2026-12-24T16:10:56-03:00",
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -633,7 +647,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-24T14:00:00-03:00",
-      "puntaje": 22,
+      "puntaje": 21,
       "destacada": false,
       "resumen": "X-Humanoid, en Pekín, mostró una línea piloto donde humanoides completan siete operaciones de montaje de otros humanoides. Su directivo admite que la producción masiva aún está lejos."
     }
