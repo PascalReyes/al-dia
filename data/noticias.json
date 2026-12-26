@@ -1,25 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T14:21:44-03:00",
+  "actualizado": "2026-12-26T15:21:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "046d434c6e",
-      "titulo": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
-      "bajada": "Las autoridades ucranianas alertaron, minutos antes de las explosiones, sobre la presencia de misiles rusos.",
-      "url": "https://www.dw.com/es/explosiones-en-ucrania-tras-fin-de-la-tregua-por-navidad-con-rusia/a-80296570?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24",
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T21:21:00-03:00",
-      "puntaje": 81,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "dfb296adb3",
       "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
@@ -32,7 +16,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 79,
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0fb704e3f7",
+      "titulo": "Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
+      "bajada": "Estrellas de colores, trajes tradicionales y villancicos llenaron las calles de Kiev en una Navidad marcada por la tregua de 48 horas entre Rusia y Ucrania, impulsada por Donald Trump, que finalizó…",
+      "url": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T21:26:22-03:00",
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -47,7 +46,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 73,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
@@ -63,7 +62,33 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ec2495ef72",
+      "titulo": "'Emily in Paris': ¿qué repercusiones económicas y culturales ha tenido para Francia?",
+      "bajada": "Emily, la parisina más americana, vuelve con una sexta y última temporada. Desde su estreno en 2020, la serie se ha convertido en un éxito mundial. Con sus clichés y sus coloridos atuendos, Emily ha…",
+      "url": "https://www.france24.com/es/programas/francia-en-foco/20261226-emily-in-paris-qu%C3%A9-repercusiones-econ%C3%B3micas-y-culturales-ha-tenido-para-francia",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T14:46:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2c0b3af916",
+      "titulo": "Cuba bajo presión de EE.UU.: más de una docena de aviones cisterna aterrizan en Florida",
+      "bajada": "El Pentágono no ha dado ninguna explicación pública sobre dichos vuelos, según el Miami Herald.",
+      "url": "https://www.bloomberglinea.com/mundo/estados-unidos/cuba-bajo-presion-de-eeuu-mas-de-una-docena-de-aviones-cisterna-aterrizan-en-florida/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T15:05:40-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -76,9 +101,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T13:35:07-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Salud suspendió la prohibición de vender lechugas regadas con agua del Mapocho y reabrió las bocatomas, pero en ferias de Santiago Sur los compradores siguen desconfiados por la comunicación oficial."
     },
     {
       "id": "4668dce570",
@@ -89,8 +114,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T14:01:53-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -104,9 +129,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "El Gobierno dice que no hay derrames nuevos en el Mapocho y pedirá extender la paralización de Los Bronces. Descarta mucho manganeso en el Maipo y se querella contra ejecutivos de la minera."
+    },
+    {
+      "id": "aa0cdab675",
+      "titulo": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+      "bajada": "Si nos ponemos a mirar el carro de la compra medio en buena parte del mundo, el diagnóstico que podemos sacar es que comemos mal, con cada vez más ultraprocesados y un aumento considerable de las…",
+      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T15:00:31-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "4920dc62b1",
@@ -117,33 +155,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:45:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "f577cc48cb",
-      "titulo": "Rusia: controvertida campaña antiaborto ante la caída de la natalidad",
-      "bajada": "La tasa de natalidad rusa se encuentra en su nivel más bajo en dos siglos. El Estado invierte millones de rublos en proyectos antiaborto. ¿Quién está detrás de ellos?",
-      "url": "https://www.dw.com/es/rusia-controvertida-campaña-antiaborto-ante-la-caída-de-la-natalidad/a-80298268?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T12:48:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "dfc2ef193c",
-      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
-      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
-      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T14:00:29-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
@@ -156,8 +168,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T10:23:45-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -169,7 +181,46 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T12:45:42-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "dfc2ef193c",
+      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T14:00:29-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El regulador chino aprobó un código de 20 caracteres para identificar robots industriales y de servicio. Será voluntario desde febrero de 2027; un borrador lo haría obligatorio."
+    },
+    {
+      "id": "63b215898a",
+      "titulo": "Kynan Pearson, diseñador de Metroid Prime 2 y 3, sobre Zelda: Ocarina of Time: \"Es un ejemplo perfecto de lo que se ha perdido en el mundo del videojuego\"",
+      "bajada": "Se han escrito ríos de tinta sobre los motivos que han convertido a The Legend of Zelda: Ocarina of Time en uno de los mejores videojuegos de la historia. Nintendo ha recibido alabanzas…",
+      "url": "https://www.3djuegos.com/juegos/the-legend-of-zelda-ocarina-of-time/noticias/kynan-pearson-disenador-metroid-prime-2-3-zelda-ocarina-of-time-ejemplo-perfecto-que-se-ha-perdido-mundo-videojuego",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T14:30:39-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "60ae4c625a",
+      "titulo": "Hace dos años, la tabla de 'Titanic' se subastó por una fortuna: superó al látigo de Indiana Jones, que se vendió por 525.000 dólares",
+      "bajada": "El más polémico, pero también el más caro",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000235240/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T14:30:00-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -182,22 +233,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
-    },
-    {
-      "id": "a264b3b2b4",
-      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T12:46:22-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
     },
     {
       "id": "d4fb5fb6b8",
@@ -208,9 +246,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:48:06-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Epic Games Store regala UNBEATABLE, juego musical de aventura que cuesta 28 euros, hasta el 27 de diciembre a las 17:00 (hora de España). Quien lo reclame lo conserva en su biblioteca."
     },
     {
       "id": "916f00783c",
@@ -221,9 +259,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "a264b3b2b4",
+      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T12:46:22-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
     },
     {
       "id": "e6a0a858d4",
@@ -234,9 +285,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T13:00:37-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Según exempleados citados por The New York Times, la Guía Michelin tiene menos de cien inspectores para más de 20.000 restaurantes y ya no asegura visitar cada local cada 18 meses."
+    },
+    {
+      "id": "4f733a4c64",
+      "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile",
+      "bajada": "Tres miembros de la colectividad, entre ellos su presidente, asistieron a la embajada para dialogar con el nuevo representante diplomático.",
+      "url": "https://www.latercera.com/politica/noticia/partido-comunista-se-reune-con-el-nuevo-embajador-de-china-en-chile/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T10:21:55-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
     {
       "id": "7bb6f670e6",
@@ -247,7 +311,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:56:50-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Utexo, respaldada por Tether, registró USDT en Bitcoin mediante el protocolo RGB, pero con oferta cero: la emisión aún no está habilitada y sigue en pruebas, sin monedas en circulación."
     },
@@ -260,7 +324,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T13:00:28-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
     },
@@ -273,22 +337,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:16:29-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Los códigos Rosebud y Klapaucius de Los Sims daban 1.000 simoleones y aluden a Ciudadano Kane y a un personaje de la novela Ciberíada, de Stanisław Lem."
-    },
-    {
-      "id": "4f733a4c64",
-      "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile",
-      "bajada": "Tres miembros de la colectividad, entre ellos su presidente, asistieron a la embajada para dialogar con el nuevo representante diplomático.",
-      "url": "https://www.latercera.com/politica/noticia/partido-comunista-se-reune-con-el-nuevo-embajador-de-china-en-chile/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
     {
       "id": "6c0fc733b0",
@@ -299,7 +350,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
     },
@@ -312,7 +363,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:30:28-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Luisa, trabajadora hondureña instalada en Jumilla (Murcia), dice ganar cerca de 1.300 euros al mes en el campo y que hay pisos de tres o cuatro habitaciones por unos 450 euros."
     },
@@ -325,7 +376,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Destaca por su batería de 6.500 mAh y su pantalla AMOLED de 144 Hz. Su cámara es poco versátil, rinde justo en juegos exigentes y no tiene carga inalámbrica. Xataka le da 8,5."
     },
@@ -338,7 +389,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:13:49-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -351,35 +402,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:23:29-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Colombia sancionó la Ley 2646: permite regularizar criptoactivos no declarados con un pago único de 5% de su valor hasta el 30 de junio de 2027. La DIAN no podrá exigir claves privadas."
-    },
-    {
-      "id": "4cee224a71",
-      "titulo": "La multimillonaria heredera de una empresa de papas fritas quiere abandonar la empresa por tensiones familiares",
-      "bajada": "Eleanor McCain afirma que sus familiares la han marginado y que no le comprarán sus acciones de McCain Foods a un precio justo, ni le permiten venderlas a nadie más.",
-      "url": "https://www.bloomberglinea.com/negocios/la-multimillonaria-heredera-de-una-empresa-de-papas-fritas-quiere-abandonar-la-empresa-por-tensiones-familiares/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T10:54:33-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Eleanor McCain, accionista de McCain Foods, demandó a la firma para que le recompre sus acciones a precio justo, tras sentirse marginada por su familia. La empresa planea responder."
-    },
-    {
-      "id": "2d12ad7215",
-      "titulo": "China renueva la estación de Nanjing en menos de siete horas: más de 4.000 obreros para repetir su hazaña de 2018",
-      "bajada": "Lo de China con la construcción de infraestructuras a veces no son meros trabajos de albañilería sino algo parecido a la natación sincronizada, pero aplicado a la obra. Y para muestra, una que acaba…",
-      "url": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T11:30:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Más de 4.000 obreros reconectaron en unas siete horas las vías de la estación de Nanjing y líneas como Pekín-Shanghái. Fue una obra planificada, similar a la de Longyan en 2018."
     },
     {
       "id": "3f04ca828a",
@@ -390,7 +415,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
     },
@@ -403,20 +428,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
     },
     {
-      "id": "b7facf1813",
-      "titulo": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
-      "bajada": "Michael Dell es el CEO del año según The Economist. Mira lo que pasó con las acciones de los últimos 3 ganadores y los riesgos de Dell. El post Michael Dell gana el premio a CEO del año. La acción…",
-      "url": "https://es.beincrypto.com/michael-dell-director-ejecutivo-del-ano/",
+      "id": "307baf9b88",
+      "titulo": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+      "bajada": "Vuelven las esperanzas de rebote para XRP mientras los traders añaden $80.4 millones en 24 horas. El último repunte de este tamaño se produjo antes de una caída del 27%. El post El interés abierto…",
+      "url": "https://es.beincrypto.com/repunte-interes-abierto-xrp-80-millones/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-26T10:32:56-03:00",
-      "puntaje": 49,
+      "publicado": "2026-12-26T10:19:41-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -429,7 +454,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
@@ -442,7 +467,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
     },
@@ -455,7 +480,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -468,7 +493,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El presidente de la CNC, José Pakomio, defiende la reforma que habilita un tercer mandato, tras la renuncia de la CCS. Aún no decide si repostula en 2027."
     },
@@ -481,7 +506,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El desastre ambiental de Los Bronces, de Anglo American, golpea la reputación de toda la minería. Un 73% ve al sector como abusivo y la mina quedó detenida."
     },
@@ -494,9 +519,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
+    },
+    {
+      "id": "5302ac283d",
+      "titulo": "Shinji Mikami, el creador de Resident Evil, era tan fan de Grand Theft Auto que pidió a Capcom traducir GTA 3 al japonés",
+      "bajada": "Shinji Mikami es uno de los nombres más importantes de la industria de los videojuegos al ser el creador de Resident Evil , pero también le encantaba disfrutar de otros títulos y hubo uno que le…",
+      "url": "https://www.vidaextra.com/accion/shinji-mikami-creador-resident-evil-era-fan-grand-theft-auto-que-pidio-a-capcom-traducir-gta-3-al-japones",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T07:30:18-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
     },
     {
       "id": "208b6d50a9",
@@ -507,7 +545,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
     },
@@ -520,7 +558,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -533,61 +571,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 41,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
-    },
-    {
-      "id": "7c24b52c99",
-      "titulo": "Linux cada vez es mejor para jugar a videojuegos. EA y Epic Games quieren derribar una de las mayores barreras del gaming en PC",
-      "bajada": "Uno de los grandes motivos por los que muchos jugadores de PC no se atreven del todo a abandonar Windows es la incompatibilidad de varios juegos multijugador populares con Linux . Es evidente que…",
-      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/linux-cada-vez-mejor-para-jugar-a-videojuegos-ea-epic-games-quieren-derribar-mayores-barreras-gaming-pc",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T07:16:27-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
-    },
-    {
-      "id": "5302ac283d",
-      "titulo": "Shinji Mikami, el creador de Resident Evil, era tan fan de Grand Theft Auto que pidió a Capcom traducir GTA 3 al japonés",
-      "bajada": "Shinji Mikami es uno de los nombres más importantes de la industria de los videojuegos al ser el creador de Resident Evil , pero también le encantaba disfrutar de otros títulos y hubo uno que le…",
-      "url": "https://www.vidaextra.com/accion/shinji-mikami-creador-resident-evil-era-fan-grand-theft-auto-que-pidio-a-capcom-traducir-gta-3-al-japones",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T07:30:18-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
-    },
-    {
-      "id": "e548cd1cfd",
-      "titulo": "Ryan Gosling, sobre su mujer, la actriz Eva Mendes: \"Fingíamos ser una familia y ya no quería seguir fingiendo\"",
-      "bajada": "El actor de origen canadiense mantiene una relación con Eva Mendes desde el año 2011, cuando ambos se conocieron durante el rodaje de 'Cruce de caminos'.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a71304223/ryan-gosling-actor-mujer-actriz-eva-mendes-relacion-pareja-familia-fingir-cruce-de-caminos-pelicula-rodaje-experiencia/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T07:50:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "004c89ca08",
-      "titulo": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
-      "bajada": "Una investigación independiente detalla a ocho empresas financiadas por el inversor, entre ellas una que simulaba conversaciones sexuales con menores",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T01:45:00-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "f73ebaaac3",
@@ -603,14 +589,27 @@
       "resumen": ""
     },
     {
-      "id": "f2e6ee97af",
-      "titulo": "La Bolsa de Londres pierde 166 valores desde 2023",
-      "bajada": "Bajos precios, impuestos y concentración de capital en EEUU impulsan un éxodo a un ritmo sin precedentes. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/26/bolsa-londres-pierde-166-valores-2023.html",
+      "id": "004c89ca08",
+      "titulo": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
+      "bajada": "Una investigación independiente detalla a ocho empresas financiadas por el inversor, entre ellas una que simulaba conversaciones sexuales con menores",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T01:45:00-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3e4795be45",
+      "titulo": "Fondos para ganar con el auge de los dividendos",
+      "bajada": "Las gestoras cuentan con una amplia oferta de fondos que invierten en empresas con alta rentabilidad por dividendo. Pueden ser de acumulación o reparto, y de gestión activa o pasiva. Leer",
+      "url": "https://www.expansion.com/mercados/fondos/2026/12/26/fondos-ganar-auge-dividendos.html",
       "fuente": "Expansión",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-25T20:02:22-03:00",
+      "publicado": "2026-12-25T20:45:39-03:00",
       "puntaje": 33,
       "destacada": false,
       "resumen": ""
@@ -624,7 +623,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T20:00:00-03:00",
-      "puntaje": 23,
+      "puntaje": 22,
       "destacada": false,
       "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
     }
