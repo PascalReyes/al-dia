@@ -1,21 +1,36 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T16:21:37-03:00",
+  "actualizado": "2026-12-26T17:21:45-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "b6dded5c9a",
-      "titulo": "Luto en Brasil: 14 adultos mayores fallecidos tras un incendio en una casa de retiro",
-      "bajada": "Un incendio en la residencia para adultos mayores Lírio do Campo en la ciudad de Porto Belo, estado de Santa Catarina dejó al menos 14 muertos y siete heridos. El Gobierno de Luiz Inácio Lula da…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-luto-en-brasil-14-adultos-mayores-fallecidos-tras-un-incendio-en-una-casa-de-retiro",
+      "id": "0fb704e3f7",
+      "titulo": "Ucrania celebra la Navidad bajo una tregua marcada por la desconfianza",
+      "bajada": "Estrellas de colores, trajes tradicionales y villancicos llenaron las calles de Kiev en una Navidad marcada por la tregua de 48 horas entre Rusia y Ucrania, impulsada por Donald Trump, que finalizó…",
+      "url": "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza",
       "fuente": "France 24",
       "otras_fuentes": [
         "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-26T15:34:14-03:00",
-      "puntaje": 74,
+      "publicado": "2026-12-25T21:26:22-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2a0c94e544",
+      "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
+      "bajada": "El ministro de Minería, Daniel Mas, aseguró que este viernes no se registraron nuevos vertimientos y adelantó que este sábado se realizarán las primeras pruebas del sistema de succión. Además…",
+      "url": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T18:51:41-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -31,7 +46,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "963c37ea90",
+      "titulo": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
+      "bajada": "El espacio aéreo polaco fue violado por un dron ruso el sábado, según informó el Ejército polaco en una publicación en X.",
+      "url": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T16:56:06-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -46,21 +74,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
     {
-      "id": "884361d8a2",
-      "titulo": "Informe desde Asunción: Río Paraguay alcanza récord histórico por estragos de El Niño",
-      "bajada": "El río Paraguay llegó a los 9,03 metros en Asunción y superó el máximo registrado en 1983. Más de 45.000 familias han sido afectadas por las inundaciones que el fenómeno de El Niño ha provocado en…",
-      "url": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
+      "id": "4bb67a1b97",
+      "titulo": "Sube la tensión en Bangladesh, mientras los seguidores de Sheikh Hasina esperan su regreso en las calles",
+      "bajada": "Los partidarios de la exprimera ministra Sheikh Hasina y el partido Liga Awami salieron a las calles de Daca para pedir que se permita el regreso de la líder política, que se encuentra exiliada en…",
+      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261226-sube-la-tensi%C3%B3n-en-bangladesh-mientras-los-seguidores-de-sheikh-hasina-esperan-su-regreso-en-las-calles",
       "fuente": "France 24",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-25T21:27:03-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "publicado": "2026-12-26T12:20:52-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -75,7 +103,20 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9a75ab3c44",
+      "titulo": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+      "bajada": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del metro de Nueva York. Cada una de ellas…",
+      "url": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T17:00:28-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -88,9 +129,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T15:01:30-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Expertos y oposición apuntan a baja aprobación, desempleo cercano al 10 % y economía en contracción. El oficialismo destaca la megarreforma, la Sala Cuna y la baja de homicidios."
     },
     {
       "id": "1f7a72d531",
@@ -101,33 +142,20 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T15:46:44-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Gobierno reabrió las 19 bocatomas tras el derrame atribuido a Anglo American. La SNA valora la medida, pero pide información clara para evitar desconfianza en frutas y verduras."
     },
     {
-      "id": "7f4a23d126",
-      "titulo": "Rogers Communications de Canadá sufre un incidente de ciberseguridad",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/rogers-communications-de-canada-sufre-un-incidente-de-ciberseguridad-3974555",
-      "fuente": "Investing.com",
+      "id": "2725b90c28",
+      "titulo": "PS6 podría no ser tan cara como pensamos. 3. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
+      "bajada": "- La noticia PS6 podría no ser tan cara como pensamos. 3. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola fue publicada originalmente en 3DJuegos por…",
+      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T15:53:05-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "7faf588130",
-      "titulo": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera",
-      "bajada": "iOS 27 añade descripciones con IA, resúmenes y control por voz natural. En español de España llegan las dos primeras; Siri AI no llega al iPhone en la UE. La noticia iOS 27 lleva la IA a la…",
-      "url": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-26T16:00:00-03:00",
-      "puntaje": 62,
+      "categoria": "gaming",
+      "publicado": "2026-12-26T17:21:48-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -140,8 +168,8 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T16:02:10-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -153,22 +181,63 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T16:02:36-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ec2495ef72",
-      "titulo": "'Emily in Paris': ¿qué repercusiones económicas y culturales ha tenido para Francia?",
-      "bajada": "Emily, la parisina más americana, vuelve con una sexta y última temporada. Desde su estreno en 2020, la serie se ha convertido en un éxito mundial. Con sus clichés y sus coloridos atuendos, Emily ha…",
-      "url": "https://www.france24.com/es/programas/francia-en-foco/20261226-emily-in-paris-qu%C3%A9-repercusiones-econ%C3%B3micas-y-culturales-ha-tenido-para-francia",
-      "fuente": "France 24",
+      "id": "7f4a23d126",
+      "titulo": "Rogers Communications de Canadá sufre un incidente de ciberseguridad que afecta a clientes de internet y televisión",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/rogers-communications-de-canada-sufre-un-incidente-de-ciberseguridad-3974555",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T14:46:00-03:00",
-      "puntaje": 61,
+      "categoria": "acciones",
+      "publicado": "2026-12-26T15:53:05-03:00",
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "La serie impulsó el turismo y el comercio del barrio donde se ambienta. Atout France calcula unos 36 millones de euros de gasto por las temporadas 2 y 3."
+      "resumen": "La empresa detectó el 20 de diciembre un acceso no autorizado a un sistema de atención al cliente. Pudo exponer datos de contacto y cuenta; dice que no hubo datos financieros."
+    },
+    {
+      "id": "7faf588130",
+      "titulo": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera",
+      "bajada": "iOS 27 añade descripciones con IA, resúmenes y control por voz natural. En español de España llegan las dos primeras; Siri AI no llega al iPhone en la UE. La noticia iOS 27 lleva la IA a la…",
+      "url": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-26T16:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Las descripciones de imágenes y los resúmenes con IA funcionan en español en España, pero el control por voz y las funciones de Siri AI no llegan a la Unión Europea."
+    },
+    {
+      "id": "e0b7c2f9b0",
+      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
+      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
+      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T16:27:07-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bdfaecaff8",
+      "titulo": "Gobierno asegura que no hay derrames nuevos en el río Mapocho y que pedirá extender paralización de Los Bronces",
+      "bajada": "En una nueva declaración desde La Moneda, el ministro Daniel Mas también descartó altas concentraciones de manganeso en el río Maipo, a contrapelo de la denuncia del gobernador Rodrigo Mundaca. En…",
+      "url": "https://www.latercera.com/politica/noticia/gobierno-asegura-que-no-hay-derrames-nuevos-en-el-rio-mapocho-y-que-pedira-extender-paralizacion-de-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T06:00:01-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3a6b264853",
@@ -179,9 +248,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Europa lanzó ocho cohetes en 2026, frente a tres anuales antes. Pero el Ariane 6 se ha pospuesto cuatro veces en una semana, lo que también retrasa al Vega C."
     },
     {
       "id": "63f2e42794",
@@ -192,22 +261,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9822843cd8",
-      "titulo": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
-      "bajada": "Mientras que el precio de Bitcoin (BTC) perdió un 19% de su valor en los últimos 30 días, Hyperliquid (HYPE) aumentó más de un 11%. Cinco hechos importantes ocurridos en diciembre pueden ayudar a…",
-      "url": "https://es.beincrypto.com/hiperliquido-hype-5-desarrollos-alcistas-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T16:02:09-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Repitió curso tras suspender cinco asignaturas y hoy recibe un premio extraordinario de FP de 1.000 euros. Estudia Pedagogía en la USC y agradece el apoyo familiar y las becas."
     },
     {
       "id": "9388f0d289",
@@ -218,22 +274,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T10:28:32-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Retiró a su personal diplomático de La Habana, pero mantiene vínculos consulares. Cuba lo atribuye a presión de EE. UU.; Trump dice que decidirá en semanas si actúa militarmente."
     },
     {
-      "id": "867adea487",
-      "titulo": "\"El Gobierno no ha sido muy claro\": La desconfianza de los consumidores tras recomercialización de lechugas",
-      "bajada": "",
-      "url": "https://www.cooperativa.cl/noticias/pais/consumidores/el-gobierno-no-ha-sido-muy-claro-la-desconfianza-de-los-consumidores/2026-12-26/133507.html",
-      "fuente": "Cooperativa",
+      "id": "9822843cd8",
+      "titulo": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
+      "bajada": "Mientras que el precio de Bitcoin (BTC) perdió un 19% de su valor en los últimos 30 días, Hyperliquid (HYPE) aumentó más de un 11%. Cinco hechos importantes ocurridos en diciembre pueden ayudar a…",
+      "url": "https://es.beincrypto.com/hiperliquido-hype-5-desarrollos-alcistas-2027/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T13:35:07-03:00",
-      "puntaje": 58,
+      "categoria": "cripto",
+      "publicado": "2026-12-26T16:02:09-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": "Salud suspendió la prohibición de vender lechugas regadas con agua del Mapocho y reabrió las bocatomas, pero en ferias de Santiago Sur los compradores siguen desconfiados por la comunicación oficial."
+      "resumen": ""
     },
     {
       "id": "aa0cdab675",
@@ -244,7 +300,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T15:00:31-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "La proporción de muertes atribuibles a la dieta bajó, aunque la cifra absoluta subió a 7,34 millones en 2023 por el envejecimiento. Se atribuye a avances médicos y control de hipertensión."
     },
@@ -257,7 +313,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T15:35:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Tras subir precios en mayo por el costo de la RAM, el modelo cuesta 779 euros. Un informe no confirmado por Valve estima que las ventas cayeron más de 75 % en 2026."
+    },
+    {
+      "id": "1cbf2d386b",
+      "titulo": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
+      "bajada": "Ingeniero comercial de la Universidad de Santiago y con más de 30 años de trayectoria en el sector sanitario, José Sáez llegó a la gerencia… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/ejecutivo-aguas-andinas-crisis-los-bronces/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T12:44:03-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -270,20 +339,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:45:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1cbf2d386b",
-      "titulo": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
-      "bajada": "Ingeniero comercial de la Universidad de Santiago y con más de 30 años de trayectoria en el sector sanitario, José Sáez llegó a la gerencia… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/ejecutivo-aguas-andinas-crisis-los-bronces/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T12:44:03-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -296,7 +352,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T12:45:42-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -309,7 +365,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T14:00:29-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El regulador chino aprobó un código de 20 caracteres para identificar robots industriales y de servicio. Será voluntario desde febrero de 2027; un borrador lo haría obligatorio."
     },
@@ -322,48 +378,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T14:30:39-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "En el podcast Kiwi Talkz, el diseñador de Metroid Prime 2 y 3 destaca su ritmo y diseño minimalista. Cree que el crecimiento en escala de los juegos perjudica las experiencias con sentido."
-    },
-    {
-      "id": "a264b3b2b4",
-      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T12:46:22-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
-    },
-    {
-      "id": "d4fb5fb6b8",
-      "titulo": "Epic Games regala un juego de 28 euros con un sobresaliente en Steam. Solo tienes 24 horas para conseguirlo gratis",
-      "bajada": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en…",
-      "url": "https://www.3djuegos.com/juegos/unbeatable/noticias/epic-games-regala-juego-28-euros-sobresaliente-steam-solo-tienes-24-horas-para-conseguirlo-gratis",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T13:48:06-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Epic Games Store regala UNBEATABLE, juego musical de aventura que cuesta 28 euros, hasta el 27 de diciembre a las 17:00 (hora de España). Quien lo reclame lo conserva en su biblioteca."
-    },
-    {
-      "id": "995877d0e7",
-      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
-      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
-      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T08:00:28-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
+      "resumen": "En el podcast Kiwi Talkz, el diseñador de Metroid Prime 2 y 3 destaca su ritmo y diseño minimalista. Cree que el crecimiento en escala de los juegos perjudica las experiencias con sentido."
     },
     {
       "id": "4f733a4c64",
@@ -374,7 +391,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
@@ -387,22 +404,48 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "e6a0a858d4",
-      "titulo": "La Guía Michelin tiene más de 20.000 restaurantes y un secreto mejor guardado que comienza a tambalearse: cuántos inspectores tiene realmente",
-      "bajada": "Pensar en un restaurante de prestigio, de alta cocina, es hacerlo, casi inevitablemente, en la Guía Michelin . Sus famosas estrellas son uno de los mayores símbolos de excelencia gastronómica…",
-      "url": "https://www.xataka.com/magnet/guia-michelin-tiene-20-000-restaurantes-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente",
-      "fuente": "Xataka",
+      "id": "a264b3b2b4",
+      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T13:00:37-03:00",
-      "puntaje": 51,
+      "categoria": "acciones",
+      "publicado": "2026-12-26T12:46:22-03:00",
+      "puntaje": 49,
       "destacada": false,
-      "resumen": "Según exempleados citados por The New York Times, la Guía Michelin tiene menos de cien inspectores para más de 20.000 restaurantes y ya no asegura visitar cada local cada 18 meses."
+      "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
+    },
+    {
+      "id": "d4fb5fb6b8",
+      "titulo": "Epic Games regala un juego de 28 euros con un sobresaliente en Steam. Solo tienes 24 horas para conseguirlo gratis",
+      "bajada": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en…",
+      "url": "https://www.3djuegos.com/juegos/unbeatable/noticias/epic-games-regala-juego-28-euros-sobresaliente-steam-solo-tienes-24-horas-para-conseguirlo-gratis",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T13:48:06-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Epic Games Store regala UNBEATABLE, juego musical de aventura que cuesta 28 euros, hasta el 27 de diciembre a las 17:00 (hora de España). Quien lo reclame lo conserva en su biblioteca."
+    },
+    {
+      "id": "f43d649f2a",
+      "titulo": "Los 7 estrenos imprescindibles de Netflix en enero de 2027. Del regreso de una carísima serie de ciencia ficción a la nueva película de Robert Pattinson",
+      "bajada": "La llegada de un nuevo año es inminente, por lo que en Espinof ya iba tocando hacer nuestro habitual repaso a los 7 estrenos imprescindibles de Netflix en enero de 2027 . La plataforma quiere…",
+      "url": "https://www.espinof.com/listas/7-estrenos-imprescindibles-netflix-enero-2027-regreso-carisima-serie-ciencia-ficcion-a-nueva-pelicula-robert-pattinson",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T14:00:29-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6c0fc733b0",
@@ -413,22 +456,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
-    },
-    {
-      "id": "7bb6f670e6",
-      "titulo": "Tether lleva USDT a la red principal de Bitcoin con un nuevo protocolo",
-      "bajada": "Una nueva infraestructura busca devolver los dólares de Tether a Bitcoin, aunque su funcionamiento todavía depende de una emisión pendiente. La nota Tether lleva USDT a la red principal de Bitcoin…",
-      "url": "https://www.criptonoticias.com/tecnologia/tether-lleva-usdt-red-principal-bitcoin-nuevo-protocolo/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T12:56:50-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Utexo, respaldada por Tether, registró USDT en Bitcoin mediante el protocolo RGB, pero con oferta cero: la emisión aún no está habilitada y sigue en pruebas, sin monedas en circulación."
     },
     {
       "id": "1c06e1c894",
@@ -439,7 +469,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T13:00:28-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
     },
@@ -452,22 +482,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:16:29-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Los códigos Rosebud y Klapaucius de Los Sims daban 1.000 simoleones y aluden a Ciudadano Kane y a un personaje de la novela Ciberíada, de Stanisław Lem."
-    },
-    {
-      "id": "021aed2bd5",
-      "titulo": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
-      "bajada": "El organismo solicitó al Segundo Tribunal Ambiental renovar la suspensión de operaciones por hasta 30 días, al estimar que Anglo American no ha entregado garantías suficientes. En paralelo, las…",
-      "url": "http://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T10:26:21-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "5c1597f60b",
@@ -478,22 +495,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:13:49-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "91367a82be",
-      "titulo": "Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas?",
-      "bajada": "La DIAN podrá conocer qué activos tiene cada contribuyente, pero no podrá pedirle las claves privadas de sus billeteras. La nota Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus…",
-      "url": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
-      "fuente": "CriptoNoticias",
+      "id": "867adea487",
+      "titulo": "\"El Gobierno no ha sido muy claro\": La desconfianza de los consumidores tras recomercialización de lechugas",
+      "bajada": "",
+      "url": "https://www.cooperativa.cl/noticias/pais/consumidores/el-gobierno-no-ha-sido-muy-claro-la-desconfianza-de-los-consumidores/2026-12-26/133507.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T12:23:29-03:00",
-      "puntaje": 48,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T13:35:07-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": "Colombia sancionó la Ley 2646: permite regularizar criptoactivos no declarados con un pago único de 5% de su valor hasta el 30 de junio de 2027. La DIAN no podrá exigir claves privadas."
+      "resumen": "Salud suspendió la prohibición de vender lechugas regadas con agua del Mapocho y reabrió las bocatomas, pero en ferias de Santiago Sur los compradores siguen desconfiados por la comunicación oficial."
     },
     {
       "id": "3f04ca828a",
@@ -504,7 +521,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
     },
@@ -517,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
     },
@@ -530,22 +547,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
     {
-      "id": "3de74ceec9",
-      "titulo": "Elecciones UDI: Hube y Sanhueza presentan recurso para impugnar la lista de Alessandri y Longueira",
-      "bajada": "Los parlamentarios ingresaron un escrito para pedir que se inhabilite la nómina de los candidatos para las elecciones de la UDI. El argumento principal es que la justicia anuló el juicio que…",
-      "url": "https://www.latercera.com/politica/noticia/elecciones-udi-hube-y-sanhueza-presentan-recurso-de-impugnacion-contra-la-lista-de-alessandri-y-longueira/",
-      "fuente": "La Tercera",
+      "id": "307baf9b88",
+      "titulo": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+      "bajada": "Vuelven las esperanzas de rebote para XRP mientras los traders añaden $80.4 millones en 24 horas. El último repunte de este tamaño se produjo antes de una caída del 27%. El post El interés abierto…",
+      "url": "https://es.beincrypto.com/repunte-interes-abierto-xrp-80-millones/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 44,
+      "categoria": "cripto",
+      "publicado": "2026-12-26T10:19:41-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
+      "resumen": ""
     },
     {
       "id": "3bee8148d5",
@@ -556,7 +573,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -569,22 +586,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
-    },
-    {
-      "id": "208b6d50a9",
-      "titulo": "En este juego cozy, sabes que no hay sitio para ti antes de terminar de abrir las cajas y es algo que solo podría haber ocurrido en un videojuego",
-      "bajada": "Cada expresión artística tiene una magia propia para contarte una historia. Siempre se dice que el cine engloba muchas características de otras ramas, pero lo cierto es que hay algo que solo los…",
-      "url": "https://www.3djuegos.com/juegos/unpacking/noticias/este-juego-cozy-sabes-que-no-hay-sitio-para-ti-antes-terminar-abrir-cajas-algo-que-solo-podria-haber-ocurrido-videojuego",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
     },
     {
       "id": "372280d215",
@@ -595,22 +599,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
     {
-      "id": "e548cd1cfd",
-      "titulo": "Ryan Gosling, sobre su mujer, la actriz Eva Mendes: \"Fingíamos ser una familia y ya no quería seguir fingiendo\"",
-      "bajada": "El actor de origen canadiense mantiene una relación con Eva Mendes desde el año 2011, cuando ambos se conocieron durante el rodaje de 'Cruce de caminos'.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a71304223/ryan-gosling-actor-mujer-actriz-eva-mendes-relacion-pareja-familia-fingir-cruce-de-caminos-pelicula-rodaje-experiencia/",
-      "fuente": "Fotogramas",
+      "id": "995877d0e7",
+      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
+      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
+      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
+      "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-26T07:50:00-03:00",
-      "puntaje": 38,
+      "publicado": "2026-12-26T08:00:28-03:00",
+      "puntaje": 37,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
     {
       "id": "deeb87e0ba",
@@ -621,7 +625,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -634,7 +638,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T20:00:00-03:00",
-      "puntaje": 22,
+      "puntaje": 21,
       "destacada": false,
       "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
     }
