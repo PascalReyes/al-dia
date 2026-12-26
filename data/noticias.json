@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-25T20:21:17-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-25T21:21:31-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -16,7 +16,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T10:58:00-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
     },
@@ -31,7 +31,61 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-24T21:35:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9b3c1a6c47",
+      "titulo": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
+      "bajada": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
+      "url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T21:01:10-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c2cfb33b0b",
+      "titulo": "Codelco perdería cerca de US$ 36 millones de ingresos por la paralización de Los Bronces por un mes",
+      "bajada": "La crisis ambiental de Los Bronces amenaza con abrir un nuevo flanco para Codelco: la estatal dejaría de percibir hasta US$36 millones por la paralización… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T20:55:41-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e43b9ba9a6",
+      "titulo": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+      "bajada": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
+      "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T08:52:04-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4f3b844190",
+      "titulo": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
+      "bajada": "Un estudio elaborado por Sofofa reveló que las grandes empresas sumaron 32.373 empleos asalariados formales para personas de 50 años y más en los últimos… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T20:45:42-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -44,24 +98,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T19:49:43-03:00",
-      "puntaje": 66,
+      "puntaje": 62,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "e81f384268",
-      "titulo": "León XIV espera que la \"paz de la Navidad\" se extienda por el mundo",
-      "bajada": "El papa inauguró la Navidad, su segunda como papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basílica de San Pedro.",
-      "url": "https://www.dw.com/es/león-xiv-espera-que-la-paz-de-la-navidad-se-extienda-por-el-mundo/a-80293702?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-24T21:01:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "La ministra del Medio Ambiente pidió apoyo técnico a la ONU por los derrames ácidos de Los Bronces. La faena de Anglo American está cerrada y enfrenta varias querellas, entre ellas del Gobierno."
     },
     {
       "id": "3e6385fbe8",
@@ -72,33 +111,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T20:01:53-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8839c2acdb",
-      "titulo": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
-      "bajada": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años.",
-      "url": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T19:28:14-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0a2cf6b3b5",
-      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
-      "bajada": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones. La noticia Roze AI quiere pronosticar incendios…",
-      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-25T20:00:00-03:00",
       "puntaje": 62,
+      "destacada": false,
+      "resumen": "Hijo de inmigrantes cubanos, el secretario de Estado ve el cambio de régimen en Cuba como causa personal, mientras EE. UU. aumenta la presión. Analistas lo ligan a una posible candidatura en 2028."
+    },
+    {
+      "id": "3e4795be45",
+      "titulo": "Fondos para ganar con el auge de los dividendos",
+      "bajada": "Las gestoras cuentan con una amplia oferta de fondos que invierten en empresas con alta rentabilidad por dividendo. Pueden ser de acumulación o reparto, y de gestión activa o pasiva. Leer",
+      "url": "https://www.expansion.com/mercados/fondos/2026/12/26/fondos-ganar-auge-dividendos.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-25T20:45:39-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -111,7 +137,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:02:22-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -124,35 +150,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:04:24-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "08c14ac9e8",
-      "titulo": "Del mejor restaurante del mundo a Vitacura: el famoso chef Sergio Barroso regresa a Santiago (y qué aprendió de los tropiezos)",
-      "bajada": "El reconocido chef español vuelve a Santiago, después de complejas experiencias, como abrir un restaurante dos días antes del estallido. Pero ha sabido levantarse y… Lee la nota completa en Ex-Ante…",
-      "url": "https://www.ex-ante.cl/negocios/mejor-restaurante-mundo-vitacura-chef/",
-      "fuente": "Ex-Ante",
+      "id": "0a2cf6b3b5",
+      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
+      "bajada": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones. La noticia Roze AI quiere pronosticar incendios…",
+      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
+      "fuente": "WWWhat's new",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T19:03:19-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "c2cfb33b0b",
-      "titulo": "Codelco perdería cerca de US$ 36 millones de ingresos por la paralización de Los Bronces por un mes",
-      "bajada": "La crisis ambiental de Los Bronces amenaza con abrir un nuevo flanco para Codelco: la estatal dejaría de percibir hasta US$36 millones por la paralización… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T19:04:41-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "categoria": "ia",
+      "publicado": "2026-12-25T20:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
     },
     {
       "id": "f53a4926cf",
@@ -163,7 +176,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T12:16:08-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "El Gobierno se querella contra Anglo American por contaminar el Mapocho. Salud recomienda no consumir ni vender lechugas regadas con su agua; Indap contactará a agricultores para indemnizarlos."
     },
@@ -176,7 +189,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T16:22:51-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La bancada UDI pide al Gobierno exigir a Anglo American un fondo de compensación por el derrame al Mapocho, con prioridad para agricultores y feriantes. Se reabren de forma gradual 19 bocatomas."
     },
@@ -189,7 +202,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T18:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El hashrate de Bitcoin cerró 2026 cerca de 1 ZH/s, casi en su máximo, pese a ataques, fallos y migración de mineras a la IA. El artículo advierte que 2027 será una prueba más dura."
     },
@@ -202,7 +215,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T18:04:37-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "08c14ac9e8",
+      "titulo": "Del mejor restaurante del mundo a Vitacura: el famoso chef Sergio Barroso regresa a Santiago (y qué aprendió de los tropiezos)",
+      "bajada": "El reconocido chef español vuelve a Santiago, después de complejas experiencias, como abrir un restaurante dos días antes del estallido. Pero ha sabido levantarse y… Lee la nota completa en Ex-Ante…",
+      "url": "https://www.ex-ante.cl/negocios/mejor-restaurante-mundo-vitacura-chef/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-25T19:03:19-03:00",
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -215,7 +241,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:01:25-03:00",
-      "puntaje": 52,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -228,7 +254,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T17:00:21-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas. Bitcoin avanzó 2,5 % y Ethereum 2,96 %; Pump.fun lideró las alzas con 3,13 %, mientras Stellar cayó 1,72 %."
     },
@@ -241,22 +267,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Una crítica de Espinof señala un agujero de guion en 'Vengadores: Doomsday': Steve Rogers parece no haber visto nunca el rostro de Muerte. Joe Russo admitió no saber explicarlo."
-    },
-    {
-      "id": "7ad382add8",
-      "titulo": "Puerto Montt: Gobierno entregó tarjetas para reparar viviendas afectadas por el tornado",
-      "bajada": "El Gobierno concretó la entrega de las tarjetas Banco de Materiales que el Ministerio de Vivienda y Urbanismo gestionó para ayudar a 24 familias de Puerto Montt (Región de Los Lagos) que sufrieron…",
-      "url": "https://www.cooperativa.cl/noticias/pais/region-de-los-lagos/puerto-montt-gobierno-entrego-tarjetas-para-reparar-viviendas-afectadas/2026-12-25/125529.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-25T12:55:29-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "El Minvu entregó tarjetas Banco de Materiales a 24 familias de Puerto Montt con viviendas dañadas por el tornado del 17 de diciembre. Sirven para comprar materiales hasta por 50 UF."
     },
     {
       "id": "a764f38028",
@@ -267,7 +280,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T16:00:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La edad media de las abuelas subió de 44 años antes de 1960 a 57 en 2024, según el NBER. Así, el tiempo de convivencia con los nietos antes de la discapacidad baja de 28 a 15 años."
     },
@@ -280,7 +293,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-25T13:48:45-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Tres trombas marinas se vieron en Tomé la mañana de Navidad. Una tocó tierra en Pingueral sin daños reportados. Hay alerta por un frente de mal tiempo hasta el 27."
     },
@@ -293,7 +306,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T15:30:32-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Según Selectra, calefaccionar una pieza de 6 a 11 h durante 30 días cuesta entre 20,70 y 108 euros al mes. Lo más barato es la bomba de calor; lo más caro, el calefactor eléctrico."
     },
@@ -306,7 +319,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T16:00:26-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El Reino de Goa, donde crecieron Luffy, Sabo y Ace, se inspira en Morella, pueblo de Castellón de unos 2.500 habitantes. Lo confirmó Eiichiro Oda en una publicación especial de la serie."
     },
@@ -319,7 +332,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T14:00:30-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Las paredes radiantes sirven como alternativa al suelo radiante en reformas, sin tocar el pavimento ni perder altura. Piden cuidar muebles, aislamiento y tuberías ocultas."
     },
@@ -332,7 +345,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T15:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Eduardo Manostijeras (1991) transcurre en parte en Navidad, por eso se recomienda en estas fechas aunque no sea navideña. Está disponible en Disney+ y HBO Max."
     },
@@ -345,7 +358,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T15:00:27-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Reseña de 'Los puentes de Madison': un amor inesperado de pocos días entre una ama de casa de Iowa y un fotógrafo de National Geographic, basado en una novela."
     },
@@ -358,22 +371,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T14:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Julia Roberts contó que odió filmar una escena intensa de Closer (2004) y que lloró durante todo el primer ensayo. Su director, Mike Nichols, dijo que no fingía la emoción."
-    },
-    {
-      "id": "4f3b844190",
-      "titulo": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
-      "bajada": "Un estudio elaborado por Sofofa reveló que las grandes empresas sumaron 32.373 empleos asalariados formales para personas de 50 años y más en los últimos… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-25T16:34:42-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "8ee0172184",
@@ -384,7 +384,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Mercerías, ferreterías y talleres de España ganaron cientos de miles de seguidores mostrando su oficio en redes y salvaron sus negocios, aunque expertos dicen que la viralidad no siempre vende."
     },
@@ -397,9 +397,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Kyle Eastwood visitó en noviembre el cementerio de Sad Hill, en Burgos, recreó el duelo final de la película con la asociación local y conoció el hotel donde durmió su padre durante el rodaje."
+    },
+    {
+      "id": "f792e4656e",
+      "titulo": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
+      "bajada": "Coinbase confirmó en Navidad que atacantes aprovecharon un error de software para robar fondos de la compañía. Las primeras estimaciones sugieren que el robo podría superar todo lo que el exchange…",
+      "url": "https://es.beincrypto.com/hackeo-navideno-de-coinbase-beneficio-q3/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-25T13:02:37-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6754b9bec8",
@@ -410,7 +423,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-25T13:32:57-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -423,22 +436,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T13:40:29-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Epic Games regala Deathloop para PC hasta el 26 de diciembre a las 17:00 (hora peninsular). Ese mismo día llegará otro juego gratis aún no revelado."
-    },
-    {
-      "id": "f792e4656e",
-      "titulo": "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
-      "bajada": "Coinbase confirmó en Navidad que atacantes aprovecharon un error de software para robar fondos de la compañía. Las primeras estimaciones sugieren que el robo podría superar todo lo que el exchange…",
-      "url": "https://es.beincrypto.com/hackeo-navideno-de-coinbase-beneficio-q3/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T13:02:37-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "4a37e988a0",
@@ -449,7 +449,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
     },
@@ -462,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-25T13:00:26-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "La escena de 1956 se logró filmando agua cayendo en un tanque con forma de U y proyectándola al revés, combinada con una copiadora óptica durante seis meses; John P. Fulton ganó su segundo Óscar."
     },
@@ -475,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Analistas del Banco de la República prevén inflación de 5,34% en 2027 y 4% en 2028 en Colombia, sobre la meta de 3%, con tasa de política bajando a 8,76%."
     },
@@ -488,7 +488,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T08:05:43-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -501,35 +501,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Una textura de piedras muy usada en juegos de los 90 fue hallada en 2021 en Alias/3, programa de diseño 3D de 1993, tras años de búsqueda de la comunidad Render96."
     },
     {
-      "id": "0b3abcd643",
-      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
-      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
-      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
-      "fuente": "3DJuegos",
+      "id": "7ad382add8",
+      "titulo": "Puerto Montt: Gobierno entregó tarjetas para reparar viviendas afectadas por el tornado",
+      "bajada": "El Gobierno concretó la entrega de las tarjetas Banco de Materiales que el Ministerio de Vivienda y Urbanismo gestionó para ayudar a 24 familias de Puerto Montt (Región de Los Lagos) que sufrieron…",
+      "url": "https://www.cooperativa.cl/noticias/pais/region-de-los-lagos/puerto-montt-gobierno-entrego-tarjetas-para-reparar-viviendas-afectadas/2026-12-25/125529.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T08:46:26-03:00",
-      "puntaje": 35,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-25T12:55:29-03:00",
+      "puntaje": 36,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "17bbfd80ab",
-      "titulo": "Cómo gracias a Pulp Fiction podemos viajar por la Vice City de GTA 6 escuchando Houdini de Dua Lipa",
-      "bajada": "Que GTA 6 es el videojuego más ambicioso que jamás se haya creado en el seno de Rockstar Games permea a todos los niveles dentro del proyecto, incluso en el apartado sonoro. Un total de 24 emisoras…",
-      "url": "https://www.vidaextra.com/accion/como-gracias-a-pulp-fiction-podemos-viajar-vice-city-gta-6-escuchando-houdini-dua-lipa",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-25T09:00:28-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "El primer jefe de audio de DMA Design defendió las radios en GTA inspirado en Pulp Fiction. Las licencias eran caras, así que el estudio creó bandas ficticias con músicos de Dundee."
+      "resumen": "El Minvu entregó tarjetas Banco de Materiales a 24 familias de Puerto Montt con viviendas dañadas por el tornado del 17 de diciembre. Sirven para comprar materiales hasta por 50 UF."
     },
     {
       "id": "61fd812b0c",
@@ -543,6 +530,32 @@
       "puntaje": 34,
       "destacada": false,
       "resumen": "Facimex proyecta que el dólar mayorista en Argentina subirá hacia las elecciones de 2027, pero sin tocar el techo de la banda. Recomienda bonos largos como AL35 si Milei continúa."
+    },
+    {
+      "id": "0b3abcd643",
+      "titulo": "Yoko Taro (56 años), creativo, sobre el desarrollo de NieR: Automata: \"Sólo hice lo que quería hacer e intenté esconderme de Square Enix todo lo posible\"",
+      "bajada": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos . Además de presentarse públicamente con una máscara, el…",
+      "url": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T08:46:26-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": "El director cuenta que siguió sus propias ideas y evitó la intervención de Square Enix, tras el flojo resultado de la primera NieR. El juego ya superó los 10 millones de copias vendidas."
+    },
+    {
+      "id": "17bbfd80ab",
+      "titulo": "Cómo gracias a Pulp Fiction podemos viajar por la Vice City de GTA 6 escuchando Houdini de Dua Lipa",
+      "bajada": "Que GTA 6 es el videojuego más ambicioso que jamás se haya creado en el seno de Rockstar Games permea a todos los niveles dentro del proyecto, incluso en el apartado sonoro. Un total de 24 emisoras…",
+      "url": "https://www.vidaextra.com/accion/como-gracias-a-pulp-fiction-podemos-viajar-vice-city-gta-6-escuchando-houdini-dua-lipa",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-25T09:00:28-03:00",
+      "puntaje": 34,
+      "destacada": false,
+      "resumen": "El primer jefe de audio de DMA Design defendió las radios en GTA inspirado en Pulp Fiction. Las licencias eran caras, así que el estudio creó bandas ficticias con músicos de Dundee."
     },
     {
       "id": "ae8771704f",
@@ -584,19 +597,6 @@
       "resumen": ""
     },
     {
-      "id": "4c828c3484",
-      "titulo": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T02:31:50-03:00",
-      "puntaje": 33,
-      "destacada": false,
-      "resumen": "Toyo Engineering subió cerca de 10% por el temor a escasez de tierras raras, tras el plan de Trump de endurecer el control a las exportaciones de chips a China y posibles represalias."
-    },
-    {
       "id": "632368e1b4",
       "titulo": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
       "bajada": "Cloudflare dice que las llamadas a su equipo de respuesta han crecido un 3.000 % desde el 1 de diciembre y reconstruye un ataque con agentes de IA. La noticia Cloudflare dice que las llamadas a su…",
@@ -605,7 +605,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 29,
+      "puntaje": 28,
       "destacada": false,
       "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
     },
@@ -618,7 +618,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T08:00:00-03:00",
-      "puntaje": 27,
+      "puntaje": 26,
       "destacada": false,
       "resumen": "Altman propuso en X una agencia federal en EE. UU. que fije límites de capacidad a los modelos de IA más avanzados. La idea aún no tiene texto legislativo ni plazos."
     }
