@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T12:21:40-03:00",
+  "actualizado": "2026-12-26T13:21:40-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,7 +16,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -32,7 +32,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:28:15-03:00",
-      "puntaje": 72,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "Durante la tregua navideña los soldados tuvieron un respiro en el frente, pero Kiev reportó drones en el sur y ataques en el oeste, y Moscú dice que Ucrania atacó a sus fuerzas."
     },
@@ -47,9 +47,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 71,
+      "puntaje": 67,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
     {
       "id": "bdfaecaff8",
@@ -62,9 +62,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Gobierno dice que no hay derrames nuevos en el Mapocho y pedirá extender la paralización de Los Bronces. Descarta mucho manganeso en el Maipo y se querella contra ejecutivos de la minera."
     },
     {
       "id": "dfb296adb3",
@@ -77,8 +77,34 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f577cc48cb",
+      "titulo": "Rusia: controvertida campaña antiaborto ante la caída de la natalidad",
+      "bajada": "La tasa de natalidad rusa se encuentra en su nivel más bajo en dos siglos. El Estado invierte millones de rublos en proyectos antiaborto. ¿Quién está detrás de ellos?",
+      "url": "https://www.dw.com/es/rusia-controvertida-campaña-antiaborto-ante-la-caída-de-la-natalidad/a-80298268?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T12:48:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "860420c6a9",
+      "titulo": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
+      "bajada": "La ex primera ministra bangladesí Sheikh Hasina tiene previsto regresar a su país el 28 de diciembre de 2026, después de más de dos años de exilio en India. Su decisión se produce en medio de las…",
+      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-25T15:56:01-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -90,21 +116,73 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T10:23:45-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "d7059eff86",
-      "titulo": "Ucrania: un sobreviviente de 102 años recuerda la hambruna de 1933",
-      "bajada": "Mijailo Rudenko, de 102 años, relata a DW cómo su familia fue despojada de sus alimentos durante el Holodomor de 1932 y 1933, cómo varios familiares murieron de hambre y cómo su madre intentó salvar…",
-      "url": "https://www.dw.com/es/ucrania-un-sobreviviente-de-102-años-recuerda-la-hambruna-de-1933/a-80272743?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "a264b3b2b4",
+      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T11:34:00-03:00",
-      "puntaje": 63,
+      "categoria": "acciones",
+      "publicado": "2026-12-26T12:46:22-03:00",
+      "puntaje": 61,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e6a0a858d4",
+      "titulo": "La Guía Michelin tiene más de 20.000 restaurantes y un secreto mejor guardado que comienza a tambalearse: cuántos inspectores tiene realmente",
+      "bajada": "Pensar en un restaurante de prestigio, de alta cocina, es hacerlo, casi inevitablemente, en la Guía Michelin . Sus famosas estrellas son uno de los mayores símbolos de excelencia gastronómica…",
+      "url": "https://www.xataka.com/magnet/guia-michelin-tiene-20-000-restaurantes-secreto-mejor-guardado-que-comienza-a-tambalearse-cuantos-inspectores-tiene-realmente",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T13:00:37-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "916f00783c",
+      "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "bajada": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T12:19:50-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7bb6f670e6",
+      "titulo": "Tether lleva USDT a la red principal de Bitcoin con un nuevo protocolo",
+      "bajada": "Una nueva infraestructura busca devolver los dólares de Tether a Bitcoin, aunque su funcionamiento todavía depende de una emisión pendiente. La nota Tether lleva USDT a la red principal de Bitcoin…",
+      "url": "https://www.criptonoticias.com/tecnologia/tether-lleva-usdt-red-principal-bitcoin-nuevo-protocolo/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T12:56:50-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5111c683d0",
+      "titulo": "\"Rosebud\" y \"Klapaucius\" son trucos legendarios en Los Sims, pero ambas palabras tienen un significado oculto",
+      "bajada": "Fue en el año 2000 cuando pudimos jugar a la primera entrega de Los Sims y desde entonces el mundo de los life simulator no volvió a ser igual. Maxis y EA nos entregaron un título repleto de…",
+      "url": "https://www.vidaextra.com/simuladores/rosebud-klapaucius-trucos-legendarios-sims-ambas-palabras-tienen-significado-oculto-1",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T13:16:29-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -116,8 +194,21 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
+    },
+    {
+      "id": "9811ea024a",
+      "titulo": "Luisa, agricultora en un pueblo de Murcia que gana hasta 1.400 € al mes: “El piso más caro te vale 450 euros y tiene tres o cuatro habitaciones”",
+      "bajada": "Luisa abandonó Honduras y llegó a España. Fue un consejo de sus amigos el que hizo que acabase trabajando en el sector agrícola . Le habían comentado que había oportunidades laborales en el campo en…",
+      "url": "https://www.genbeta.com/protagonista/luisa-agricultora-pueblo-murcia-que-gana-1-400-eur-al-mes-piso-caro-te-vale-450-euros-tiene-tres-cuatro-habitaciones",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T12:30:28-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -129,22 +220,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
     {
-      "id": "371f0f3a67",
-      "titulo": "Gobierno levantó prohibición de comercialización de lechugas",
-      "bajada": "En el marco de la vocería diaria por la emergencia medioambiental provocada por la minera Los Bronces, la ministra de Salud, May Chomali, informó que el Gobierno decidió suspender la prohibición de…",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html",
-      "fuente": "Cooperativa",
+      "id": "91367a82be",
+      "titulo": "Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas?",
+      "bajada": "La DIAN podrá conocer qué activos tiene cada contribuyente, pero no podrá pedirle las claves privadas de sus billeteras. La nota Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus…",
+      "url": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T10:23:42-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": "El Gobierno levantó la prohibición de vender lechugas tras bajar los niveles de manganeso y cobre en el Mapocho. Minería responsabiliza a Anglo American de reparar los daños."
+      "categoria": "cripto",
+      "publicado": "2026-12-26T12:23:29-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b57a0904fd",
@@ -155,7 +246,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Destaca por su batería de 6.500 mAh y su pantalla AMOLED de 144 Hz. Su cámara es poco versátil, rinde justo en juegos exigentes y no tiene carga inalámbrica. Xataka le da 8,5."
+    },
+    {
+      "id": "5c1597f60b",
+      "titulo": "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
+      "bajada": "Las acciones de Nvidia enfrentan una nueva prueba mientras Jensen Huang desarrolla modelos de IA que compiten con compradores de chips como OpenAI y Anthropic. El post Nvidia enfrenta a sus propios…",
+      "url": "https://es.beincrypto.com/nvidia-acciones-huang-modelos-ia-clientes/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T12:13:49-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -168,22 +272,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T10:54:33-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Eleanor McCain, accionista de McCain Foods, demandó a la firma para que le recompre sus acciones a precio justo, tras sentirse marginada por su familia. La empresa planea responder."
     },
     {
       "id": "2d12ad7215",
-      "titulo": "China repite la hazaña de 2018: más de 4.000 obreros para renovar la estación de Nanjing en menos de siete horas",
+      "titulo": "China renueva la estación de Nanjing en menos de siete horas: más de 4.000 obreros para repetir su hazaña de 2018",
       "bajada": "Lo de China con la construcción de infraestructuras a veces no son meros trabajos de albañilería sino algo parecido a la natación sincronizada, pero aplicado a la obra. Y para muestra, una que acaba…",
       "url": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T11:30:00-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Más de 4.000 obreros reconectaron en unas siete horas las vías de la estación de Nanjing y líneas como Pekín-Shanghái. Fue una obra planificada, similar a la de Longyan en 2018."
     },
     {
       "id": "3f04ca828a",
@@ -194,24 +298,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4e86aabd4d",
-      "titulo": "China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba",
-      "bajada": "El Ministerio de Asuntos Exteriores de China pidió a Estados Unidos respetar la soberanía de Cuba e instó a la Casa Blanca a abandonar cualquier eventual plan para realizar una intervención militar…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-china-advierte-a-trump-que-ponga-fin-a-sus-amenazas-contra-el-gobierno-de-cuba",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T13:58:33-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Pekín pide a Washington cesar sus amenazas militares y el bloqueo a La Habana y ofrece respaldo a su soberanía. Trump dice que se verá qué pasa en los próximos meses."
+      "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
     },
     {
       "id": "abc2736db9",
@@ -222,22 +311,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T10:13:59-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Sao Paulo hace fila para vacunarse contra la viruela del simio antes del Carnaval. Brasil suma unos 3.400 casos y cinco muertes en 2026; 127.000 dosis llegarían en enero."
-    },
-    {
-      "id": "9388f0d289",
-      "titulo": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba mientras Trump aumenta la presión",
-      "bajada": "Cuba condenó la decisión, acusando al Gobierno de Trinidad y Tobago de ceder a la presión de EE.UU..",
-      "url": "https://www.bloomberglinea.com/actualidad/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-mientras-trump-aumenta-la-presion/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T10:28:32-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Trinidad y Tobago retiró personal diplomático de La Habana y rebajó sus lazos con Cuba, que lo condenó. Trump decidiría en semanas si actúa contra la isla."
     },
     {
       "id": "5e7a611920",
@@ -248,7 +324,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T11:00:29-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Con Gateway en pausa por la NASA, la ESA retiró su participación y reubicará lo ya construido hacia otros proyectos. No hay calendario; se vería en la ministerial de 2028."
     },
@@ -261,22 +337,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
-    },
-    {
-      "id": "e3c84b2055",
-      "titulo": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
-      "bajada": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos…",
-      "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T10:30:27-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Barcelona suspende por un año las licencias de nuevos centros de datos mientras elabora un plan de ubicación. Las municipales de 2027 podrían cambiar el rumbo."
     },
     {
       "id": "b7facf1813",
@@ -287,22 +350,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T10:32:56-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "4558f1c242",
-      "titulo": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
-      "bajada": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el…",
-      "url": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Tras el Brexit, estudiantes de la UE pagan tasas de extranjero en Reino Unido. Bruselas pide igualarlas con las locales (9.790 libras); Londres se resiste y el plazo vence en mayo de 2027."
     },
     {
       "id": "307baf9b88",
@@ -313,20 +363,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T10:19:41-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c656219d6f",
-      "titulo": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
-      "bajada": "Binance trasladará a algunos usuarios a una empresa de Bután el 1 de enero. El registro del regulador local aún no la incluye. El post Binance trasladará cuentas de usuarios a Bután mientras…",
-      "url": "https://es.beincrypto.com/binance-bhutan-usuarios-contrato-licencia-registrar/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T09:36:59-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -339,7 +376,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
     },
@@ -352,7 +389,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
@@ -365,9 +402,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
+    },
+    {
+      "id": "6de74bf093",
+      "titulo": "La carrera en la oposición por intentar capitalizar la crisis ambiental por Los Bronces",
+      "bajada": "En un escenario en que para la centroizquierda ha sido esquivo obtener réditos políticos en las distintas crisis de La Moneda, el gobernador de la Región Metropolitana, Claudio Orrego, se ha…",
+      "url": "https://www.latercera.com/politica/noticia/la-carrera-en-la-oposicion-por-intentar-capitalizar-la-crisis-ambiental-por-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T06:00:01-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3bee8148d5",
@@ -378,7 +428,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -391,7 +441,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El presidente de la CNC, José Pakomio, defiende la reforma que habilita un tercer mandato, tras la renuncia de la CCS. Aún no decide si repostula en 2027."
     },
@@ -404,7 +454,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El desastre ambiental de Los Bronces, de Anglo American, golpea la reputación de toda la minería. Un 73% ve al sector como abusivo y la mina quedó detenida."
     },
@@ -417,22 +467,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bcf21392a6",
-      "titulo": "ETF de Bitcoin al contado captan 282 millones en Nochebuena",
-      "bajada": "🆕 Los ETF de Bitcoin al contado en EE. UU. captaron 281,7 millones de dólares en Nochebuena, cerrando la semana en positivo tras revertir salidas previas.",
-      "url": "https://news.bit2me.com/etf-bitcoin-captan-282-millones-nochebuena/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T09:00:31-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Los ETF de Bitcoin al contado de EE. UU. captaron 281,7 millones de dólares en Nochebuena y cerraron la semana con un saldo neto positivo de 7,6 millones."
+      "resumen": "El ministro Schalper prepara subsidios a la contratación con unos US$550 millones, para jóvenes, mujeres, mayores de 50 o 55 años y pymes. Ampliaría la duración del subsidio de 4 a 8-12 meses."
     },
     {
       "id": "208b6d50a9",
@@ -443,22 +480,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
-    },
-    {
-      "id": "f357c98120",
-      "titulo": "SDE ep. 61: ¿Para qué stablecoins del peso en un mundo de dólares?",
-      "bajada": "Conversamos con Eloísa Cadenas, fundadora de PXO, sobre para qué sirven las stablecoins del peso en un mundo de dólares. La nota SDE ep. 61: ¿Para qué stablecoins del peso en un mundo de dólares? se…",
-      "url": "https://www.criptonoticias.com/podcasts/sde-ep-61-stablecoins-peso-mexicano-eloisa-cadenas/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T07:21:51-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Eloísa Cadenas (PXO) defiende pesos digitales privados respaldados en bonos mexicanos, mientras las stablecoins en dólares financian la deuda de EE. UU."
     },
     {
       "id": "995877d0e7",
@@ -469,7 +493,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
@@ -482,7 +506,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -495,7 +519,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:16:27-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
     },
@@ -508,7 +532,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:30:18-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
     },
@@ -521,7 +545,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T07:50:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -534,7 +558,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
@@ -547,22 +571,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T05:46:27-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Una redactora nota que los primeros episodios de la serie de Harry Potter de HBO recuerdan al juego de PS1 de La Cámara Secreta, por detalles de La Madriguera como las gallinas y los gnomos."
-    },
-    {
-      "id": "ff08742d55",
-      "titulo": "Un exdesarrollador de GTA 5 cree que Rockstar lleva tiempo trabajando en Red Dead Redemption 3, pero advierte de un gran cambio",
-      "bajada": "Han pasado 8 años desde que Rockstar nos enamoró con la historia de Arthur Morgan en Red Dead Redemption 2 . Desde entonces, la compañía se ha centrado únicamente en sacar adelante GTA 6 y, ahora…",
-      "url": "https://www.3djuegos.com/juegos/red-dead-redemption-2/noticias/exdesarrollador-gta-5-cree-que-rockstar-lleva-tiempo-trabajando-red-dead-redemption-3-advierte-gran-cambio",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T05:00:36-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Un exdesarrollador de Rockstar cree que la empresa ya trabaja en Red Dead Redemption 3 y que usaría IA para acortar los plazos de desarrollo de ocho a tres o cuatro años."
+      "resumen": "Una redactora nota que los primeros episodios de la serie de Harry Potter de HBO recuerdan al juego de PS1 de La Cámara Secreta, por detalles de La Madriguera como las gallinas y los gnomos."
     },
     {
       "id": "004c89ca08",
@@ -573,7 +584,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T01:45:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -586,32 +597,19 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "f2e6ee97af",
-      "titulo": "La Bolsa de Londres pierde 166 valores desde 2023",
-      "bajada": "Bajos precios, impuestos y concentración de capital en EEUU impulsan un éxodo a un ritmo sin precedentes. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/26/bolsa-londres-pierde-166-valores-2023.html",
+      "id": "3e4795be45",
+      "titulo": "Fondos para ganar con el auge de los dividendos",
+      "bajada": "Las gestoras cuentan con una amplia oferta de fondos que invierten en empresas con alta rentabilidad por dividendo. Pueden ser de acumulación o reparto, y de gestión activa o pasiva. Leer",
+      "url": "https://www.expansion.com/mercados/fondos/2026/12/26/fondos-ganar-auge-dividendos.html",
       "fuente": "Expansión",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-25T20:02:22-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e12763e8dd",
-      "titulo": "La banca renuncia al mandato de competitividad del BCE",
-      "bajada": "Las entidades bancarias buscan otras vías para que los supervisores tengan en cuenta la competitividad de su negocio. Leer",
-      "url": "https://www.expansion.com/empresas/banca/2026/12/26/banca-renuncia-mandato-competitividad-bce.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-25T20:04:24-03:00",
+      "publicado": "2026-12-25T20:45:39-03:00",
       "puntaje": 34,
       "destacada": false,
       "resumen": ""
@@ -625,7 +623,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T20:00:00-03:00",
-      "puntaje": 24,
+      "puntaje": 23,
       "destacada": false,
       "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
     }
