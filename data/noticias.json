@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T19:21:56-03:00",
+  "actualizado": "2026-12-26T20:21:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "a116b01c0b",
+      "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+      "bajada": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T00:05:15-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
+    },
     {
       "id": "dfb296adb3",
       "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
@@ -16,24 +31,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "a116b01c0b",
-      "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "bajada": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
     {
       "id": "c293d092ef",
@@ -46,7 +46,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T17:55:51-03:00",
-      "puntaje": 74,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
     },
@@ -61,23 +61,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T11:25:43-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "Díaz-Canel dice que Cuba no se rendirá ante la presión de EE.UU. Trump afirma que decidirá en semanas si hay intervención militar; Brasil, Sudáfrica y China piden no usar la fuerza."
+    },
+    {
+      "id": "021aed2bd5",
+      "titulo": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
+      "bajada": "La resolución acogió la petición del organismo fiscalizador, que advirtió que Anglo American no ha entregado garantías suficientes para controlar la emergencia. En paralelo, el Gobierno anunció la…",
+      "url": "http://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T20:20:38-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "fd29b8eb3c",
-      "titulo": "Ataques rusos dejan cuatro muertos y 20 heridos en Ucrania",
-      "bajada": "Los agresores lanzaron, apenas terminada la tregua navideña, misiles y drones que alcanzaron infraestructura civil. Varios edificios residenciales fueron alcanzados por los proyectiles.",
-      "url": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América",
-        "France 24"
-      ],
+      "id": "1cad8240b1",
+      "titulo": "Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut",
+      "bajada": "Simpatizantes del grupo chií libanés Hezbolá retomaron este sábado 26 de diciembre las movilizaciones y cortaron la carretera que conduce al aeropuerto internacional de Beirut con escombros y…",
+      "url": "https://www.france24.com/es/medio-oriente/20261226-simpatizantes-de-hezbol%C3%A1-retoman-las-protestas-y-bloquean-la-v%C3%ADa-al-aeropuerto-de-beirut",
+      "fuente": "France 24",
+      "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-26T05:52:00-03:00",
-      "puntaje": 62,
+      "publicado": "2026-12-26T20:05:19-03:00",
+      "puntaje": 65,
       "destacada": false,
       "resumen": ""
     },
@@ -90,22 +100,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T17:32:13-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": "Boric y sus exministros ofrecieron apoyo a Kast ante la emergencia del Mapocho y propusieron compensaciones y un fondo de mitigación. Presidencia dice que varias medidas ya están en curso."
-    },
-    {
-      "id": "1cbf2d386b",
-      "titulo": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
-      "bajada": "Ingeniero comercial de la Universidad de Santiago y con más de 30 años de trayectoria en el sector sanitario, José Sáez llegó a la gerencia… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/ejecutivo-aguas-andinas-crisis-los-bronces/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T12:44:03-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "4d0caebbd8",
@@ -119,7 +116,33 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a6263ec86c",
+      "titulo": "GTA 6 puede recuperar uno de los grandes atractivos de GTA 5. Los dueños de Rockstar registran una marca que apunta en esa dirección",
+      "bajada": "Desde que GTA 6 llegó al mercado el pasado 19 de noviembre, millones de jugadores han tenido la oportunidad de recorrer el estado de Leonida junto a Jason y Lucia. El mundo abierto de Rockstar tiene…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T19:25:00-03:00",
+      "puntaje": 57,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1cbf2d386b",
+      "titulo": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
+      "bajada": "Ingeniero comercial de la Universidad de Santiago y con más de 30 años de trayectoria en el sector sanitario, José Sáez llegó a la gerencia… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/ejecutivo-aguas-andinas-crisis-los-bronces/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T12:44:03-03:00",
+      "puntaje": 56,
       "destacada": true,
       "resumen": ""
     },
@@ -132,7 +155,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T15:46:44-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": true,
       "resumen": "El Gobierno reabrió las 19 bocatomas tras el derrame atribuido a Anglo American. La SNA valora la medida, pero pide información clara para evitar desconfianza en frutas y verduras."
     },
@@ -145,8 +168,8 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T17:00:28-03:00",
-      "puntaje": 54,
-      "destacada": true,
+      "puntaje": 51,
+      "destacada": false,
       "resumen": "En junio de 1966 el Ejército de EE.UU. liberó la bacteria Bacillus subtilis en el metro de Nueva York como simulacro de guerra biológica. Más de un millón de personas quedaron expuestas."
     },
     {
@@ -158,63 +181,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T17:30:16-03:00",
-      "puntaje": 54,
-      "destacada": true,
+      "puntaje": 51,
+      "destacada": false,
       "resumen": "Mercado cripto mixto: 4 de las 10 mayores subieron. Bittensor (TAO) lideró con +11,37% y Bitcoin se mantuvo en 46.247 euros (-0,04%). Para la mayoría de movimientos no hay causa clara."
-    },
-    {
-      "id": "bdfaecaff8",
-      "titulo": "Gobierno asegura que no hay derrames nuevos en el río Mapocho y que pedirá extender paralización de Los Bronces",
-      "bajada": "En una nueva declaración desde La Moneda, el ministro Daniel Mas también descartó altas concentraciones de manganeso en el río Maipo, a contrapelo de la denuncia del gobernador Rodrigo Mundaca. En…",
-      "url": "https://www.latercera.com/politica/noticia/gobierno-asegura-que-no-hay-derrames-nuevos-en-el-rio-mapocho-y-que-pedira-extender-paralizacion-de-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2725b90c28",
-      "titulo": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
-      "bajada": "Si hace unos años nos hubieran dicho que PS5 acabaría siendo más cara seis años después de su lanzamiento, nos habría costado creerlo. Sin embargo, la crisis de componentes y el auge de la…",
-      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T17:21:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Un analista de Omdia cree que Sony podría subsidiar la PS6 en sus primeros meses, como hizo Nintendo con Switch 2, y venderla bajo los 1.000 euros. También prevé versiones de escritorio y portátil."
-    },
-    {
-      "id": "2af5aac407",
-      "titulo": "La precuela oculta de 'Piratas del Caribe' que nunca llegó a España y resuelve el misterio del barco hundido de Jack Sparrow",
-      "bajada": "Aunque el personaje interpretado por Johnny Depp es el protagonista de lo que ocurre, no aparece",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238538/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T17:30:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Un cortometraje de 2011 que no llegó a España muestra a Scarlett y Giselle descubriendo que ambas están comprometidas con Jack Sparrow. Explica la bofetada y el hundimiento de su barco en la."
-    },
-    {
-      "id": "7f4a23d126",
-      "titulo": "Rogers Communications de Canadá sufre un incidente de ciberseguridad que afecta a clientes de internet y televisión",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/rogers-communications-de-canada-sufre-un-incidente-de-ciberseguridad-3974555",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T15:53:05-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "La empresa detectó el 20 de diciembre un acceso no autorizado a un sistema de atención al cliente. Pudo exponer datos de contacto y cuenta; dice que no hubo datos financieros."
     },
     {
       "id": "7faf588130",
@@ -225,7 +194,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T16:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Las descripciones de imágenes y los resúmenes con IA funcionan en español en España, pero el control por voz y las funciones de Siri AI no llegan a la Unión Europea."
     },
@@ -238,7 +207,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T16:02:10-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -251,9 +220,48 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T16:02:36-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "2725b90c28",
+      "titulo": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
+      "bajada": "Si hace unos años nos hubieran dicho que PS5 acabaría siendo más cara seis años después de su lanzamiento, nos habría costado creerlo. Sin embargo, la crisis de componentes y el auge de la…",
+      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T17:21:00-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Un analista de Omdia cree que Sony podría subsidiar la PS6 en sus primeros meses, como hizo Nintendo con Switch 2, y venderla bajo los 1.000 euros. También prevé versiones de escritorio y portátil."
+    },
+    {
+      "id": "7f4a23d126",
+      "titulo": "Rogers Communications de Canadá sufre un incidente de ciberseguridad que afecta a clientes de internet y televisión",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/rogers-communications-de-canada-sufre-un-incidente-de-ciberseguridad-3974555",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T15:53:05-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "La empresa detectó el 20 de diciembre un acceso no autorizado a un sistema de atención al cliente. Pudo exponer datos de contacto y cuenta; dice que no hubo datos financieros."
+    },
+    {
+      "id": "e0b7c2f9b0",
+      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
+      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
+      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T16:27:07-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
     },
     {
       "id": "2c0b3af916",
@@ -264,7 +272,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T15:05:40-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Según el Miami Herald, más de una docena de aviones cisterna de la Fuerza Aérea de EE.UU. aterrizaron en Florida el viernes y el sábado. El Pentágono no explicó los vuelos, en medio de la presión."
     },
@@ -277,7 +285,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Europa lanzó ocho cohetes en 2026, frente a tres anuales antes. Pero el Ariane 6 se ha pospuesto cuatro veces en una semana, lo que también retrasa al Vega C."
     },
@@ -290,22 +298,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e0b7c2f9b0",
-      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
-      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
-      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T16:27:07-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
+      "resumen": "Antonio del Campo, de Vigo, repitió curso tras suspender cinco ramos y hoy recibió un premio extraordinario de FP. Estudia Pedagogía y apunta a un máster y un doctorado en educación."
     },
     {
       "id": "9822843cd8",
@@ -316,7 +311,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T16:02:09-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -329,7 +324,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:45:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -342,7 +337,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T15:00:31-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La proporción de muertes atribuibles a la dieta bajó, aunque la cifra absoluta subió a 7,34 millones en 2023 por el envejecimiento. Se atribuye a avances médicos y control de hipertensión."
     },
@@ -355,7 +350,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T15:35:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Tras subir precios en mayo por el costo de la RAM, el modelo cuesta 779 euros. Un informe no confirmado por Valve estima que las ventas cayeron más de 75 % en 2026."
     },
@@ -368,22 +363,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T16:15:09-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "dfc2ef193c",
-      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
-      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
-      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T14:00:29-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "El regulador chino aprobó un código de 20 caracteres para identificar robots industriales y de servicio. Será voluntario desde febrero de 2027; un borrador lo haría obligatorio."
+      "resumen": "El ministro de Minería, Daniel Mas, vio las primeras pruebas de bombeo en el tranque de Los Bronces. Sernageomin mantiene la clausura hasta que la minera cumpla las exigencias de seguridad."
     },
     {
       "id": "4f733a4c64",
@@ -394,9 +376,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
+    },
+    {
+      "id": "dfc2ef193c",
+      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T14:00:29-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "El regulador chino aprobó un código de 20 caracteres para identificar robots industriales y de servicio. Será voluntario desde febrero de 2027; un borrador lo haría obligatorio."
     },
     {
       "id": "916f00783c",
@@ -407,7 +402,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -420,7 +415,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T12:46:22-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
     },
@@ -433,7 +428,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T14:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La tabla del final de Titanic se subastó por 718.750 dólares en Heritage Auctions, el objeto más caro de la venta, sobre el látigo de Indiana Jones (525.000 dólares)."
     },
@@ -446,7 +441,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T14:30:39-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "En el podcast Kiwi Talkz, el diseñador de Metroid Prime 2 y 3 destaca su ritmo y diseño minimalista. Cree que el crecimiento en escala de los juegos perjudica las experiencias con sentido."
     },
@@ -459,7 +454,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
     },
@@ -472,7 +467,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:48:06-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Epic Games Store regala UNBEATABLE, juego musical de aventura que cuesta 28 euros, hasta el 27 de diciembre a las 17:00 (hora de España). Quien lo reclame lo conserva en su biblioteca."
     },
@@ -485,7 +480,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T14:00:29-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Netflix estrena en enero de 2027 la segunda temporada de El problema de los tres cuerpos (día 14) y Perspectiva, con Robert Pattinson y Denzel Washington (día 15), entre otros títulos destacados."
     },
@@ -498,7 +493,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T15:01:30-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Expertos y oposición apuntan a baja aprobación, desempleo cercano al 10 % y economía en contracción. El oficialismo destaca la megarreforma, la Sala Cuna y la baja de homicidios."
     },
@@ -511,20 +506,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T13:00:28-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
     },
     {
-      "id": "5111c683d0",
-      "titulo": "\"Rosebud\" y \"Klapaucius\" son trucos legendarios en Los Sims, pero ambas palabras tienen un significado oculto",
-      "bajada": "Fue en el año 2000 cuando pudimos jugar a la primera entrega de Los Sims y desde entonces el mundo de los life simulator no volvió a ser igual. Maxis y EA nos entregaron un título repleto de…",
-      "url": "https://www.vidaextra.com/simuladores/rosebud-klapaucius-trucos-legendarios-sims-ambas-palabras-tienen-significado-oculto-1",
-      "fuente": "Vida Extra",
+      "id": "80442f5a55",
+      "titulo": "Hitos Política: de la caída de las expectativas de Kast al rol del PDG",
+      "bajada": "El plan de José Antonio Kast cuando llegó a La Moneda era completamente diferente a lo que han sido sus primeros 10 meses de gobierno, mientras que el partido que fundó Franco Parisi se transformó…",
+      "url": "https://www.latercera.com/politica/noticia/hitos-de-la-caida-de-las-expectativas-de-kast-al-rol-del-pdg/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T13:16:29-03:00",
-      "puntaje": 43,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T06:00:00-03:00",
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -537,35 +532,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:13:49-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "bdedae3da7",
-      "titulo": "Nueva York convierte en ley la moratoria a los grandes centros de datos y pacta mantenerla hasta finales de 2027",
-      "bajada": "Hochul firma la ley que frena los nuevos centros de datos de gran tamaño en Nueva York. El umbral de 36 MW y el plazo pactado se votarán en enero. La noticia Nueva York convierte en ley la moratoria…",
-      "url": "https://wwwhatsnew.com/2026/12/26/nueva-york-ley-moratoria-centros-de-datos-finales-2027-hochul/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
-    },
-    {
-      "id": "3f04ca828a",
-      "titulo": "Creo que no hay nada igual al cine de acción de Uganda y Nigeria. Efectos especiales con el paint y espectáculo por encima de todo",
-      "bajada": "Nollywood es el nombre que se le da a la producción cinematográfica nigeriana. Aunque nosotros no hayamos oído hablar mucho de ello, es una de las industrias más prolíficas de cine en el mundo, da…",
-      "url": "https://www.espinof.com/divulgacion/creo-que-no-hay-nada-igual-al-cine-accion-uganda-nigeria-efectos-especiales-paint-espectaculo-encima-todo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
     },
     {
       "id": "3bee8148d5",
@@ -576,9 +545,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Metro quiere subir sus ingresos no tarifarios de cerca del 16% a un 20% en 2035, con locales y proyectos en terrenos sobrantes. La Línea 7 podría retrasarse más de un año por su constructora."
     },
     {
       "id": "7b56e36d8b",
@@ -589,35 +558,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La Cámara de Comercio de Santiago dejó la Cámara Nacional tras una reforma que permitiría a Pakomio un tercer mandato. Él dice que la impulsaron los socios, con 70% de apoyo, y no decide si repostula."
     },
     {
-      "id": "d0d1a4eb03",
-      "titulo": "El sector minero también resiente el daño reputacional del caso Los Bronces",
-      "bajada": "El sector minero viene por años invirtiendo en mejorar su imagen y elevar sus estándares ambientales. “Este evento de Los Bronces echa por tierra todo ese esfuerzo”, dice el ex vicepresidente de…",
-      "url": "https://www.latercera.com/pulso/noticia/el-sector-minero-tambien-resiente-el-dano-reputacional-del-caso-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "10aa61e817",
-      "titulo": "He visto 'Vengadores: Doomsday' y, en realidad, yo me lo he pasado pipa con lo último de Marvel. Solo hace falta ir al cine con cero expectativas y una bolsa de chucherías",
-      "bajada": "Lo de 'Vengadores: Doomsday' es un pifostio. Lo cierto es que tengo una relación complicada con Marvel y en los últimos años me he desconectado tremendamente del cine de superhéroes. Ha sido gracias…",
-      "url": "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
+      "id": "3f04ca828a",
+      "titulo": "Creo que no hay nada igual al cine de acción de Uganda y Nigeria. Efectos especiales con el paint y espectáculo por encima de todo",
+      "bajada": "Nollywood es el nombre que se le da a la producción cinematográfica nigeriana. Aunque nosotros no hayamos oído hablar mucho de ello, es una de las industrias más prolíficas de cine en el mundo, da…",
+      "url": "https://www.espinof.com/divulgacion/creo-que-no-hay-nada-igual-al-cine-accion-uganda-nigeria-efectos-especiales-paint-espectaculo-encima-todo",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 37,
+      "publicado": "2026-12-26T12:00:30-03:00",
+      "puntaje": 38,
       "destacada": false,
-      "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
+      "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
     },
     {
       "id": "372280d215",
@@ -633,17 +589,43 @@
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
     {
-      "id": "0a2cf6b3b5",
-      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
-      "bajada": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones. La noticia Roze AI quiere pronosticar incendios…",
-      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
+      "id": "10aa61e817",
+      "titulo": "He visto 'Vengadores: Doomsday' y, en realidad, yo me lo he pasado pipa con lo último de Marvel. Solo hace falta ir al cine con cero expectativas y una bolsa de chucherías",
+      "bajada": "Lo de 'Vengadores: Doomsday' es un pifostio. Lo cierto es que tengo una relación complicada con Marvel y en los últimos años me he desconectado tremendamente del cine de superhéroes. Ha sido gracias…",
+      "url": "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T10:00:37-03:00",
+      "puntaje": 35,
+      "destacada": false,
+      "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
+    },
+    {
+      "id": "e548cd1cfd",
+      "titulo": "Ryan Gosling, sobre su mujer, la actriz Eva Mendes: \"Fingíamos ser una familia y ya no quería seguir fingiendo\"",
+      "bajada": "El actor de origen canadiense mantiene una relación con Eva Mendes desde el año 2011, cuando ambos se conocieron durante el rodaje de 'Cruce de caminos'.",
+      "url": "https://www.fotogramas.es/famosos-celebrities/a71304223/ryan-gosling-actor-mujer-actriz-eva-mendes-relacion-pareja-familia-fingir-cruce-de-caminos-pelicula-rodaje-experiencia/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T07:50:00-03:00",
+      "puntaje": 33,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bdedae3da7",
+      "titulo": "Nueva York convierte en ley la moratoria a los grandes centros de datos y pacta mantenerla hasta finales de 2027",
+      "bajada": "Hochul firma la ley que frena los nuevos centros de datos de gran tamaño en Nueva York. El umbral de 36 MW y el plazo pactado se votarán en enero. La noticia Nueva York convierte en ley la moratoria…",
+      "url": "https://wwwhatsnew.com/2026/12/26/nueva-york-ley-moratoria-centros-de-datos-finales-2027-hochul/",
       "fuente": "WWWhat's new",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-25T20:00:00-03:00",
-      "puntaje": 21,
+      "publicado": "2026-12-26T10:00:00-03:00",
+      "puntaje": 29,
       "destacada": false,
-      "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
+      "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
     }
   ]
 }
