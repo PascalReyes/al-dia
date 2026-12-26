@@ -1,41 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T13:49:37-03:00",
+  "actualizado": "2026-12-26T14:21:44-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "dfb296adb3",
-      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
-      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24",
-        "Bloomberg Línea"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 81,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4d0caebbd8",
-      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-      "bajada": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
-      "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "DW Español",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "046d434c6e",
       "titulo": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
@@ -48,7 +16,23 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T21:21:00-03:00",
-      "puntaje": 66,
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "dfb296adb3",
+      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24",
+        "Bloomberg Línea"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T09:06:51-03:00",
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
@@ -63,9 +47,51 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 66,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
+    },
+    {
+      "id": "4d0caebbd8",
+      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+      "bajada": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
+      "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "DW Español",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T23:22:33-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "867adea487",
+      "titulo": "\"El Gobierno no ha sido muy claro\": La desconfianza de los consumidores tras recomercialización de lechugas",
+      "bajada": "",
+      "url": "https://www.cooperativa.cl/noticias/pais/consumidores/el-gobierno-no-ha-sido-muy-claro-la-desconfianza-de-los-consumidores/2026-12-26/133507.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T13:35:07-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4668dce570",
+      "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
+      "bajada": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.",
+      "url": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T14:01:53-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "bdfaecaff8",
@@ -78,7 +104,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "El Gobierno dice que no hay derrames nuevos en el Mapocho y pedirá extender la paralización de Los Bronces. Descarta mucho manganeso en el Maipo y se querella contra ejecutivos de la minera."
     },
@@ -91,7 +117,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:45:00-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -104,7 +130,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T12:48:00-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "dfc2ef193c",
+      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T14:00:29-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -117,7 +156,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T10:23:45-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -130,20 +169,46 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T12:45:42-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "860420c6a9",
-      "titulo": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
-      "bajada": "La ex primera ministra bangladesí Sheikh Hasina tiene previsto regresar a su país el 28 de diciembre de 2026, después de más de dos años de exilio en India. Su decisión se produce en medio de las…",
-      "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
-      "fuente": "France 24",
+      "id": "995877d0e7",
+      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
+      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
+      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-25T15:56:01-03:00",
-      "puntaje": 61,
+      "categoria": "cine",
+      "publicado": "2026-12-26T08:00:28-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
+    },
+    {
+      "id": "a264b3b2b4",
+      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T12:46:22-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
+    },
+    {
+      "id": "d4fb5fb6b8",
+      "titulo": "Epic Games regala un juego de 28 euros con un sobresaliente en Steam. Solo tienes 24 horas para conseguirlo gratis",
+      "bajada": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en…",
+      "url": "https://www.3djuegos.com/juegos/unbeatable/noticias/epic-games-regala-juego-28-euros-sobresaliente-steam-solo-tienes-24-horas-para-conseguirlo-gratis",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T13:48:06-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -156,20 +221,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a264b3b2b4",
-      "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T12:46:22-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -182,9 +234,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T13:00:37-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según exempleados citados por The New York Times, la Guía Michelin tiene menos de cien inspectores para más de 20.000 restaurantes y ya no asegura visitar cada local cada 18 meses."
     },
     {
       "id": "7bb6f670e6",
@@ -195,9 +247,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:56:50-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Utexo, respaldada por Tether, registró USDT en Bitcoin mediante el protocolo RGB, pero con oferta cero: la emisión aún no está habilitada y sigue en pruebas, sin monedas en circulación."
     },
     {
       "id": "1c06e1c894",
@@ -208,9 +260,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T13:00:28-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
     },
     {
       "id": "5111c683d0",
@@ -221,9 +273,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:16:29-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los códigos Rosebud y Klapaucius de Los Sims daban 1.000 simoleones y aluden a Ciudadano Kane y a un personaje de la novela Ciberíada, de Stanisław Lem."
+    },
+    {
+      "id": "4f733a4c64",
+      "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile",
+      "bajada": "Tres miembros de la colectividad, entre ellos su presidente, asistieron a la embajada para dialogar con el nuevo representante diplomático.",
+      "url": "https://www.latercera.com/politica/noticia/partido-comunista-se-reune-con-el-nuevo-embajador-de-china-en-chile/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T10:21:55-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
     {
       "id": "6c0fc733b0",
@@ -234,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
     },
@@ -247,35 +312,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:30:28-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4f733a4c64",
-      "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile",
-      "bajada": "Tres miembros de la colectividad, entre ellos su presidente, asistieron a la embajada para dialogar con el nuevo representante diplomático.",
-      "url": "https://www.latercera.com/politica/noticia/partido-comunista-se-reune-con-el-nuevo-embajador-de-china-en-chile/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
-    },
-    {
-      "id": "91367a82be",
-      "titulo": "Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas?",
-      "bajada": "La DIAN podrá conocer qué activos tiene cada contribuyente, pero no podrá pedirle las claves privadas de sus billeteras. La nota Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus…",
-      "url": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T12:23:29-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Luisa, trabajadora hondureña instalada en Jumilla (Murcia), dice ganar cerca de 1.300 euros al mes en el campo y que hay pisos de tres o cuatro habitaciones por unos 450 euros."
     },
     {
       "id": "b57a0904fd",
@@ -286,7 +325,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Destaca por su batería de 6.500 mAh y su pantalla AMOLED de 144 Hz. Su cámara es poco versátil, rinde justo en juegos exigentes y no tiene carga inalámbrica. Xataka le da 8,5."
     },
@@ -299,9 +338,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:13:49-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "91367a82be",
+      "titulo": "Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas?",
+      "bajada": "La DIAN podrá conocer qué activos tiene cada contribuyente, pero no podrá pedirle las claves privadas de sus billeteras. La nota Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus…",
+      "url": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T12:23:29-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Colombia sancionó la Ley 2646: permite regularizar criptoactivos no declarados con un pago único de 5% de su valor hasta el 30 de junio de 2027. La DIAN no podrá exigir claves privadas."
     },
     {
       "id": "4cee224a71",
@@ -312,7 +364,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T10:54:33-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Eleanor McCain, accionista de McCain Foods, demandó a la firma para que le recompre sus acciones a precio justo, tras sentirse marginada por su familia. La empresa planea responder."
     },
@@ -325,7 +377,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T11:30:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Más de 4.000 obreros reconectaron en unas siete horas las vías de la estación de Nanjing y líneas como Pekín-Shanghái. Fue una obra planificada, similar a la de Longyan en 2018."
     },
@@ -338,22 +390,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
-    },
-    {
-      "id": "5e7a611920",
-      "titulo": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
-      "bajada": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio . Igual que cuando realizamos un viaje…",
-      "url": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T11:00:29-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Con Gateway en pausa por la NASA, la ESA retiró su participación y reubicará lo ya construido hacia otros proyectos. No hay calendario; se vería en la ministerial de 2028."
     },
     {
       "id": "bdedae3da7",
@@ -364,20 +403,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
     },
     {
-      "id": "307baf9b88",
-      "titulo": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
-      "bajada": "Vuelven las esperanzas de rebote para XRP mientras los traders añaden $80.4 millones en 24 horas. El último repunte de este tamaño se produjo antes de una caída del 27%. El post El interés abierto…",
-      "url": "https://es.beincrypto.com/repunte-interes-abierto-xrp-80-millones/",
+      "id": "b7facf1813",
+      "titulo": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
+      "bajada": "Michael Dell es el CEO del año según The Economist. Mira lo que pasó con las acciones de los últimos 3 ganadores y los riesgos de Dell. El post Michael Dell gana el premio a CEO del año. La acción…",
+      "url": "https://es.beincrypto.com/michael-dell-director-ejecutivo-del-ano/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-26T10:19:41-03:00",
-      "puntaje": 50,
+      "publicado": "2026-12-26T10:32:56-03:00",
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -390,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
@@ -403,22 +442,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
-    },
-    {
-      "id": "6de74bf093",
-      "titulo": "La carrera en la oposición por intentar capitalizar la crisis ambiental por Los Bronces",
-      "bajada": "En un escenario en que para la centroizquierda ha sido esquivo obtener réditos políticos en las distintas crisis de La Moneda, el gobernador de la Región Metropolitana, Claudio Orrego, se ha…",
-      "url": "https://www.latercera.com/politica/noticia/la-carrera-en-la-oposicion-por-intentar-capitalizar-la-crisis-ambiental-por-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "3bee8148d5",
@@ -429,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -442,7 +468,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El presidente de la CNC, José Pakomio, defiende la reforma que habilita un tercer mandato, tras la renuncia de la CCS. Aún no decide si repostula en 2027."
     },
@@ -455,7 +481,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El desastre ambiental de Los Bronces, de Anglo American, golpea la reputación de toda la minería. Un 73% ve al sector como abusivo y la mina quedó detenida."
     },
@@ -468,7 +494,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
     },
@@ -481,22 +507,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
-    },
-    {
-      "id": "995877d0e7",
-      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
-      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
-      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
     {
       "id": "deeb87e0ba",
@@ -507,45 +520,6 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7c24b52c99",
-      "titulo": "Linux cada vez es mejor para jugar a videojuegos. EA y Epic Games quieren derribar una de las mayores barreras del gaming en PC",
-      "bajada": "Uno de los grandes motivos por los que muchos jugadores de PC no se atreven del todo a abandonar Windows es la incompatibilidad de varios juegos multijugador populares con Linux . Es evidente que…",
-      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/linux-cada-vez-mejor-para-jugar-a-videojuegos-ea-epic-games-quieren-derribar-mayores-barreras-gaming-pc",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T07:16:27-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
-    },
-    {
-      "id": "5302ac283d",
-      "titulo": "Shinji Mikami, el creador de Resident Evil, era tan fan de Grand Theft Auto que pidió a Capcom traducir GTA 3 al japonés",
-      "bajada": "Shinji Mikami es uno de los nombres más importantes de la industria de los videojuegos al ser el creador de Resident Evil , pero también le encantaba disfrutar de otros títulos y hubo uno que le…",
-      "url": "https://www.vidaextra.com/accion/shinji-mikami-creador-resident-evil-era-fan-grand-theft-auto-que-pidio-a-capcom-traducir-gta-3-al-japones",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T07:30:18-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
-    },
-    {
-      "id": "e548cd1cfd",
-      "titulo": "Ryan Gosling, sobre su mujer, la actriz Eva Mendes: \"Fingíamos ser una familia y ya no quería seguir fingiendo\"",
-      "bajada": "El actor de origen canadiense mantiene una relación con Eva Mendes desde el año 2011, cuando ambos se conocieron durante el rodaje de 'Cruce de caminos'.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a71304223/ryan-gosling-actor-mujer-actriz-eva-mendes-relacion-pareja-familia-fingir-cruce-de-caminos-pelicula-rodaje-experiencia/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T07:50:00-03:00",
       "puntaje": 42,
       "destacada": false,
       "resumen": ""
@@ -564,28 +538,41 @@
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
     {
-      "id": "2dca8fbbf4",
-      "titulo": "El nivel de detalle de la serie de Harry Potter es tan loco que con solo una escena recuerdas el mejor videojuego de PS1: La Cámara Secreta",
-      "bajada": "No es la primera vez que tengo sospechas de que la serie de Harry Potter de HBO ha decidido beber también de los famosos videojuegos de la franquicia. Hace unos meses, me di cuenta que el diseño de…",
-      "url": "https://www.3djuegos.com/tv-series/noticias/nivel-detalle-serie-harry-potter-loco-que-solo-escena-recuerdas-mejor-videojuego-ps1-camara-secreta",
+      "id": "7c24b52c99",
+      "titulo": "Linux cada vez es mejor para jugar a videojuegos. EA y Epic Games quieren derribar una de las mayores barreras del gaming en PC",
+      "bajada": "Uno de los grandes motivos por los que muchos jugadores de PC no se atreven del todo a abandonar Windows es la incompatibilidad de varios juegos multijugador populares con Linux . Es evidente que…",
+      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/linux-cada-vez-mejor-para-jugar-a-videojuegos-ea-epic-games-quieren-derribar-mayores-barreras-gaming-pc",
       "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-26T05:46:27-03:00",
-      "puntaje": 39,
+      "publicado": "2026-12-26T07:16:27-03:00",
+      "puntaje": 41,
       "destacada": false,
-      "resumen": "Una redactora nota que los primeros episodios de la serie de Harry Potter de HBO recuerdan al juego de PS1 de La Cámara Secreta, por detalles de La Madriguera como las gallinas y los gnomos."
+      "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
     },
     {
-      "id": "f73ebaaac3",
-      "titulo": "Los valores favoritos de los gestores para invertir en 2027",
-      "bajada": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
-      "fuente": "Cinco Días",
+      "id": "5302ac283d",
+      "titulo": "Shinji Mikami, el creador de Resident Evil, era tan fan de Grand Theft Auto que pidió a Capcom traducir GTA 3 al japonés",
+      "bajada": "Shinji Mikami es uno de los nombres más importantes de la industria de los videojuegos al ser el creador de Resident Evil , pero también le encantaba disfrutar de otros títulos y hubo uno que le…",
+      "url": "https://www.vidaextra.com/accion/shinji-mikami-creador-resident-evil-era-fan-grand-theft-auto-que-pidio-a-capcom-traducir-gta-3-al-japones",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 37,
+      "categoria": "gaming",
+      "publicado": "2026-12-26T07:30:18-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
+    },
+    {
+      "id": "e548cd1cfd",
+      "titulo": "Ryan Gosling, sobre su mujer, la actriz Eva Mendes: \"Fingíamos ser una familia y ya no quería seguir fingiendo\"",
+      "bajada": "El actor de origen canadiense mantiene una relación con Eva Mendes desde el año 2011, cuando ambos se conocieron durante el rodaje de 'Cruce de caminos'.",
+      "url": "https://www.fotogramas.es/famosos-celebrities/a71304223/ryan-gosling-actor-mujer-actriz-eva-mendes-relacion-pareja-familia-fingir-cruce-de-caminos-pelicula-rodaje-experiencia/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T07:50:00-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -599,6 +586,19 @@
       "categoria": "acciones",
       "publicado": "2026-12-26T01:45:00-03:00",
       "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f73ebaaac3",
+      "titulo": "Los valores favoritos de los gestores para invertir en 2027",
+      "bajada": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T01:30:00-03:00",
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
