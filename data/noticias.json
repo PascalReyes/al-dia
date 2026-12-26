@@ -1,9 +1,25 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T13:21:40-03:00",
+  "actualizado": "2026-12-26T13:49:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "dfb296adb3",
+      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24",
+        "Bloomberg Línea"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T09:06:51-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "4d0caebbd8",
       "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
@@ -16,25 +32,25 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "c0b62ed7c5",
-      "titulo": "Ucrania y Rusia se acusan mutuamente de violar el cese el fuego de Navidad",
-      "bajada": "Los soldados tienen un respiro en la línea de frente por la tregua navideña entre Ucrania y Rusia. A pesar del cese el fuego, al sur del territorio ucraniano los militares reportan la presencia de…",
-      "url": "https://www.france24.com/es/video/20261225-ucrania-y-rusia-se-acusan-mutuamente-de-violar-el-cese-el-fuego-de-navidad",
-      "fuente": "France 24",
+      "id": "046d434c6e",
+      "titulo": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
+      "bajada": "Las autoridades ucranianas alertaron, minutos antes de las explosiones, sobre la presencia de misiles rusos.",
+      "url": "https://www.dw.com/es/explosiones-en-ucrania-tras-fin-de-la-tregua-por-navidad-con-rusia/a-80296570?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
-        "DW Español",
+        "France 24",
         "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-25T13:28:15-03:00",
-      "puntaje": 68,
+      "publicado": "2026-12-25T21:21:00-03:00",
+      "puntaje": 66,
       "destacada": true,
-      "resumen": "Durante la tregua navideña los soldados tuvieron un respiro en el frente, pero Kiev reportó drones en el sur y ataques en el oeste, y Moscú dice que Ucrania atacó a sus fuerzas."
+      "resumen": ""
     },
     {
       "id": "a116b01c0b",
@@ -47,7 +63,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
@@ -62,22 +78,20 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 66,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "El Gobierno dice que no hay derrames nuevos en el Mapocho y pedirá extender la paralización de Los Bronces. Descarta mucho manganeso en el Maipo y se querella contra ejecutivos de la minera."
     },
     {
-      "id": "dfb296adb3",
-      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
-      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 65,
+      "id": "4920dc62b1",
+      "titulo": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+      "bajada": "Los expertos prevén otro año de crecimiento global, aunque advierten de los desequilibrios financieros. La IA debe ser un motor económico no solo por las inversiones que genera, sino también por su…",
+      "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T13:45:00-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -90,7 +104,33 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T12:48:00-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "516f6e70bd",
+      "titulo": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
+      "bajada": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante…",
+      "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T10:23:45-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4f3b844190",
+      "titulo": "Por qué los mayores de 50 años lideran la contratación en grandes empresas (mientras sube el desempleo juvenil)",
+      "bajada": "Un estudio elaborado por Sofofa reveló que las grandes empresas sumaron 32.373 empleos asalariados formales para personas de 50 años y más en los últimos… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/negocios/empleo-empresas-contratan-mayores-50-anos/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T12:45:42-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -103,20 +143,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T15:56:01-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "516f6e70bd",
-      "titulo": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
-      "bajada": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante…",
-      "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
-      "fuente": "Ex-Ante",
+      "id": "916f00783c",
+      "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "bajada": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T10:23:45-03:00",
-      "puntaje": 63,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T12:19:50-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -129,8 +169,8 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T12:46:22-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -142,21 +182,8 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T13:00:37-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "916f00783c",
-      "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-      "bajada": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
-      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -168,7 +195,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:56:50-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1c06e1c894",
+      "titulo": "Banca surcoreana planea acuerdos masivos con stablecoins",
+      "bajada": "🆕 El 71% de los bancos y firmas de valores en Corea del Sur planea proyectos de stablecoins y alianzas corporativas, según datos del Banco de Corea.",
+      "url": "https://news.bit2me.com/banca-surcoreana-planea-acuerdos-stablecoins/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T13:00:28-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -181,7 +221,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:16:29-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -194,7 +234,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
     },
@@ -207,7 +247,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:30:28-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -220,7 +260,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
@@ -233,7 +273,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:23:29-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -246,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Destaca por su batería de 6.500 mAh y su pantalla AMOLED de 144 Hz. Su cámara es poco versátil, rinde justo en juegos exigentes y no tiene carga inalámbrica. Xataka le da 8,5."
     },
@@ -259,7 +299,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:13:49-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -272,7 +312,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T10:54:33-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Eleanor McCain, accionista de McCain Foods, demandó a la firma para que le recompre sus acciones a precio justo, tras sentirse marginada por su familia. La empresa planea responder."
     },
@@ -285,7 +325,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T11:30:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Más de 4.000 obreros reconectaron en unas siete horas las vías de la estación de Nanjing y líneas como Pekín-Shanghái. Fue una obra planificada, similar a la de Longyan en 2018."
     },
@@ -298,22 +338,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
-    },
-    {
-      "id": "abc2736db9",
-      "titulo": "Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas",
-      "bajada": "Las festividades añaden urgencia a los esfuerzos por contener el virus, que se propaga principalmente a través del contacto físico cercano.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/brasil/carnaval-de-brasil-se-enfrenta-a-la-amenaza-de-la-viruela-del-simio-y-el-poco-acceso-a-las-vacunas/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T10:13:59-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Sao Paulo hace fila para vacunarse contra la viruela del simio antes del Carnaval. Brasil suma unos 3.400 casos y cinco muertes en 2026; 127.000 dosis llegarían en enero."
     },
     {
       "id": "5e7a611920",
@@ -324,7 +351,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T11:00:29-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Con Gateway en pausa por la NASA, la ESA retiró su participación y reubicará lo ya construido hacia otros proyectos. No hay calendario; se vería en la ministerial de 2028."
     },
@@ -337,22 +364,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
-    },
-    {
-      "id": "b7facf1813",
-      "titulo": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
-      "bajada": "Michael Dell es el CEO del año según The Economist. Mira lo que pasó con las acciones de los últimos 3 ganadores y los riesgos de Dell. El post Michael Dell gana el premio a CEO del año. La acción…",
-      "url": "https://es.beincrypto.com/michael-dell-director-ejecutivo-del-ano/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T10:32:56-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "307baf9b88",
@@ -363,22 +377,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T10:19:41-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "10aa61e817",
-      "titulo": "He visto 'Vengadores: Doomsday' y, en realidad, yo me lo he pasado pipa con lo último de Marvel. Solo hace falta ir al cine con cero expectativas y una bolsa de chucherías",
-      "bajada": "Lo de 'Vengadores: Doomsday' es un pifostio. Lo cierto es que tengo una relación complicada con Marvel y en los últimos años me he desconectado tremendamente del cine de superhéroes. Ha sido gracias…",
-      "url": "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
     },
     {
       "id": "80442f5a55",
@@ -389,7 +390,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
@@ -402,7 +403,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
     },
@@ -415,7 +416,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -428,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -441,7 +442,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El presidente de la CNC, José Pakomio, defiende la reforma que habilita un tercer mandato, tras la renuncia de la CCS. Aún no decide si repostula en 2027."
     },
@@ -454,22 +455,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El desastre ambiental de Los Bronces, de Anglo American, golpea la reputación de toda la minería. Un 73% ve al sector como abusivo y la mina quedó detenida."
     },
     {
-      "id": "be8682fbbf",
-      "titulo": "Crisis laboral: las opciones que analiza el ministro Schalper para su plan de subsidios al empleo",
-      "bajada": "La idea que toma fuerza al interior del gobierno es establecer distintas líneas de subsidios. Hoy al menos hay cuatro sobre la mesa de análisis: jóvenes, mujeres, adultos sobre 50 o 55 años y pymes…",
-      "url": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
-      "fuente": "La Tercera",
+      "id": "10aa61e817",
+      "titulo": "He visto 'Vengadores: Doomsday' y, en realidad, yo me lo he pasado pipa con lo último de Marvel. Solo hace falta ir al cine con cero expectativas y una bolsa de chucherías",
+      "bajada": "Lo de 'Vengadores: Doomsday' es un pifostio. Lo cierto es que tengo una relación complicada con Marvel y en los últimos años me he desconectado tremendamente del cine de superhéroes. Ha sido gracias…",
+      "url": "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 48,
+      "categoria": "cine",
+      "publicado": "2026-12-26T10:00:37-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": "El ministro Schalper prepara subsidios a la contratación con unos US$550 millones, para jóvenes, mujeres, mayores de 50 o 55 años y pymes. Ampliaría la duración del subsidio de 4 a 8-12 meses."
+      "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
     },
     {
       "id": "208b6d50a9",
@@ -480,7 +481,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
     },
@@ -493,7 +494,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
@@ -506,7 +507,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -519,7 +520,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:16:27-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
     },
@@ -532,7 +533,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:30:18-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
     },
@@ -545,7 +546,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T07:50:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -558,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
@@ -571,22 +572,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T05:46:27-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Una redactora nota que los primeros episodios de la serie de Harry Potter de HBO recuerdan al juego de PS1 de La Cámara Secreta, por detalles de La Madriguera como las gallinas y los gnomos."
-    },
-    {
-      "id": "004c89ca08",
-      "titulo": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
-      "bajada": "Una investigación independiente detalla a ocho empresas financiadas por el inversor, entre ellas una que simulaba conversaciones sexuales con menores",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T01:45:00-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "f73ebaaac3",
@@ -602,15 +590,28 @@
       "resumen": ""
     },
     {
-      "id": "3e4795be45",
-      "titulo": "Fondos para ganar con el auge de los dividendos",
-      "bajada": "Las gestoras cuentan con una amplia oferta de fondos que invierten en empresas con alta rentabilidad por dividendo. Pueden ser de acumulación o reparto, y de gestión activa o pasiva. Leer",
-      "url": "https://www.expansion.com/mercados/fondos/2026/12/26/fondos-ganar-auge-dividendos.html",
+      "id": "004c89ca08",
+      "titulo": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
+      "bajada": "Una investigación independiente detalla a ocho empresas financiadas por el inversor, entre ellas una que simulaba conversaciones sexuales con menores",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T01:45:00-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f2e6ee97af",
+      "titulo": "La Bolsa de Londres pierde 166 valores desde 2023",
+      "bajada": "Bajos precios, impuestos y concentración de capital en EEUU impulsan un éxodo a un ritmo sin precedentes. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/26/bolsa-londres-pierde-166-valores-2023.html",
       "fuente": "Expansión",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-25T20:45:39-03:00",
-      "puntaje": 34,
+      "publicado": "2026-12-25T20:02:22-03:00",
+      "puntaje": 33,
       "destacada": false,
       "resumen": ""
     },
