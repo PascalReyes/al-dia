@@ -1,9 +1,25 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T10:21:37-03:00",
+  "actualizado": "2026-12-26T11:21:26-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "4d0caebbd8",
+      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+      "bajada": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
+      "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "DW Español",
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-25T23:22:33-03:00",
+      "puntaje": 79,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "c0b62ed7c5",
       "titulo": "Ucrania y Rusia se acusan mutuamente de violar el cese el fuego de Navidad",
@@ -16,9 +32,115 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:28:15-03:00",
-      "puntaje": 82,
+      "puntaje": 78,
       "destacada": true,
       "resumen": "Durante la tregua navideña los soldados tuvieron un respiro en el frente, pero Kiev reportó drones en el sur y ataques en el oeste, y Moscú dice que Ucrania atacó a sus fuerzas."
+    },
+    {
+      "id": "dfb296adb3",
+      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T09:06:51-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4f733a4c64",
+      "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile",
+      "bajada": "Tres miembros de la colectividad, entre ellos su presidente, asistieron a la embajada para dialogar con el nuevo representante diplomático.",
+      "url": "https://www.latercera.com/politica/noticia/partido-comunista-se-reune-con-el-nuevo-embajador-de-china-en-chile/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T10:21:55-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "371f0f3a67",
+      "titulo": "Gobierno levantó prohibición de comercialización de lechugas",
+      "bajada": "En el marco de la vocería diaria por la emergencia medioambiental provocada por la minera Los Bronces, la ministra de Salud, May Chomali, informó que el Gobierno decidió suspender la prohibición de…",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-levanto-prohibicion-de-comercializacion-de-lechugas/2026-12-26/102342.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T10:23:42-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "516f6e70bd",
+      "titulo": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
+      "bajada": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante…",
+      "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T10:23:45-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "021aed2bd5",
+      "titulo": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
+      "bajada": "El organismo solicitó al Segundo Tribunal Ambiental renovar la suspensión de operaciones por hasta 30 días, al estimar que Anglo American no ha entregado garantías suficientes. En paralelo, las…",
+      "url": "http://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T10:26:21-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4cee224a71",
+      "titulo": "La multimillonaria heredera de una empresa de papas fritas quiere abandonar la empresa por tensiones familiares",
+      "bajada": "Eleanor McCain afirma que sus familiares la han marginado y que no le comprarán sus acciones de McCain Foods a un precio justo, ni le permiten venderlas a nadie más.",
+      "url": "https://www.bloomberglinea.com/negocios/la-multimillonaria-heredera-de-una-empresa-de-papas-fritas-quiere-abandonar-la-empresa-por-tensiones-familiares/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T10:54:33-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9388f0d289",
+      "titulo": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba mientras Trump aumenta la presión",
+      "bajada": "Cuba condenó la decisión, acusando al Gobierno de Trinidad y Tobago de ceder a la presión de EE.UU..",
+      "url": "https://www.bloomberglinea.com/actualidad/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-mientras-trump-aumenta-la-presion/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T10:28:32-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "5e7a611920",
+      "titulo": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
+      "bajada": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio . Igual que cuando realizamos un viaje…",
+      "url": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T11:00:29-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "abc2736db9",
@@ -29,9 +151,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T10:13:59-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Sao Paulo hace fila para vacunarse contra la viruela del simio antes del Carnaval. Brasil suma unos 3.400 casos y cinco muertes en 2026; 127.000 dosis llegarían en enero."
     },
     {
       "id": "4e86aabd4d",
@@ -44,47 +166,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:58:33-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "Pekín pide a Washington cesar sus amenazas militares y el bloqueo a La Habana y ofrece respaldo a su soberanía. Trump dice que se verá qué pasa en los próximos meses."
     },
     {
-      "id": "dfb296adb3",
-      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
-      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "e3c84b2055",
+      "titulo": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
+      "bajada": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos…",
+      "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "516f6e70bd",
-      "titulo": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
-      "bajada": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante…",
-      "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T09:23:45-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "bdedae3da7",
-      "titulo": "Nueva York convierte en ley la moratoria a los grandes centros de datos y pacta mantenerla hasta finales de 2027",
-      "bajada": "Hochul firma la ley que frena los nuevos centros de datos de gran tamaño en Nueva York. El umbral de 36 MW y el plazo pactado se votarán en enero. La noticia Nueva York convierte en ley la moratoria…",
-      "url": "https://wwwhatsnew.com/2026/12/26/nueva-york-ley-moratoria-centros-de-datos-finales-2027-hochul/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T10:30:27-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -96,8 +192,34 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T08:56:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "bdedae3da7",
+      "titulo": "Nueva York convierte en ley la moratoria a los grandes centros de datos y pacta mantenerla hasta finales de 2027",
+      "bajada": "Hochul firma la ley que frena los nuevos centros de datos de gran tamaño en Nueva York. El umbral de 36 MW y el plazo pactado se votarán en enero. La noticia Nueva York convierte en ley la moratoria…",
+      "url": "https://wwwhatsnew.com/2026/12/26/nueva-york-ley-moratoria-centros-de-datos-finales-2027-hochul/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-26T10:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
+    },
+    {
+      "id": "b7facf1813",
+      "titulo": "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
+      "bajada": "Michael Dell es el CEO del año según The Economist. Mira lo que pasó con las acciones de los últimos 3 ganadores y los riesgos de Dell. El post Michael Dell gana el premio a CEO del año. La acción…",
+      "url": "https://es.beincrypto.com/michael-dell-director-ejecutivo-del-ano/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T10:32:56-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -109,8 +231,21 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Tras el Brexit, estudiantes de la UE pagan tasas de extranjero en Reino Unido. Bruselas pide igualarlas con las locales (9.790 libras); Londres se resiste y el plazo vence en mayo de 2027."
+    },
+    {
+      "id": "307baf9b88",
+      "titulo": "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+      "bajada": "Vuelven las esperanzas de rebote para XRP mientras los traders añaden $80.4 millones en 24 horas. El último repunte de este tamaño se produjo antes de una caída del 27%. El post El interés abierto…",
+      "url": "https://es.beincrypto.com/repunte-interes-abierto-xrp-80-millones/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T10:19:41-03:00",
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -122,7 +257,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T08:23:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -135,9 +270,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T09:30:26-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Según expertos, subir de 19 a 20 °C aumenta el gasto cerca de 7 % por grado. Recomiendan programar la calefacción según la presencia en casa y apagarla de noche."
     },
     {
       "id": "c656219d6f",
@@ -148,8 +283,8 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T09:36:59-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -161,9 +296,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
     },
     {
       "id": "f842246fce",
@@ -174,7 +309,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T09:00:35-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El abogado Ignacio Solsona explica que el servicio militar puede sumar hasta un año al mínimo de cotización para jubilarse antes, pero la crianza de hijos no cuenta."
     },
@@ -187,7 +322,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T09:00:31-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Los ETF de Bitcoin al contado de EE. UU. captaron 281,7 millones de dólares en Nochebuena y cerraron la semana con un saldo neto positivo de 7,6 millones."
     },
@@ -200,7 +335,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
@@ -213,7 +348,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
     },
@@ -226,22 +361,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La oposición, con Orrego a la cabeza, busca capitalizar la crisis por derrames de Los Bronces: piden la renuncia de la ministra de Medio Ambiente y alcaldes oficialistas se querellan."
-    },
-    {
-      "id": "bdfaecaff8",
-      "titulo": "Gobierno asegura que no hay derrames nuevos en el río Mapocho y que pedirá extender paralización de Los Bronces",
-      "bajada": "En una nueva declaración desde La Moneda, el ministro Daniel Mas también descartó altas concentraciones de manganeso en el río Maipo, a contrapelo de la denuncia del gobernador Rodrigo Mundaca. En…",
-      "url": "https://www.latercera.com/politica/noticia/gobierno-asegura-que-no-hay-derrames-nuevos-en-el-rio-mapocho-y-que-pedira-extender-paralizacion-de-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El ministro Mas dice que no hay nuevos derrames en el Mapocho y que se pedirá extender la paralización de Los Bronces. El gobierno presentó una querella contra ejecutivos de la minera."
     },
     {
       "id": "3bee8148d5",
@@ -252,7 +374,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -265,7 +387,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El presidente de la CNC, José Pakomio, defiende la reforma que habilita un tercer mandato, tras la renuncia de la CCS. Aún no decide si repostula en 2027."
     },
@@ -278,35 +400,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El desastre ambiental de Los Bronces, de Anglo American, golpea la reputación de toda la minería. Un 73% ve al sector como abusivo y la mina quedó detenida."
-    },
-    {
-      "id": "be8682fbbf",
-      "titulo": "Crisis laboral: las opciones que analiza el ministro Schalper para su plan de subsidios al empleo",
-      "bajada": "La idea que toma fuerza al interior del gobierno es establecer distintas líneas de subsidios. Hoy al menos hay cuatro sobre la mesa de análisis: jóvenes, mujeres, adultos sobre 50 o 55 años y pymes…",
-      "url": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El ministro Schalper prepara subsidios al empleo con líneas para jóvenes, mujeres, mayores de 50 o 55 años y pymes, que podrían durar de 8 a 12 meses."
-    },
-    {
-      "id": "aa0570362b",
-      "titulo": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
-      "bajada": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android . Tampoco ves banners en sus ajustes o en…",
-      "url": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T08:02:28-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Los Pixel no traen anuncios integrados, pero sí avisos promocionales de Google. Desactivar alertas de Play Store y My Pixel, o filtrar con NotiFilter, reduce ese ruido."
     },
     {
       "id": "208b6d50a9",
@@ -317,9 +413,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
+    },
+    {
+      "id": "995877d0e7",
+      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
+      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
+      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T08:00:28-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
     {
       "id": "deeb87e0ba",
@@ -330,22 +439,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "42e6058e5d",
-      "titulo": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
-      "bajada": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de…",
-      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T07:00:29-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "La CEO de Afflelou España, Eva Ivars, dice que atender llamadas con un agente de IA sale hoy más caro que con personas, dato que Goldman Sachs respalda en parte."
     },
     {
       "id": "f357c98120",
@@ -356,7 +452,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T07:21:51-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Eloísa Cadenas (PXO) defiende pesos digitales privados respaldados en bonos mexicanos, mientras las stablecoins en dólares financian la deuda de EE. UU."
     },
@@ -369,7 +465,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:30:18-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
     },
@@ -382,22 +478,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T07:50:00-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "995877d0e7",
-      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
-      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
-      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
     {
       "id": "7c24b52c99",
@@ -408,22 +491,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:16:27-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
-    },
-    {
-      "id": "c4c69f3966",
-      "titulo": "La actriz Jamie Lee Curtis patentó un invento para cambiar pañales hace casi 40 años (y no es lo que imaginas)",
-      "bajada": "Quién le iba a decir a la reina del grito que, además de hacer historia en el cine de terror, acabaría haciéndola también con un pañal.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74736494/actriz-oscar-jamie-lee-curtis-patente-invento-cambiar-panales/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T07:11:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "372280d215",
@@ -434,33 +504,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
     {
-      "id": "e85292c8bb",
-      "titulo": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
-      "bajada": "Arthur Hayes dice que la burbuja de IA terminará en un crash similar al de 2008 que afectará a Bitcoin antes de que la impresión de dinero lo impulse nuevamente. El post Arthur Hayes predice un…",
-      "url": "https://es.beincrypto.com/arthur-hayes-prediccion-caida-bitcoin-burbuja-ia/",
-      "fuente": "BeInCrypto",
+      "id": "a481e6ea45",
+      "titulo": "La secuela espiritual de ‘Karate Kid’ que está en el top 1 en 35 países: una cinta de acción familiar con Chris Pratt",
+      "bajada": "El 25 de noviembre se estrenaba en Apple TV esta película familiar protagonizada por Chris Pratt y Linda Cardellini",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238145/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T06:23:01-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "25dfca5ac0",
-      "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
-      "bajada": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
-      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T08:26:25-03:00",
-      "puntaje": 47,
+      "categoria": "cine",
+      "publicado": "2026-12-26T07:00:00-03:00",
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -473,22 +530,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T05:46:27-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Una redactora nota que los primeros episodios de la serie de Harry Potter de HBO recuerdan al juego de PS1 de La Cámara Secreta, por detalles de La Madriguera como las gallinas y los gnomos."
     },
     {
-      "id": "b8e2d02028",
-      "titulo": "Ethereum respalda PQ Orbit frente a amenazas cuánticas",
-      "bajada": "🆕 Ethereum elige la propuesta PQ Orbit para blindar su consenso con firmas postcuánticas en la actualización Izar, adaptando la rotación de validadores.",
-      "url": "https://news.bit2me.com/ethereum-respalda-pq-orbit-consenso-postcuantico/",
-      "fuente": "Bit2Me News",
+      "id": "25dfca5ac0",
+      "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+      "bajada": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
+      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T05:00:20-03:00",
-      "puntaje": 45,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T08:26:25-03:00",
+      "puntaje": 44,
       "destacada": false,
-      "resumen": "Desarrolladores de Ethereum respaldan PQ Orbit, que cambiaría las firmas BLS por leanXMSS, resistente a ataques cuánticos. Por su tamaño, solo algunos validadores votarían en cada época."
+      "resumen": ""
     },
     {
       "id": "ff08742d55",
@@ -499,48 +556,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T05:00:36-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Un exdesarrollador de Rockstar cree que la empresa ya trabaja en Red Dead Redemption 3 y que usaría IA para acortar los plazos de desarrollo de ocho a tres o cuatro años."
-    },
-    {
-      "id": "0a6edbc152",
-      "titulo": "El Kremlin amplía su censura en internet con un nuevo enfoque: atacar el bolsillo de los rusos",
-      "bajada": "El Gobierno ruso prohíbe la publicidad en redes sociales y prepara una tasa por descargar datos a través de servidores extranjeros, la vía para eludir su control",
-      "url": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "93b21e939d",
-      "titulo": "Cifras con letras: algunos de los mejores libros de economía de 2026",
-      "bajada": "‘Negocios’ hace una selección con las novedades editoriales publicadas en sus páginas a lo largo del año. La inteligencia artificial, la crisis de la vivienda, las tensiones geopolíticas, biografías…",
-      "url": "https://elpais.com/economia/negocios/2026-12-26/cifras-con-letras-algunos-de-los-mejores-libros-de-economia-de-2026.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6655e4f8fc",
-      "titulo": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
-      "bajada": "El Ministerio autorizó drenar parte de la oferta en el mercado, pero la medida no ha surtido efecto mientras miles de pequeños productores se juegan la supervivencia",
-      "url": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T01:30:01-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "f73ebaaac3",
@@ -551,7 +569,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -564,22 +582,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T01:45:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "cceacc5547",
-      "titulo": "Bancada UDI insta al Gobierno a exigir millonario fondo de compensación a Anglo American por crisis en el Mapocho",
-      "bajada": "Los parlamentarios instaron a priorizar a feriantes, agricultores y campesinos, que \"ya se han visto gravemente perjudicados y no tienen por qué asumir las consecuencias económicas de una emergencia…",
-      "url": "https://www.latercera.com/politica/noticia/bancada-udi-insta-al-gobierno-a-exigir-millonario-fondo-de-compensacion-a-anglo-american-por-crisis-en-el-mapocho/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-25T16:22:51-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "La bancada UDI pide al Gobierno exigir a Anglo American un fondo de compensación por el derrame al Mapocho, con prioridad para agricultores y feriantes. Se reabren de forma gradual 19 bocatomas."
     },
     {
       "id": "3e4795be45",
@@ -590,7 +595,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:45:39-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -603,22 +608,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:02:22-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "4a37e988a0",
-      "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
-      "bajada": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las…",
-      "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-25T11:00:27-03:00",
-      "puntaje": 31,
-      "destacada": false,
-      "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
     },
     {
       "id": "0a2cf6b3b5",
@@ -629,7 +621,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-25T20:00:00-03:00",
-      "puntaje": 25,
+      "puntaje": 24,
       "destacada": false,
       "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
     }
