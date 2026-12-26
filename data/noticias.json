@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T09:21:37-03:00",
+  "actualizado": "2026-12-26T10:21:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,20 +16,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:28:15-03:00",
-      "puntaje": 71,
+      "puntaje": 82,
       "destacada": true,
       "resumen": "Durante la tregua navideña los soldados tuvieron un respiro en el frente, pero Kiev reportó drones en el sur y ataques en el oeste, y Moscú dice que Ucrania atacó a sus fuerzas."
     },
     {
-      "id": "dfb296adb3",
-      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
-      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "abc2736db9",
+      "titulo": "Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas",
+      "bajada": "Las festividades añaden urgencia a los esfuerzos por contener el virus, que se propaga principalmente a través del contacto físico cercano.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/brasil/carnaval-de-brasil-se-enfrenta-a-la-amenaza-de-la-viruela-del-simio-y-el-poco-acceso-a-las-vacunas/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 66,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T10:13:59-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -44,9 +44,48 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-25T13:58:33-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "Pekín pide a Washington cesar sus amenazas militares y el bloqueo a La Habana y ofrece respaldo a su soberanía. Trump dice que se verá qué pasa en los próximos meses."
+    },
+    {
+      "id": "dfb296adb3",
+      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
+      "bajada": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
+      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T09:06:51-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "516f6e70bd",
+      "titulo": "La huella de Anglo American en Chile: los 40 años de expansión de la gigante del cobre detrás de la crisis del Mapocho",
+      "bajada": "La minera nacida en Sudáfrica Anglo American llegó a Chile en 1980, y desde entonces amplió su presencia con adquisiciones, participaciones en grandes yacimientos y… Lee la nota completa en Ex-Ante…",
+      "url": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T09:23:45-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "bdedae3da7",
+      "titulo": "Nueva York convierte en ley la moratoria a los grandes centros de datos y pacta mantenerla hasta finales de 2027",
+      "bajada": "Hochul firma la ley que frena los nuevos centros de datos de gran tamaño en Nueva York. El umbral de 36 MW y el plazo pactado se votarán en enero. La noticia Nueva York convierte en ley la moratoria…",
+      "url": "https://wwwhatsnew.com/2026/12/26/nueva-york-ley-moratoria-centros-de-datos-finales-2027-hochul/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-26T10:00:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "f478612826",
@@ -57,7 +96,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T08:56:00-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4558f1c242",
+      "titulo": "Europa ha encontrado un motivo para reconciliarse con Reino Unido: que los hijos de sus ricos estudien en Oxford más barato",
+      "bajada": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el…",
+      "url": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T10:00:37-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -70,7 +122,46 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T08:23:00-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e5cfde6605",
+      "titulo": "Olvídate de poner la calefacción a 19° para ahorrar: los expertos en climatización confirman cómo debes configurar el termostato",
+      "bajada": "Si trabajas desde casa en horario de mañana y por la tarde sales de ella, podrías tener tu termostato pidiendo calor cuando esté vacía. ¿Cómo optimizar el uso de la calefacción? A continuación te…",
+      "url": "https://www.genbeta.com/vivienda/olvidate-poner-calefaccion-a-19-para-ahorrar-expertos-climatizacion-confirman-como-debes-configurar-termostato",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T09:30:26-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c656219d6f",
+      "titulo": "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
+      "bajada": "Binance trasladará a algunos usuarios a una empresa de Bután el 1 de enero. El registro del regulador local aún no la incluye. El post Binance trasladará cuentas de usuarios a Bután mientras…",
+      "url": "https://es.beincrypto.com/binance-bhutan-usuarios-contrato-licencia-registrar/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T09:36:59-03:00",
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "10aa61e817",
+      "titulo": "He visto 'Vengadores: Doomsday' y, en realidad, yo me lo he pasado pipa con lo último de Marvel. Solo hace falta ir al cine con cero expectativas y una bolsa de chucherías",
+      "bajada": "Lo de 'Vengadores: Doomsday' es un pifostio. Lo cierto es que tengo una relación complicada con Marvel y en los últimos años me he desconectado tremendamente del cine de superhéroes. Ha sido gracias…",
+      "url": "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T10:00:37-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -83,9 +174,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T09:00:35-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El abogado Ignacio Solsona explica que el servicio militar puede sumar hasta un año al mínimo de cotización para jubilarse antes, pero la crianza de hijos no cuenta."
     },
     {
       "id": "bcf21392a6",
@@ -96,9 +187,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T09:00:31-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Los ETF de Bitcoin al contado de EE. UU. captaron 281,7 millones de dólares en Nochebuena y cerraron la semana con un saldo neto positivo de 7,6 millones."
     },
     {
       "id": "80442f5a55",
@@ -109,8 +200,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "Balance del primer año de Kast: bencinazo, desempleo cercano al 10% y caída de aprobación, con logros como la Ley de Reconstrucción. El PDG, con 14 diputados, quedó como bisagra."
     },
     {
@@ -122,8 +213,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "Hube y Sanhueza piden inhabilitar la lista de Alessandri y Longueira en la UDI, alegando que la anulación del fallo del caso SQM le quita a Longueira la militancia. Él lo niega."
     },
     {
@@ -135,8 +226,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "La oposición, con Orrego a la cabeza, busca capitalizar la crisis por derrames de Los Bronces: piden la renuncia de la ministra de Medio Ambiente y alcaldes oficialistas se querellan."
     },
     {
@@ -148,8 +239,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "El ministro Mas dice que no hay nuevos derrames en el Mapocho y que se pedirá extender la paralización de Los Bronces. El gobierno presentó una querella contra ejecutivos de la minera."
     },
     {
@@ -161,7 +252,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Metro quiere duplicar al 2035 sus ingresos no tarifarios con locales comerciales y terrenos residuales. La línea 7 podría atrasarse hasta 14 meses."
     },
@@ -174,7 +265,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El presidente de la CNC, José Pakomio, defiende la reforma que habilita un tercer mandato, tras la renuncia de la CCS. Aún no decide si repostula en 2027."
     },
@@ -187,7 +278,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El desastre ambiental de Los Bronces, de Anglo American, golpea la reputación de toda la minería. Un 73% ve al sector como abusivo y la mina quedó detenida."
     },
@@ -200,7 +291,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El ministro Schalper prepara subsidios al empleo con líneas para jóvenes, mujeres, mayores de 50 o 55 años y pymes, que podrían durar de 8 a 12 meses."
     },
@@ -213,7 +304,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T08:02:28-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Los Pixel no traen anuncios integrados, pero sí avisos promocionales de Google. Desactivar alertas de Play Store y My Pixel, o filtrar con NotiFilter, reduce ese ruido."
     },
@@ -226,22 +317,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Unpacking (2021), de Witch Beam, nace de la mudanza real de sus creadores y cuenta la vida de un personaje solo abriendo cajas, sin diálogos."
-    },
-    {
-      "id": "995877d0e7",
-      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
-      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
-      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T08:00:28-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
     {
       "id": "deeb87e0ba",
@@ -252,7 +330,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T08:12:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -265,22 +343,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T07:00:29-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La CEO de Afflelou España, Eva Ivars, dice que atender llamadas con un agente de IA sale hoy más caro que con personas, dato que Goldman Sachs respalda en parte."
-    },
-    {
-      "id": "2c676d686c",
-      "titulo": "Susana Olivo, ingeniera con más de 10 años de experiencia: “Las bombas de calor permiten un ahorro del 70 % frente a la calefacción tradicional”",
-      "bajada": "Una alternativa al uso de una caldera de gas o de gasóleo para generar calefacción en nuestras viviendas en invierno es la aerotermia . Según comentó Susana Olivo en una entrevista cuando era…",
-      "url": "https://www.genbeta.com/protagonista/susana-olivo-ingeniera-10-anos-experiencia-bombas-calor-permiten-ahorro-70-frente-a-calefaccion-tradicional",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T07:00:29-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Según la ingeniera Susana Olivo, la aerotermia puede ahorrar cerca de un 70 % frente a la calefacción tradicional, y a menudo sirven los radiadores actuales."
     },
     {
       "id": "f357c98120",
@@ -291,7 +356,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T07:21:51-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Eloísa Cadenas (PXO) defiende pesos digitales privados respaldados en bonos mexicanos, mientras las stablecoins en dólares financian la deuda de EE. UU."
     },
@@ -304,7 +369,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:30:18-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Shinji Mikami, creador de Resident Evil, quedó fascinado con GTA 3 y pidió a Capcom traducirlo y distribuirlo en Japón, lo que ocurrió en 2003."
     },
@@ -317,9 +382,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T07:50:00-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "995877d0e7",
+      "titulo": "Las 4 mejores películas nuevas de Amazon Prime Video en diciembre de 2026. Una alucinante aventura de ciencia ficción, la última gran película de Clint Eastwood y más",
+      "bajada": "En breve tendremos que decir adiós a 2026, pero en Espinof no íbamos a dejar que eso suceda sin antes recuperar una de nuestras tradiciones. Por ello, ahora es el momento de hacer un repaso a las 4…",
+      "url": "https://www.espinof.com/listas/4-mejores-peliculas-nuevas-amazon-prime-video-diciembre-2026-alucinante-aventura-ciencia-ficcion-ultima-gran-pelicula-clint-eastwood",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T08:00:28-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Espinof destaca cuatro películas de Prime Video en diciembre de 2026: Chavalas, Dos buenos tipos, Dune 2 y Jurado nº 2, lo último de Clint Eastwood."
     },
     {
       "id": "7c24b52c99",
@@ -330,7 +408,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T07:16:27-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "EA estudia llevar su anticheat Javelin a SteamOS y Fortnite ya funciona en Linux en beta, aunque Steam Deck y Steam Machine no cumplen los requisitos de Epic."
     },
@@ -343,46 +421,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T07:11:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "144c8daca8",
-      "titulo": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
-      "bajada": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas…",
-      "url": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T06:00:27-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "El atlas de innovación mapea 236 regiones europeas según su eslabón más débil entre ciencia, startups y crecimiento. En España solo Madrid y Cataluña muestran equilibrio entre los tres."
-    },
-    {
-      "id": "e85292c8bb",
-      "titulo": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
-      "bajada": "Arthur Hayes dice que la burbuja de IA terminará en un crash similar al de 2008 que afectará a Bitcoin antes de que la impresión de dinero lo impulse nuevamente. El post Arthur Hayes predice un…",
-      "url": "https://es.beincrypto.com/arthur-hayes-prediccion-caida-bitcoin-burbuja-ia/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T06:23:01-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "25dfca5ac0",
-      "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
-      "bajada": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
-      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T08:26:25-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -395,9 +434,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
+    },
+    {
+      "id": "e85292c8bb",
+      "titulo": "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
+      "bajada": "Arthur Hayes dice que la burbuja de IA terminará en un crash similar al de 2008 que afectará a Bitcoin antes de que la impresión de dinero lo impulse nuevamente. El post Arthur Hayes predice un…",
+      "url": "https://es.beincrypto.com/arthur-hayes-prediccion-caida-bitcoin-burbuja-ia/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T06:23:01-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "25dfca5ac0",
+      "titulo": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+      "bajada": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
+      "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T08:26:25-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "2dca8fbbf4",
@@ -408,22 +473,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T05:46:27-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Una redactora nota que los primeros episodios de la serie de Harry Potter de HBO recuerdan al juego de PS1 de La Cámara Secreta, por detalles de La Madriguera como las gallinas y los gnomos."
-    },
-    {
-      "id": "5320a388f0",
-      "titulo": "Preguntaron a Peter Jackson cuál es su escena favorita de la trilogía 'El señor de los anillos' y eligió una que no dirigió él: \"No teníamos tiempo para rodarla\"",
-      "bajada": "Convertida en un fenómeno de público ganadora de 17 Oscars , la trilogía de ' El señor de los anillos ' es un espectáculo épico repleto de grandes escenas, por lo que elegir cuál es la mejor de…",
-      "url": "https://www.espinof.com/directores-y-guionistas/preguntaron-a-peter-jackson-cual-su-escena-favorita-trilogia-senor-anillos-eligio-que-no-dirigio-no-teniamos-tiempo-para-rodarla",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T06:00:27-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b8e2d02028",
@@ -434,7 +486,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T05:00:20-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Desarrolladores de Ethereum respaldan PQ Orbit, que cambiaría las firmas BLS por leanXMSS, resistente a ataques cuánticos. Por su tamaño, solo algunos validadores votarían en cada época."
     },
@@ -447,22 +499,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T05:00:36-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Un exdesarrollador de Rockstar cree que la empresa ya trabaja en Red Dead Redemption 3 y que usaría IA para acortar los plazos de desarrollo de ocho a tres o cuatro años."
-    },
-    {
-      "id": "942254739b",
-      "titulo": "En el centro de las disputas: breve historia de Los Bronces",
-      "bajada": "Los Bronces ha estado en medio de conflictos desde su descubrimiento hace 159 años. La operación que hoy controla Anglo American fue comprada por el Estado en el gobierno de Allende, vendida en la…",
-      "url": "https://www.latercera.com/pulso/noticia/en-el-centro-de-las-disputas-breve-historia-de-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Los Bronces pasó por manos estatales, privadas y de Codelco con Mitsui. Hoy está paralizada tras descargas tóxicas al estero San Francisco."
     },
     {
       "id": "0a6edbc152",
@@ -473,20 +512,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f73ebaaac3",
-      "titulo": "Los valores favoritos de los gestores para invertir en 2027",
-      "bajada": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -499,7 +525,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -512,7 +538,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T01:30:01-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f73ebaaac3",
+      "titulo": "Los valores favoritos de los gestores para invertir en 2027",
+      "bajada": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T01:30:00-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -525,7 +564,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T01:45:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -538,7 +577,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-25T16:22:51-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "La bancada UDI pide al Gobierno exigir a Anglo American un fondo de compensación por el derrame al Mapocho, con prioridad para agricultores y feriantes. Se reabren de forma gradual 19 bocatomas."
     },
@@ -551,22 +590,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:45:39-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0a2cf6b3b5",
-      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
-      "bajada": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones. La noticia Roze AI quiere pronosticar incendios…",
-      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-25T20:00:00-03:00",
       "puntaje": 36,
       "destacada": false,
-      "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
+      "resumen": ""
     },
     {
       "id": "f2e6ee97af",
@@ -577,33 +603,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-25T20:02:22-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2b6c86fefe",
-      "titulo": "La batalla por un ascensor para poder salir de casa",
-      "bajada": "La nueva regulación refuerza las obligaciones de las comunidades de vecinos, pero la falta de financiación y los desacuerdos siguen dificultando la accesibilidad",
-      "url": "https://elpais.com/economia/negocios/2026-12-26/la-batalla-por-un-ascensor-para-poder-salir-de-casa.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T01:30:00-03:00",
-      "puntaje": 33,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f47a907d2d",
-      "titulo": "Resumen cripto del 25 de diciembre: jornada en verde, Pump.fun +3 %",
-      "bajada": "🆕 Jornada en verde: 9 de las 10 mayores criptomonedas suben en las últimas 24 horas. Pump.fun lidera las subidas (+3,13%) y Bitcoin gana un 2,50% hasta 46.275 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-25/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-25T17:00:21-03:00",
-      "puntaje": 32,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -621,17 +621,17 @@
       "resumen": "Pese a brechas de datos récord en España en 2026, las multas del RGPD son escasas y tardías, y la ley no permite sancionar a la Administración. La directiva NIS2 sigue sin transponerse."
     },
     {
-      "id": "632368e1b4",
-      "titulo": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
-      "bajada": "Cloudflare dice que las llamadas a su equipo de respuesta han crecido un 3.000 % desde el 1 de diciembre y reconstruye un ataque con agentes de IA. La noticia Cloudflare dice que las llamadas a su…",
-      "url": "https://wwwhatsnew.com/2026/12/25/cloudflare-llamadas-respuesta-incidentes-3000-ataques-agentes-ia/",
+      "id": "0a2cf6b3b5",
+      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
+      "bajada": "Roze AI promete un «índice de riesgo de incendio» con IA y sensores. Ante sus inversores no da datos de aciertos y declara ingresos de 2,3 millones. La noticia Roze AI quiere pronosticar incendios…",
+      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
       "fuente": "WWWhat's new",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-25T10:00:00-03:00",
-      "puntaje": 21,
+      "publicado": "2026-12-25T20:00:00-03:00",
+      "puntaje": 25,
       "destacada": false,
-      "resumen": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes subieron 3.000 % desde el 1 de diciembre por ataques con agentes de IA, que aprovechan entornos de prueba poco protegidos."
+      "resumen": "La firma surcoreana promueve un índice de riesgo con sensores e IA, pero no publica datos de precisión. En 2025 ingresó US$2,3 millones y perdió US$6 millones, según su presentación a la SEC."
     }
   ]
 }
