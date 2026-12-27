@@ -1,9 +1,25 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T08:21:31-03:00",
+  "actualizado": "2026-12-27T09:21:47-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "c293d092ef",
+      "titulo": "Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut",
+      "bajada": "Una fuente del Ejército de Israel apuntó este sábado 26 de diciembre que el jefe del Estado Mayor de Hezbolá, Bilal Abu Issa, fue el blanco de un bombardeo israelí en la zona del Monte Líbano, al…",
+      "url": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español",
+        "Investing.com"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T17:55:51-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
+    },
     {
       "id": "cdecd40461",
       "titulo": "Orlando J. Pérez: \"Los movimientos militares de EE. UU. cerca a cuba hay que tomarlos en serio\"",
@@ -16,22 +32,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T13:57:46-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": "Un buque de guerra de EE. UU. fue visto cerca de Cuba. El politólogo Orlando J. Pérez dice que daría a Trump opciones militares frente al gobierno de Díaz-Canel."
+    },
+    {
+      "id": "736992fcde",
+      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "bajada": "La crisis, la más grande tragedia medioambiental en Chile del último tiempo, hizo que esta semana llegara al país el CEO de Anglo American, la firma tras la operación de la faena. Duncan Wanblad no…",
+      "url": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T09:03:23-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "2c0b3af916",
-      "titulo": "Cuba bajo presión de EE.UU.: más de una docena de aviones cisterna aterrizan en Florida",
-      "bajada": "El Pentágono no ha dado ninguna explicación pública sobre dichos vuelos, según el Miami Herald.",
-      "url": "https://www.bloomberglinea.com/mundo/estados-unidos/cuba-bajo-presion-de-eeuu-mas-de-una-docena-de-aviones-cisterna-aterrizan-en-florida/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T15:05:40-03:00",
-      "puntaje": 67,
+      "id": "4684b36f99",
+      "titulo": "Sello Mi Compromiso Pyme premia organizaciones por su apoyo al emprendimiento",
+      "bajada": "La iniciativa auditada busca elevar de 7% a 30% las compras corporativas a proveedores locales en un horizonte de cinco años.",
+      "url": "https://www.latercera.com/emprendimiento/noticia/sello-mi-compromiso-pyme-premia-organizaciones-por-su-apoyo-al-emprendimiento/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T09:09:41-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -46,25 +73,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T16:56:06-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "Un dron probablemente ruso cayó cerca de Hrubieszów, 12 km al sur, tras violar el espacio aéreo polaco. Se cree que entró por la guerra electrónica ucraniana; hubo casos así en Finlandia."
     },
     {
-      "id": "c293d092ef",
-      "titulo": "Israel asegura haber atacado al jefe del Estado Mayor de Hezbolá en un bombardeo cerca de Beirut",
-      "bajada": "Una fuente del Ejército de Israel apuntó este sábado 26 de diciembre que el jefe del Estado Mayor de Hezbolá, Bilal Abu Issa, fue el blanco de un bombardeo israelí en la zona del Monte Líbano, al…",
-      "url": "https://www.france24.com/es/medio-oriente/20261226-israel-atac%C3%B3-y-elimin%C3%B3-al-jefe-del-estado-mayor-de-hezbol%C3%A1-en-un-bombardeo-cerca-de-beirut",
-      "fuente": "France 24",
+      "id": "2c0b3af916",
+      "titulo": "Cuba bajo presión de EE.UU.: más de una docena de aviones cisterna aterrizan en Florida",
+      "bajada": "El Pentágono no ha dado ninguna explicación pública sobre dichos vuelos, según el Miami Herald.",
+      "url": "https://www.bloomberglinea.com/mundo/estados-unidos/cuba-bajo-presion-de-eeuu-mas-de-una-docena-de-aviones-cisterna-aterrizan-en-florida/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [
-        "DW Español",
-        "Investing.com"
+        "Xataka"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T17:55:51-03:00",
-      "puntaje": 65,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T15:05:40-03:00",
+      "puntaje": 63,
       "destacada": true,
-      "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
+      "resumen": "Más de doce aviones cisterna militares llegaron a Florida entre el viernes y el sábado, según el Miami Herald. El Pentágono no dio explicaciones, en medio de la tensión con Cuba."
     },
     {
       "id": "3d93338b97",
@@ -75,85 +101,59 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T07:52:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a626a2b585",
-      "titulo": "Irán: las víctimas de las protestas siguen sin justicia",
-      "bajada": "Un año después de las protestas, las familias de las víctimas siguen sin respuestas. Organizaciones de derechos humanos denuncian torturas, juicios injustos y falta de investigaciones independientes.",
-      "url": "https://www.dw.com/es/irán-las-víctimas-de-las-protestas-siguen-sin-justicia/a-80299264?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T06:44:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "023b22b9b4",
-      "titulo": "Juan Andrés Fontaine: Los episodios que marcan el estilo del futuro presidente del Banco Central",
-      "bajada": "El economista de Chicago ha tenido un rol público desde fines de los ‘80, evidenciado un estilo pragmático y flexible. “No veo a Fontaine desviándose de la forma moderna de ver la política…",
-      "url": "https://www.latercera.com/pulso/noticia/juan-andres-fontaine-los-episodios-que-marcan-el-estilo-del-futuro-presidente-del-banco-central/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
       "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "55dafac435",
-      "titulo": "Las consecuencias empresariales del peor momento de Anglo American en Chile",
-      "bajada": "La crisis ambiental provocada por Anglo American se produce cuando la compañía se preparaba para fusionarse con Teck a nivel global, lo que había generado una revolución interna. Además, estaba…",
-      "url": "https://www.latercera.com/pulso/noticia/las-consecuencias-empresariales-del-peor-momento-de-anglo-american-en-chile/",
-      "fuente": "La Tercera",
+      "id": "84900b5a4b",
+      "titulo": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\"",
+      "bajada": "Más allá de los LLMs , de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs orientadas a jugar según las reglas de las…",
+      "url": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T09:00:28-03:00",
       "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "3384d2ea62",
-      "titulo": "Nuevas rebajas al TAG, combate a la morosidad y stop&go: Los cambios que se vienen en las autopistas",
-      "bajada": "Tras el acuerdo con Autopista Central, las negociaciones para que otras vías urbanas concesionadas reduzcan sus tarifas continúan. Y el subsecretario de Obras Públicas, Nicolás Balmaceda, dice que…",
-      "url": "https://www.latercera.com/pulso/noticia/nuevas-rebajas-al-tag-combate-a-la-morosidad-y-stopgo-los-cambios-que-se-vienen-en-las-autopistas/",
-      "fuente": "La Tercera",
+      "id": "d20a97b729",
+      "titulo": "OCC estudia flexibilizar normas sobre stablecoins",
+      "bajada": "🆕 La OCC evalúa revisar los requisitos de liquidez de 12 meses exigidos a emisores de stablecoins ante la inminente entrada en vigor de la GENIUS Act.",
+      "url": "https://news.bit2me.com/occ-flexibiliza-requisitos-stablecoins-genius-act/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2026-12-27T09:00:21-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "bda086e5e6",
-      "titulo": "Nevados de Chillán reconstruye su hotel mientras negocia con aseguradoras y avanza con cuatro edificios",
-      "bajada": "La concesionaria espera reabrir Alto Nevados para el invierno de 2027, tras una temporada de apenas 65 días de esquí con un alto número de visitantes. “Nevados pudo cumplir prácticamente la…",
-      "url": "https://www.latercera.com/pulso/noticia/nevados-de-chillan-reconstruye-su-hotel-mientras-negocia-con-aseguradoras-y-avanza-con-cuatro-edificios/",
-      "fuente": "La Tercera",
+      "id": "8ebf81923a",
+      "titulo": "Samsung patenta un sistema de aparcamiento que aparca sin líneas en el suelo: se guía por los coches que ya están aparcados",
+      "bajada": "Samsung Electronics acaba de patentar en Estados Unidos algo curioso y que básicamente sirve para que un coche encuentre un sitio donde aparcar sin mirar las líneas del suelo. No necesita más que…",
+      "url": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 61,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T08:30:27-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "eabc9e55d7",
-      "titulo": "Mowi: El rol de Chile en la mayor salmonera del mundo",
-      "bajada": "Chile es el segundo origen más importante para el grupo noruego, con una producción de cerca de 80 mil toneladas al año. En Chile, eso sí, es el cuarto actor. Los resultados financieros en el 2026…",
-      "url": "https://www.latercera.com/pulso/noticia/mowi-el-rol-de-chile-en-la-mayor-salmonera-del-mundo/",
-      "fuente": "La Tercera",
+      "id": "7ebb54c447",
+      "titulo": "Los discos se resisten a morir. Mientras PlayStation quiere dejar de fabricarlos, la música y el cine les dan una segunda oportunidad",
+      "bajada": "Llama la atención que GTA 6, uno de los videojuegos más importantes de la historia, haya llegado a las tiendas sin disco , pero que su banda sonora sí se comercialice en CD y vinilo . Es una…",
+      "url": "https://www.3djuegos.com/industria-gaming/noticias/discos-se-resisten-a-morir-playstation-quiere-dejar-fabricarlos-musica-cine-les-dan-segunda-oportunidad",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 61,
+      "categoria": "gaming",
+      "publicado": "2026-12-27T08:45:00-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -166,9 +166,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La diputada UDI Constanza Hube recurre al Tribunal Supremo del partido contra la lista de Pablo Longueira, tras anularse su absolución en el caso SQM. Dice que lo inhabilita."
     },
     {
       "id": "96a4083ddb",
@@ -179,9 +179,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Repaso de figuras que marcaron 2026 en política, academia, cultura y deporte, como la salida de Iván Poduje de Vivienda y el cambio en Codelco con Bernardo Fontaine."
     },
     {
       "id": "8fe021dc1b",
@@ -192,9 +192,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según Descifra, el desgaste del gobierno de Kast y la mayor cesantía marcan 2026. El 57% se siente peor que en 2025 y solo el 8% destaca la Ley de Reconstrucción."
     },
     {
       "id": "4b797130e4",
@@ -205,9 +205,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El gobierno reaccionó tarde ante la contaminación de Los Bronces en el Mapocho y hubo descoordinación entre ministros. Finalmente el ministro Mas asumió la coordinación de la emergencia."
     },
     {
       "id": "d982321ed5",
@@ -218,7 +218,72 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:01-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La oposición enfrentó un 2026 difícil: pugnas entre PS y PPD, caso Firmas, acusación perdida contra Rabat, fallida candidatura de Bachelet a la ONU y bajo apoyo en encuestas."
+    },
+    {
+      "id": "980c07748b",
+      "titulo": "Una amenaza por Navidad para el periodista Indalecio Benítez",
+      "bajada": "El reportero de la radio local de Luvianos, en el Estado de México, ha criticado de nuevo el vínculo entre política y crimen organizado, una denuncia que ya provocó hace una década que mataran a su…",
+      "url": "https://elpais.com/mexico/2026-12-27/una-amenaza-por-navidad-para-el-periodista-indalecio-benitez.html",
+      "fuente": "El País América",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T06:30:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "023b22b9b4",
+      "titulo": "Juan Andrés Fontaine: Los episodios que marcan el estilo del futuro presidente del Banco Central",
+      "bajada": "El economista de Chicago ha tenido un rol público desde fines de los ‘80, evidenciado un estilo pragmático y flexible. “No veo a Fontaine desviándose de la forma moderna de ver la política…",
+      "url": "https://www.latercera.com/pulso/noticia/juan-andres-fontaine-los-episodios-que-marcan-el-estilo-del-futuro-presidente-del-banco-central/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T07:00:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El exministro Juan Andrés Fontaine asumirá la presidencia del Banco Central el 3 de febrero, en reemplazo de Rosanna Costa. Es descrito como un perfil pragmático."
+    },
+    {
+      "id": "55dafac435",
+      "titulo": "Las consecuencias empresariales del peor momento de Anglo American en Chile",
+      "bajada": "La crisis ambiental provocada por Anglo American se produce cuando la compañía se preparaba para fusionarse con Teck a nivel global, lo que había generado una revolución interna. Además, estaba…",
+      "url": "https://www.latercera.com/pulso/noticia/las-consecuencias-empresariales-del-peor-momento-de-anglo-american-en-chile/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T07:00:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Tras el derrame ácido en el Mapocho, Anglo American enfrenta una crisis reputacional que pone en duda su fusión con Teck y Los Bronces-Andina. Sofofa evalúa un proceso ético."
+    },
+    {
+      "id": "3384d2ea62",
+      "titulo": "Nuevas rebajas al TAG, combate a la morosidad y stop&go: Los cambios que se vienen en las autopistas",
+      "bajada": "Tras el acuerdo con Autopista Central, las negociaciones para que otras vías urbanas concesionadas reduzcan sus tarifas continúan. Y el subsecretario de Obras Públicas, Nicolás Balmaceda, dice que…",
+      "url": "https://www.latercera.com/pulso/noticia/nuevas-rebajas-al-tag-combate-a-la-morosidad-y-stopgo-los-cambios-que-se-vienen-en-las-autopistas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T07:00:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Autopista Central aplicará rebajas de TAG desde enero a cambio de extender su concesión. El MOP busca frenar la morosidad, que ronda el 9%, y ajustar cobros en la Ruta 5."
+    },
+    {
+      "id": "8690ab3c3c",
+      "titulo": "La oferta monetaria M2 de Estados Unidos alcanza un récord de 23.6 billones de dólares. ¿Impulsará esto al Bitcoin?",
+      "bajada": "La oferta monetaria M2 de EE. UU. alcanzó un récord de $23.6 billones, pero el precio de Bitcoin está un 44% abajo este año. Mira hacia dónde va el dinero. El post La oferta monetaria M2 de Estados…",
+      "url": "https://es.beincrypto.com/impacto-precio-bitcoin-record-m2-eeuu/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T08:09:17-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -231,9 +296,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Desde 2027, las transferencias entre cuentas propias quedarán exentas del 4x1.000 aunque sean de distintos bancos. A diferencia de 2022, cada entidad verificará al titular."
     },
     {
       "id": "bcb59451e6",
@@ -244,9 +309,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T07:00:26-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un decreto ley sube la deducción por gastos difíciles de justificar para autónomos en estimación directa simplificada del 5% al 10%, con tope de 3.000 euros en vez de 2.000."
     },
     {
       "id": "e484d77231",
@@ -257,22 +322,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T06:30:27-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "65d34284f8",
-      "titulo": "Jamie Dornan habla abiertamente sobre su lucha contra la dismorfia corporal: \"Ahora me doy cuenta de que no importa\"",
-      "bajada": "Jamie Dornan ha hablado abiertamente de una de las experiencias personales que más han marcado su vida adulta: la dismorfia corporal. El actor, conocido mundialmente por interpretar a Christian Grey…",
-      "url": "https://www.espinof.com/actores-y-actrices/jamie-dornan-habla-abiertamente-su-lucha-dismorfia-corporal-ahora-me-doy-cuenta-que-no-importa",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T07:00:26-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Un electricista cuenta que hoy cobra al menos 50 euros por instalar un enchufe, frente a 30 hace una década, por el alza de materiales, combustible, seguros y tiempo de trabajo."
     },
     {
       "id": "46b69425cf",
@@ -283,20 +335,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T07:11:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "34ee1a784e",
-      "titulo": "Las marcas de coches más fiables para 2027: China arrasa en ventas, pero en este ranking manda Japón",
-      "bajada": "Puede que cambies de móvil cada dos o tres años, pero cuando hablamos de un coche, el periodo de renovación se estira mucho más, entre otras porque la inversión es notablemente más alta. Más allá de…",
-      "url": "https://www.xataka.com/movilidad/marcas-coches-fiables-para-2027-china-arrasa-ventas-este-ranking-manda-japon",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T06:00:26-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -309,9 +348,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T06:00:26-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Desde enero de 2027 las bajas médicas se calcularán con la nómina de noviembre y no la de diciembre. Se suman dos supuestos sin requisito de cotización previa."
     },
     {
       "id": "2322f42a8a",
@@ -322,22 +361,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T06:30:28-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un análisis de 508.192 reseñas de Steam muestra más rechazo a juegos con IA generativa (68,4% positivas) que a los con generación procedural (86,3%). Importa cómo se usa la IA."
     },
     {
-      "id": "940b148201",
-      "titulo": "Spider-Man llegó a tener su propio gran musical en Broadway... Y fue un estrepitoso fracaso",
-      "bajada": "Uno de los superhéroes más populares es Spider-Man , el personaje que creó Stan Lee en 1962. Durante más de 60 años no ha parado de aparecer en infinidad de cómics, películas y series de televisión…",
-      "url": "https://www.vidaextra.com/musica/spider-man-llego-a-tener-su-propio-gran-musical-broadway-fue-estrepitoso-fracaso",
-      "fuente": "Vida Extra",
+      "id": "65d34284f8",
+      "titulo": "Jamie Dornan habla abiertamente sobre su lucha contra la dismorfia corporal: \"Ahora me doy cuenta de que no importa\"",
+      "bajada": "Jamie Dornan ha hablado abiertamente de una de las experiencias personales que más han marcado su vida adulta: la dismorfia corporal. El actor, conocido mundialmente por interpretar a Christian Grey…",
+      "url": "https://www.espinof.com/actores-y-actrices/jamie-dornan-habla-abiertamente-su-lucha-dismorfia-corporal-ahora-me-doy-cuenta-que-no-importa",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T06:16:27-03:00",
-      "puntaje": 53,
+      "categoria": "cine",
+      "publicado": "2026-12-27T07:00:26-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jamie Dornan cuenta que su dismorfia corporal empezó en el rugby y empeoró como modelo. Al cumplir 40 años siente menos presión por la opinión de los demás."
     },
     {
       "id": "edbea855f3",
@@ -348,9 +387,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T05:04:11-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "UBS recomienda comprar 13 biotecnológicas pequeñas y medianas para 2027, por sus próximos hitos clínicos y regulatorios y por la expansión de fármacos ya comercializados."
+    },
+    {
+      "id": "940b148201",
+      "titulo": "Spider-Man llegó a tener su propio gran musical en Broadway... Y fue un estrepitoso fracaso",
+      "bajada": "Uno de los superhéroes más populares es Spider-Man , el personaje que creó Stan Lee en 1962. Durante más de 60 años no ha parado de aparecer en infinidad de cómics, películas y series de televisión…",
+      "url": "https://www.vidaextra.com/musica/spider-man-llego-a-tener-su-propio-gran-musical-broadway-fue-estrepitoso-fracaso",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T06:16:27-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "El musical Spider-Man: Turn Off the Dark, con música de Bono y The Edge, sufrió lesiones y retrasos, costó 75 millones de dólares y se canceló en 2014 con grandes pérdidas."
     },
     {
       "id": "130da06799",
@@ -361,7 +413,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T06:10:00-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -374,33 +426,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T06:13:00-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "487c77e8f6",
-      "titulo": "WhatsApp cambia el cifrado de sus mensajes para una amenaza que aún no existe: el ordenador cuántico",
-      "bajada": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está…",
-      "url": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T05:00:27-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "736dbe9ef7",
-      "titulo": "Bitcoin y bolsas asiáticas rebotan tras tregua comercial",
-      "bajada": "🆕 Bitcoin sube a 47.595 dólares y las bolsas asiáticas avanzan tras la extensión de la tregua comercial entre EE. UU. y China hasta julio de 2027.",
-      "url": "https://news.bit2me.com/bitcoin-bolsas-asiaticas-tregua-comercial-eeuu-china/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T05:00:18-03:00",
-      "puntaje": 50,
+      "id": "b4ee4e49e7",
+      "titulo": "Ecuador suma 101 muertos por las lluvias asociadas a El Niño y supera los 372.000 afectados",
+      "bajada": "Nuevos derrumbes en la provincia de Esmeraldas dejaron al menos 17 fallecidos durante la Navidad.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-suma-101-muertos-por-las-lluvias-asociadas-a-el-nino-y-supera-los-372000-afectados/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T13:22:46-03:00",
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -413,7 +454,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:48:06-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -426,9 +467,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T03:41:51-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "La Asociación de Valores de China propone coordinar fondos estatales de estabilización y liquidez del banco central para frenar la volatilidad, retirando el apoyo de forma gradual."
+    },
+    {
+      "id": "736dbe9ef7",
+      "titulo": "Bitcoin y bolsas asiáticas rebotan tras tregua comercial",
+      "bajada": "🆕 Bitcoin sube a 47.595 dólares y las bolsas asiáticas avanzan tras la extensión de la tregua comercial entre EE. UU. y China hasta julio de 2027.",
+      "url": "https://news.bit2me.com/bitcoin-bolsas-asiaticas-tregua-comercial-eeuu-china/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T05:00:18-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "e7cf6873ed",
@@ -439,7 +493,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T05:00:27-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -452,7 +506,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T05:00:28-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -465,22 +519,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T04:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Editorial: las empresas cripto, que antes se avergonzaban de congelar fondos, hoy lo presentan como ventaja. Cita a LocalBitcoins, que eliminó el pago en efectivo en 2019 por la regulación."
-    },
-    {
-      "id": "401c52b419",
-      "titulo": "Después de décadas de anime, Gundam quiere reunir sus distintas series en un nuevo videojuego",
-      "bajada": "Con 47 años a sus espaldas, Gundam todavía no tiene planes de retirarse. Bandai Namco ha anunciado que Gundam Blitz Order , un videojuego para dispositivos móviles, acaba de entrar en su fase de…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/despues-decadas-anime-gundam-quiere-reunir-sus-distintas-series-nuevo-videojuego",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T04:16:26-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "bf4e3d0f15",
@@ -491,7 +532,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T01:45:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -504,19 +545,6 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T01:45:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c845f0b481",
-      "titulo": "Los tres valores del Ibex que caen en Bolsa pese a la mejora de sus perspectivas de beneficios",
-      "bajada": "Los analistas elevan hasta un 55% las estimaciones de ganancias para Solaria, pero los inversores penalizan las acciones con caídas de hasta el 21%",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/los-tres-valores-del-ibex-que-caen-en-bolsa-pese-a-la-mejora-de-sus-perspectivas-de-beneficios.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-27T01:25:00-03:00",
       "puntaje": 44,
       "destacada": false,
       "resumen": ""
@@ -530,7 +558,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T01:30:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c845f0b481",
+      "titulo": "Los tres valores del Ibex que caen en Bolsa pese a la mejora de sus perspectivas de beneficios",
+      "bajada": "Los analistas elevan hasta un 55% las estimaciones de ganancias para Solaria, pero los inversores penalizan las acciones con caídas de hasta el 21%",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/los-tres-valores-del-ibex-que-caen-en-bolsa-pese-a-la-mejora-de-sus-perspectivas-de-beneficios.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-27T01:25:00-03:00",
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -543,22 +584,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T00:09:24-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Musk anunció que SpaceX entregará dos acciones a cada niño de EE.UU. cuya Trump Account sea reclamada tras la primera entrega. Las familias tienen plazo hasta diciembre de 2028."
-    },
-    {
-      "id": "4bb7f9ddf9",
-      "titulo": "¿Cuánto vale el sufrimiento?",
-      "bajada": "La valoración del dolor psicológico y el perjuicio moral en vía judicial es una tarea especialmente compleja, y un reto para los especialistas",
-      "url": "https://elpais.com/economia/negocios/2026-12-27/cuanto-vale-el-sufrimiento.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-27T01:30:00-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "8ea7bcd0fd",
@@ -569,35 +597,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T17:30:16-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": "Mercado cripto mixto: 4 de las 10 mayores subieron. Bittensor (TAO) lideró con +11,37% y Bitcoin se mantuvo en 46.247 euros (-0,04%). Para la mayoría de movimientos no hay causa clara."
-    },
-    {
-      "id": "9822843cd8",
-      "titulo": "5 desarrollos alcistas para Hyperliquid de cara a 2027",
-      "bajada": "Mientras que el precio de Bitcoin (BTC) perdió un 19% de su valor en los últimos 30 días, Hyperliquid (HYPE) aumentó más de un 11%. Cinco hechos importantes ocurridos en diciembre pueden ayudar a…",
-      "url": "https://es.beincrypto.com/hiperliquido-hype-5-desarrollos-alcistas-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T16:02:09-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e0b7c2f9b0",
-      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
-      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
-      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T16:27:07-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
     },
     {
       "id": "7faf588130",
@@ -608,7 +610,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T16:00:00-03:00",
-      "puntaje": 24,
+      "puntaje": 23,
       "destacada": false,
       "resumen": "Las descripciones de imágenes y los resúmenes con IA funcionan en español en España, pero el control por voz y las funciones de Siri AI no llegan a la Unión Europea."
     },
