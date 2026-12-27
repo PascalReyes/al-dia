@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T14:20:29-03:00",
+  "actualizado": "2026-12-27T14:21:48-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T17:55:51-03:00",
-      "puntaje": 87,
+      "puntaje": 86,
       "destacada": true,
       "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
     },
@@ -76,7 +76,7 @@
       "publicado": "2026-12-27T13:00:11-03:00",
       "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El Frente Amplio rechazó las amenazas de EE.UU. contra Cuba y llamó a las fuerzas progresistas a dar solidaridad política y humanitaria, ante buques y aviones militares cerca de la isla."
     },
     {
       "id": "d893152c89",
@@ -89,7 +89,7 @@
       "publicado": "2026-12-27T13:23:32-03:00",
       "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Serbia vota con Radomir Saicic, profesor de Química sin experiencia política y apoyado por la Lista de Estudiantes, como favorito. La campaña fue discreta y marcada por una explosión en una fábrica."
     },
     {
       "id": "ce292777fb",
@@ -102,7 +102,7 @@
       "publicado": "2026-12-27T13:30:31-03:00",
       "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Al menos 21 personas murieron en una estampida en el estadio Militaire de Yaundé antes de un concierto de Tiakola. El Gobierno abrió investigaciones y la cifra podría subir."
     },
     {
       "id": "6065386dc8",
@@ -128,20 +128,7 @@
       "publicado": "2026-12-27T14:00:00-03:00",
       "puntaje": 62,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "cc055b425a",
-      "titulo": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-27T13:35:15-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "Un estudio en Science halló que, tras pocas objeciones del usuario, 82,6% de las conversaciones médicas con chatbots que partieron bien terminaron bajo el mínimo de seguridad."
     },
     {
       "id": "25a39d47a4",
@@ -154,20 +141,7 @@
       "publicado": "2026-12-27T14:00:28-03:00",
       "puntaje": 61,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "04e1e5a556",
-      "titulo": "GOG tiene otro regalo de Navidad para los jugadores de PC. Es una aventura de fantasía con un 89% de reseñas positivas",
-      "bajada": "La Navidad está siendo una gran época para ampliar nuestra biblioteca de videojuegos en PC sin gastar ni un solo euro. Si bien Epic Games Store continúa regalando títulos a diario , GOG también ha…",
-      "url": "https://www.3djuegos.com/juegos/memoria/noticias/gog-tiene-otro-regalo-navidad-para-jugadores-pc-aventura-fantasia-89-resenas-positivas",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T05:00:28-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Estudios desde 2001 muestran que la multitarea es un cambio constante de atención con costo cognitivo, que crece con la complejidad de las tareas y genera más estrés y frustración."
     },
     {
       "id": "47c45a7fa2",
@@ -179,8 +153,34 @@
       "categoria": "acciones",
       "publicado": "2026-12-27T13:26:26-03:00",
       "puntaje": 60,
+      "destacada": true,
+      "resumen": "Bank of America seleccionó 11 acciones de productos de primera necesidad de EE.UU. para 2027, entre ellas Procter & Gamble, Coca-Cola y Mondelez, en un sector con valoraciones elevadas."
+    },
+    {
+      "id": "cc055b425a",
+      "titulo": "Por qué Piper Sandler cree que podría producirse una sorprendente recuperación inmobiliaria en 2027",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-piper-sandler-cree-que-podria-producirse-una-sorprendente-recuperacion-inmobiliaria-en-2027-3974584",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-27T13:35:15-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Piper Sandler plantea un escenario en que las hipotecas en EE.UU. bajarían de 7,2% a 5,5%-6% y el mercado inmobiliario se recuperaría en 2027, aunque no es la visión de su equipo macro."
+    },
+    {
+      "id": "04e1e5a556",
+      "titulo": "GOG tiene otro regalo de Navidad para los jugadores de PC. Es una aventura de fantasía con un 89% de reseñas positivas",
+      "bajada": "La Navidad está siendo una gran época para ampliar nuestra biblioteca de videojuegos en PC sin gastar ni un solo euro. Si bien Epic Games Store continúa regalando títulos a diario , GOG también ha…",
+      "url": "https://www.3djuegos.com/juegos/memoria/noticias/gog-tiene-otro-regalo-navidad-para-jugadores-pc-aventura-fantasia-89-resenas-positivas",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T05:00:28-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "GOG regala Memoria, aventura gráfica de fantasía de Daedalic de 2013, hasta el 28 de diciembre a las 15:00 (hora peninsular). No tiene traducción oficial al español."
     },
     {
       "id": "0d98227473",
@@ -206,7 +206,7 @@
       "publicado": "2026-12-27T12:13:20-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El ministro Mas dijo que el Gobierno revisará el acuerdo de hasta US$ 5 mil millones entre Codelco y Anglo American, por los cargos de la SMA contra Los Bronces por contaminar el Mapocho."
     },
     {
       "id": "2bdefe6b72",
@@ -232,7 +232,7 @@
       "publicado": "2026-12-27T13:00:26-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El sistema ALERTAves permite detener aerogeneradores del Estrecho de Gibraltar cuando hay riesgo para aves migratorias. Entre julio y noviembre emitió más de mil alertas."
     },
     {
       "id": "5b9820c27e",
@@ -245,7 +245,7 @@
       "publicado": "2026-12-27T13:00:26-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Artículo sobre la filósofa María Zambrano, discípula de Ortega y Gasset, que vincula su idea de paz interior con su exilio desde 1939 hasta su regreso definitivo a España en 1984."
     },
     {
       "id": "6f560e1ea8",
@@ -258,20 +258,7 @@
       "publicado": "2026-12-27T10:33:56-03:00",
       "puntaje": 56,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "750fea6107",
-      "titulo": "La pelea por proteger las firmas de Bitcoin no da tregua: tres propuestas en un día",
-      "bajada": "Los desarrolladores discuten cómo resguardar los fondos ante las amenazas de la computación cuántica y de avances matemáticos con IA. La nota La pelea por proteger las firmas de Bitcoin no da…",
-      "url": "https://www.criptonoticias.com/tecnologia/cuantica-ia-bitcoin-propuestas-adam-back-secp256k1-p521/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T12:48:03-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El Partido Comunista exigió al gobierno de Kast condenar las amenazas de intervención de EE.UU. contra Cuba y pronunciarse contra el bloqueo, tras el avistamiento de un buque de guerra en la isla."
     },
     {
       "id": "37284c32a1",
@@ -284,7 +271,7 @@
       "publicado": "2026-12-27T13:00:23-03:00",
       "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Sberbank, el mayor banco de Rusia, permite comprar Bitcoin y Ether con rublos desde 500 rublos, con tope anual de 300.000. Para 2027 prevé sumar USDT y retiros a carteras externas."
     },
     {
       "id": "f4879a25ed",
@@ -310,20 +297,7 @@
       "publicado": "2026-12-27T12:30:29-03:00",
       "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3ab627235a",
-      "titulo": "Estos son los 15 videojuegos más vendidos de 2026",
-      "bajada": "Nadie dudaba de que GTA 6 iba a convertirse en el videojuego más vendido 2026 , pero las cifras que está consiguiendo el mundo abierto de Rockstar Games son difíciles de asimilar incluso para una…",
-      "url": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T12:43:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "China produce cerca de 63% de los diamantes sintéticos del mundo, con precios hasta 90-95% menores que los naturales. Eso golpea a De Beers, y Anglo American quiere vender 85% de su parte."
     },
     {
       "id": "56622c06ee",
@@ -336,20 +310,20 @@
       "publicado": "2026-12-27T12:46:25-03:00",
       "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Sleeping Dogs (2012), mundo abierto en Hong Kong con un policía infiltrado entre las tríadas, no tuvo secuela porque Triad Wars se canceló en 2016. Destaca por detalles como romper el parabrisas."
     },
     {
-      "id": "b7e257371d",
-      "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
-      "bajada": "Frente a España y Alemania, la agencia sitúa a Italia entre los principales candidatos a una consolidación de cuatro a tres operadores",
-      "url": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
-      "fuente": "El País",
+      "id": "750fea6107",
+      "titulo": "La pelea por proteger las firmas de Bitcoin no da tregua: tres propuestas en un día",
+      "bajada": "Los desarrolladores discuten cómo resguardar los fondos ante las amenazas de la computación cuántica y de avances matemáticos con IA. La nota La pelea por proteger las firmas de Bitcoin no da…",
+      "url": "https://www.criptonoticias.com/tecnologia/cuantica-ia-bitcoin-propuestas-adam-back-secp256k1-p521/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-27T11:10:20-03:00",
-      "puntaje": 54,
+      "categoria": "cripto",
+      "publicado": "2026-12-27T12:48:03-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Tres propuestas para proteger las firmas de Bitcoin ante la computación cuántica surgieron el 26 de diciembre, entre ellas una de Adam Back para que P2MR admita secp256k1 por sí sola."
     },
     {
       "id": "7b5f6f87d4",
@@ -363,6 +337,32 @@
       "puntaje": 54,
       "destacada": false,
       "resumen": "De 510.000 solicitudes de registro, unas 330.000 fueron bots bloqueados por la plataforma Laylo. Las giras reciben proporcionalmente más tráfico automatizado que los shows únicos."
+    },
+    {
+      "id": "3ab627235a",
+      "titulo": "Estos son los 15 videojuegos más vendidos de 2026",
+      "bajada": "Nadie dudaba de que GTA 6 iba a convertirse en el videojuego más vendido 2026 , pero las cifras que está consiguiendo el mundo abierto de Rockstar Games son difíciles de asimilar incluso para una…",
+      "url": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T12:43:00-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Según Alinea Analytics, GTA 6 lidera 2026 con unos 61,8 millones de copias, seguido de Meccha Chameleon (20 millones), EA Sports FC 27 (15,1 millones) y How to Fish (12,4 millones)."
+    },
+    {
+      "id": "b7e257371d",
+      "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+      "bajada": "Frente a España y Alemania, la agencia sitúa a Italia entre los principales candidatos a una consolidación de cuatro a tres operadores",
+      "url": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-27T11:10:20-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b33772f6e1",
@@ -466,7 +466,7 @@
       "publicado": "2026-12-27T11:55:46-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El gobernador de Ñuble, Óscar Crisóstomo, acusó al Gobierno de frenar convenios de pavimento, agua potable, ampliación del aeropuerto y paso Minas Ñuble, y dijo que no prioriza la descentralización."
     },
     {
       "id": "fcfc1c787b",
@@ -492,7 +492,7 @@
       "publicado": "2026-12-27T06:00:00-03:00",
       "puntaje": 46,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Desde el 25 de noviembre, derrames de Los Bronces contaminan el Mapocho y las faenas se paralizaron el 19 de diciembre. El Gobierno reaccionó tarde, y Daniel Mas fue designado coordinador el día 21."
     },
     {
       "id": "ab51c9d7c4",
