@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T10:21:36-03:00",
+  "actualizado": "2026-12-27T11:21:16-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,9 +16,39 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T17:55:51-03:00",
-      "puntaje": 77,
+      "puntaje": 74,
       "destacada": true,
       "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
+    },
+    {
+      "id": "aa15a4e8db",
+      "titulo": "Mas valora propuestas del ex gobierno de Boric por Los Bronces y llama a trabajar “sin importar el color político”",
+      "bajada": "El ministro de Minería aseguró que “muchas de esas propuestas ya estaban implementadas” y recordó que las últimas renovaciones de los permisos ambientales de la minera se otorgaron durante la…",
+      "url": "https://www.latercera.com/politica/noticia/mas-valora-propuestas-del-exgobierno-de-boric-por-los-bronces-y-llama-a-trabajar-sin-importar-el-color-politico/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Cooperativa"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T10:33:45-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e4dcff045f",
+      "titulo": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
+      "bajada": "Una victoria del movimiento liderado por los universitarios en los comicios de este domingo afianzaría el cambio político en el país balcánico tras el triunfo que ya obtuvieron en las parlamentarias…",
+      "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T01:45:01-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "cdecd40461",
@@ -32,9 +62,87 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T13:57:46-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Un buque de guerra de EE. UU. fue visto cerca de Cuba. El politólogo Orlando J. Pérez dice que daría a Trump opciones militares frente al gobierno de Díaz-Canel."
+    },
+    {
+      "id": "6ce7d0df1d",
+      "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+      "bajada": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
+      "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T11:12:31-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6f560e1ea8",
+      "titulo": "PC emplaza al gobierno de Kast a condenar amenazas de EE.UU. contra Cuba: “El silencio es inaceptable”",
+      "bajada": "El Partido Comunista chileno condenó las amenazas de un inminente ataque de Estados Unidos a la isla y acusó una vulneración a los tratados internacionales. “A ello se suma un bloqueo criminal y…",
+      "url": "https://www.latercera.com/politica/noticia/pc-emplaza-al-gobierno-de-kast-a-condenar-amenazas-de-eeuu-contra-cuba-el-silencio-es-inaceptable/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T10:33:56-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0d98227473",
+      "titulo": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
+      "bajada": "La compañía Easton Inmobiliaria Industrial ingresó una consulta de pertinencia al Servicio de Evaluación Ambiental (SEA) para construir un nuevo outlet en Los Ángeles, que… Lee la nota completa en…",
+      "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T11:05:15-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f4879a25ed",
+      "titulo": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
+      "bajada": "El ministro Mas aseguró que, tras las obras de mitigación, la faena podría soportar deshielos como los del 19 de diciembre sin generar nuevos derrames.",
+      "url": "http://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T11:15:27-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "b7e257371d",
+      "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
+      "bajada": "Frente a España y Alemania, la agencia sitúa a Italia entre los principales candidatos a una consolidación de cuatro a tres operadores",
+      "url": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-27T11:10:20-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "bcde62b0e8",
+      "titulo": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+      "bajada": "El primer libro de Winnie the Pooh de A.A. Milne se publicó hace un siglo y, desde entonces, generaciones de niños lo aman. Pero su inspiración, el propio hijo del autor, le dijo a la BBC que \"huía…",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T10:01:29-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "2771be62d1",
@@ -45,8 +153,60 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T09:29:10-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": true,
+      "resumen": "La diputada Gloria Naveillán sigue hospitalizada y en estado grave, según familiares y su partido, que pidió oraciones por su recuperación."
+    },
+    {
+      "id": "1d654f8dc4",
+      "titulo": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
+      "bajada": "Si hay algo que nunca deja de sorprendernos es sin duda el cambio climático. Y es que algunos de sus efectos son sobradamente conocidos, pero otros quizás no se nos habrían pasado por la cabeza si…",
+      "url": "https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T11:00:28-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "172d53526a",
+      "titulo": "Uno de los mejores RPG de fantasía de la última década está a mitad de precio en Nintendo Switch 2, pero no por mucho tiempo",
+      "bajada": "Apenas han pasado tres meses desde que Square Enix llevó uno de sus mejores JRPG a Nintendo Switch 2 , y los jugadores que todavía no se han entrado en su mundo de fantasía tienen una buena…",
+      "url": "https://www.3djuegos.com/juegos/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition/noticias/uno-mejores-rpg-fantasia-ultima-decada-esta-a-mitad-precio-nintendo-switch-2-no-mucho-tiempo",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T11:17:17-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "297df4281e",
+      "titulo": "La oleada de ciberataques deja como ganadora inesperada a una empresa con 120 años de historia: Xerox y sus impresoras",
+      "bajada": "\"Los negocios de verdad se hacen en papel\". Lo dijo Michael Scott en un episodio de The Office hace prácticamente 20 años y el tiempo le ha dado la razón: la veterana Xerox se ha disparado en bolsa…",
+      "url": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T10:30:29-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "50ea86a938",
+      "titulo": "El Salvador pondría fin a su programa visa para inversionistas antes de cerrar 2026",
+      "bajada": "La Comisión Europea reportó que el país habría notificado en julio la terminación de la Visa de la Libertad. La nota El Salvador pondría fin a su programa visa para inversionistas antes de cerrar…",
+      "url": "https://www.criptonoticias.com/regulacion/salvador-pondria-fin-programa-visa-inversionistas-ue/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T10:40:08-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -60,24 +220,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T15:05:40-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "Más de doce aviones cisterna militares llegaron a Florida entre el viernes y el sábado, según el Miami Herald. El Pentágono no dio explicaciones, en medio de la tensión con Cuba."
-    },
-    {
-      "id": "963c37ea90",
-      "titulo": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
-      "bajada": "El espacio aéreo de Polonia fue violado por un dron ruso el sábado 26 de diciembre, informó el Ejército de esa nación europea, en medio de crecientes tensiones en el flanco oriental de la OTAN tras…",
-      "url": "https://www.france24.com/es/europa/20261226-polonia-afirma-que-un-dron-ruso-viol%C3%B3-su-espacio-a%C3%A9reo",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T16:56:06-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": "Un dron probablemente ruso cayó cerca de Hrubieszów, 12 km al sur, tras violar el espacio aéreo polaco. Se cree que entró por la guerra electrónica ucraniana; hubo casos así en Finlandia."
     },
     {
       "id": "736992fcde",
@@ -88,8 +233,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T09:03:23-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "Anglo American enfrenta clausura temporal de Los Bronces por vertimientos con manganeso al Mapocho; su CEO declaró como imputado. La crisis complica la fusión con Teck prevista para marzo."
     },
     {
@@ -101,8 +246,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T09:09:41-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "La cuarta edición del sello distinguió a Abastible, Copec, INACAP, SMU y Valor Pyme BCI. Busca subir de 7% a 30% las compras a proveedores locales en cinco años; lo ejecutan Unión Emprendedora y EY."
     },
     {
@@ -114,8 +259,21 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T09:38:00-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Hackers apuntan a nuevos objetivos en Asia: cuentas de pago en China y posibles filtraciones de datos en Japón y Singapur. Los bancos refuerzan sus sistemas ante ataques con IA."
+    },
+    {
+      "id": "c37a1e63a8",
+      "titulo": "La dificultad de minar Bitcoin cae y marca su primer retroceso anual de la historia",
+      "bajada": "El ajuste del 27 de diciembre fue de casi 6% y dejó el indicador 14,56% por debajo del inicio de 2026. La nota La dificultad de minar Bitcoin cae y marca su primer retroceso anual de la historia se…",
+      "url": "https://www.criptonoticias.com/mineria/dificultad-minar-bitcoin-cae-retroceso-anual-2009-2026/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T10:32:55-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -127,9 +285,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T10:00:30-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La sonda soviética Mars 3 aterrizó en 1971 pero perdió contacto a los segundos. Aficionados creen ver sus restos en fotos de la NASA, aunque no está confirmado."
     },
     {
       "id": "f0dbed234f",
@@ -140,9 +298,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T10:00:30-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Un mecánico advierte que en 2027 la ITV podría detectar filtros de partículas anulados, aunque el plan europeo contempla años de adaptación. Anularlo ya es defecto grave."
     },
     {
       "id": "d27529697a",
@@ -153,9 +311,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T09:30:28-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Con ayuda de IA lograron arrancar el kernel de iOS en móviles Android con Snapdragon y MediaTek. Llega a la pantalla de inicio, pero sin drivers fallan gráficos, WiFi y cámaras."
     },
     {
       "id": "fcfc1c787b",
@@ -166,35 +324,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T10:00:27-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3d93338b97",
-      "titulo": "Indonesia desmiente que vaya a recibir sistema antimisiles de Turquía",
-      "bajada": "Reportes de prensa aseguraron que Ankara entregaría un S-400 de fabricación rusa a Yakarta. Turquía debe deshacerse del sistema si quiere adquirir aviones de Estados Unidos.",
-      "url": "https://www.dw.com/es/indonesia-desmiente-que-vaya-a-recibir-sistema-antimisiles-de-turquía/a-80300697?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T07:52:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "84900b5a4b",
-      "titulo": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\"",
-      "bajada": "Más allá de los LLMs , de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs orientadas a jugar según las reglas de las…",
-      "url": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T09:00:28-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "El cofundador de Prometheus afirma que, a diferencia de las matemáticas, validar soluciones físicas exige construir y probar. Los modelos de mundo para robots siguen limitados por pocos datos."
+      "resumen": "Un modder creó un mod de path tracing para FF VII Rebirth que mejora la iluminación y Digital Foundry elogió. Requiere una RTX 40 o 50 y aún no se publica."
     },
     {
       "id": "9a08896ba8",
@@ -205,7 +337,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T09:11:34-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -218,48 +350,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T09:00:21-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La OCC revisaría caso por caso el colchón de liquidez de 12 meses a emisores, ante la entrada en vigor de la GENIUS Act el 18 de enero de 2027. La industria pide excluir gastos como marketing."
-    },
-    {
-      "id": "a626a2b585",
-      "titulo": "Irán: las víctimas de las protestas siguen sin justicia",
-      "bajada": "Un año después de las protestas, las familias de las víctimas siguen sin respuestas. Organizaciones de derechos humanos denuncian torturas, juicios injustos y falta de investigaciones independientes.",
-      "url": "https://www.dw.com/es/irán-las-víctimas-de-las-protestas-siguen-sin-justicia/a-80299264?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T06:44:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8ebf81923a",
-      "titulo": "Samsung patenta un sistema de aparcamiento que aparca sin líneas en el suelo: se guía por los coches que ya están aparcados",
-      "bajada": "Samsung Electronics acaba de patentar en Estados Unidos algo curioso y que básicamente sirve para que un coche encuentre un sitio donde aparcar sin mirar las líneas del suelo. No necesita más que…",
-      "url": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T08:30:27-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Usa cámaras para detectar los autos ya estacionados, verificar que el hueco esté libre y que el vehículo quepa, y luego estaciona solo. Es solo una patente: no hay garantía de que llegue al mercado."
-    },
-    {
-      "id": "7ebb54c447",
-      "titulo": "Los discos se resisten a morir. Mientras PlayStation quiere dejar de fabricarlos, la música y el cine les dan una segunda oportunidad",
-      "bajada": "Llama la atención que GTA 6, uno de los videojuegos más importantes de la historia, haya llegado a las tiendas sin disco , pero que su banda sonora sí se comercialice en CD y vinilo . Es una…",
-      "url": "https://www.3djuegos.com/industria-gaming/noticias/discos-se-resisten-a-morir-playstation-quiere-dejar-fabricarlos-musica-cine-les-dan-segunda-oportunidad",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T08:45:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Sony dejaría de fabricar discos de juegos nuevos en 2028 y el 78% de las ventas completas ya es digital. En EE. UU. repuntan vinilos (+17,7%), CD (+58,6%) y Blu-ray 4K (+6,4%)."
     },
     {
       "id": "1645f580a1",
@@ -270,7 +363,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La diputada UDI Constanza Hube recurre al Tribunal Supremo del partido contra la lista de Pablo Longueira, tras anularse su absolución en el caso SQM. Dice que lo inhabilita."
     },
@@ -283,35 +376,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Repaso de figuras que marcaron 2026 en política, academia, cultura y deporte, como la salida de Iván Poduje de Vivienda y el cambio en Codelco con Bernardo Fontaine."
-    },
-    {
-      "id": "8fe021dc1b",
-      "titulo": "Descifra: dificultades de la gestión de Kast y aumento del desempleo marcan balance político de 2026",
-      "bajada": "El 57% de los encuestados indica que ellos y su familia están algo peor o mucho peor que en 2025. Entre los principales logros del gobierno, solo un 8% mencionó la aprobación de la Ley de…",
-      "url": "https://www.latercera.com/politica/noticia/descifra-dificultades-de-la-gestion-de-kast-y-aumento-del-desempleo-marcan-balance-politico-de-2026/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Según Descifra, el desgaste del gobierno de Kast y la mayor cesantía marcan 2026. El 57% se siente peor que en 2025 y solo el 8% destaca la Ley de Reconstrucción."
-    },
-    {
-      "id": "4b797130e4",
-      "titulo": "El desorden que impidió al gobierno tomar el control de la crisis provocada por Los Bronces",
-      "bajada": "El desastre ambiental generado por la mina Los Bronces en el río Mapocho produjo una grieta entre las autoridades de gobierno incumbentes en el manejo de la emergencia. Hay reproches por las…",
-      "url": "https://www.latercera.com/politica/noticia/el-desorden-que-impidio-al-gobierno-tomar-el-control-de-la-crisis-provocada-por-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El gobierno reaccionó tarde ante la contaminación de Los Bronces en el Mapocho y hubo descoordinación entre ministros. Finalmente el ministro Mas asumió la coordinación de la emergencia."
     },
     {
       "id": "023b22b9b4",
@@ -322,35 +389,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El exministro Juan Andrés Fontaine asumirá la presidencia del Banco Central el 3 de febrero, en reemplazo de Rosanna Costa. Es descrito como un perfil pragmático."
     },
     {
-      "id": "55dafac435",
-      "titulo": "Las consecuencias empresariales del peor momento de Anglo American en Chile",
-      "bajada": "La crisis ambiental provocada por Anglo American se produce cuando la compañía se preparaba para fusionarse con Teck a nivel global, lo que había generado una revolución interna. Además, estaba…",
-      "url": "https://www.latercera.com/pulso/noticia/las-consecuencias-empresariales-del-peor-momento-de-anglo-american-en-chile/",
-      "fuente": "La Tercera",
+      "id": "7ebb54c447",
+      "titulo": "Los discos se resisten a morir. Mientras PlayStation quiere dejar de fabricarlos, la música y el cine les dan una segunda oportunidad",
+      "bajada": "Llama la atención que GTA 6, uno de los videojuegos más importantes de la historia, haya llegado a las tiendas sin disco , pero que su banda sonora sí se comercialice en CD y vinilo . Es una…",
+      "url": "https://www.3djuegos.com/industria-gaming/noticias/discos-se-resisten-a-morir-playstation-quiere-dejar-fabricarlos-musica-cine-les-dan-segunda-oportunidad",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 54,
+      "categoria": "gaming",
+      "publicado": "2026-12-27T08:45:00-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Tras el derrame ácido en el Mapocho, Anglo American enfrenta una crisis reputacional que pone en duda su fusión con Teck y Los Bronces-Andina. Sofofa evalúa un proceso ético."
-    },
-    {
-      "id": "3384d2ea62",
-      "titulo": "Nuevas rebajas al TAG, combate a la morosidad y stop&go: Los cambios que se vienen en las autopistas",
-      "bajada": "Tras el acuerdo con Autopista Central, las negociaciones para que otras vías urbanas concesionadas reduzcan sus tarifas continúan. Y el subsecretario de Obras Públicas, Nicolás Balmaceda, dice que…",
-      "url": "https://www.latercera.com/pulso/noticia/nuevas-rebajas-al-tag-combate-a-la-morosidad-y-stopgo-los-cambios-que-se-vienen-en-las-autopistas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Autopista Central aplicará rebajas de TAG desde enero a cambio de extender su concesión. El MOP busca frenar la morosidad, que ronda el 9%, y ajustar cobros en la Ruta 5."
+      "resumen": "Sony dejaría de fabricar discos de juegos nuevos en 2028 y el 78% de las ventas completas ya es digital. En EE. UU. repuntan vinilos (+17,7%), CD (+58,6%) y Blu-ray 4K (+6,4%)."
     },
     {
       "id": "ab51c9d7c4",
@@ -361,7 +415,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Desde 2027, las transferencias entre cuentas propias quedarán exentas del 4x1.000 aunque sean de distintos bancos. A diferencia de 2022, cada entidad verificará al titular."
     },
@@ -374,7 +428,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T08:09:17-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -387,7 +441,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T07:00:26-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Jamie Dornan cuenta que su dismorfia corporal empezó en el rugby y empeoró como modelo. Al cumplir 40 años siente menos presión por la opinión de los demás."
     },
@@ -400,48 +454,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T07:11:00-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "2322f42a8a",
-      "titulo": "Más de 500.000 reseñas de Steam ayudan a entender por qué la apuesta por la IA de compañías como Epic Games genera tanto rechazo",
-      "bajada": "Durante estos meses estamos siendo testigos del auge de la inteligencia artificial generativa en la industria de los videojuegos . Este tipo de herramientas cada vez están más integradas en los…",
-      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/500-000-resenas-steam-ayudan-a-entender-que-apuesta-ia-companias-como-epic-games-genera-rechazo",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T06:30:28-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Un análisis de 508.192 reseñas de Steam muestra más rechazo a juegos con IA generativa (68,4% positivas) que a los con generación procedural (86,3%). Importa cómo se usa la IA."
-    },
-    {
-      "id": "edbea855f3",
-      "titulo": "UBS selecciona sus 13 mejores valores biotecnológicos de pequeña y mediana capitalización para 2027",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/ubs-selecciona-sus-13-mejores-valores-biotecnologicos-de-pequena-y-mediana-capitalizacion-para-2027-3974574",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-27T05:04:11-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "UBS recomienda comprar 13 biotecnológicas pequeñas y medianas para 2027, por sus próximos hitos clínicos y regulatorios y por la expansión de fármacos ya comercializados."
-    },
-    {
-      "id": "940b148201",
-      "titulo": "Spider-Man llegó a tener su propio gran musical en Broadway... Y fue un estrepitoso fracaso",
-      "bajada": "Uno de los superhéroes más populares es Spider-Man , el personaje que creó Stan Lee en 1962. Durante más de 60 años no ha parado de aparecer en infinidad de cómics, películas y series de televisión…",
-      "url": "https://www.vidaextra.com/musica/spider-man-llego-a-tener-su-propio-gran-musical-broadway-fue-estrepitoso-fracaso",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T06:16:27-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "El musical Spider-Man: Turn Off the Dark, con música de Bono y The Edge, sufrió lesiones y retrasos, costó 75 millones de dólares y se canceló en 2014 con grandes pérdidas."
     },
     {
       "id": "b4ee4e49e7",
@@ -454,9 +469,48 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:22:46-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El balance oficial al 25 de diciembre da 101 fallecidos y más de 372.000 afectados desde agosto. Hay estado de emergencia nacional por 90 días, vigente desde el 13 de diciembre."
+    },
+    {
+      "id": "edbea855f3",
+      "titulo": "UBS selecciona sus 13 mejores valores biotecnológicos de pequeña y mediana capitalización para 2027",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/ubs-selecciona-sus-13-mejores-valores-biotecnologicos-de-pequena-y-mediana-capitalizacion-para-2027-3974574",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-27T05:04:11-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "UBS recomienda comprar 13 biotecnológicas pequeñas y medianas para 2027, por sus próximos hitos clínicos y regulatorios y por la expansión de fármacos ya comercializados."
+    },
+    {
+      "id": "940b148201",
+      "titulo": "Spider-Man llegó a tener su propio gran musical en Broadway... Y fue un estrepitoso fracaso",
+      "bajada": "Uno de los superhéroes más populares es Spider-Man , el personaje que creó Stan Lee en 1962. Durante más de 60 años no ha parado de aparecer en infinidad de cómics, películas y series de televisión…",
+      "url": "https://www.vidaextra.com/musica/spider-man-llego-a-tener-su-propio-gran-musical-broadway-fue-estrepitoso-fracaso",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T06:16:27-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "El musical Spider-Man: Turn Off the Dark, con música de Bono y The Edge, sufrió lesiones y retrasos, costó 75 millones de dólares y se canceló en 2014 con grandes pérdidas."
+    },
+    {
+      "id": "2322f42a8a",
+      "titulo": "Más de 500.000 reseñas de Steam ayudan a entender por qué la apuesta por la IA de compañías como Epic Games genera tanto rechazo",
+      "bajada": "Durante estos meses estamos siendo testigos del auge de la inteligencia artificial generativa en la industria de los videojuegos . Este tipo de herramientas cada vez están más integradas en los…",
+      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/500-000-resenas-steam-ayudan-a-entender-que-apuesta-ia-companias-como-epic-games-genera-rechazo",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T06:30:28-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "Un análisis de 508.192 reseñas de Steam muestra más rechazo a juegos con IA generativa (68,4% positivas) que a los con generación procedural (86,3%). Importa cómo se usa la IA."
     },
     {
       "id": "130da06799",
@@ -467,7 +521,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T06:10:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -480,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T06:13:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -493,35 +547,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T03:41:51-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La Asociación de Valores de China propone coordinar fondos estatales de estabilización y liquidez del banco central para frenar la volatilidad, retirando el apoyo de forma gradual."
-    },
-    {
-      "id": "736dbe9ef7",
-      "titulo": "Bitcoin y bolsas asiáticas rebotan tras tregua comercial",
-      "bajada": "🆕 Bitcoin sube a 47.595 dólares y las bolsas asiáticas avanzan tras la extensión de la tregua comercial entre EE. UU. y China hasta julio de 2027.",
-      "url": "https://news.bit2me.com/bitcoin-bolsas-asiaticas-tregua-comercial-eeuu-china/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T05:00:18-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "EE. UU. y China extendieron su tregua comercial hasta el 10 de julio de 2027. Bitcoin avanzó 0,9% a 47.595 dólares, aunque sigue cerca de 21% bajo su nivel de hace un mes."
-    },
-    {
-      "id": "d4fb5fb6b8",
-      "titulo": "Epic Games regala un juego de 28 euros con un sobresaliente en Steam. Solo tienes 24 horas para conseguirlo gratis",
-      "bajada": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en…",
-      "url": "https://www.3djuegos.com/juegos/unbeatable/noticias/epic-games-regala-juego-28-euros-sobresaliente-steam-solo-tienes-24-horas-para-conseguirlo-gratis",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T13:48:06-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "UNBEATABLE, aventura musical con estética anime y 93% de reseñas positivas en Steam, se reclama gratis y para siempre hasta el 27 de diciembre a las 17:00 (hora de España) en Epic Games Store."
     },
     {
       "id": "1c9ef2ce89",
@@ -532,35 +560,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T05:00:28-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Una crítica sostiene que la película desaprovecha a Loki: aparece poco, muere fuera de cámara y no tiene cierre digno. También lamenta que la TVA quede en ruinas, contradiciendo el final de la serie."
-    },
-    {
-      "id": "f2448baaa8",
-      "titulo": "Los negocios están vendiendo la bitcoinización",
-      "bajada": "Congelar fondos solía ser vergonzoso para las empresas de criptomonedas. Hoy se jactan de ello y olvidan los valores fundacionales. La nota Los negocios están vendiendo la bitcoinización se publicó…",
-      "url": "https://www.criptonoticias.com/editorial/negocios-vendiendo-bitcoinizacion/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T04:00:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Editorial: las empresas cripto, que antes se avergonzaban de congelar fondos, hoy lo presentan como ventaja. Cita a LocalBitcoins, que eliminó el pago en efectivo en 2019 por la regulación."
-    },
-    {
-      "id": "bf4e3d0f15",
-      "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-      "bajada": "Nvidia, Broadcom, Micron, Intel y AMD suponen una cuota superior al 50% en las ventas globales. Las injerencias de Trump en las empresas de su país reverberan a lo largo de la cadena de suministro",
-      "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-27T01:45:00-03:00",
       "puntaje": 42,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Una crítica sostiene que la película desaprovecha a Loki: aparece poco, muere fuera de cámara y no tiene cierre digno. También lamenta que la TVA quede en ruinas, contradiciendo el final de la serie."
     },
     {
       "id": "c845f0b481",
@@ -571,7 +573,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T01:25:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -584,7 +586,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T01:30:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -597,7 +599,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T00:09:24-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Musk anunció que SpaceX entregará dos acciones a cada niño de EE.UU. cuya Trump Account sea reclamada tras la primera entrega. Las familias tienen plazo hasta diciembre de 2028."
     },
@@ -610,7 +612,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T16:00:00-03:00",
-      "puntaje": 23,
+      "puntaje": 22,
       "destacada": false,
       "resumen": "Las descripciones de imágenes y los resúmenes con IA funcionan en español en España, pero el control por voz y las funciones de Siri AI no llegan a la Unión Europea."
     }
