@@ -1,24 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T21:34:24-03:00",
+  "actualizado": "2026-12-26T22:21:52-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "942254739b",
-      "titulo": "En el centro de las disputas: breve historia de Los Bronces",
-      "bajada": "Los Bronces ha estado en medio de conflictos desde su descubrimiento hace 159 años. La operación que hoy controla Anglo American fue comprada por el Estado en el gobierno de Allende, vendida en la…",
-      "url": "https://www.latercera.com/pulso/noticia/en-el-centro-de-las-disputas-breve-historia-de-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "dfb296adb3",
       "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
@@ -31,7 +16,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T09:06:51-03:00",
-      "puntaje": 69,
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "942254739b",
+      "titulo": "En el centro de las disputas: breve historia de Los Bronces",
+      "bajada": "Los Bronces ha estado en medio de conflictos desde su descubrimiento hace 159 años. La operación que hoy controla Anglo American fue comprada por el Estado en el gobierno de Allende, vendida en la…",
+      "url": "https://www.latercera.com/pulso/noticia/en-el-centro-de-las-disputas-breve-historia-de-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-26T07:00:00-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": "Los Bronces, de Anglo American con Codelco entre sus socios, acumula 159 años de estatizaciones, ventas y disputas. Está paralizada desde diciembre por descargas tóxicas."
+    },
+    {
+      "id": "f9b7e84f5c",
+      "titulo": "Vuelos suspendidos en Beirut tras bloqueos de vías por Hezbolá",
+      "bajada": "El grupo proiraní no ha respondido a una propuesta de diálogo del presidente libanés, Joseph Aoun, quien le ha pedido \"anteponer la razón a la lógica de la fuerza\".",
+      "url": "https://www.dw.com/es/vuelos-suspendidos-en-beirut-tras-bloqueos-de-vías-por-hezbolá/a-80299513?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T22:09:00-03:00",
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -46,7 +59,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T00:05:15-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
@@ -61,34 +74,19 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T17:55:51-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
     },
     {
-      "id": "a86aae4866",
-      "titulo": "En directo: \"No va a haber rendición, ni sorpresas\", dice el presidente de Cuba ante las advertencias de Trump",
-      "bajada": "El presidente de Cuba, Miguel Díaz-Canel, aseguró este sábado que en su país son conscientes del \"peligro latente de agresión\" por parte de Estados Unidos, pero sostuvo que no habrá \"rendición, ni…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T11:25:43-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": "Díaz-Canel dice que Cuba no se rendirá ante la presión de EE.UU. Trump afirma que decidirá en semanas si hay intervención militar; Brasil, Sudáfrica y China piden no usar la fuerza."
-    },
-    {
-      "id": "cfe1593c6e",
-      "titulo": "Al menos once muertos dejan nuevos ataques israelíes en Gaza",
-      "bajada": "Entre las víctimas de los bombardeos se reporta un niño de 12 años, según los servicios de emergencia.",
-      "url": "https://www.dw.com/es/al-menos-once-muertos-dejan-nuevos-ataques-israelíes-en-gaza/a-80299512?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "00c09c0480",
+      "titulo": "Miles de personas protestan en Tel Aviv contra el gobierno israelí",
+      "bajada": "Los manifestantes fueron arengados por el exprimer ministro Benjamín Netanyahu para salir a las calles.",
+      "url": "https://www.dw.com/es/miles-de-personas-protestan-en-tel-aviv-contra-el-gobierno-israelí/a-80299515?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-26T21:09:00-03:00",
+      "publicado": "2026-12-26T22:06:00-03:00",
       "puntaje": 65,
       "destacada": false,
       "resumen": ""
@@ -102,7 +100,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T20:35:03-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -115,9 +113,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T21:25:33-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
-      "resumen": ""
+      "resumen": "SK Hynix inició la producción en masa de sus chips HBM4E para IA: versión de 8 capas y 32 GB, con mejor eficiencia energética que la generación HBM4."
     },
     {
       "id": "d0d1a4eb03",
@@ -130,9 +128,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El daño ambiental en el Mapocho por Los Bronces afecta la imagen de toda la minería: según una encuesta, 73% ve al sector como abusivo. La faena lleva 15 días hábiles detenida."
     },
     {
       "id": "4d0caebbd8",
@@ -159,7 +157,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T17:32:13-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": true,
       "resumen": "Boric y sus exministros ofrecieron apoyo a Kast ante la emergencia del Mapocho y propusieron compensaciones y un fondo de mitigación. Presidencia dice que varias medidas ya están en curso."
     },
@@ -172,7 +170,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T19:25:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Take-Two registró la marca SixM, ligada a herramientas de mods y servidores dedicados como FiveM; apunta a posibles servidores de roleplay en GTA 6, sin confirmación de Rockstar."
     },
@@ -185,7 +183,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T20:25:03-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El tribunal ambiental extendió hasta el 15 de enero la paralización de Los Bronces a pedido de la SMA, mientras el Gobierno reabrió bocatomas del Mapocho."
     },
@@ -198,7 +196,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T15:46:44-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El Gobierno reabrió las 19 bocatomas tras el derrame atribuido a Anglo American. La SNA valora la medida, pero pide información clara para evitar desconfianza en frutas y verduras."
     },
@@ -211,7 +209,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T17:00:28-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En junio de 1966 el Ejército de EE.UU. liberó la bacteria Bacillus subtilis en el metro de Nueva York como simulacro de guerra biológica. Más de un millón de personas quedaron expuestas."
     },
@@ -224,7 +222,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T17:30:16-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Mercado cripto mixto: 4 de las 10 mayores subieron. Bittensor (TAO) lideró con +11,37% y Bitcoin se mantuvo en 46.247 euros (-0,04%). Para la mayoría de movimientos no hay causa clara."
     },
@@ -237,7 +235,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T15:53:05-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La empresa detectó el 20 de diciembre un acceso no autorizado a un sistema de atención al cliente. Pudo exponer datos de contacto y cuenta; dice que no hubo datos financieros."
     },
@@ -250,7 +248,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T16:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Las descripciones de imágenes y los resúmenes con IA funcionan en español en España, pero el control por voz y las funciones de Siri AI no llegan a la Unión Europea."
     },
@@ -263,7 +261,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T16:02:10-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -276,7 +274,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T16:02:36-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -289,7 +287,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T17:21:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Un analista de Omdia cree que Sony podría subsidiar la PS6 en sus primeros meses, como hizo Nintendo con Switch 2, y venderla bajo los 1.000 euros. También prevé versiones de escritorio y portátil."
     },
@@ -302,9 +300,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T17:30:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un corto de 2011, Tales of the Code: Wedlocked, explica por qué Jack Sparrow recibe bofetadas y su barco se hunde en La maldición de la Perla Negra. No llegó a España."
     },
     {
       "id": "2c0b3af916",
@@ -315,22 +313,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T15:05:40-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Según el Miami Herald, más de una docena de aviones cisterna de la Fuerza Aérea de EE.UU. aterrizaron en Florida el viernes y el sábado. El Pentágono no explicó los vuelos, en medio de la presión."
-    },
-    {
-      "id": "e0b7c2f9b0",
-      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
-      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
-      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T16:27:07-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
     },
     {
       "id": "3a6b264853",
@@ -341,7 +326,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Europa lanzó ocho cohetes en 2026, frente a tres anuales antes. Pero el Ariane 6 se ha pospuesto cuatro veces en una semana, lo que también retrasa al Vega C."
     },
@@ -354,9 +339,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Antonio del Campo, de Vigo, repitió curso tras suspender cinco ramos y hoy recibió un premio extraordinario de FP. Estudia Pedagogía y apunta a un máster y un doctorado en educación."
+    },
+    {
+      "id": "e0b7c2f9b0",
+      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
+      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
+      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T16:27:07-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
     },
     {
       "id": "9822843cd8",
@@ -367,7 +365,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T16:02:09-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -380,7 +378,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T10:21:55-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
@@ -393,7 +391,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:45:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -406,7 +404,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T15:00:31-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La proporción de muertes atribuibles a la dieta bajó, aunque la cifra absoluta subió a 7,34 millones en 2023 por el envejecimiento. Se atribuye a avances médicos y control de hipertensión."
     },
@@ -419,35 +417,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T15:35:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Tras subir precios en mayo por el costo de la RAM, el modelo cuesta 779 euros. Un informe no confirmado por Valve estima que las ventas cayeron más de 75 % en 2026."
-    },
-    {
-      "id": "dfc2ef193c",
-      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
-      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
-      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T14:00:29-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "El regulador chino aprobó un código de 20 caracteres para identificar robots industriales y de servicio. Será voluntario desde febrero de 2027; un borrador lo haría obligatorio."
-    },
-    {
-      "id": "56dd37acf0",
-      "titulo": "Gobierno inspeccionó tranque Pérez Caldera durante pruebas clave por emergencia ambiental",
-      "bajada": "",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-inspecciono-tranque-perez-caldera-durante-pruebas-clave-por/2026-12-26/161509.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T16:15:09-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "El ministro de Minería, Daniel Mas, vio las primeras pruebas de bombeo en el tranque de Los Bronces. Sernageomin mantiene la clausura hasta que la minera cumpla las exigencias de seguridad."
     },
     {
       "id": "6c0fc733b0",
@@ -458,7 +430,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T11:49:09-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
     },
@@ -471,7 +443,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -484,9 +456,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-26T12:46:22-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
+    },
+    {
+      "id": "dfc2ef193c",
+      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "bajada": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T14:00:29-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "El regulador chino aprobó un código de 20 caracteres para identificar robots industriales y de servicio. Será voluntario desde febrero de 2027; un borrador lo haría obligatorio."
     },
     {
       "id": "63b215898a",
@@ -497,9 +482,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T14:30:39-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "En el podcast Kiwi Talkz, el diseñador de Metroid Prime 2 y 3 destaca su ritmo y diseño minimalista. Cree que el crecimiento en escala de los juegos perjudica las experiencias con sentido."
+    },
+    {
+      "id": "56dd37acf0",
+      "titulo": "Gobierno inspeccionó tranque Pérez Caldera durante pruebas clave por emergencia ambiental",
+      "bajada": "",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-inspecciono-tranque-perez-caldera-durante-pruebas-clave-por/2026-12-26/161509.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T16:15:09-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "El ministro de Minería, Daniel Mas, vio las primeras pruebas de bombeo en el tranque de Los Bronces. Sernageomin mantiene la clausura hasta que la minera cumpla las exigencias de seguridad."
     },
     {
       "id": "d4fb5fb6b8",
@@ -510,7 +508,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-26T13:48:06-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Epic Games Store regala UNBEATABLE, juego musical de aventura que cuesta 28 euros, hasta el 27 de diciembre a las 17:00 (hora de España). Quien lo reclame lo conserva en su biblioteca."
     },
@@ -523,7 +521,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T14:30:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "La tabla del final de Titanic se subastó por 718.750 dólares en Heritage Auctions, el objeto más caro de la venta, sobre el látigo de Indiana Jones (525.000 dólares)."
     },
@@ -536,7 +534,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El gobierno de Kast enfrenta caída de aprobación por el bencinazo y el desempleo cercano al 10%; el PDG de Parisi, con 14 diputados, es la bisagra en el Congreso."
     },
@@ -549,9 +547,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T06:00:01-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La oposición busca capitalizar la crisis del Mapocho por Los Bronces: Orrego encabeza la ofensiva y Winter y Manouchehri piden la salida de Toledo y acciones legales."
     },
     {
       "id": "1c06e1c894",
@@ -562,7 +560,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T13:00:28-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
     },
@@ -575,7 +573,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T14:00:29-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Netflix estrena en enero de 2027 la segunda temporada de El problema de los tres cuerpos (día 14) y Perspectiva, con Robert Pattinson y Denzel Washington (día 15), entre otros títulos destacados."
     },
@@ -588,7 +586,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-26T12:13:49-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -601,7 +599,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
     },
@@ -614,7 +612,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T10:00:37-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": "La crítica reconoce fallos de guion y edición en la nueva de Marvel, pero la disfruta yendo sin expectativas, por el reparto y Robert Downey Jr. como Doctor Muerte."
     },
@@ -627,7 +625,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T10:00:00-03:00",
-      "puntaje": 28,
+      "puntaje": 27,
       "destacada": false,
       "resumen": "Hochul firmó la ley que frena grandes centros de datos en Nueva York. Un acuerdo la extendería hasta fines de 2027 para sitios de 36 MW o más, pero falta votarlo en enero."
     }
