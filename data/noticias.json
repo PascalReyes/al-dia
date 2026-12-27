@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-26T21:21:36-03:00",
+  "actualizado": "2026-12-26T21:34:24-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -15,24 +15,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T07:00:00-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a116b01c0b",
-      "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "bajada": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la…",
-      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T00:05:15-03:00",
       "puntaje": 69,
       "destacada": true,
-      "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
+      "resumen": ""
     },
     {
       "id": "dfb296adb3",
@@ -49,6 +34,21 @@
       "puntaje": 69,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "a116b01c0b",
+      "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+      "bajada": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T00:05:15-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": "Pasajeros de un crucero vieron al destructor Hershel Woody Williams cerca de Cuba en Navidad, lo que Reuters verificó. Ocurre en medio de la tensión entre Washington y La Habana."
     },
     {
       "id": "c293d092ef",
@@ -81,6 +81,19 @@
       "resumen": "Díaz-Canel dice que Cuba no se rendirá ante la presión de EE.UU. Trump afirma que decidirá en semanas si hay intervención militar; Brasil, Sudáfrica y China piden no usar la fuerza."
     },
     {
+      "id": "cfe1593c6e",
+      "titulo": "Al menos once muertos dejan nuevos ataques israelíes en Gaza",
+      "bajada": "Entre las víctimas de los bombardeos se reporta un niño de 12 años, según los servicios de emergencia.",
+      "url": "https://www.dw.com/es/al-menos-once-muertos-dejan-nuevos-ataques-israelíes-en-gaza/a-80299512?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T21:09:00-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "1cbf2d386b",
       "titulo": "Quién es José Sáez, el gerente de Aguas Andinas que enfrenta la emergencia del Mapocho desatada por Los Bronces",
       "bajada": "Ingeniero comercial de la Universidad de Santiago y con más de 30 años de trayectoria en el sector sanitario, José Sáez llegó a la gerencia… Lee la nota completa en Ex-Ante | Las noticias que importan",
@@ -90,6 +103,19 @@
       "categoria": "economia_chile",
       "publicado": "2026-12-26T20:35:03-03:00",
       "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "72d9ebdc6c",
+      "titulo": "SK Hynix inicia la producción en masa de sus chips HBM4E de próxima generación",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/sk-hynix-inicia-la-produccion-en-masa-de-sus-chips-hbm4e-de-proxima-generacion-3974563",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-26T21:25:33-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -109,19 +135,6 @@
       "resumen": ""
     },
     {
-      "id": "1cad8240b1",
-      "titulo": "Simpatizantes de Hezbolá retoman las protestas y bloquean la vía al aeropuerto de Beirut",
-      "bajada": "Simpatizantes del grupo chií libanés Hezbolá retomaron este sábado 26 de diciembre las movilizaciones y cortaron la carretera que conduce al aeropuerto internacional de Beirut con escombros y…",
-      "url": "https://www.france24.com/es/medio-oriente/20261226-simpatizantes-de-hezbol%C3%A1-retoman-las-protestas-y-bloquean-la-v%C3%ADa-al-aeropuerto-de-beirut",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T20:05:19-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Los manifestantes cortaron con escombros y neumáticos la ruta al aeropuerto de Beirut; Middle East Airlines canceló más de 30 vuelos del domingo. Las protestas comenzaron el 1 de diciembre."
-    },
-    {
       "id": "4d0caebbd8",
       "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
       "bajada": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
@@ -133,7 +146,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-25T23:22:33-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": true,
       "resumen": ""
     },
@@ -146,7 +159,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-26T17:32:13-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": true,
       "resumen": "Boric y sus exministros ofrecieron apoyo a Kast ante la emergencia del Mapocho y propusieron compensaciones y un fondo de mitigación. Presidencia dice que varias medidas ya están en curso."
     },
@@ -160,7 +173,7 @@
       "categoria": "gaming",
       "publicado": "2026-12-26T19:25:00-03:00",
       "puntaje": 53,
-      "destacada": true,
+      "destacada": false,
       "resumen": "Take-Two registró la marca SixM, ligada a herramientas de mods y servidores dedicados como FiveM; apunta a posibles servidores de roleplay en GTA 6, sin confirmación de Rockstar."
     },
     {
@@ -172,7 +185,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-26T20:25:03-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El tribunal ambiental extendió hasta el 15 de enero la paralización de Los Bronces a pedido de la SMA, mientras el Gobierno reabrió bocatomas del Mapocho."
     },
@@ -190,19 +203,6 @@
       "resumen": "El Gobierno reabrió las 19 bocatomas tras el derrame atribuido a Anglo American. La SNA valora la medida, pero pide información clara para evitar desconfianza en frutas y verduras."
     },
     {
-      "id": "8ea7bcd0fd",
-      "titulo": "Resumen cripto del 26 de diciembre: mercado mixto, Bittensor +11 %",
-      "bajada": "🆕 Mercado mixto: 4 de las 10 mayores criptomonedas suben y 6 caen en las últimas 24 horas. Bittensor lidera las subidas (+11,37%) y Bitcoin cede un 0,04% hasta 4…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-26/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T17:30:16-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Mercado cripto mixto: 4 de las 10 mayores subieron. Bittensor (TAO) lideró con +11,37% y Bitcoin se mantuvo en 46.247 euros (-0,04%). Para la mayoría de movimientos no hay causa clara."
-    },
-    {
       "id": "9a75ab3c44",
       "titulo": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
       "bajada": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del metro de Nueva York. Cada una de ellas…",
@@ -216,17 +216,17 @@
       "resumen": "En junio de 1966 el Ejército de EE.UU. liberó la bacteria Bacillus subtilis en el metro de Nueva York como simulacro de guerra biológica. Más de un millón de personas quedaron expuestas."
     },
     {
-      "id": "2725b90c28",
-      "titulo": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
-      "bajada": "Si hace unos años nos hubieran dicho que PS5 acabaría siendo más cara seis años después de su lanzamiento, nos habría costado creerlo. Sin embargo, la crisis de componentes y el auge de la…",
-      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
-      "fuente": "3DJuegos",
+      "id": "8ea7bcd0fd",
+      "titulo": "Resumen cripto del 26 de diciembre: mercado mixto, Bittensor +11 %",
+      "bajada": "🆕 Mercado mixto: 4 de las 10 mayores criptomonedas suben y 6 caen en las últimas 24 horas. Bittensor lidera las subidas (+11,37%) y Bitcoin cede un 0,04% hasta 4…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-26/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-26T17:21:00-03:00",
+      "categoria": "cripto",
+      "publicado": "2026-12-26T17:30:16-03:00",
       "puntaje": 48,
       "destacada": false,
-      "resumen": "Un analista de Omdia cree que Sony podría subsidiar la PS6 en sus primeros meses, como hizo Nintendo con Switch 2, y venderla bajo los 1.000 euros. También prevé versiones de escritorio y portátil."
+      "resumen": "Mercado cripto mixto: 4 de las 10 mayores subieron. Bittensor (TAO) lideró con +11,37% y Bitcoin se mantuvo en 46.247 euros (-0,04%). Para la mayoría de movimientos no hay causa clara."
     },
     {
       "id": "7f4a23d126",
@@ -281,6 +281,19 @@
       "resumen": ""
     },
     {
+      "id": "2725b90c28",
+      "titulo": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
+      "bajada": "Si hace unos años nos hubieran dicho que PS5 acabaría siendo más cara seis años después de su lanzamiento, nos habría costado creerlo. Sin embargo, la crisis de componentes y el auge de la…",
+      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-26T17:21:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Un analista de Omdia cree que Sony podría subsidiar la PS6 en sus primeros meses, como hizo Nintendo con Switch 2, y venderla bajo los 1.000 euros. También prevé versiones de escritorio y portátil."
+    },
+    {
       "id": "2af5aac407",
       "titulo": "La precuela oculta de 'Piratas del Caribe' que nunca llegó a España y resuelve el misterio del barco hundido de Jack Sparrow",
       "bajada": "Aunque el personaje interpretado por Johnny Depp es el protagonista de lo que ocurre, no aparece",
@@ -307,6 +320,19 @@
       "resumen": "Según el Miami Herald, más de una docena de aviones cisterna de la Fuerza Aérea de EE.UU. aterrizaron en Florida el viernes y el sábado. El Pentágono no explicó los vuelos, en medio de la presión."
     },
     {
+      "id": "e0b7c2f9b0",
+      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
+      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
+      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T16:27:07-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
+    },
+    {
       "id": "3a6b264853",
       "titulo": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
       "bajada": "A Europa se le da cada vez mejor el negocio de lanzar cohetes . Hay más lanzadores europeos y se realizan más despegues al año. Sin embargo, sigue habiendo bastantes problemas para mantener los…",
@@ -315,7 +341,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Europa lanzó ocho cohetes en 2026, frente a tres anuales antes. Pero el Ariane 6 se ha pospuesto cuatro veces en una semana, lo que también retrasa al Vega C."
     },
@@ -328,22 +354,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-26T16:00:29-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Antonio del Campo, de Vigo, repitió curso tras suspender cinco ramos y hoy recibió un premio extraordinario de FP. Estudia Pedagogía y apunta a un máster y un doctorado en educación."
-    },
-    {
-      "id": "e0b7c2f9b0",
-      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
-      "bajada": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de…",
-      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T16:27:07-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Las estimaciones de la fortuna de Changpeng Zhao, fundador de Binance, varían en miles de millones, según cómo se valore la empresa, que no cotiza. Con ello volvería a superar a Satoshi Nakamoto."
     },
     {
       "id": "9822843cd8",
@@ -359,32 +372,6 @@
       "resumen": ""
     },
     {
-      "id": "4920dc62b1",
-      "titulo": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
-      "bajada": "Los expertos prevén otro año de crecimiento global, aunque advierten de los desequilibrios financieros. La IA debe ser un motor económico no solo por las inversiones que genera, sino también por su…",
-      "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T13:45:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "aa0cdab675",
-      "titulo": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
-      "bajada": "Si nos ponemos a mirar el carro de la compra medio en buena parte del mundo, el diagnóstico que podemos sacar es que comemos mal, con cada vez más ultraprocesados y un aumento considerable de las…",
-      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-26T15:00:31-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "La proporción de muertes atribuibles a la dieta bajó, aunque la cifra absoluta subió a 7,34 millones en 2023 por el envejecimiento. Se atribuye a avances médicos y control de hipertensión."
-    },
-    {
       "id": "4f733a4c64",
       "titulo": "Partido Comunista se reúne con el nuevo embajador de China en Chile",
       "bajada": "Tres miembros de la colectividad, entre ellos su presidente, asistieron a la embajada para dialogar con el nuevo representante diplomático.",
@@ -398,6 +385,32 @@
       "resumen": "El PC se reunió con el nuevo embajador chino, Zhang Yanhui, para hablar de relaciones bilaterales, y lo invitó a su Fiesta de los Abrazos de enero."
     },
     {
+      "id": "4920dc62b1",
+      "titulo": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+      "bajada": "Los expertos prevén otro año de crecimiento global, aunque advierten de los desequilibrios financieros. La IA debe ser un motor económico no solo por las inversiones que genera, sino también por su…",
+      "url": "https://elpais.com/economia/negocios/2026-12-26/asi-sera-la-economia-mundial-en-2027-el-ano-de-la-verdad-para-la-inteligencia-artificial.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T13:45:00-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "aa0cdab675",
+      "titulo": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+      "bajada": "Si nos ponemos a mirar el carro de la compra medio en buena parte del mundo, el diagnóstico que podemos sacar es que comemos mal, con cada vez más ultraprocesados y un aumento considerable de las…",
+      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-26T15:00:31-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "La proporción de muertes atribuibles a la dieta bajó, aunque la cifra absoluta subió a 7,34 millones en 2023 por el envejecimiento. Se atribuye a avances médicos y control de hipertensión."
+    },
+    {
       "id": "a445c99f3c",
       "titulo": "Valve subió el precio de Steam Deck OLED unos 200 euros y las consecuencias están siendo devastadoras",
       "bajada": "Una de las grandes virtudes de Steam Deck desde su lanzamiento en 2022 ha sido la de ofrecer una puerta de entrada asequible al mundo de los videojuegos de PC en formato portátil . Sin embargo, la…",
@@ -409,19 +422,6 @@
       "puntaje": 43,
       "destacada": false,
       "resumen": "Tras subir precios en mayo por el costo de la RAM, el modelo cuesta 779 euros. Un informe no confirmado por Valve estima que las ventas cayeron más de 75 % en 2026."
-    },
-    {
-      "id": "916f00783c",
-      "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-      "bajada": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
-      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T12:19:50-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "dfc2ef193c",
@@ -463,6 +463,19 @@
       "resumen": "La consultora ANOVA estima unos 34.800 muertos por los sismos del 24 de junio en La Guaira, según un modelo estadístico. El último balance oficial es 6.509 y aún se busca a desaparecidos."
     },
     {
+      "id": "916f00783c",
+      "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+      "bajada": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T12:19:50-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "a264b3b2b4",
       "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
       "bajada": "",
@@ -474,19 +487,6 @@
       "puntaje": 41,
       "destacada": false,
       "resumen": "Renault pidió a dueños de unos 2.200 Alpine A390 no conducirlos por riesgo de incendio en el inversor trasero. No hay incidentes, y llega tras la salida del CEO de Alpine."
-    },
-    {
-      "id": "60ae4c625a",
-      "titulo": "Hace dos años, la tabla de 'Titanic' se subastó por una fortuna: superó al látigo de Indiana Jones, que se vendió por 525.000 dólares",
-      "bajada": "El más polémico, pero también el más caro",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000235240/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-26T14:30:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "La tabla del final de Titanic se subastó por 718.750 dólares en Heritage Auctions, el objeto más caro de la venta, sobre el látigo de Indiana Jones (525.000 dólares)."
     },
     {
       "id": "63b215898a",
@@ -502,19 +502,6 @@
       "resumen": "En el podcast Kiwi Talkz, el diseñador de Metroid Prime 2 y 3 destaca su ritmo y diseño minimalista. Cree que el crecimiento en escala de los juegos perjudica las experiencias con sentido."
     },
     {
-      "id": "1c06e1c894",
-      "titulo": "Banca surcoreana planea acuerdos masivos con stablecoins",
-      "bajada": "🆕 El 71% de los bancos y firmas de valores en Corea del Sur planea proyectos de stablecoins y alianzas corporativas, según datos del Banco de Corea.",
-      "url": "https://news.bit2me.com/banca-surcoreana-planea-acuerdos-stablecoins/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-26T13:00:28-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
-    },
-    {
       "id": "d4fb5fb6b8",
       "titulo": "Epic Games regala un juego de 28 euros con un sobresaliente en Steam. Solo tienes 24 horas para conseguirlo gratis",
       "bajada": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en…",
@@ -528,30 +515,17 @@
       "resumen": "Epic Games Store regala UNBEATABLE, juego musical de aventura que cuesta 28 euros, hasta el 27 de diciembre a las 17:00 (hora de España). Quien lo reclame lo conserva en su biblioteca."
     },
     {
-      "id": "f43d649f2a",
-      "titulo": "Los 7 estrenos imprescindibles de Netflix en enero de 2027. Del regreso de una carísima serie de ciencia ficción a la nueva película de Robert Pattinson",
-      "bajada": "La llegada de un nuevo año es inminente, por lo que en Espinof ya iba tocando hacer nuestro habitual repaso a los 7 estrenos imprescindibles de Netflix en enero de 2027 . La plataforma quiere…",
-      "url": "https://www.espinof.com/listas/7-estrenos-imprescindibles-netflix-enero-2027-regreso-carisima-serie-ciencia-ficcion-a-nueva-pelicula-robert-pattinson",
-      "fuente": "Espinof",
+      "id": "60ae4c625a",
+      "titulo": "Hace dos años, la tabla de 'Titanic' se subastó por una fortuna: superó al látigo de Indiana Jones, que se vendió por 525.000 dólares",
+      "bajada": "El más polémico, pero también el más caro",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000235240/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-26T14:00:29-03:00",
+      "publicado": "2026-12-26T14:30:00-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Netflix estrena en enero de 2027 la segunda temporada de El problema de los tres cuerpos (día 14) y Perspectiva, con Robert Pattinson y Denzel Washington (día 15), entre otros títulos destacados."
-    },
-    {
-      "id": "945792f29a",
-      "titulo": "\"Mal año para Chile y el Gobierno\": El balance de expertos y de la oposición al 2026 de Kast",
-      "bajada": "\"Un mal año para el Gobierno y también para Chile\" . Esa frase resume el diagnóstico que tanto expertos como la oposición realizaron a los nueve meses y medio de mandato del Gobierno del Presidente…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/mal-ano-para-chile-y-el-gobierno-el-balance-de-expertos-y-de-la/2026-12-26/150130.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-26T15:01:30-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Expertos y oposición apuntan a baja aprobación, desempleo cercano al 10 % y economía en contracción. El oficialismo destaca la megarreforma, la Sala Cuna y la baja de homicidios."
+      "resumen": "La tabla del final de Titanic se subastó por 718.750 dólares en Heritage Auctions, el objeto más caro de la venta, sobre el látigo de Indiana Jones (525.000 dólares)."
     },
     {
       "id": "80442f5a55",
@@ -565,6 +539,45 @@
       "puntaje": 39,
       "destacada": false,
       "resumen": "El gobierno de Kast enfrenta caída de aprobación por el bencinazo y el desempleo cercano al 10%; el PDG de Parisi, con 14 diputados, es la bisagra en el Congreso."
+    },
+    {
+      "id": "6de74bf093",
+      "titulo": "La carrera en la oposición por intentar capitalizar la crisis ambiental por Los Bronces",
+      "bajada": "En un escenario en que para la centroizquierda ha sido esquivo obtener réditos políticos en las distintas crisis de La Moneda, el gobernador de la Región Metropolitana, Claudio Orrego, se ha…",
+      "url": "https://www.latercera.com/politica/noticia/la-carrera-en-la-oposicion-por-intentar-capitalizar-la-crisis-ambiental-por-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-26T06:00:01-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1c06e1c894",
+      "titulo": "Banca surcoreana planea acuerdos masivos con stablecoins",
+      "bajada": "🆕 El 71% de los bancos y firmas de valores en Corea del Sur planea proyectos de stablecoins y alianzas corporativas, según datos del Banco de Corea.",
+      "url": "https://news.bit2me.com/banca-surcoreana-planea-acuerdos-stablecoins/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-26T13:00:28-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Un informe del Banco de Corea indica que el 71% de bancos y firmas de valores planea entrar al negocio de stablecoins mediante alianzas. El regulador propone limitar su emisión a consorcios bancarios."
+    },
+    {
+      "id": "f43d649f2a",
+      "titulo": "Los 7 estrenos imprescindibles de Netflix en enero de 2027. Del regreso de una carísima serie de ciencia ficción a la nueva película de Robert Pattinson",
+      "bajada": "La llegada de un nuevo año es inminente, por lo que en Espinof ya iba tocando hacer nuestro habitual repaso a los 7 estrenos imprescindibles de Netflix en enero de 2027 . La plataforma quiere…",
+      "url": "https://www.espinof.com/listas/7-estrenos-imprescindibles-netflix-enero-2027-regreso-carisima-serie-ciencia-ficcion-a-nueva-pelicula-robert-pattinson",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-26T14:00:29-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Netflix estrena en enero de 2027 la segunda temporada de El problema de los tres cuerpos (día 14) y Perspectiva, con Robert Pattinson y Denzel Washington (día 15), entre otros títulos destacados."
     },
     {
       "id": "5c1597f60b",
@@ -588,22 +601,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-26T12:00:30-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Nollywood emplea a más de un millón de personas en Nigeria. En Uganda, Wakaliwood de Isaac Nabwana parodia éxitos de Hollywood con equipos básicos y efectos hechos en un computador."
-    },
-    {
-      "id": "372280d215",
-      "titulo": "Aerolíneas Japan Airlines y ANA cancelan 117 vuelos por nevada en Japón",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/aerolineas-japan-airlines-y-ana-cancelan-117-vuelos-por-nevada-en-japon-3974539",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-26T05:14:01-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": "JAL y ANA anularon 117 vuelos por nevadas en la costa oeste de Japón, afectando a unas 8.700 personas. Se esperan hasta 80 cm de nieve y el frío cedería desde el 28 de diciembre."
     },
     {
       "id": "10aa61e817",
