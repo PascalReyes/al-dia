@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T12:21:25-03:00",
+  "actualizado": "2026-12-27T13:21:27-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,29 +12,30 @@
       "fuente": "France 24",
       "otras_fuentes": [
         "DW Español",
-        "Investing.com"
+        "Investing.com",
+        "BBC Mundo"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T17:55:51-03:00",
-      "puntaje": 81,
+      "puntaje": 89,
       "destacada": true,
       "resumen": "Israel bombardeó Dahiyeh, al sur de Beirut, y dice haber atacado al jefe del Estado Mayor de Hezbolá. Aún no confirma el resultado; es el ataque más cercano a la capital desde junio."
     },
     {
-      "id": "b9eda4abef",
-      "titulo": "Una acción militar en Cuba debe ser “aprobada por el Congreso”, dicen congresistas en EE UU",
-      "bajada": "Varios legisladores expresan su rechazo a una operación en la isla, mientras el presidente Donald Trump azuza esa posibilidad con declaraciones ambiguas",
-      "url": "https://elpais.com/us/2026-12-26/mas-voces-de-ambos-partidos-en-el-congreso-se-oponen-a-una-intervencion-militar-de-ee-uu-en-cuba.html",
-      "fuente": "El País América",
+      "id": "2c0b3af916",
+      "titulo": "Cuba bajo presión de EE.UU.: más de una docena de aviones cisterna aterrizan en Florida",
+      "bajada": "El Pentágono no ha dado ninguna explicación pública sobre dichos vuelos, según el Miami Herald.",
+      "url": "https://www.bloomberglinea.com/mundo/estados-unidos/cuba-bajo-presion-de-eeuu-mas-de-una-docena-de-aviones-cisterna-aterrizan-en-florida/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [
-        "France 24",
-        "La Tercera"
+        "Xataka",
+        "France 24"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T14:16:25-03:00",
-      "puntaje": 80,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-26T15:05:40-03:00",
+      "puntaje": 74,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Más de doce aviones cisterna militares llegaron a Florida entre el viernes y el sábado, según el Miami Herald. El Pentágono no dio explicaciones, en medio de la tensión con Cuba."
     },
     {
       "id": "be44e9f782",
@@ -47,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-26T22:06:00-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -62,9 +63,74 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T10:33:45-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "El ministro de Minería, Daniel Mas, valoró las propuestas del gobierno anterior por los derrames de Anglo American en Los Bronces y pidió trabajar sin importar el color político."
+    },
+    {
+      "id": "b9a38d08b8",
+      "titulo": "FA condena amenazas de EE.UU. contra Cuba y defiende que soberanía no se condiciona por “críticas legítimas” a su gobierno",
+      "bajada": "El Frente Amplio (FA) chileno manifestó que “la soberanía de los pueblos es un principio universal, y su vigencia no puede quedar condicionada a las críticas legítimas que se pueden sostener…",
+      "url": "https://www.latercera.com/politica/noticia/fa-condena-amenazas-de-eeuu-contra-cuba-y-defiende-que-soberania-no-se-condiciona-por-criticas-legitimas-a-su-gobierno/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T13:00:11-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2a31a2e7b0",
+      "titulo": "Gobernador del Ñuble: Con este Gobierno se paralizaron los acuerdos que veníamos impulsando",
+      "bajada": "El gobernador del Ñuble, Óscar Crisóstomo (PS), criticó al Gobierno de José Antonio Kast por la paralización de proyectos estratégicos en la región , lo que -a su juicio- ha provocado \"un frenazo\"…",
+      "url": "https://www.cooperativa.cl/noticias/pais/region-de-nuble/gobernador-del-nuble-con-este-gobierno-se-paralizaron-los-acuerdos-que/2026-12-27/115546.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T11:55:46-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "359d04d171",
+      "titulo": "Mas evalúa “revisar” acuerdo entre Codelco y Anglo American ante posibles sanciones a Los Bronces por contaminación en río Mapocho",
+      "bajada": "Sobre el trato, que prevé ganancias de hasta US$ 5 mil millones entre la cuprífera estatal y la multinacional inglesa, Mas indicó que \"hoy día estamos en la urgencia (...) Posteriormente nos…",
+      "url": "https://www.latercera.com/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T12:13:20-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "12d652f1c8",
+      "titulo": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
+      "bajada": "Uno de los principales problemas que tienen las energías renovables no tiene nada que ver con la electricidad y mucho con el entorno. Con frecuencia se discute sobre si su despliegue puede afectar a…",
+      "url": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T13:00:26-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "5b9820c27e",
+      "titulo": "María Zambrano, escritora española: “La paz interior real no pasa por la victoria de una batalla, sino por aceptar el propio destino y encontrar nuestro lugar en el mundo”",
+      "bajada": "Nos pasa muchas veces pensar mucho en cómo sería nuestra vida ideal y pasar por alto la realidad que tenemos. Una frase atribuida a María Zambrano podría ser tomada como ejemplo de esta situación…",
+      "url": "https://www.genbeta.com/protagonista/maria-zambrano-escritora-espanola-paz-interior-real-no-pasa-victoria-batalla-sino-aceptar-propio-destino-encontrar-nuestro-lugar-mundo",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T13:00:26-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "f1e8cef529",
@@ -75,8 +141,21 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T11:37:00-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "37284c32a1",
+      "titulo": "Sberbank lanza el comercio de Bitcoin y Ether",
+      "bajada": "🆕 Sberbank activa la compraventa de Bitcoin y Ether en su app oficial. Descubre los límites operativos, requisitos y el nuevo marco regulatorio bancario.",
+      "url": "https://news.bit2me.com/sberbank-lanza-comercio-bitcoin-ether/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T13:00:23-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -88,7 +167,59 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T11:12:31-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c49743e55b",
+      "titulo": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+      "bajada": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los…",
+      "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T12:30:29-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "750fea6107",
+      "titulo": "La pelea por proteger las firmas de Bitcoin no da tregua: tres propuestas en un día",
+      "bajada": "Los desarrolladores discuten cómo resguardar los fondos ante las amenazas de la computación cuántica y de avances matemáticos con IA. La nota La pelea por proteger las firmas de Bitcoin no da…",
+      "url": "https://www.criptonoticias.com/tecnologia/cuantica-ia-bitcoin-propuestas-adam-back-secp256k1-p521/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T12:48:03-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6f560e1ea8",
+      "titulo": "PC emplaza al gobierno de Kast a condenar amenazas de intervención de EE.UU. contra Cuba: “El silencio es inaceptable”",
+      "bajada": "El Partido Comunista chileno condenó las amenazas de un inminente ataque de Estados Unidos a la isla y acusó una vulneración a los tratados internacionales. “A ello se suma un bloqueo criminal y…",
+      "url": "https://www.latercera.com/politica/noticia/pc-emplaza-al-gobierno-de-kast-a-condenar-amenazas-de-eeuu-contra-cuba-el-silencio-es-inaceptable/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T10:33:56-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0d98227473",
+      "titulo": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
+      "bajada": "La compañía Easton Inmobiliaria Industrial ingresó una consulta de pertinencia al Servicio de Evaluación Ambiental (SEA) para construir un nuevo outlet en Los Ángeles, que… Lee la nota completa en…",
+      "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T11:05:15-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -101,9 +232,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T11:15:27-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "El Gobierno ve menor riesgo de racionamiento de agua en Santiago tras bajar el manganeso y exige a Anglo American acelerar compensaciones. Los Bronces sigue detenida hasta el 15 de enero."
+    },
+    {
+      "id": "3ab627235a",
+      "titulo": "Estos son los 15 videojuegos más vendidos de 2026",
+      "bajada": "Nadie dudaba de que GTA 6 iba a convertirse en el videojuego más vendido 2026 , pero las cifras que está consiguiendo el mundo abierto de Rockstar Games son difíciles de asimilar incluso para una…",
+      "url": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T12:43:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "56622c06ee",
+      "titulo": "El mejor competidor de GTA salió en 2012, no tuvo secuela, pero tiene detalles que dejan en ridículo a juegos actuales",
+      "bajada": "Una de las oportunidades perdidas más grandes en los videojuegos ha sido la de no poder disfrutar de una continuación de Sleeping Dogs . El título de Square Enix llegó a nuestras manos en el 2012…",
+      "url": "https://www.vidaextra.com/accion/mejor-competidor-gta-salio-2012-no-tuvo-secuela-tiene-detalles-que-dejan-ridiculo-a-juegos-actuales-1",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T12:46:25-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7872094c04",
@@ -114,21 +271,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T10:59:28-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "0d98227473",
-      "titulo": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
-      "bajada": "La compañía Easton Inmobiliaria Industrial ingresó una consulta de pertinencia al Servicio de Evaluación Ambiental (SEA) para construir un nuevo outlet en Los Ángeles, que… Lee la nota completa en…",
-      "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T11:05:15-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -140,9 +284,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T12:00:29-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "De 510.000 solicitudes de registro, unas 330.000 fueron bots bloqueados por la plataforma Laylo. Las giras reciben proporcionalmente más tráfico automatizado que los shows únicos."
     },
     {
       "id": "b7e257371d",
@@ -153,8 +297,8 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T11:10:20-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -166,20 +310,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T11:56:38-03:00",
-      "puntaje": 60,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La agencia tributaria española mantiene reservados varios detalles técnicos del software en la nube con que fiscalizará criptoactivos, como la interfaz y la conexión con las redes."
     },
     {
-      "id": "d852e5f4c9",
-      "titulo": "El actor original de Voldemort en las películas de Harry Potter fue despedido y sustituido por Ralph Fiennes: \"No me sorprendió que optaran por alguien más conocido\"",
-      "bajada": "Todo el mundo se acuerda de la inolvidable versión de Voldemort que ofreció Ralph Fiennes en las películas de Harry Potter, pero lo cierto es que hubo varios actores que interpretaron antes al…",
-      "url": "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
-      "fuente": "Espinof",
+      "id": "bcde62b0e8",
+      "titulo": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+      "bajada": "El primer libro de Winnie the Pooh de A.A. Milne se publicó hace un siglo y, desde entonces, generaciones de niños lo aman. Pero su inspiración, el propio hijo del autor, le dijo a la BBC que \"huía…",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T11:50:07-03:00",
-      "puntaje": 58,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T10:01:29-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -192,24 +336,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T11:00:28-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un estudio indio halla que el CO2 enfría y contrae la alta atmósfera. Con menos fricción, la basura espacial tarda más en caer y aumenta el riesgo de colisiones."
     },
     {
-      "id": "2c0b3af916",
-      "titulo": "Cuba bajo presión de EE.UU.: más de una docena de aviones cisterna aterrizan en Florida",
-      "bajada": "El Pentágono no ha dado ninguna explicación pública sobre dichos vuelos, según el Miami Herald.",
-      "url": "https://www.bloomberglinea.com/mundo/estados-unidos/cuba-bajo-presion-de-eeuu-mas-de-una-docena-de-aviones-cisterna-aterrizan-en-florida/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Xataka"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-26T15:05:40-03:00",
-      "puntaje": 56,
+      "id": "d852e5f4c9",
+      "titulo": "El actor original de Voldemort en las películas de Harry Potter fue despedido y sustituido por Ralph Fiennes: \"No me sorprendió que optaran por alguien más conocido\"",
+      "bajada": "Todo el mundo se acuerda de la inolvidable versión de Voldemort que ofreció Ralph Fiennes en las películas de Harry Potter, pero lo cierto es que hubo varios actores que interpretaron antes al…",
+      "url": "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T11:50:07-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": "Más de doce aviones cisterna militares llegaron a Florida entre el viernes y el sábado, según el Miami Herald. El Pentágono no dio explicaciones, en medio de la tensión con Cuba."
+      "resumen": "Richard Bremmer interpretó a Voldemort en la primera película, pero sus escenas se cortaron por ser muy aterradoras. Dice que no le extrañó el reemplazo por Ralph Fiennes, un actor más conocido."
     },
     {
       "id": "172d53526a",
@@ -220,7 +362,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T11:17:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Dragon Quest XI S: Edición Definitiva para Switch 2 está a 19,99 € en vez de 40 €, un 50% menos. La oferta termina el 31 de diciembre."
     },
@@ -233,22 +375,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T09:03:23-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Anglo American enfrenta clausura temporal de Los Bronces por vertimientos con manganeso al Mapocho; su CEO declaró como imputado. La crisis complica la fusión con Teck prevista para marzo."
-    },
-    {
-      "id": "4684b36f99",
-      "titulo": "Sello Mi Compromiso Pyme premia organizaciones por su apoyo al emprendimiento",
-      "bajada": "La iniciativa auditada busca elevar de 7% a 30% las compras corporativas a proveedores locales en un horizonte de cinco años.",
-      "url": "https://www.latercera.com/emprendimiento/noticia/sello-mi-compromiso-pyme-premia-organizaciones-por-su-apoyo-al-emprendimiento/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T09:09:41-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "La cuarta edición del sello distinguió a Abastible, Copec, INACAP, SMU y Valor Pyme BCI. Busca subir de 7% a 30% las compras a proveedores locales en cinco años; lo ejecutan Unión Emprendedora y EY."
     },
     {
       "id": "bd2c638de0",
@@ -259,22 +388,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T09:38:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Hackers apuntan a nuevos objetivos en Asia: cuentas de pago en China y posibles filtraciones de datos en Japón y Singapur. Los bancos refuerzan sus sistemas ante ataques con IA."
-    },
-    {
-      "id": "297df4281e",
-      "titulo": "La oleada de ciberataques deja como ganadora inesperada a una empresa con 120 años de historia: Xerox y sus impresoras",
-      "bajada": "\"Los negocios de verdad se hacen en papel\". Lo dijo Michael Scott en un episodio de The Office hace prácticamente 20 años y el tiempo le ha dado la razón: la veterana Xerox se ha disparado en bolsa…",
-      "url": "https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T10:30:29-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Xerox sube más de 110% en bolsa en cinco días: los ciberataques reavivan el interés por el papel y lo analógico, aunque sus ventas aún no lo reflejan."
     },
     {
       "id": "c37a1e63a8",
@@ -285,7 +401,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T10:32:55-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La dificultad de minar Bitcoin bajó 5,94% y marca su primer retroceso anual desde 2009, de 134,68 a 126,67 billones, con el hashrate en 865 EH/s."
     },
@@ -298,48 +414,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T10:40:08-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El Salvador habría avisado a la UE que terminará su programa de visas para inversionistas antes de fin de 2026: emitió menos de diez pasaportes frente a un cupo anual de 1.000."
-    },
-    {
-      "id": "b1943e1346",
-      "titulo": "Multimillonario de Wall Street ve un potencial al alza de 25 veces para las acciones de SpaceX",
-      "bajada": "Ron Baron ve que la acción de SpaceX aumentará 25 veces en 10 años. Su propia firma tiene $21.9 mil millones apostados en la empresa. El post Multimillonario de Wall Street ve un potencial al alza…",
-      "url": "https://es.beincrypto.com/ron-baron-spacex-accion-25x-alza/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T10:46:52-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0c18d3c935",
-      "titulo": "En 1971 la URSS logró posar por primera vez una nave en Marte. La NASA lleva 40 años sin saber con seguridad dónde está",
-      "bajada": "Tras varios fracasos iniciales frente a los avances de Estados Unidos con las sondas Mariner, la Unión Soviética logró el 2 de diciembre de 1971 que Mars 3 se convirtiera en la primera nave en…",
-      "url": "https://www.xataka.com/espacio/1971-urss-logro-posar-primera-vez-nave-marte-nasa-lleva-40-anos-saber-seguridad-donde-esta",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T10:00:30-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "La sonda soviética Mars 3 aterrizó en 1971 pero perdió contacto a los segundos. Aficionados creen ver sus restos en fotos de la NASA, aunque no está confirmado."
-    },
-    {
-      "id": "f0dbed234f",
-      "titulo": "David Vázquez, mecánico: “En el 2027 puede que hagan pruebas en la ITV para detectar coches que tienen el filtro de partículas anulado”",
-      "bajada": "Por los problemas con el filtro de partículas, podemos llegar a ver al conductor en el taller varias veces. Esto genera preocupación , sobre todo para aquellos profesionales que dependen de su…",
-      "url": "https://www.genbeta.com/protagonista/david-vazquez-mecanico-2027-puede-que-hagan-pruebas-itv-para-detectar-coches-que-tienen-filtro-particulas-anulado",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T10:00:30-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Un mecánico advierte que en 2027 la ITV podría detectar filtros de partículas anulados, aunque el plan europeo contempla años de adaptación. Anularlo ya es defecto grave."
     },
     {
       "id": "fcfc1c787b",
@@ -350,22 +427,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T10:00:27-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Un modder creó un mod de path tracing para FF VII Rebirth que mejora la iluminación y Digital Foundry elogió. Requiere una RTX 40 o 50 y aún no se publica."
-    },
-    {
-      "id": "9a08896ba8",
-      "titulo": "Por qué falló la predicción de Wall Street sobre el oro en 2026",
-      "bajada": "Los bancos no anticiparon la caída del oro en 2026. Descubre por qué UBS y otros aún mantienen su pronóstico del precio del oro para 2027 en $5,000. El post Por qué falló la predicción de Wall…",
-      "url": "https://es.beincrypto.com/pronostico-precio-oro-2027-wall-street/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T09:11:34-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "1645f580a1",
@@ -376,48 +440,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "La diputada UDI Constanza Hube recurre al Tribunal Supremo del partido contra la lista de Pablo Longueira, tras anularse su absolución en el caso SQM. Dice que lo inhabilita."
-    },
-    {
-      "id": "96a4083ddb",
-      "titulo": "De quiénes se habló en 2026",
-      "bajada": "Aparte de los ministros que conforman el staff de gobierno, que marcaron su debut en la administración Kast, una serie de figuras -lo quisieran o no- irrumpieron en la escena pública desde el mundo…",
-      "url": "https://www.latercera.com/politica/noticia/de-quienes-se-hablo-en-2026/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Repaso de figuras que marcaron 2026 en política, academia, cultura y deporte, como la salida de Iván Poduje de Vivienda y el cambio en Codelco con Bernardo Fontaine."
-    },
-    {
-      "id": "d982321ed5",
-      "titulo": "El año perdido de la oposición",
-      "bajada": "Del “pacto de las Paulinas” al caso Firmas, pasando por el “Arayazo”, la megarreforma, la derrota de la acusación constitucional contra Rabat y la fallida candidatura de Bachelet a la ONU. Una…",
-      "url": "https://www.latercera.com/politica/noticia/el-ano-perdido-de-la-oposicion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T06:00:01-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7ebb54c447",
-      "titulo": "Los discos se resisten a morir. Mientras PlayStation quiere dejar de fabricarlos, la música y el cine les dan una segunda oportunidad",
-      "bajada": "Llama la atención que GTA 6, uno de los videojuegos más importantes de la historia, haya llegado a las tiendas sin disco , pero que su banda sonora sí se comercialice en CD y vinilo . Es una…",
-      "url": "https://www.3djuegos.com/industria-gaming/noticias/discos-se-resisten-a-morir-playstation-quiere-dejar-fabricarlos-musica-cine-les-dan-segunda-oportunidad",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T08:45:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Sony dejaría de fabricar discos de juegos nuevos en 2028 y el 78% de las ventas completas ya es digital. En EE. UU. repuntan vinilos (+17,7%), CD (+58,6%) y Blu-ray 4K (+6,4%)."
     },
     {
       "id": "ab51c9d7c4",
@@ -428,22 +453,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Desde 2027, las transferencias entre cuentas propias quedarán exentas del 4x1.000 aunque sean de distintos bancos. A diferencia de 2022, cada entidad verificará al titular."
     },
     {
-      "id": "2771be62d1",
-      "titulo": "Diputada Gloria Naveillán permanece hospitalizada y en \"grave estado de salud\"",
-      "bajada": "La diputada Gloria Naveillán (Partido Nacional Libertario) permanece hospitalizada al sufrir una grave enfermedad, informaron sus familiares y equipo a través de redes sociales. \"Queremos…",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/diputada-gloria-naveillan-permanece-hospitalizada-y-en-grave-estado-de/2026-12-27/092910.html",
-      "fuente": "Cooperativa",
+      "id": "7ebb54c447",
+      "titulo": "Los discos se resisten a morir. Mientras PlayStation quiere dejar de fabricarlos, la música y el cine les dan una segunda oportunidad",
+      "bajada": "Llama la atención que GTA 6, uno de los videojuegos más importantes de la historia, haya llegado a las tiendas sin disco , pero que su banda sonora sí se comercialice en CD y vinilo . Es una…",
+      "url": "https://www.3djuegos.com/industria-gaming/noticias/discos-se-resisten-a-morir-playstation-quiere-dejar-fabricarlos-musica-cine-les-dan-segunda-oportunidad",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T09:29:10-03:00",
-      "puntaje": 48,
+      "categoria": "gaming",
+      "publicado": "2026-12-27T08:45:00-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": "La diputada Gloria Naveillán sigue hospitalizada y en estado grave, según familiares y su partido, que pidió oraciones por su recuperación."
+      "resumen": "Sony dejaría de fabricar discos de juegos nuevos en 2028 y el 78% de las ventas completas ya es digital. En EE. UU. repuntan vinilos (+17,7%), CD (+58,6%) y Blu-ray 4K (+6,4%)."
     },
     {
       "id": "b4ee4e49e7",
@@ -456,7 +481,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-26T13:22:46-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El balance oficial al 25 de diciembre da 101 fallecidos y más de 372.000 afectados desde agosto. Hay estado de emergencia nacional por 90 días, vigente desde el 13 de diciembre."
     },
@@ -469,7 +494,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T05:04:11-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "UBS recomienda comprar 13 biotecnológicas pequeñas y medianas para 2027, por sus próximos hitos clínicos y regulatorios y por la expansión de fármacos ya comercializados."
     },
@@ -482,7 +507,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T07:00:26-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Jamie Dornan cuenta que su dismorfia corporal empezó en el rugby y empeoró como modelo. Al cumplir 40 años siente menos presión por la opinión de los demás."
     },
@@ -495,58 +520,6 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T07:11:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "940b148201",
-      "titulo": "Spider-Man llegó a tener su propio gran musical en Broadway... Y fue un estrepitoso fracaso",
-      "bajada": "Uno de los superhéroes más populares es Spider-Man , el personaje que creó Stan Lee en 1962. Durante más de 60 años no ha parado de aparecer en infinidad de cómics, películas y series de televisión…",
-      "url": "https://www.vidaextra.com/musica/spider-man-llego-a-tener-su-propio-gran-musical-broadway-fue-estrepitoso-fracaso",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T06:16:27-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "El musical Spider-Man: Turn Off the Dark, con música de Bono y The Edge, sufrió lesiones y retrasos, costó 75 millones de dólares y se canceló en 2014 con grandes pérdidas."
-    },
-    {
-      "id": "2322f42a8a",
-      "titulo": "Más de 500.000 reseñas de Steam ayudan a entender por qué la apuesta por la IA de compañías como Epic Games genera tanto rechazo",
-      "bajada": "Durante estos meses estamos siendo testigos del auge de la inteligencia artificial generativa en la industria de los videojuegos . Este tipo de herramientas cada vez están más integradas en los…",
-      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/500-000-resenas-steam-ayudan-a-entender-que-apuesta-ia-companias-como-epic-games-genera-rechazo",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T06:30:28-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Un análisis de 508.192 reseñas de Steam muestra más rechazo a juegos con IA generativa (68,4% positivas) que a los con generación procedural (86,3%). Importa cómo se usa la IA."
-    },
-    {
-      "id": "130da06799",
-      "titulo": "La traumática experiencia de las protagonistas de 'La vida de Adèle': \"Es increíble que nadie dijera nada. Nunca hubo nadie que nos protegiera, ni siquiera un productor\"",
-      "bajada": "Léa Seydoux y Adèle Exarchopoulos tuvieron que soportar grandes presiones del director Abdellatif Kechiche durante el rodaje de 'La vida de Adèle'.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74710335/lea-seydoux-adele-exarchopoulos-la-vida-de-adele-pelicula-traumatica-experiencia/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T06:10:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "429a205485",
-      "titulo": "Clint Eastwood, sobre su estancia en Almería: \"Nos colamos en el jardín de una casa privada para talar un árbol y el vecino nos pilló in fraganti\"",
-      "bajada": "El actor y director de cine, recientemente fallecido, explicó a través de una divertida anécdota de rodaje cómo era trabajar bajos las órdenes de un genio creativo como Sergio Leone.",
-      "url": "https://www.fotogramas.es/noticias-cine/a71215550/clint-eastwood-actor-almeria-por-un-punado-de-dolares-pelicula-rodaje-sergio-leone-talar-arbol-vecino-pillado-anecdota-curiosidad/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T06:13:00-03:00",
       "puntaje": 42,
       "destacada": false,
       "resumen": ""
@@ -560,9 +533,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T03:41:51-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La Asociación de Valores de China propone coordinar fondos estatales de estabilización y liquidez del banco central para frenar la volatilidad, retirando el apoyo de forma gradual."
+    },
+    {
+      "id": "130da06799",
+      "titulo": "La traumática experiencia de las protagonistas de 'La vida de Adèle': \"Es increíble que nadie dijera nada. Nunca hubo nadie que nos protegiera, ni siquiera un productor\"",
+      "bajada": "Léa Seydoux y Adèle Exarchopoulos tuvieron que soportar grandes presiones del director Abdellatif Kechiche durante el rodaje de 'La vida de Adèle'.",
+      "url": "https://www.fotogramas.es/noticias-cine/a74710335/lea-seydoux-adele-exarchopoulos-la-vida-de-adele-pelicula-traumatica-experiencia/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T06:10:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "429a205485",
+      "titulo": "Clint Eastwood, sobre su estancia en Almería: \"Nos colamos en el jardín de una casa privada para talar un árbol y el vecino nos pilló in fraganti\"",
+      "bajada": "El actor y director de cine, recientemente fallecido, explicó a través de una divertida anécdota de rodaje cómo era trabajar bajos las órdenes de un genio creativo como Sergio Leone.",
+      "url": "https://www.fotogramas.es/noticias-cine/a71215550/clint-eastwood-actor-almeria-por-un-punado-de-dolares-pelicula-rodaje-sergio-leone-talar-arbol-vecino-pillado-anecdota-curiosidad/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T06:13:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c845f0b481",
@@ -573,7 +572,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T01:25:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -586,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T01:30:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -599,7 +598,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T00:09:24-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Musk anunció que SpaceX entregará dos acciones a cada niño de EE.UU. cuya Trump Account sea reclamada tras la primera entrega. Las familias tienen plazo hasta diciembre de 2028."
     },
@@ -612,7 +611,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-26T16:00:00-03:00",
-      "puntaje": 22,
+      "puntaje": 21,
       "destacada": false,
       "resumen": "Las descripciones de imágenes y los resúmenes con IA funcionan en español en España, pero el control por voz y las funciones de Siri AI no llegan a la Unión Europea."
     }
