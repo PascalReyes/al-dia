@@ -1,9 +1,39 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T20:21:27-03:00",
+  "actualizado": "2026-12-27T21:21:44-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "7cdf38f4cc",
+      "titulo": "Las opciones de Trump frente a Cuba: ¿retórica, mayor presión o intervención?",
+      "bajada": "La presión de Estados Unidos hacia Cuba ya no es solamente discursiva, sino que se ha traducido también en ejercicios militares en el Caribe y la imagen de un buque de guerra en las costas cubanas…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-26T22:35:18-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "EE. UU. aumenta la presión sobre Cuba con sanciones, maniobras navales y un buque de guerra cerca de la isla, lo que alimenta temores de una intervención aún no decidida."
+    },
+    {
+      "id": "38c372bec8",
+      "titulo": "Hezbolá confirma muerte de un alto comandante en un ataque israelí",
+      "bajada": "El grupo yihadista declaró que Mohammad Ali Sharaf, conocido como “Hajj Abu Issa”, perdió la vida en la zona de Doha al-Hoss, en el Monte Líbano.",
+      "url": "https://www.dw.com/es/hezbolá-confirma-muerte-de-un-alto-comandante-en-un-ataque-israelí/a-80299562?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T01:57:00-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "54e96b0663",
       "titulo": "Israel mata al comandante militar de Hezbolá cerca de Beirut",
@@ -17,9 +47,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T02:29:02-03:00",
-      "puntaje": 83,
+      "puntaje": 70,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Hezbolá confirmó la muerte de su jefe militar, Abu Issa, en un ataque israelí al sur de Beirut. Es el golpe más cercano a la capital desde la tregua de junio."
+    },
+    {
+      "id": "ce292777fb",
+      "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
+      "bajada": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante…",
+      "url": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T13:30:31-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "Al menos 21 personas murieron en una estampida en el estadio Militaire de Yaundé antes de un concierto de Tiakola. El Gobierno abrió investigaciones y la cifra podría subir."
     },
     {
       "id": "5e3048663f",
@@ -32,8 +77,8 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T18:47:58-03:00",
-      "puntaje": 72,
-      "destacada": true,
+      "puntaje": 69,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -45,9 +90,9 @@
       "otras_fuentes": [
         "Investing.com"
       ],
-      "categoria": "politica_mundo",
+      "categoria": "acciones",
       "publicado": "2026-12-27T19:15:19-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -62,7 +107,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
       "resumen": "Desde el 25 de noviembre, derrames de Los Bronces contaminan el Mapocho y las faenas se paralizaron el 19 de diciembre. El Gobierno reaccionó tarde, y Daniel Mas fue designado coordinador el día 21."
     },
@@ -74,8 +119,21 @@
       "fuente": "Ex-Ante",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-27T20:03:05-03:00",
-      "puntaje": 67,
+      "publicado": "2026-12-27T20:30:05-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0d98227473",
+      "titulo": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
+      "bajada": "La compañía Easton Inmobiliaria Industrial ingresó una consulta de pertinencia al Servicio de Evaluación Ambiental (SEA) para construir un nuevo outlet en Los Ángeles, que… Lee la nota completa en…",
+      "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T20:35:15-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -88,7 +146,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T19:58:42-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "El Gobierno ve menor riesgo de racionamiento de agua en Santiago tras bajar el manganeso y exige a Anglo American acelerar compensaciones. Los Bronces sigue detenida hasta el 15 de enero."
     },
@@ -101,24 +159,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T20:06:32-03:00",
-      "puntaje": 63,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "ce292777fb",
-      "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
-      "bajada": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante…",
-      "url": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T13:30:31-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": "Al menos 21 personas murieron en una estampida en el estadio Militaire de Yaundé antes de un concierto de Tiakola. El Gobierno abrió investigaciones y la cifra podría subir."
+      "id": "37e01ac453",
+      "titulo": "SK hynix acaba de reforzar su liderazgo en memoria IA. ¿Es una acción para comprar?",
+      "bajada": "Las acciones de SK hynix cotizan a la mitad de su precio objetivo promedio. Mira por qué los analistas recomiendan comprar y por qué Samsung aún podría adelantarse. El post SK hynix acaba de…",
+      "url": "https://es.beincrypto.com/liderazgo-memoria-ai-sk-hynix-acciones/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T16:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "eb06357583",
@@ -129,8 +185,8 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T20:00:25-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -142,20 +198,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T20:00:49-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "ad61792d2d",
-      "titulo": "Las Condes gana terreno, Vitacura sube y Providencia pierde atractivo: cómo cambió el mapa de oficinas premium en Santiago",
-      "bajada": "Según un reporte de GPS Property, la vacancia de oficinas de alto estándar cayó a 9% en 2026, su menor nivel desde 2021. Mientras Las… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/mapa-oficinas-premium-de-santiago-2026/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T19:00:21-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -168,24 +211,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T19:30:09-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7cdf38f4cc",
-      "titulo": "Las opciones de Trump frente a Cuba: ¿retórica, mayor presión o intervención?",
-      "bajada": "La presión de Estados Unidos hacia Cuba ya no es solamente discursiva, sino que se ha traducido también en ejercicios militares en el Caribe y la imagen de un buque de guerra en las costas cubanas…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-26T22:35:18-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "EE. UU. aumenta la presión sobre Cuba con sanciones, maniobras navales y un buque de guerra cerca de la isla, lo que alimenta temores de una intervención aún no decidida."
+      "resumen": "Google aplica salvaguardas en Gemini para impedir su uso en romper el cifrado que protege la banca y los mensajes. Responde al temor de que la IA vulnere la criptografía."
     },
     {
       "id": "687d347a77",
@@ -196,35 +224,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T17:49:40-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": "Boric y sus exministros ofrecieron ayuda al gobierno de Kast por la contaminación del Mapocho. Minería lo valoró, Presidencia puso reparos y los parlamentarios se dividieron."
-    },
-    {
-      "id": "f537f9eaee",
-      "titulo": "¿Quedará atrás el ajuste del bolsillo? Los gastos que los chilenos esperan recuperar",
-      "bajada": "Un estudio de Criteria señaló que solo un 15% tiene expectativas de consumir más en los 12 meses venideros y revertir los recortes que realizó durante este año. Lo esencial es poder destinar…",
-      "url": "http://www.df.cl/economia-y-politica/macro/quedara-atras-el-ajuste-del-bolsillo-los-gastos-que-los-chilenos-esperan",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T17:51:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8b40b04168",
-      "titulo": "Ministra Lincolao cuestionó lentitud del aparato estatal: \"Me desespera la burocracia\"",
-      "bajada": "La ministra de Ciencia, Tecnología, Conocimiento e Innovación, Ximena Lincolao , reconoció que existen diferencias en la administración del Gobierno de José Antonio Kast y apuntó a que se debe…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/ministra-lincolao-cuestiono-lentitud-del-aparato-estatal-me-desespera/2026-12-27/164643.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T16:46:43-03:00",
       "puntaje": 56,
       "destacada": false,
-      "resumen": "La ministra Ximena Lincolao criticó la lentitud del Estado, reconoció que su estilo acelerado genera roces y propuso mejorar la coordinación del gobierno de Kast."
+      "resumen": "Boric y sus exministros ofrecieron ayuda al gobierno de Kast por la contaminación del Mapocho. Minería lo valoró, Presidencia puso reparos y los parlamentarios se dividieron."
     },
     {
       "id": "df36be62a2",
@@ -240,17 +242,30 @@
       "resumen": ""
     },
     {
-      "id": "f459c95e05",
-      "titulo": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
-      "bajada": "Un año de vida útil de chips de IA podría costar a las grandes tecnológicas $36 mil millones en ganancias. Mira por qué la demanda de Cerebras pone esto en duda. El post La demanda de Cerebras pone…",
-      "url": "https://es.beincrypto.com/cerebras-demanda-riesgo-contable-ia/",
-      "fuente": "BeInCrypto",
+      "id": "8b40b04168",
+      "titulo": "Ministra Lincolao cuestionó lentitud del aparato estatal: \"Me desespera la burocracia\"",
+      "bajada": "La ministra de Ciencia, Tecnología, Conocimiento e Innovación, Ximena Lincolao , reconoció que existen diferencias en la administración del Gobierno de José Antonio Kast y apuntó a que se debe…",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/ministra-lincolao-cuestiono-lentitud-del-aparato-estatal-me-desespera/2026-12-27/164643.html",
+      "fuente": "Cooperativa",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T19:00:00-03:00",
-      "puntaje": 56,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T16:46:43-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La ministra Ximena Lincolao criticó la lentitud del Estado, reconoció que su estilo acelerado genera roces y propuso mejorar la coordinación del gobierno de Kast."
+    },
+    {
+      "id": "f537f9eaee",
+      "titulo": "¿Quedará atrás el ajuste del bolsillo? Los gastos que los chilenos esperan recuperar",
+      "bajada": "Un estudio de Criteria señaló que solo un 15% tiene expectativas de consumir más en los 12 meses venideros y revertir los recortes que realizó durante este año. Lo esencial es poder destinar…",
+      "url": "http://www.df.cl/economia-y-politica/macro/quedara-atras-el-ajuste-del-bolsillo-los-gastos-que-los-chilenos-esperan",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T17:51:00-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Un estudio de Criteria indica que solo 15% de los chilenos espera gastar más en 2027. Priorizarán gastos esenciales y la recuperación en restaurantes y espectáculos sería limitada."
     },
     {
       "id": "0025ff1dc1",
@@ -263,33 +278,20 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T01:30:00-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "d002e08ba8",
-      "titulo": "Sectores económicos proyectan repunte del empleo en el próximo año, pero exigen medidas de impulso",
-      "bajada": "",
-      "url": "http://www.df.cl/empresas/industria/sectores-economicos-proyectan-repunte-del-empleo-en-el-proximo-ano-pero",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T17:11:08-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3a2872187c",
-      "titulo": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
-      "bajada": "Un texto de la Casa Blanca califica como inevitable un ataque chino a Taiwán. Esto es lo que está en juego para Nvidia, Apple y las acciones estadounidenses. El post Cómo un ataque chino a Taiwán…",
-      "url": "https://es.beincrypto.com/ataque-chino-a-taiwan-acciones-estadounidenses/",
+      "id": "f459c95e05",
+      "titulo": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
+      "bajada": "Un año de vida útil de chips de IA podría costar a las grandes tecnológicas $36 mil millones en ganancias. Mira por qué la demanda de Cerebras pone esto en duda. El post La demanda de Cerebras pone…",
+      "url": "https://es.beincrypto.com/cerebras-demanda-riesgo-contable-ia/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-27T18:45:00-03:00",
-      "puntaje": 55,
+      "publicado": "2026-12-27T19:00:00-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -304,7 +306,33 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-27T14:24:15-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d002e08ba8",
+      "titulo": "Sectores económicos proyectan repunte del empleo en el próximo año, pero exigen medidas de impulso",
+      "bajada": "",
+      "url": "http://www.df.cl/empresas/industria/sectores-economicos-proyectan-repunte-del-empleo-en-el-proximo-ano-pero",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T17:11:08-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Hotelería, transporte y construcción prevén contratar más en 2027, con condiciones. El comercio proyecta solo unos 5 mil empleos netos y la construcción pide obras públicas y subsidio."
+    },
+    {
+      "id": "3a2872187c",
+      "titulo": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
+      "bajada": "Un texto de la Casa Blanca califica como inevitable un ataque chino a Taiwán. Esto es lo que está en juego para Nvidia, Apple y las acciones estadounidenses. El post Cómo un ataque chino a Taiwán…",
+      "url": "https://es.beincrypto.com/ataque-chino-a-taiwan-acciones-estadounidenses/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T18:45:00-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -317,48 +345,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T18:30:31-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El anime Kabaneri of the Iron Fortress tendrá Oathbound, un juego de estrategia gratuito para navegador con micropagos. Aún no tiene fecha de lanzamiento."
-    },
-    {
-      "id": "0d98227473",
-      "titulo": "Quiénes son los Easton, la familia pionera del formato outlet en Chile que busca abrir su tercer recinto en Los Ángeles",
-      "bajada": "La compañía Easton Inmobiliaria Industrial ingresó una consulta de pertinencia al Servicio de Evaluación Ambiental (SEA) para construir un nuevo outlet en Los Ángeles, que… Lee la nota completa en…",
-      "url": "https://www.ex-ante.cl/negocios/easton-familia-pionera-modelo-outlet-chile/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T16:35:15-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "09226237ab",
-      "titulo": "5 eventos que podrían mover a Bitcoin, el oro y las acciones en la última semana de 2026",
-      "bajada": "Las minutas de la Fed, el petróleo y los datos de empleo podrían mover el precio de Bitcoin (BTC), el oro y las acciones mientras un volumen de trading bajo por fiestas cierra 2026. El post 5…",
-      "url": "https://es.beincrypto.com/bitcoin-acciones-de-oro-eventos-ultima-semana/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T18:00:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "afd9da160d",
-      "titulo": "Los mejores gestores de fondos españoles ganan hasta un 40%",
-      "bajada": "Los mejores fondos consiguen ganancias de hasta el 41% gracias a estrategias de inversión muy dispares, desde la gestión cuantitativa hasta la apuesta por la Bolsa japonesa y los metales preciosos…",
-      "url": "https://www.expansion.com/mercados/fondos/2026/12/27/mejores-gestores-fondos-espanoles-ganan-40.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-27T20:00:08-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "1979778c05",
@@ -369,22 +358,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T17:00:25-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Las máquinas de escribir de Barbie de fines de los noventa podían cifrar y descifrar mensajes con cuatro claves, pero el manual omitía la función y casi nadie lo supo."
-    },
-    {
-      "id": "5bff1950ef",
-      "titulo": "El último fotograma de esta película te perseguirá en sueños: ni '1917' ni 'Salvar al soldado Ryan' me prepararon para el final de esta joya bélica de los 80",
-      "bajada": "Dirigida por Peter Weir y protagonizada por Mel Gibson, el desenlace de este largometraje es uno de los más tristes del cine",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238540/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T17:30:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Trata de Gallipoli (1982), de Peter Weir: dos amigos australianos enviados a la Primera Guerra Mundial. Su final, con un mensaje que llega tarde, es muy triste."
     },
     {
       "id": "11a7a6f320",
@@ -395,9 +371,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T17:00:25-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Laure De Mey, creadora de Botany Manor, un puzle cozy ambientado en la Inglaterra victoriana, cuenta que se inspiró en las mansiones de Tomb Raider y en casas históricas."
+    },
+    {
+      "id": "5bff1950ef",
+      "titulo": "El último fotograma de esta película te perseguirá en sueños: ni '1917' ni 'Salvar al soldado Ryan' me prepararon para el final de esta joya bélica de los 80",
+      "bajada": "Dirigida por Peter Weir y protagonizada por Mel Gibson, el desenlace de este largometraje es uno de los más tristes del cine",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238540/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T17:30:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Trata de Gallipoli (1982), de Peter Weir: dos amigos australianos enviados a la Primera Guerra Mundial. Su final, con un mensaje que llega tarde, es muy triste."
+    },
+    {
+      "id": "ad61792d2d",
+      "titulo": "Las Condes gana terreno, Vitacura sube y Providencia pierde atractivo: cómo cambió el mapa de oficinas premium en Santiago",
+      "bajada": "Según un reporte de GPS Property, la vacancia de oficinas de alto estándar cayó a 9% en 2026, su menor nivel desde 2021. Mientras Las… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/mapa-oficinas-premium-de-santiago-2026/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T19:00:21-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "b9a38d08b8",
@@ -408,7 +410,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T13:00:11-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El Frente Amplio rechazó las amenazas de EE.UU. contra Cuba y llamó a las fuerzas progresistas a dar solidaridad política y humanitaria, ante buques y aviones militares cerca de la isla."
     },
@@ -421,7 +423,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T16:00:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Según el mecánico Juan José Ebenezer, conviene dejar el motor al ralentí 30-40 segundos tras arrancar para que el aceite llegue a todas las piezas. No aplica en garajes cerrados."
     },
@@ -434,7 +436,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T16:30:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Terror argentino de Demián Rugna: un vecino poseído por un demonio desata una epidemia de posesiones en un pueblo rural. Ya está en Prime Video."
     },
@@ -447,22 +449,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T15:00:32-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Rusia quiere convertir minas de carbón árticas en centros de datos subterráneos e invitar a tecnológicas de EEUU. Aún no hay empresas, presupuesto ni calendario."
-    },
-    {
-      "id": "97ba466488",
-      "titulo": "El año de GTA 6 también ha sido uno de los peores para la industria de los videojuegos",
-      "bajada": "El 2026 será recordado por el estreno de grandes videojuegos como GTA 6, Forza Horizon 6, Resident Evil Requiem, 007 First Light y muchos otros AAA e indies que merecen mucho la pena. Lo que no…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ano-gta-6-tambien-ha-sido-uno-peores-para-industria-videojuegos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T15:35:44-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Pese a lanzamientos como GTA 6, 2026 ha sido de los peores años para quienes trabajan en la industria: miles de despidos, 45 estudios cerrados y malas previsiones para 2027."
     },
     {
       "id": "cb5e405483",
@@ -473,7 +462,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-27T14:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Un estudio en Science halló que, tras pocas objeciones del usuario, 82,6% de las conversaciones médicas con chatbots que partieron bien terminaron bajo el mínimo de seguridad."
     },
@@ -486,9 +475,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T15:30:30-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El juego de Kuzco para PS1 (2000), de Argonaut Games, el estudio de Croc, es recordado con cariño, pero vendió poco y la compañía debió advertir de peores resultados."
+    },
+    {
+      "id": "97ba466488",
+      "titulo": "El año de GTA 6 también ha sido uno de los peores para la industria de los videojuegos",
+      "bajada": "El 2026 será recordado por el estreno de grandes videojuegos como GTA 6, Forza Horizon 6, Resident Evil Requiem, 007 First Light y muchos otros AAA e indies que merecen mucho la pena. Lo que no…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ano-gta-6-tambien-ha-sido-uno-peores-para-industria-videojuegos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T15:35:44-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Pese a lanzamientos como GTA 6, 2026 ha sido de los peores años para quienes trabajan en la industria: miles de despidos, 45 estudios cerrados y malas previsiones para 2027."
     },
     {
       "id": "25a39d47a4",
@@ -499,7 +501,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T14:00:28-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Estudios desde 2001 muestran que la multitarea es un cambio constante de atención con costo cognitivo, que crece con la complejidad de las tareas y genera más estrés y frustración."
     },
@@ -512,22 +514,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T14:30:25-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Lista de los 25 juegos más esperados de 2027, del remake de Resident Evil: Code Veronica a Intergalactic, de Naughty Dog, con el regreso de The Witcher 3 y God of War: Laufey."
-    },
-    {
-      "id": "12d652f1c8",
-      "titulo": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
-      "bajada": "Uno de los principales problemas que tienen las energías renovables no tiene nada que ver con la electricidad y mucho con el entorno. Con frecuencia se discute sobre si su despliegue puede afectar a…",
-      "url": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T13:00:26-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b7e257371d",
@@ -538,7 +527,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T11:10:20-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "c49743e55b",
+      "titulo": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+      "bajada": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los…",
+      "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T12:30:29-03:00",
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -551,22 +553,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T09:38:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Hackers apuntan a nuevos objetivos en Asia: cuentas de pago en China y posibles filtraciones de datos en Japón y Singapur. Los bancos refuerzan sus sistemas ante ataques con IA."
-    },
-    {
-      "id": "d852e5f4c9",
-      "titulo": "El actor original de Voldemort en las películas de Harry Potter fue despedido y sustituido por Ralph Fiennes: \"No me sorprendió que optaran por alguien más conocido\"",
-      "bajada": "Todo el mundo se acuerda de la inolvidable versión de Voldemort que ofreció Ralph Fiennes en las películas de Harry Potter, pero lo cierto es que hubo varios actores que interpretaron antes al…",
-      "url": "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T11:50:07-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": "Richard Bremmer interpretó a Voldemort en la primera película, pero sus escenas se cortaron por ser muy aterradoras. Dice que no le extrañó el reemplazo por Ralph Fiennes, un actor más conocido."
+      "resumen": "Hackers apuntan a nuevos objetivos en Asia: cuentas de pago en China y posibles filtraciones de datos en Japón y Singapur. Los bancos refuerzan sus sistemas ante ataques con IA."
     },
     {
       "id": "ab51c9d7c4",
@@ -577,9 +566,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Desde 2027, las transferencias entre cuentas propias quedarán exentas del 4x1.000 aunque sean de distintos bancos. A diferencia de 2022, cada entidad verificará al titular."
+    },
+    {
+      "id": "d852e5f4c9",
+      "titulo": "El actor original de Voldemort en las películas de Harry Potter fue despedido y sustituido por Ralph Fiennes: \"No me sorprendió que optaran por alguien más conocido\"",
+      "bajada": "Todo el mundo se acuerda de la inolvidable versión de Voldemort que ofreció Ralph Fiennes en las películas de Harry Potter, pero lo cierto es que hubo varios actores que interpretaron antes al…",
+      "url": "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T11:50:07-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": "Richard Bremmer interpretó a Voldemort en la primera película, pero sus escenas se cortaron por ser muy aterradoras. Dice que no le extrañó el reemplazo por Ralph Fiennes, un actor más conocido."
     },
     {
       "id": "bf4e3d0f15",
@@ -595,6 +597,19 @@
       "resumen": ""
     },
     {
+      "id": "46b69425cf",
+      "titulo": "Olivia Wilde, actriz y directora: \"Hay una costumbre muy conocida en este negocio de tener miedo a los personajes femeninos poco agradables\"",
+      "bajada": "La actriz y directora de 'La invitación' denuncia la presión de los estudios para que sus protagonistas femeninas resulten siempre simpáticas.",
+      "url": "https://www.fotogramas.es/noticias-cine/a74749009/olivia-wilde-actriz-directora-costumbre-miedo-personajes-femeninos/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T07:11:00-03:00",
+      "puntaje": 32,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "130da06799",
       "titulo": "La traumática experiencia de las protagonistas de 'La vida de Adèle': \"Es increíble que nadie dijera nada. Nunca hubo nadie que nos protegiera, ni siquiera un productor\"",
       "bajada": "Léa Seydoux y Adèle Exarchopoulos tuvieron que soportar grandes presiones del director Abdellatif Kechiche durante el rodaje de 'La vida de Adèle'.",
@@ -603,20 +618,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T06:10:00-03:00",
-      "puntaje": 32,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "429a205485",
-      "titulo": "Clint Eastwood, sobre su estancia en Almería: \"Nos colamos en el jardín de una casa privada para talar un árbol y el vecino nos pilló in fraganti\"",
-      "bajada": "El actor y director de cine, recientemente fallecido, explicó a través de una divertida anécdota de rodaje cómo era trabajar bajos las órdenes de un genio creativo como Sergio Leone.",
-      "url": "https://www.fotogramas.es/noticias-cine/a71215550/clint-eastwood-actor-almeria-por-un-punado-de-dolares-pelicula-rodaje-sergio-leone-talar-arbol-vecino-pillado-anecdota-curiosidad/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T06:13:00-03:00",
-      "puntaje": 32,
+      "puntaje": 31,
       "destacada": false,
       "resumen": ""
     }
