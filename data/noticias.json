@@ -1,29 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-28T18:21:48-03:00",
+  "actualizado": "2026-12-28T18:26:52-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "a908e42e91",
-      "titulo": "¿Es creíble presentar a Cuba como una amenaza militar para EE. UU.?",
-      "bajada": "La Administración de Donald Trump ofreció pocos elementos para respaldar su afirmación de que los drones de Cuba constituyen una amenaza específica para la seguridad estadounidense, tanto por vía…",
-      "url": "https://www.france24.com/es/video/20261228-es-cre%C3%ADble-presentar-a-cuba-como-una-amenaza-militar-para-ee-uu",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "BBC Mundo",
-        "El País América",
-        "La Tercera",
-        "Diario Financiero",
-        "Ex-Ante",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-28T09:27:54-03:00",
-      "puntaje": 98,
-      "destacada": true,
-      "resumen": "EE.UU. atacó Cuba alegando que sus drones amenazan su seguridad, con pocas pruebas. Es el choque más directo entre ambos países desde Bahía de Cochinos, en 1961."
-    },
     {
       "id": "bca7a8acdc",
       "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
@@ -43,6 +23,26 @@
       "resumen": ""
     },
     {
+      "id": "a908e42e91",
+      "titulo": "¿Es creíble presentar a Cuba como una amenaza militar para EE. UU.?",
+      "bajada": "La Administración de Donald Trump ofreció pocos elementos para respaldar su afirmación de que los drones de Cuba constituyen una amenaza específica para la seguridad estadounidense, tanto por vía…",
+      "url": "https://www.france24.com/es/video/20261228-es-cre%C3%ADble-presentar-a-cuba-como-una-amenaza-militar-para-ee-uu",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "El País América",
+        "La Tercera",
+        "Diario Financiero",
+        "Ex-Ante",
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-28T09:27:54-03:00",
+      "puntaje": 97,
+      "destacada": true,
+      "resumen": "EE.UU. atacó Cuba alegando que sus drones amenazan su seguridad, con pocas pruebas. Es el choque más directo entre ambos países desde Bahía de Cochinos, en 1961."
+    },
+    {
       "id": "a9d5f23513",
       "titulo": "Cómo nació la histórica rivalidad entre EE.UU. y Cuba",
       "bajada": "Washington y La Habana viven un momento límite tras el \"ataque de precisión\" lanzado por EE.UU. este 28 de diciembre. La enemistad entre ambos países acumula más de 60 años.",
@@ -57,7 +57,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T07:42:04-03:00",
-      "puntaje": 94,
+      "puntaje": 93,
       "destacada": true,
       "resumen": ""
     },
@@ -95,21 +95,6 @@
       "resumen": ""
     },
     {
-      "id": "f96fb0fcbe",
-      "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
-      "bajada": "Si bien el organismo dio a conocer este lunes el resultado de la deliberación, aún no informó los fundamentos de la resolución ni cómo se distribuyeron los votos entre sus integrantes.",
-      "url": "http://www.df.cl/empresas/construccion/portazo-para-diputados-y-alcaldes-tribunal-constitucional-rechaza",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T17:59:39-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
       "id": "bca515e3a6",
       "titulo": "Putin promete que no se repetirá un incidente como el de Finlandia",
       "bajada": "El presidente ruso admite la \"gravedad\" del hecho, pero achaca la incursión de un misil ruso en el país a un \"fallo técnico\". Y asegura que \"hará todo lo posible\" para que no se repita en el futuro.",
@@ -135,9 +120,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-28T16:14:26-03:00",
-      "puntaje": 68,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Tottus, de Falabella, invertirá US$50 millones hasta 2028 para renovar sus 71 tiendas. Ya remodeló 24, con más productos frescos, nueva distribución e iluminación LED."
+    },
+    {
+      "id": "f96fb0fcbe",
+      "titulo": "Portazo para diputados y alcaldes: Tribunal Constitucional rechaza requerimiento contra los cambios a la OGUC",
+      "bajada": "La decisión fue celebrada por la CChC, desde donde señalaron que el pronunciamiento entrega certezas para reactivar proyectos inmobiliarios que se encontraban paralizados a la espera de la resolución.",
+      "url": "http://www.df.cl/empresas/construccion/portazo-para-diputados-y-alcaldes-tribunal-constitucional-rechaza",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-28T18:25:41-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "bffad544b5",
@@ -147,23 +145,10 @@
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-28T18:19:59-03:00",
+      "publicado": "2026-12-28T18:26:52-03:00",
       "puntaje": 66,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "e5310ae9ab",
-      "titulo": "Oposición estrecha lazos con Orrego, llama a cuidar liderazgos presidenciales y prepara cita en casa del gobernador",
-      "bajada": "Dirigentes de los seis partidos del sector llegaron este lunes a una reunión con el gobernador de la Región Metropolitana, quien se convirtió en el rostro del bloque para hacer frente a la crisis…",
-      "url": "https://www.latercera.com/politica/noticia/oposicion-estrecha-lazos-con-orrego-llama-a-cuidar-liderazgos-presidenciales-y-agenda-cita-en-casa-del-gobernador/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-28T13:30:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": "Los seis partidos de oposición respaldaron al gobernador Orrego en su ofensiva contra Anglo American por Los Bronces. Él los invitó a una cena; algunos lo proyectan como candidato presidencial."
     },
     {
       "id": "1587f9a6a3",
@@ -179,17 +164,30 @@
       "resumen": ""
     },
     {
-      "id": "8416850449",
-      "titulo": "Tras más de tres años sin recibir buques especializados, Puerto de Valparaíso retoma descarga de vehículos con arribo de más de 600 unidades Mazda y Toyota",
-      "bajada": "El buque de 200 metros de eslora Dignity Leader recaló en el sitio ocho, operado por Terminal Portuario Valparaíso (TPV), donde descargó 633 automóviles, de los cuales 541 corresponden a la marca…",
-      "url": "http://www.df.cl/regiones/valparaiso/puerto-valparaiso-retoma-la-descarga-de-vehiculos-con-el-arribo-de-mas-de",
-      "fuente": "Diario Financiero",
+      "id": "64bec7be85",
+      "titulo": "Luz verde para la ordenanza de construcción: Tribunal Constitucional rechaza el requerimiento de parlamentarios",
+      "bajada": "Aunque el TC tenía un plazo de 30 días corridos a partir de hoy, prorrogables por otros 15, el organismo este mismo lunes emitió el fallo en el que rechazó el requerimiento de inconstitucionalidad…",
+      "url": "https://www.latercera.com/pulso/noticia/luz-verde-para-la-ordenanza-de-construccion-tribunal-constitucional-rechaza-el-requerimiento-de-parlamentarios/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-28T17:54:54-03:00",
-      "puntaje": 64,
+      "publicado": "2026-12-28T18:10:46-03:00",
+      "puntaje": 65,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "e5310ae9ab",
+      "titulo": "Oposición estrecha lazos con Orrego, llama a cuidar liderazgos presidenciales y prepara cita en casa del gobernador",
+      "bajada": "Dirigentes de los seis partidos del sector llegaron este lunes a una reunión con el gobernador de la Región Metropolitana, quien se convirtió en el rostro del bloque para hacer frente a la crisis…",
+      "url": "https://www.latercera.com/politica/noticia/oposicion-estrecha-lazos-con-orrego-llama-a-cuidar-liderazgos-presidenciales-y-agenda-cita-en-casa-del-gobernador/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-28T13:30:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": "Los seis partidos de oposición respaldaron al gobernador Orrego en su ofensiva contra Anglo American por Los Bronces. Él los invitó a una cena; algunos lo proyectan como candidato presidencial."
     },
     {
       "id": "d419c742fd",
@@ -214,7 +212,7 @@
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-28T18:21:09-03:00",
+      "publicado": "2026-12-28T18:24:33-03:00",
       "puntaje": 63,
       "destacada": false,
       "resumen": ""
@@ -241,7 +239,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T16:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Los republicanos reemplazaron a José Antonio Kast Adriasola por Javiera Rodríguez en la comisión por el derrame de Los Bronces, para evitar cuestionamientos por ser hijo del Presidente."
     },
@@ -254,20 +252,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T17:20:20-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e086c80a4e",
-      "titulo": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
-      "bajada": "El padre de Justin Sun está vendiendo $223M en acciones de Tron, más de lo que le costó toda su participación. Los demás accionistas no pueden superarlo en votos. El post El padre de Justin Sun…",
-      "url": "https://es.beincrypto.com/padre-de-justin-sun-vendiendo-acciones-de-tron/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-28T18:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -285,15 +270,15 @@
       "resumen": ""
     },
     {
-      "id": "2313057959",
-      "titulo": "Bitcoin está a 3 días de romper un patrón histórico en su precio",
-      "bajada": "El mercado alcista que siguió al halving de 2024 no consiguió sostenerse y ahora deja a BTC ante un escenario que nunca había enfrentado. La nota Bitcoin está a 3 días de romper un patrón histórico…",
-      "url": "https://www.criptonoticias.com/mercados/bitcoin-3-dias-romper-historico-patron-precio/",
-      "fuente": "CriptoNoticias",
+      "id": "e086c80a4e",
+      "titulo": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
+      "bajada": "El padre de Justin Sun está vendiendo $223M en acciones de Tron, más de lo que le costó toda su participación. Los demás accionistas no pueden superarlo en votos. El post El padre de Justin Sun…",
+      "url": "https://es.beincrypto.com/padre-de-justin-sun-vendiendo-acciones-de-tron/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-28T17:26:49-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-28T18:00:00-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -306,6 +291,19 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T17:46:46-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0666ac5463",
+      "titulo": "Pedro Pascal sobre ser latino en EEUU: \"Le pedía a la gente en la escuela que me llamara Peter porque tenía miedo de que se burlaran\"",
+      "bajada": "Es verdad que \"Peter Balmaceda\" no suena ni lejanamente tan bueno como \"Pedro Pascal\", pero el protagonista de 'Los 4 Fantásticos' merecía un poquito de paz mental en su clase, qué duda cabe",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239122/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-28T18:00:00-03:00",
       "puntaje": 58,
       "destacada": false,
       "resumen": ""
@@ -337,15 +335,15 @@
       "resumen": "La herramienta MACA mide la calidad urbana de la Comunidad de Madrid con 30 indicadores. Según Santamaría, municipios que parecen consolidados aún tienen carencias y deben generar sus propios datos."
     },
     {
-      "id": "9689daead2",
-      "titulo": "Peter Schiff ve un desastre en camino para MicroStrategy tras su última jugada con Bitcoin",
-      "bajada": "Peter Schiff advierte que las recompras de STRC por parte de MicroStrategy podrían costar a los accionistas de MSTR el 37% de su Bitcoin por acción. El post Peter Schiff ve un desastre en camino…",
-      "url": "https://es.beincrypto.com/peter-schiff-advertencia-bitcoin-microstrategy-strc/",
-      "fuente": "BeInCrypto",
+      "id": "2313057959",
+      "titulo": "Bitcoin está a 3 días de romper un patrón histórico en su precio",
+      "bajada": "El mercado alcista que siguió al halving de 2024 no consiguió sostenerse y ahora deja a BTC ante un escenario que nunca había enfrentado. La nota Bitcoin está a 3 días de romper un patrón histórico…",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-3-dias-romper-historico-patron-precio/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-28T16:51:53-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-28T17:26:49-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -391,6 +389,32 @@
       "resumen": ""
     },
     {
+      "id": "facbe1ae55",
+      "titulo": "Acciones de Magazine Luiza suben por conversaciones con JD.com",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/acciones-de-magazine-luiza-suben-por-conversaciones-con-jdcom-3975039",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-28T16:05:14-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Magazine Luiza subió más de 4% tras un reporte de Valor Econômico según el cual JD.com negocia comprar una participación minoritaria. Goldman Sachs y Bank of America asesoran a cada parte."
+    },
+    {
+      "id": "c58583a3fb",
+      "titulo": "BitMine ya posee el 5% del suministro de Ethereum",
+      "bajada": "La estrategia que convirtió a BitMine en la mayor tesorería corporativa de ETH llegó a su meta y abre una nueva etapa para la empresa. La nota BitMine ya posee el 5% del suministro de Ethereum se…",
+      "url": "https://www.criptonoticias.com/mercados/bitmine-posee-5-suministro-ethereum/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-28T16:44:30-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "BitMine llegó a 6,1 millones de ETH, el 5% del suministro, tras 76 semanas de compras, y las detiene. Ahora destina capital a recomprar acciones y a staking."
+    },
+    {
       "id": "36339fd9a7",
       "titulo": "J.K. Rowling afirma que su familia le dio a la nueva serie de Harry Potter de HBO una calificación de 10: \"Esta vez lo hicimos bien\"",
       "bajada": "J.K. Rowling parece tener bastante claro que la nueva adaptación de ' Harry Potter ' de HBO está a la altura de sus expectativas. La escritora británica, creadora de la saga literaria, ha compartido…",
@@ -399,7 +423,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T06:40:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Rowling dice que su familia calificó con 10 la nueva serie de Harry Potter de HBO y destacó a Paapa Essiedu como Snape. HBO estrenó dos episodios el día de Navidad."
     },
@@ -412,22 +436,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T15:50:53-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Grupo PREIC celebra veinte años de asesoría patrimonial e inversiones, desde su inicio en Panamá en 2006. Su CEO dice que los clientes están más informados y que sumará IA. Contenido patrocinado."
-    },
-    {
-      "id": "5e7ad35049",
-      "titulo": "Mercuria traerá las primeras importaciones de petróleo a Argentina desde 2018",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/mercuria-traera-las-primeras-importaciones-de-petroleo-a-argentina-desde-2018-93CH-3975038",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-28T15:51:11-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Mercuria compró unos 350.000 barriles de crudo brasileño para la refinería Dock Sud, con entrega en febrero. Sería la primera importación de petróleo de Argentina desde 2018."
     },
     {
       "id": "dc804e76f4",
@@ -438,7 +449,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T16:00:45-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Un electricista con 25 años de oficio sostiene que la IA hará a electricistas y fontaneros de los mejor pagados y dice que ya ganan más de 2.000 €."
     },
@@ -469,19 +480,6 @@
       "resumen": "Un usuario envió una RTX 4090 fallada con 25 páginas de pruebas y PNY la devolvió con más errores de VRAM. Tras las quejas públicas, le ofreció una RTX 5090 reacondicionada."
     },
     {
-      "id": "10ff38cdd8",
-      "titulo": "Estas son las 10 mejores bandas sonoras de 2026: maestros veteranos, nuevos sonidos electrónicos y country épico",
-      "bajada": "Hacer la banda sonora correcta para una película es un arte complejo . Hacer algo excesivamente bello puede ser una distracción o algo que subraye demasiado lo que ya se aprecia y cause molestia al…",
-      "url": "https://www.espinof.com/listas/estas-10-mejores-bandas-sonoras-2026-maestros-veteranos-nuevos-sonidos-electronicos-country-epico",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-28T16:00:45-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Espinof elige las 10 mejores bandas sonoras de 2026, con veteranos como John Williams y Max Richter y nuevas voces de la electrónica y el country."
-    },
-    {
       "id": "b4ba460744",
       "titulo": "Orizon prevé alcanzar los 12 millones de ingresos en 2030",
       "bajada": "La tecnológica alicantina transforma su negocio y aspira a expandirse fuera del sector financiero",
@@ -493,19 +491,6 @@
       "puntaje": 51,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "1d787875fd",
-      "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-      "bajada": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la…",
-      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-28T14:00:47-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Satya Nadella publicó un ensayo en X que compara la IA con el Renacimiento. Pide medir su avance por el impacto en la vida real de las personas y no solo por los benchmarks."
     },
     {
       "id": "7f94dbd238",
@@ -547,17 +532,17 @@
       "resumen": ""
     },
     {
-      "id": "79ca46efe4",
-      "titulo": "Doja Cat describe a Square Enix como \"patética\" y la acusa de estafar a los jugadores. El timo era real, pero la compañía de Final Fantasy no tenía nada que ver",
-      "bajada": "No todos los días vemos que una celebridad insulta a una compañía de videojuegos , pero esto es lo que ha pasado con Doja Cat y Square Enix debido a una estafa y un malentendido . Si bien es cierto…",
-      "url": "https://www.3djuegos.com/juegos/final-fantasy-xiv-online-a-realm-reborn/noticias/doja-cat-describe-a-square-enix-como-patetica-acusa-estafar-a-jugadores-timo-era-real-compania-final-fantasy-no-tenia-nada-que-ver",
-      "fuente": "3DJuegos",
+      "id": "1d787875fd",
+      "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+      "bajada": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la…",
+      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-28T14:46:51-03:00",
+      "categoria": "ia",
+      "publicado": "2026-12-28T14:00:47-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": "Doja Cat insultó a Square Enix tras perder su cuenta de Final Fantasy XIV. Luego reconoció que cayó en un phishing con un enlace falso, pidió disculpas y dio el tema por cerrado."
+      "resumen": "Satya Nadella publicó un ensayo en X que compara la IA con el Renacimiento. Pide medir su avance por el impacto en la vida real de las personas y no solo por los benchmarks."
     },
     {
       "id": "912eed3f63",
@@ -586,6 +571,19 @@
       "resumen": "El texto analiza el auge de los simuladores de oficios como la fontanería. Según un estudio, satisfacen la necesidad de autonomía y competencia sin el esfuerzo físico real."
     },
     {
+      "id": "79ca46efe4",
+      "titulo": "Doja Cat describe a Square Enix como \"patética\" y la acusa de estafar a los jugadores. El timo era real, pero la compañía de Final Fantasy no tenía nada que ver",
+      "bajada": "No todos los días vemos que una celebridad insulta a una compañía de videojuegos , pero esto es lo que ha pasado con Doja Cat y Square Enix debido a una estafa y un malentendido . Si bien es cierto…",
+      "url": "https://www.3djuegos.com/juegos/final-fantasy-xiv-online-a-realm-reborn/noticias/doja-cat-describe-a-square-enix-como-patetica-acusa-estafar-a-jugadores-timo-era-real-compania-final-fantasy-no-tenia-nada-que-ver",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-28T14:46:51-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Doja Cat insultó a Square Enix tras perder su cuenta de Final Fantasy XIV. Luego reconoció que cayó en un phishing con un enlace falso, pidió disculpas y dio el tema por cerrado."
+    },
+    {
       "id": "df724591da",
       "titulo": "BookedOS quiere arreglar Android en pantallas de tinta electrónica: un sistema basado en Android 17 y sin Google",
       "bajada": "Usar apps de Android pensadas para pantallas de móviles en un dispositivo de tinta electrónica implica ghosting , esas estelas del contenido anterior que permanecen en pantalla. Pues bien, BookedOS…",
@@ -600,13 +598,13 @@
     },
     {
       "id": "35306f27e3",
-      "titulo": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+      "titulo": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
       "bajada": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que…",
       "url": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-28T12:30:47-03:00",
+      "publicado": "2026-12-28T12:30:00-03:00",
       "puntaje": 46,
       "destacada": false,
       "resumen": "Muse habilitó cuentas de correo @muse.ai, que se piden desde el chat y no se pueden cambiar. Son para uso interno del agente y los nombres se agotarían pronto."
@@ -665,13 +663,13 @@
     },
     {
       "id": "02550a5bfb",
-      "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+      "titulo": "Claude le cerró las cuentas y quiso saber por qué. Dentro de la app había un vigilante del que nadie avisó",
       "bajada": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el…",
       "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-28T06:30:33-03:00",
+      "publicado": "2026-12-28T06:30:00-03:00",
       "puntaje": 37,
       "destacada": false,
       "resumen": "Un programador halló en Claude Desktop un módulo cifrado que analizaba su equipo. Anthropic dice que era una prueba antifraude ya desactivada, pero no aclara qué datos recibió."
