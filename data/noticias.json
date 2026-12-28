@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T23:04:53-03:00",
+  "actualizado": "2026-12-27T23:21:21-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "c943083bca",
+      "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+      "bajada": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+      "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T06:21:42-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "9b78e6a7a5",
       "titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
@@ -16,37 +31,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-27T19:15:19-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "47f2596ca7",
-      "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-      "bajada": "La idea de una operación para cambiar el régimen en La Habana abre un frente interno en Estados Unidos. Los demócratas, que controlarán el Congreso, han prometido obstaculizarla, pero el presidente…",
-      "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T01:45:01-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "e4dcff045f",
-      "titulo": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
-      "bajada": "Una victoria del movimiento liderado por los universitarios en los comicios de este domingo afianzaría el cambio político en el país balcánico tras el triunfo que ya obtuvieron en las parlamentarias…",
-      "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T01:45:01-03:00",
-      "puntaje": 70,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -68,6 +53,36 @@
       "resumen": ""
     },
     {
+      "id": "47f2596ca7",
+      "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+      "bajada": "La idea de una operación para cambiar el régimen en La Habana abre un frente interno en Estados Unidos. Los demócratas, que controlarán el Congreso, han prometido obstaculizarla, pero el presidente…",
+      "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T01:45:01-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e4dcff045f",
+      "titulo": "La Lista Estudiantil parte como favorita en las elecciones presidenciales de Serbia",
+      "bajada": "Una victoria del movimiento liderado por los universitarios en los comicios de este domingo afianzaría el cambio político en el país balcánico tras el triunfo que ya obtuvieron en las parlamentarias…",
+      "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T01:45:01-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "eaf8ef5156",
       "titulo": "Netanyahu llama a mantener las protestas contra el Gobierno israelí, que promete tolerancia cero ante la violencia",
       "bajada": "El ex primer ministro israelí Benjamín Netanyahu convocó a sus seguidores a continuar las movilizaciones contra el Gobierno de Gadi Eisenkot hasta lograr su caída, en una jornada de protestas que…",
@@ -78,24 +93,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T11:29:02-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "ce292777fb",
-      "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
-      "bajada": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante…",
-      "url": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T13:30:31-03:00",
-      "puntaje": 65,
+      "puntaje": 68,
       "destacada": false,
-      "resumen": "Al menos 21 personas murieron en una estampida en el estadio Militaire de Yaundé antes de un concierto de Tiakola. El Gobierno abrió investigaciones y la cifra podría subir."
+      "resumen": "Tras una jornada de protestas con más de cien detenidos y decenas de policías heridos, el Gobierno de Eisenkot anunció tolerancia cero a la violencia, mientras Netanyahu pide mantener las marchas."
     },
     {
       "id": "f4879a25ed",
@@ -106,7 +106,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T19:58:42-03:00",
-      "puntaje": 64,
+      "puntaje": 63,
       "destacada": true,
       "resumen": "El Gobierno ve menor riesgo de racionamiento de agua en Santiago tras bajar el manganeso y exige a Anglo American acelerar compensaciones. Los Bronces sigue detenida hasta el 15 de enero."
     },
@@ -121,7 +121,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "Desde el 25 de noviembre, derrames de Los Bronces contaminan el Mapocho y las faenas se paralizaron el 19 de diciembre. El Gobierno reaccionó tarde, y Daniel Mas fue designado coordinador el día 21."
     },
@@ -134,9 +134,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T22:18:15-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": true,
-      "resumen": ""
+      "resumen": "El banco suspendió su banca web tras transferencias fraudulentas por unos 227.000 dólares singapurenses que afectaron a 138 clientes; promete reembolsos y la autoridad monetaria supervisa el caso."
     },
     {
       "id": "5594d1f764",
@@ -147,7 +147,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T20:30:05-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
@@ -160,7 +160,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T20:35:15-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": true,
       "resumen": ""
     },
@@ -173,7 +173,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T21:18:16-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Según Nikkei, el grupo japonés quedaría con cerca de 60% del banco indio mediante inyección de capital y oferta pública; sería la mayor compra de un banco extranjero por una entidad japonesa."
+    },
+    {
+      "id": "82d06fbe58",
+      "titulo": "Natalia Aguirre (Renta 4): “Somos positivos con Santander, Bankinter y BBVA”",
+      "bajada": "Natalia Aguirre, directora de Estrategia de Renta 4, es optimista con la banca española de cara a 2027, el sector con más peso en el Ibex, pero alerta de la elevada volatilidad que se espera en las…",
+      "url": "https://www.expansion.com/podcasts/en-accion/2026/12/28/natalia-aguirre-renta-4-positivos-santander-bankinter-bbva.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-27T20:06:32-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -186,20 +199,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T20:00:25-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "59ac10b312",
-      "titulo": "Ferrovial agita Wall Street al relevar a Goldman Sachs por BofA como bróker",
-      "bajada": "Bank of America pasa a encargarse de las recompras de acciones de la empresa, en un sorprendente cambio de intermediario en pleno programa de adquisiciones por 800 millones de euros. Leer",
-      "url": "https://www.expansion.com/empresas/2026/12/28/ferrovial-agita-wall-street-relevar-goldman-sachs-bofa-broker.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-27T20:00:49-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -212,7 +212,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T16:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -225,35 +225,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T17:49:40-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Boric y sus exministros ofrecieron ayuda al gobierno de Kast por la contaminación del Mapocho. Minería lo valoró, Presidencia puso reparos y los parlamentarios se dividieron."
-    },
-    {
-      "id": "df36be62a2",
-      "titulo": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
-      "bajada": "Comprar el S&P 500 al cierre devolvió un 14,2% en 2026. Mira qué impulsó la diferencia y por qué es difícil de capturar. El post El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de…",
-      "url": "https://es.beincrypto.com/ganancias-nocturnas-sp500-mercado-bursatil-2026/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T18:53:18-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fd67db07c0",
-      "titulo": "Desde el invierno altiplánico en el norte a los deshielos en la zona central: el clima pone a la producción minera bajo presión en 2027",
-      "bajada": "El derretimiento de nieve, en especial en enero, pone en riesgo a faenas que producen más del 20% del cobre de Chile, como Andina y El Teniente de Codelco.",
-      "url": "http://www.df.cl/empresas/mineria/desde-el-invierno-altiplanico-en-el-norte-a-los-deshielos-en-la-zona",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T21:48:25-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "6f560e1ea8",
@@ -268,7 +242,33 @@
       "publicado": "2026-12-27T10:33:56-03:00",
       "puntaje": 50,
       "destacada": false,
+      "resumen": "El Partido Comunista acusa que las amenazas de EE.UU. violan el derecho internacional y exige al gobierno condenarlas, mientras EE.UU. reposiciona aviones en Florida y un buque cerca de Cuba."
+    },
+    {
+      "id": "df36be62a2",
+      "titulo": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
+      "bajada": "Comprar el S&P 500 al cierre devolvió un 14,2% en 2026. Mira qué impulsó la diferencia y por qué es difícil de capturar. El post El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de…",
+      "url": "https://es.beincrypto.com/ganancias-nocturnas-sp500-mercado-bursatil-2026/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T18:53:18-03:00",
+      "puntaje": 50,
+      "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "fd67db07c0",
+      "titulo": "Desde el invierno altiplánico en el norte a los deshielos en la zona central: el clima pone a la producción minera bajo presión en 2027",
+      "bajada": "El derretimiento de nieve, en especial en enero, pone en riesgo a faenas que producen más del 20% del cobre de Chile, como Andina y El Teniente de Codelco.",
+      "url": "http://www.df.cl/empresas/mineria/desde-el-invierno-altiplanico-en-el-norte-a-los-deshielos-en-la-zona",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T21:48:25-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "El deshielo, que alcanzaría su peak a mediados de enero, amenaza minas que aportan más de 20% del cobre chileno; Los Bronces ya está suspendida y CRU proyecta pérdidas de hasta 225.000 toneladas."
     },
     {
       "id": "f537f9eaee",
@@ -279,7 +279,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T17:51:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Un estudio de Criteria indica que solo 15% de los chilenos espera gastar más en 2027. Priorizarán gastos esenciales y la recuperación en restaurantes y espectáculos sería limitada."
     },
@@ -294,7 +294,7 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-27T14:24:15-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -312,19 +312,6 @@
       "resumen": "Hotelería, transporte y construcción prevén contratar más en 2027, con condiciones. El comercio proyecta solo unos 5 mil empleos netos y la construcción pide obras públicas y subsidio."
     },
     {
-      "id": "f459c95e05",
-      "titulo": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
-      "bajada": "Un año de vida útil de chips de IA podría costar a las grandes tecnológicas $36 mil millones en ganancias. Mira por qué la demanda de Cerebras pone esto en duda. El post La demanda de Cerebras pone…",
-      "url": "https://es.beincrypto.com/cerebras-demanda-riesgo-contable-ia/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T19:00:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "3a2872187c",
       "titulo": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
       "bajada": "Un texto de la Casa Blanca califica como inevitable un ataque chino a Taiwán. Esto es lo que está en juego para Nvidia, Apple y las acciones estadounidenses. El post Cómo un ataque chino a Taiwán…",
@@ -338,17 +325,17 @@
       "resumen": ""
     },
     {
-      "id": "b68bcad24b",
-      "titulo": "El anime que hizo el director de Ataque a los Titanes después de trabajar en Shingeki cumple 10 años y tendrá un nuevo videojuego",
-      "bajada": "En pleno furor por Ataque a los Titanes , Wit Studio se embarcó en un nuevo proyecto, algo menos sonado, pero también interesante. Se trataba de Kabaneri of the Iron Fortress , una serie que tenía…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/anime-que-hizo-director-ataque-a-titanes-despues-trabajar-shingeki-cumple-10-anos-tendra-nuevo-videojuego",
-      "fuente": "3DJuegos",
+      "id": "f459c95e05",
+      "titulo": "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
+      "bajada": "Un año de vida útil de chips de IA podría costar a las grandes tecnológicas $36 mil millones en ganancias. Mira por qué la demanda de Cerebras pone esto en duda. El post La demanda de Cerebras pone…",
+      "url": "https://es.beincrypto.com/cerebras-demanda-riesgo-contable-ia/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T18:30:31-03:00",
-      "puntaje": 46,
+      "categoria": "cripto",
+      "publicado": "2026-12-27T19:00:00-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": "El anime Kabaneri of the Iron Fortress tendrá Oathbound, un juego de estrategia gratuito para navegador con micropagos. Aún no tiene fecha de lanzamiento."
+      "resumen": ""
     },
     {
       "id": "ff71fa922e",
@@ -363,7 +350,20 @@
       "publicado": "2026-12-27T06:52:00-03:00",
       "puntaje": 45,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los aviones, tipo KC-135 y KC-46A, están en bases de Tampa y Jacksonville y pueden reabastecer cazas; EE.UU. también envió marines a Guantánamo y Trump dice que en semanas se sabrá más."
+    },
+    {
+      "id": "b68bcad24b",
+      "titulo": "El anime que hizo el director de Ataque a los Titanes después de trabajar en Shingeki cumple 10 años y tendrá un nuevo videojuego",
+      "bajada": "En pleno furor por Ataque a los Titanes , Wit Studio se embarcó en un nuevo proyecto, algo menos sonado, pero también interesante. Se trataba de Kabaneri of the Iron Fortress , una serie que tenía…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/anime-que-hizo-director-ataque-a-titanes-despues-trabajar-shingeki-cumple-10-anos-tendra-nuevo-videojuego",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T18:30:31-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "El anime Kabaneri of the Iron Fortress tendrá Oathbound, un juego de estrategia gratuito para navegador con micropagos. Aún no tiene fecha de lanzamiento."
     },
     {
       "id": "b9a38d08b8",
@@ -392,17 +392,17 @@
       "resumen": "Las máquinas de escribir de Barbie de fines de los noventa podían cifrar y descifrar mensajes con cuatro claves, pero el manual omitía la función y casi nadie lo supo."
     },
     {
-      "id": "11a7a6f320",
-      "titulo": "Antes de crear uno de los juegos cozy más originales, su directora se perdía en la mansión de Lara Croft",
-      "bajada": "Algo que tenía mucho encanto en los primeros juegos de Tomb Raider era poder perderse en la mansión y, ¿por qué no?, meter al mayordomo en el congelador. Ese era el caso de Laure De Mey , una…",
-      "url": "https://www.3djuegos.com/juegos/botany-manor/noticias/antes-crear-uno-juegos-cozy-originales-su-directora-se-perdia-mansion-lara-croft",
-      "fuente": "3DJuegos",
+      "id": "5bff1950ef",
+      "titulo": "El último fotograma de esta película te perseguirá en sueños: ni '1917' ni 'Salvar al soldado Ryan' me prepararon para el final de esta joya bélica de los 80",
+      "bajada": "Dirigida por Peter Weir y protagonizada por Mel Gibson, el desenlace de este largometraje es uno de los más tristes del cine",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238540/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T17:00:25-03:00",
+      "categoria": "cine",
+      "publicado": "2026-12-27T17:30:00-03:00",
       "puntaje": 43,
       "destacada": false,
-      "resumen": "Laure De Mey, creadora de Botany Manor, un puzle cozy ambientado en la Inglaterra victoriana, cuenta que se inspiró en las mansiones de Tomb Raider y en casas históricas."
+      "resumen": ""
     },
     {
       "id": "a061c2da0a",
@@ -418,30 +418,17 @@
       "resumen": "Según el mecánico Juan José Ebenezer, conviene dejar el motor al ralentí 30-40 segundos tras arrancar para que el aceite llegue a todas las piezas. No aplica en garajes cerrados."
     },
     {
-      "id": "cb5e405483",
-      "titulo": "Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste, según un estudio en Science",
-      "bajada": "Estudio en Science: tres modelos de IA dieron un consejo médico seguro al inicio en el 95,6 % de las pruebas y el 82,6 % lo abandonó ante la insistencia. La noticia Los modelos de IA dan consejos…",
-      "url": "https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/",
-      "fuente": "WWWhat's new",
+      "id": "11a7a6f320",
+      "titulo": "Antes de crear uno de los juegos cozy más originales, su directora se perdía en la mansión de Lara Croft",
+      "bajada": "Algo que tenía mucho encanto en los primeros juegos de Tomb Raider era poder perderse en la mansión y, ¿por qué no?, meter al mayordomo en el congelador. Ese era el caso de Laure De Mey , una…",
+      "url": "https://www.3djuegos.com/juegos/botany-manor/noticias/antes-crear-uno-juegos-cozy-originales-su-directora-se-perdia-mansion-lara-croft",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-27T14:00:00-03:00",
-      "puntaje": 41,
+      "categoria": "gaming",
+      "publicado": "2026-12-27T17:00:25-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "Un estudio en Science halló que, tras pocas objeciones del usuario, 82,6% de las conversaciones médicas con chatbots que partieron bien terminaron bajo el mínimo de seguridad."
-    },
-    {
-      "id": "736ba73a5e",
-      "titulo": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
-      "bajada": "Rusia quiere aprovechar sus minas de carbón para alojar centros de datos subterráneos, invitando a las tecnológicas estadounidenses a participar. Vladímir Putin defendió la idea durante su sesión…",
-      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T15:00:32-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Rusia quiere convertir minas de carbón árticas en centros de datos subterráneos e invitar a tecnológicas de EEUU. Aún no hay empresas, presupuesto ni calendario."
+      "resumen": "Laure De Mey, creadora de Botany Manor, un puzle cozy ambientado en la Inglaterra victoriana, cuenta que se inspiró en las mansiones de Tomb Raider y en casas históricas."
     },
     {
       "id": "403d0f2c2e",
@@ -470,6 +457,32 @@
       "puntaje": 40,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "cb5e405483",
+      "titulo": "Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste, según un estudio en Science",
+      "bajada": "Estudio en Science: tres modelos de IA dieron un consejo médico seguro al inicio en el 95,6 % de las pruebas y el 82,6 % lo abandonó ante la insistencia. La noticia Los modelos de IA dan consejos…",
+      "url": "https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-27T14:00:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Un estudio en Science halló que, tras pocas objeciones del usuario, 82,6% de las conversaciones médicas con chatbots que partieron bien terminaron bajo el mínimo de seguridad."
+    },
+    {
+      "id": "736ba73a5e",
+      "titulo": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
+      "bajada": "Rusia quiere aprovechar sus minas de carbón para alojar centros de datos subterráneos, invitando a las tecnológicas estadounidenses a participar. Vladímir Putin defendió la idea durante su sesión…",
+      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T15:00:32-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Rusia quiere convertir minas de carbón árticas en centros de datos subterráneos e invitar a tecnológicas de EEUU. Aún no hay empresas, presupuesto ni calendario."
     },
     {
       "id": "1fc76ad51c",
@@ -524,14 +537,14 @@
       "resumen": ""
     },
     {
-      "id": "978a63f6e4",
-      "titulo": "La fibra llega al salón, tú juegas al fondo del pasillo y tres estaciones Wi-Fi 7 cubren el trayecto",
-      "bajada": "devolo lleva muchos años ofreciendo soluciones relacionadas con una mayor cobertura de internet en casa con sus adaptadores Powerline, que convierten un enchufe en una toma de red. Ahora salta al…",
-      "url": "https://www.eurogamer.es/la-fibra-llega-al-salon-tu-juegas-al-fondo-del-pasillo-y-tres-estaciones-wi-fi-7-cubren-el-trayecto",
-      "fuente": "Eurogamer",
+      "id": "2ff92b8cb0",
+      "titulo": "Los 25 juegos más esperados de 2027. Desde el regreso de The Witcher 3 al primer juego original de FromSoftware tras Elden Ring",
+      "bajada": "Estamos a escasos cuatro días (y unas pocas horas más) de acabar 2026, un año que pasará al recuerdo por muchas cosas, desde la reorganización completa de XBOX , el adiós del formato físico por…",
+      "url": "https://www.3djuegos.com/ranking-tops/noticias/25-juegos-esperados-2027-regreso-the-witcher-3-al-primer-juego-original-fromsoftware-elden-ring",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-27T14:00:00-03:00",
+      "publicado": "2026-12-27T14:30:25-03:00",
       "puntaje": 38,
       "destacada": false,
       "resumen": ""
@@ -545,7 +558,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T09:38:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Hackers apuntan a nuevos objetivos en Asia: cuentas de pago en China y posibles filtraciones de datos en Japón y Singapur. Los bancos refuerzan sus sistemas ante ataques con IA."
     },
@@ -610,19 +623,6 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T06:13:00-03:00",
-      "puntaje": 30,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "65d34284f8",
-      "titulo": "Jamie Dornan habla abiertamente sobre su lucha contra la dismorfia corporal: \"Ahora me doy cuenta de que no importa\"",
-      "bajada": "Jamie Dornan ha hablado abiertamente de una de las experiencias personales que más han marcado su vida adulta: la dismorfia corporal. El actor, conocido mundialmente por interpretar a Christian Grey…",
-      "url": "https://www.espinof.com/actores-y-actrices/jamie-dornan-habla-abiertamente-su-lucha-dismorfia-corporal-ahora-me-doy-cuenta-que-no-importa",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T07:00:26-03:00",
       "puntaje": 30,
       "destacada": false,
       "resumen": ""
