@@ -1,24 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-27T23:21:21-03:00",
+  "actualizado": "2026-12-28T00:21:27-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "c943083bca",
-      "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-      "bajada": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
-      "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-27T06:21:42-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "9b78e6a7a5",
       "titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
@@ -31,7 +16,22 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-27T19:15:19-03:00",
-      "puntaje": 72,
+      "puntaje": 77,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c943083bca",
+      "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+      "bajada": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+      "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-27T06:21:42-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -48,7 +48,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T08:57:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -63,7 +63,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T01:45:01-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -78,7 +78,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T01:45:01-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -93,9 +93,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-27T11:29:02-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": false,
       "resumen": "Tras una jornada de protestas con más de cien detenidos y decenas de policías heridos, el Gobierno de Eisenkot anunció tolerancia cero a la violencia, mientras Netanyahu pide mantener las marchas."
+    },
+    {
+      "id": "f80b52f4aa",
+      "titulo": "FaceStealer: el robo de criptomonedas con videollamadas falsas y caras robadas que el FBI atribuye a hackers norcoreanos",
+      "bajada": "El FBI atribuye a hackers norcoreanos el robo de más de 400 millones de dólares con FaceStealer: videollamadas con vídeos reales de otras víctimas e IA. La noticia FaceStealer: el robo de…",
+      "url": "https://wwwhatsnew.com/2026/12/28/facestealer-hackers-norcoreanos-videollamadas-falsas-criptomonedas-ia/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-28T00:00:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "f4879a25ed",
@@ -106,7 +119,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T19:58:42-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "El Gobierno ve menor riesgo de racionamiento de agua en Santiago tras bajar el manganeso y exige a Anglo American acelerar compensaciones. Los Bronces sigue detenida hasta el 15 de enero."
     },
@@ -121,7 +134,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T06:00:00-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": true,
       "resumen": "Desde el 25 de noviembre, derrames de Los Bronces contaminan el Mapocho y las faenas se paralizaron el 19 de diciembre. El Gobierno reaccionó tarde, y Daniel Mas fue designado coordinador el día 21."
     },
@@ -134,7 +147,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T22:18:15-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": true,
       "resumen": "El banco suspendió su banca web tras transferencias fraudulentas por unos 227.000 dólares singapurenses que afectaron a 138 clientes; promete reembolsos y la autoridad monetaria supervisa el caso."
     },
@@ -147,7 +160,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T20:30:05-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": true,
       "resumen": ""
     },
@@ -160,8 +173,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T20:35:15-03:00",
-      "puntaje": 56,
-      "destacada": true,
+      "puntaje": 53,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -173,22 +186,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T21:18:16-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Según Nikkei, el grupo japonés quedaría con cerca de 60% del banco indio mediante inyección de capital y oferta pública; sería la mayor compra de un banco extranjero por una entidad japonesa."
-    },
-    {
-      "id": "82d06fbe58",
-      "titulo": "Natalia Aguirre (Renta 4): “Somos positivos con Santander, Bankinter y BBVA”",
-      "bajada": "Natalia Aguirre, directora de Estrategia de Renta 4, es optimista con la banca española de cara a 2027, el sector con más peso en el Ibex, pero alerta de la elevada volatilidad que se espera en las…",
-      "url": "https://www.expansion.com/podcasts/en-accion/2026/12/28/natalia-aguirre-renta-4-positivos-santander-bankinter-bbva.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-27T20:06:32-03:00",
       "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según Nikkei, el grupo japonés quedaría con cerca de 60% del banco indio mediante inyección de capital y oferta pública; sería la mayor compra de un banco extranjero por una entidad japonesa."
     },
     {
       "id": "eb06357583",
@@ -199,35 +199,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-27T20:00:25-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "37e01ac453",
-      "titulo": "SK hynix acaba de reforzar su liderazgo en memoria IA. ¿Es una acción para comprar?",
-      "bajada": "Las acciones de SK hynix cotizan a la mitad de su precio objetivo promedio. Mira por qué los analistas recomiendan comprar y por qué Samsung aún podría adelantarse. El post SK hynix acaba de…",
-      "url": "https://es.beincrypto.com/liderazgo-memoria-ai-sk-hynix-acciones/",
-      "fuente": "BeInCrypto",
+      "id": "59ac10b312",
+      "titulo": "Ferrovial agita Wall Street al relevar a Goldman Sachs por BofA como bróker",
+      "bajada": "Bank of America pasa a encargarse de las recompras de acciones de la empresa, en un sorprendente cambio de intermediario en pleno programa de adquisiciones por 800 millones de euros. Leer",
+      "url": "https://www.expansion.com/empresas/2026/12/28/ferrovial-agita-wall-street-relevar-goldman-sachs-bofa-broker.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-27T16:00:00-03:00",
-      "puntaje": 51,
+      "categoria": "acciones",
+      "publicado": "2026-12-27T20:00:49-03:00",
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "687d347a77",
-      "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
-      "bajada": "El ofrecimiento del frenteamplista y de su antiguo equipo fue valorado por algunos actores políticos y cuestionado por otros. \"Que bueno que sin importar el color político estemos buscando aportar…",
-      "url": "https://www.latercera.com/politica/noticia/propuesta-de-boric-para-contener-emergencia-del-mapocho-abre-nuevas-divisiones-entre-oficialismo-y-oposicion/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-27T17:49:40-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Boric y sus exministros ofrecieron ayuda al gobierno de Kast por la contaminación del Mapocho. Minería lo valoró, Presidencia puso reparos y los parlamentarios se dividieron."
     },
     {
       "id": "6f560e1ea8",
@@ -240,48 +227,35 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T10:33:56-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "El Partido Comunista acusa que las amenazas de EE.UU. violan el derecho internacional y exige al gobierno condenarlas, mientras EE.UU. reposiciona aviones en Florida y un buque cerca de Cuba."
     },
     {
-      "id": "df36be62a2",
-      "titulo": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
-      "bajada": "Comprar el S&P 500 al cierre devolvió un 14,2% en 2026. Mira qué impulsó la diferencia y por qué es difícil de capturar. El post El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de…",
-      "url": "https://es.beincrypto.com/ganancias-nocturnas-sp500-mercado-bursatil-2026/",
+      "id": "37e01ac453",
+      "titulo": "SK hynix acaba de reforzar su liderazgo en memoria IA. ¿Es una acción para comprar?",
+      "bajada": "Las acciones de SK hynix cotizan a la mitad de su precio objetivo promedio. Mira por qué los analistas recomiendan comprar y por qué Samsung aún podría adelantarse. El post SK hynix acaba de…",
+      "url": "https://es.beincrypto.com/liderazgo-memoria-ai-sk-hynix-acciones/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-27T18:53:18-03:00",
-      "puntaje": 50,
+      "publicado": "2026-12-27T16:00:00-03:00",
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "fd67db07c0",
-      "titulo": "Desde el invierno altiplánico en el norte a los deshielos en la zona central: el clima pone a la producción minera bajo presión en 2027",
-      "bajada": "El derretimiento de nieve, en especial en enero, pone en riesgo a faenas que producen más del 20% del cobre de Chile, como Andina y El Teniente de Codelco.",
-      "url": "http://www.df.cl/empresas/mineria/desde-el-invierno-altiplanico-en-el-norte-a-los-deshielos-en-la-zona",
-      "fuente": "Diario Financiero",
+      "id": "687d347a77",
+      "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
+      "bajada": "El ofrecimiento del frenteamplista y de su antiguo equipo fue valorado por algunos actores políticos y cuestionado por otros. \"Que bueno que sin importar el color político estemos buscando aportar…",
+      "url": "https://www.latercera.com/politica/noticia/propuesta-de-boric-para-contener-emergencia-del-mapocho-abre-nuevas-divisiones-entre-oficialismo-y-oposicion/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T21:48:25-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El deshielo, que alcanzaría su peak a mediados de enero, amenaza minas que aportan más de 20% del cobre chileno; Los Bronces ya está suspendida y CRU proyecta pérdidas de hasta 225.000 toneladas."
-    },
-    {
-      "id": "f537f9eaee",
-      "titulo": "¿Quedará atrás el ajuste del bolsillo? Los gastos que los chilenos esperan recuperar",
-      "bajada": "Un estudio de Criteria señaló que solo un 15% tiene expectativas de consumir más en los 12 meses venideros y revertir los recortes que realizó durante este año. Lo esencial es poder destinar…",
-      "url": "http://www.df.cl/economia-y-politica/macro/quedara-atras-el-ajuste-del-bolsillo-los-gastos-que-los-chilenos-esperan",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-27T17:51:00-03:00",
+      "categoria": "politica_chile",
+      "publicado": "2026-12-27T17:49:40-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": "Un estudio de Criteria indica que solo 15% de los chilenos espera gastar más en 2027. Priorizarán gastos esenciales y la recuperación en restaurantes y espectáculos sería limitada."
+      "resumen": "Boric y sus exministros ofrecieron ayuda al gobierno de Kast por la contaminación del Mapocho. Minería lo valoró, Presidencia puso reparos y los parlamentarios se dividieron."
     },
     {
       "id": "112b7634fa",
@@ -294,9 +268,48 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-27T14:24:15-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "f537f9eaee",
+      "titulo": "¿Quedará atrás el ajuste del bolsillo? Los gastos que los chilenos esperan recuperar",
+      "bajada": "Un estudio de Criteria señaló que solo un 15% tiene expectativas de consumir más en los 12 meses venideros y revertir los recortes que realizó durante este año. Lo esencial es poder destinar…",
+      "url": "http://www.df.cl/economia-y-politica/macro/quedara-atras-el-ajuste-del-bolsillo-los-gastos-que-los-chilenos-esperan",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T17:51:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Un estudio de Criteria indica que solo 15% de los chilenos espera gastar más en 2027. Priorizarán gastos esenciales y la recuperación en restaurantes y espectáculos sería limitada."
+    },
+    {
+      "id": "df36be62a2",
+      "titulo": "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía",
+      "bajada": "Comprar el S&P 500 al cierre devolvió un 14,2% en 2026. Mira qué impulsó la diferencia y por qué es difícil de capturar. El post El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de…",
+      "url": "https://es.beincrypto.com/ganancias-nocturnas-sp500-mercado-bursatil-2026/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-27T18:53:18-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fd67db07c0",
+      "titulo": "Desde el invierno altiplánico en el norte a los deshielos en la zona central: el clima pone a la producción minera bajo presión en 2027",
+      "bajada": "El derretimiento de nieve, en especial en enero, pone en riesgo a faenas que producen más del 20% del cobre de Chile, como Andina y El Teniente de Codelco.",
+      "url": "http://www.df.cl/empresas/mineria/desde-el-invierno-altiplanico-en-el-norte-a-los-deshielos-en-la-zona",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-27T21:48:25-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "El deshielo, que alcanzaría su peak a mediados de enero, amenaza minas que aportan más de 20% del cobre chileno; Los Bronces ya está suspendida y CRU proyecta pérdidas de hasta 225.000 toneladas."
     },
     {
       "id": "d002e08ba8",
@@ -307,7 +320,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-27T17:11:08-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Hotelería, transporte y construcción prevén contratar más en 2027, con condiciones. El comercio proyecta solo unos 5 mil empleos netos y la construcción pide obras públicas y subsidio."
     },
@@ -320,7 +333,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T18:45:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -333,9 +346,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-27T19:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "b68bcad24b",
+      "titulo": "El anime que hizo el director de Ataque a los Titanes después de trabajar en Shingeki cumple 10 años y tendrá un nuevo videojuego",
+      "bajada": "En pleno furor por Ataque a los Titanes , Wit Studio se embarcó en un nuevo proyecto, algo menos sonado, pero también interesante. Se trataba de Kabaneri of the Iron Fortress , una serie que tenía…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/anime-que-hizo-director-ataque-a-titanes-despues-trabajar-shingeki-cumple-10-anos-tendra-nuevo-videojuego",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-27T18:30:31-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "El anime Kabaneri of the Iron Fortress tendrá Oathbound, un juego de estrategia gratuito para navegador con micropagos. Aún no tiene fecha de lanzamiento."
     },
     {
       "id": "ff71fa922e",
@@ -348,22 +374,9 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T06:52:00-03:00",
-      "puntaje": 45,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Los aviones, tipo KC-135 y KC-46A, están en bases de Tampa y Jacksonville y pueden reabastecer cazas; EE.UU. también envió marines a Guantánamo y Trump dice que en semanas se sabrá más."
-    },
-    {
-      "id": "b68bcad24b",
-      "titulo": "El anime que hizo el director de Ataque a los Titanes después de trabajar en Shingeki cumple 10 años y tendrá un nuevo videojuego",
-      "bajada": "En pleno furor por Ataque a los Titanes , Wit Studio se embarcó en un nuevo proyecto, algo menos sonado, pero también interesante. Se trataba de Kabaneri of the Iron Fortress , una serie que tenía…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/anime-que-hizo-director-ataque-a-titanes-despues-trabajar-shingeki-cumple-10-anos-tendra-nuevo-videojuego",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-27T18:30:31-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "El anime Kabaneri of the Iron Fortress tendrá Oathbound, un juego de estrategia gratuito para navegador con micropagos. Aún no tiene fecha de lanzamiento."
     },
     {
       "id": "b9a38d08b8",
@@ -374,7 +387,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-27T13:00:11-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El Frente Amplio rechazó las amenazas de EE.UU. contra Cuba y llamó a las fuerzas progresistas a dar solidaridad política y humanitaria, ante buques y aviones militares cerca de la isla."
     },
@@ -387,7 +400,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T17:00:25-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Las máquinas de escribir de Barbie de fines de los noventa podían cifrar y descifrar mensajes con cuatro claves, pero el manual omitía la función y casi nadie lo supo."
     },
@@ -400,9 +413,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T17:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Gallipoli (1982), de Peter Weir con Mel Gibson, sigue a dos amigos australianos en la Primera Guerra Mundial. Su final, con un mensajero que llega tarde, es de los más tristes del cine."
     },
     {
       "id": "a061c2da0a",
@@ -413,7 +426,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T16:00:26-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Según el mecánico Juan José Ebenezer, conviene dejar el motor al ralentí 30-40 segundos tras arrancar para que el aceite llegue a todas las piezas. No aplica en garajes cerrados."
     },
@@ -426,22 +439,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T17:00:25-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Laure De Mey, creadora de Botany Manor, un puzle cozy ambientado en la Inglaterra victoriana, cuenta que se inspiró en las mansiones de Tomb Raider y en casas históricas."
-    },
-    {
-      "id": "403d0f2c2e",
-      "titulo": "Hoy en 'streaming': una película tan entretenida como perturbadora que se siente como un puñetazo en las tripas",
-      "bajada": "Fue la ganadora del máximo premio en el Festival de Cine Fantástico de Sitges en 2023 y merece la pena echarle un vistazo",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238444/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-27T16:30:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Terror argentino de Demián Rugna: un vecino poseído por un demonio desata una epidemia de posesiones en un pueblo rural. Ya está en Prime Video."
     },
     {
       "id": "0025ff1dc1",
@@ -454,7 +454,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T01:30:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
@@ -467,7 +467,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-27T14:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Un estudio en Science halló que, tras pocas objeciones del usuario, 82,6% de las conversaciones médicas con chatbots que partieron bien terminaron bajo el mínimo de seguridad."
     },
@@ -480,9 +480,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-27T15:00:32-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Rusia quiere convertir minas de carbón árticas en centros de datos subterráneos e invitar a tecnológicas de EEUU. Aún no hay empresas, presupuesto ni calendario."
+    },
+    {
+      "id": "403d0f2c2e",
+      "titulo": "Hoy en 'streaming': una película tan entretenida como perturbadora que se siente como un puñetazo en las tripas",
+      "bajada": "Fue la ganadora del máximo premio en el Festival de Cine Fantástico de Sitges en 2023 y merece la pena echarle un vistazo",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238444/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-27T16:30:00-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "Terror argentino de Demián Rugna: un vecino poseído por un demonio desata una epidemia de posesiones en un pueblo rural. Ya está en Prime Video."
+    },
+    {
+      "id": "25a39d47a4",
+      "titulo": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
+      "bajada": "Tienes abiertas quince pestañas en el navegador, Slack parpadea en una esquina, contestas un WhatsApp mientras escuchas un pódcast y, en teoría, estás terminando un informe. La escena es tan…",
+      "url": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-27T14:00:28-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Estudios desde 2001 muestran que la multitarea es un cambio constante de atención con costo cognitivo, que crece con la complejidad de las tareas y genera más estrés y frustración."
     },
     {
       "id": "1fc76ad51c",
@@ -493,7 +519,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T15:30:30-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El juego de Kuzco para PS1 (2000), de Argonaut Games, el estudio de Croc, es recordado con cariño, pero vendió poco y la compañía debió advertir de peores resultados."
     },
@@ -506,22 +532,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T15:35:44-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Pese a lanzamientos como GTA 6, 2026 ha sido de los peores años para quienes trabajan en la industria: miles de despidos, 45 estudios cerrados y malas previsiones para 2027."
-    },
-    {
-      "id": "25a39d47a4",
-      "titulo": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
-      "bajada": "Tienes abiertas quince pestañas en el navegador, Slack parpadea en una esquina, contestas un WhatsApp mientras escuchas un pódcast y, en teoría, estás terminando un informe. La escena es tan…",
-      "url": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-27T14:00:28-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Estudios desde 2001 muestran que la multitarea es un cambio constante de atención con costo cognitivo, que crece con la complejidad de las tareas y genera más estrés y frustración."
     },
     {
       "id": "b7e257371d",
@@ -532,7 +545,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T11:10:20-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -545,9 +558,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-27T14:30:25-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Ranking de los 25 juegos más esperados de 2027. Lidera el remake de Resident Evil Code Veronica; siguen Kingdom Hearts IV, Pokémon Viento y Oleaje y la expansión Songs of the Past de The Witcher 3."
     },
     {
       "id": "bd2c638de0",
@@ -571,7 +584,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T07:00:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "Desde 2027, las transferencias entre cuentas propias quedarán exentas del 4x1.000 aunque sean de distintos bancos. A diferencia de 2022, cada entidad verificará al titular."
     },
@@ -584,7 +597,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-27T11:50:07-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": "Richard Bremmer interpretó a Voldemort en la primera película, pero sus escenas se cortaron por ser muy aterradoras. Dice que no le extrañó el reemplazo por Ralph Fiennes, un actor más conocido."
     },
@@ -602,28 +615,28 @@
       "resumen": ""
     },
     {
-      "id": "130da06799",
-      "titulo": "La traumática experiencia de las protagonistas de 'La vida de Adèle': \"Es increíble que nadie dijera nada. Nunca hubo nadie que nos protegiera, ni siquiera un productor\"",
-      "bajada": "Léa Seydoux y Adèle Exarchopoulos tuvieron que soportar grandes presiones del director Abdellatif Kechiche durante el rodaje de 'La vida de Adèle'.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74710335/lea-seydoux-adele-exarchopoulos-la-vida-de-adele-pelicula-traumatica-experiencia/",
+      "id": "46b69425cf",
+      "titulo": "Olivia Wilde, actriz y directora: \"Hay una costumbre muy conocida en este negocio de tener miedo a los personajes femeninos poco agradables\"",
+      "bajada": "La actriz y directora de 'La invitación' denuncia la presión de los estudios para que sus protagonistas femeninas resulten siempre simpáticas.",
+      "url": "https://www.fotogramas.es/noticias-cine/a74749009/olivia-wilde-actriz-directora-costumbre-miedo-personajes-femeninos/",
       "fuente": "Fotogramas",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-27T06:10:00-03:00",
+      "publicado": "2026-12-27T07:11:00-03:00",
       "puntaje": 30,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "429a205485",
-      "titulo": "Clint Eastwood, sobre su estancia en Almería: \"Nos colamos en el jardín de una casa privada para talar un árbol y el vecino nos pilló in fraganti\"",
-      "bajada": "El actor y director de cine, recientemente fallecido, explicó a través de una divertida anécdota de rodaje cómo era trabajar bajos las órdenes de un genio creativo como Sergio Leone.",
-      "url": "https://www.fotogramas.es/noticias-cine/a71215550/clint-eastwood-actor-almeria-por-un-punado-de-dolares-pelicula-rodaje-sergio-leone-talar-arbol-vecino-pillado-anecdota-curiosidad/",
+      "id": "060814d691",
+      "titulo": "Brad Pitt, sobre el actor al que jamás le pediría un favor: \"Le quiero mucho, pero no va a sacarme de ningún apuro\"",
+      "bajada": "El actor acaba de presentar 'Las nuevas desventuras de Cliff Booth', una secuela de 'Érase una vez en... Hollywood', filme por el que ganó su único Oscar.",
+      "url": "https://www.fotogramas.es/noticias-cine/a74732757/brad-pitt-actor-jamas-pediria-favor-shia-labeouf/",
       "fuente": "Fotogramas",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-27T06:13:00-03:00",
-      "puntaje": 30,
+      "publicado": "2026-12-27T05:09:00-03:00",
+      "puntaje": 29,
       "destacada": false,
       "resumen": ""
     }
