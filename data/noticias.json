@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-28T20:21:28-03:00",
-  "minutos_lectura": 4,
+  "actualizado": "2026-12-28T21:21:22-03:00",
+  "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -12,51 +12,63 @@
       "fuente": "BBC Mundo",
       "otras_fuentes": [
         "El País América",
-        "France 24",
         "Bloomberg Línea",
-        "La Tercera",
+        "France 24",
         "DW Español"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T07:42:04-03:00",
-      "puntaje": 98,
+      "puntaje": 97,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "a908e42e91",
-      "titulo": "¿Es creíble presentar a Cuba como una amenaza militar para EE. UU.?",
-      "bajada": "La Administración de Donald Trump ofreció pocos elementos para respaldar su afirmación de que los drones de Cuba constituyen una amenaza específica para la seguridad estadounidense, tanto por vía…",
-      "url": "https://www.france24.com/es/video/20261228-es-cre%C3%ADble-presentar-a-cuba-como-una-amenaza-militar-para-ee-uu",
-      "fuente": "France 24",
+      "id": "2819c5d699",
+      "titulo": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+      "bajada": "Milei retuitea un mensaje que apoya la acción militar como necesaria “para la protección del continente”. Lula lo considera “una flagrante violación del derecho internacional”",
+      "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "El País América",
-        "BBC Mundo",
         "La Tercera",
         "Diario Financiero",
-        "Ex-Ante",
         "DW Español"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-28T09:27:54-03:00",
-      "puntaje": 95,
-      "destacada": true,
-      "resumen": "EE.UU. atacó Cuba alegando que sus drones amenazan su seguridad, con pocas pruebas. Es el choque más directo entre ambos países desde Bahía de Cochinos, en 1961."
-    },
-    {
-      "id": "bca7a8acdc",
-      "titulo": "Trump dice que no firmará ley de control de chips que rechaza China",
-      "bajada": "A criterio del presidente estadounidense la ley “no es necesaria y perjudica gravemente\" la relación de Estados Unidos con China.",
-      "url": "https://www.dw.com/es/trump-dice-que-no-firmará-ley-de-control-de-chips-que-rechaza-china/a-80302350?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-27T21:12:00-03:00",
-      "puntaje": 72,
+      "publicado": "2026-12-28T09:36:05-03:00",
+      "puntaje": 78,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "1190ed71f2",
+      "titulo": "Los mapas y gráficos clave del ataque de EE UU contra los presuntos drones en Cuba",
+      "bajada": "Donald Trump ha asegurado este lunes que las fuerzas estadounidenses han bombardeado un arsenal de drones en el puerto de La Habana",
+      "url": "https://elpais.com/internacional/2026-12-28/los-mapas-del-ataque-de-ee-uu-contra-los-presuntos-drones-en-cuba.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-28T09:33:06-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "64bec7be85",
+      "titulo": "Tribunal Constitucional rechaza requerimiento de parlamentarios y alcaldes y da luz verde a ordenanza de construcción",
+      "bajada": "Los distintos actores de la industria de la construcción celebraron la decisión del TC. Sin embargo, la diputada Gazmuri, una de las impulsoras del requerimiento, adelantó que buscarán \"alternativas…",
+      "url": "https://www.latercera.com/pulso/noticia/luz-verde-para-la-ordenanza-de-construccion-tribunal-constitucional-rechaza-el-requerimiento-de-parlamentarios/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-28T18:10:46-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "El TC rechazó el requerimiento contra el decreto del Minvu que modifica la Ordenanza General de Urbanismo. Gremios celebran; la oposición dice que buscará otras vías jurídicas."
     },
     {
       "id": "0c35dc9d74",
@@ -72,9 +84,22 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-27T23:48:00-03:00",
-      "puntaje": 71,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "59d8ec16f6",
+      "titulo": "Paulina Núñez hace balance de su rol como presidenta del Senado: “Me voy con el deber cumplido”",
+      "bajada": "La senadora también deslizó la posibilidad de convertirse en candidata presidencial para las próximas elecciones, y además, hizo un balance del primer año de gobierno de Kast, destacando que, aunque…",
+      "url": "https://www.latercera.com/politica/noticia/paulina-nunez-hace-balance-de-su-rol-como-presidenta-del-senado-me-voy-con-el-deber-cumplido/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-28T12:20:59-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": "Paulina Núñez, a semanas de dejar la presidencia del Senado, dice irse con deber cumplido y no descarta postular de nuevo. Pidió que Los Bronces repare el daño al Mapocho antes de operar."
     },
     {
       "id": "6cc1068854",
@@ -87,39 +112,77 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T16:14:00-03:00",
-      "puntaje": 70,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "64bec7be85",
-      "titulo": "Tribunal Constitucional rechaza requerimiento de parlamentarios y alcaldes y da luz verde a ordenanza de construcción",
-      "bajada": "Los distintos actores de la industria de la construcción celebraron la decisión del TC. Sin embargo, la diputada Gazmuri, una de las impulsoras del requerimiento, adelantó que buscarán \"alternativas…",
-      "url": "https://www.latercera.com/pulso/noticia/luz-verde-para-la-ordenanza-de-construccion-tribunal-constitucional-rechaza-el-requerimiento-de-parlamentarios/",
+      "id": "0e55db9275",
+      "titulo": "Los Bronces: La Moneda apuesta a que crisis entre en fase de contención, pero nuevos vertimientos mantienen riesgos de contaminación",
+      "bajada": "Tras una primera semana marcada por problemas de coordinación y cuestionamientos a su gestión, el Ejecutivo busca consolidar un manejo de crisis más ordenada, con Daniel Mas a cargo de la vocería y…",
+      "url": "https://www.latercera.com/politica/noticia/los-bronces-la-moneda-apuesta-a-que-crisis-entre-fase-de-contencion-pero-nuevos-vertimientos-mantienen-riesgos-de-contaminacion/",
       "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T18:10:46-03:00",
-      "puntaje": 69,
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-28T20:35:10-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1b21ebaf65",
-      "titulo": "Grupo austriaco Plansee fracasa en toma de control de Molymet",
-      "bajada": "El grupo recibió aceptaciones y órdenes de venta por un total de 830.247 acciones de Molymet, representativas de aproximadamente el 0,62% del capital suscrito de la sociedad.",
-      "url": "https://www.latercera.com/pulso/noticia/grupo-austriaco-plansee-fracasa-en-toma-de-control-de-molymet/",
+      "id": "d0807e9185",
+      "titulo": "Consuelo Raby asume como presidenta interina del directorio de Enap tras polémica salida de Muga",
+      "bajada": "La estatal informó el cambio en un hecho esencial. La abogada, que integra el directorio desde marzo, reemplaza a Muga, a quien el Presidente Kast le pidió la renuncia por sumarse a la defensa del…",
+      "url": "https://www.latercera.com/pulso/noticia/consuelo-raby-presidenta-interina-del-directorio-de-enap-tras-salida-de-muga/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "Diario Financiero"
+        "Diario Financiero",
+        "Ex-Ante"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-28T11:22:10-03:00",
-      "puntaje": 68,
+      "publicado": "2026-12-28T11:24:50-03:00",
+      "puntaje": 64,
       "destacada": true,
-      "resumen": "Plansee buscaba 54,55% de Molymet y solo reunió unas 830 mil acciones (0,62%). Aun así la oferta se da por exitosa y el grupo queda con cerca de 31%."
+      "resumen": ""
+    },
+    {
+      "id": "3fd367e381",
+      "titulo": "TAG y peajes subirán 4,8% en 2027: se pone fin a tres años de desaceleración en sus reajustes tarifarios",
+      "bajada": "El incremento será de 1,4 puntos porcentuales superior al aplicado este año, en medio de las gestiones del gobierno para reducir el costo de las boletas.",
+      "url": "http://www.df.cl/empresas/industria/tag-y-peajes-subiran-4-8-en-2027-se-pone-fin-a-tres-anos-de",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-28T20:35:16-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9fac85aa2c",
+      "titulo": "Inmobiliarias ya comienzan a ver mayor demanda ante la entrada en vigencia de la exención del IVA",
+      "bajada": "Desde la CChC señalan que hay un \"renovado interés de las personas por cotizar viviendas aprovechando incentivos clave\". Aunque se ha visto una mejora en el nivel de stock en entrega inmediata…",
+      "url": "https://www.latercera.com/pulso/noticia/inmobiliarias-ya-comienzan-a-ver-mayor-demanda-ante-la-entrada-en-vigencia-de-la-exencion-del-iva/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-28T20:40:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "80223474ec",
+      "titulo": "Bernardita Piedrabuena y nueva norma de finanzas abiertas: “Va en contra del espíritu de la ley”",
+      "bajada": "Para la excomisionada de la CMF, las modificaciones introducidas por el regulado debilita el sistema y dificulta que nuevos actores puedan ofrecer productos competitivos. A su juicio, además, \"entra…",
+      "url": "https://www.latercera.com/pulso/noticia/bernardita-piedrabuena-y-nueva-norma-de-finanzas-abiertas-va-en-contra-del-espiritu-de-la-ley/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-28T20:40:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "0527f14068",
@@ -132,22 +195,9 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-28T11:42:49-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 62,
+      "destacada": false,
       "resumen": "Tras el ataque a Cuba, caen las acciones de cruceros y aerolíneas y suben las de defensa, como Lockheed Martin. La minera Sherritt también cae por su negocio en la isla."
-    },
-    {
-      "id": "80ff025d59",
-      "titulo": "Cuba y Venezuela: décadas de cooperación política y económica",
-      "bajada": "Unidos por afinidades políticas, Cuba y Venezuela mantienen una estrecha relación desde hace décadas. Tras la caída del bloque soviético, Cuba atravesó una profunda crisis económica durante los años…",
-      "url": "https://www.france24.com/es/video/20261228-cuba-y-venezuela-d%C3%A9cadas-de-cooperaci%C3%B3n-pol%C3%ADtica-y-econ%C3%B3mica",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-28T10:10:51-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "bca515e3a6",
@@ -160,9 +210,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T14:44:00-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "7f94dbd238",
+      "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
+      "bajada": "Anthropic se ha visto envuelta en una nueva polémica tras revelarse que las apps de escritorio de Claude recopilaban datos de los ordenadores en los que estaba instalada. Un módulo oculto llamado…",
+      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-28T14:03:19-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Anthropic desactivó Umber Finch, módulo oculto de las apps de escritorio de Claude acusado de ser spyware. La empresa dice que buscaba detectar granjas de cuentas y que no leía los chats."
     },
     {
       "id": "50a073afb0",
@@ -173,48 +238,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T19:06:46-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "5c9f160b80",
-      "titulo": "Gremio de apuestas online pide retomar proyecto de ley tras prohibición y gobierno confirma que seguirá su tramitación",
-      "bajada": "La agrupación, que reúne a Betano y otras cuatro plataformas, cuestionó que el tema se resolviera en la ley de reajuste del sector público y pidió aclarar qué ocurrirá con los saldos de los…",
-      "url": "http://www.df.cl/empresas/industria/gremio-de-apuestas-online-pide-retomar-proyecto-de-ley-tras-prohibicion-y",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T19:15:51-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "El gremio que agrupa a Betano y otras cuatro firmas critica la prohibición de apuestas online no autorizadas y pide retomar su proyecto. El Gobierno seguirá tramitándolo."
-    },
-    {
-      "id": "6704d7a68e",
-      "titulo": "El activo rol de asesor del senador Calisto contra el proyecto de ampliación del puerto de San Antonio",
-      "bajada": "Pablo Christie es un abogado con trayectoria en organizaciones ambientalistas y cercano al senador Miguel Ángel Calisto, a quien asesora en materias medioambientales. La reclamación… Lee la nota…",
-      "url": "https://www.ex-ante.cl/negocios/asesor-calisto-puerto-san-antonio-proyecto/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T19:07:56-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1589037f8f",
-      "titulo": "Gobierno define con alcaldes mecanismo para identificar a los agricultores afectados por emergencia ambiental",
-      "bajada": "El subsecretario de Agricultora, Francesco Venezian, indicó que la premura es sumar a los ediles de las distintas comunas rurales para poder ayudar a la complementación de agricultores afectados de…",
-      "url": "http://www.df.cl/empresas/medio-ambiente/gobierno-se-reune-con-alcaldes-de-zonas-afectas-por-emergencia-ambiental-y",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T19:10:25-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "Gobierno y alcaldes definen cómo identificar a agricultores afectados por la emergencia ambiental. Primera etapa con 29 casos; registro abierto hasta el 15 de enero."
+      "resumen": "La acción subió cerca de 3,8 % fuera de horario, hasta US$4,40, tras conocerse que Fairfax y Prem Watsa compraron unos 6,7 millones de títulos por unos US$29 millones desde mayo."
     },
     {
       "id": "896f4ef2a8",
@@ -225,7 +251,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T19:47:29-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "dc518ddbcf",
+      "titulo": "Los inversores en acciones de AMD podrían tener una alternativa mucho más barata en 2027",
+      "bajada": "La acción de AMD cuesta 28 veces el beneficio esperado y SK hynix cuesta 3. Mira por qué Wall Street duda de la acción de chips de IA más barata. El post Los inversores en acciones de AMD podrían…",
+      "url": "https://es.beincrypto.com/alternativa-a-las-acciones-de-amd-2027-jpmorgan-sk-hynix/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-28T14:59:32-03:00",
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -238,9 +277,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T19:32:32-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "S&P Dow Jones Indices anunció cambios: Axiom Solutions reemplaza a Aptiv en el S&P 500 tras la escisión de Flex, e IonQ pasa a integrar el MidCap 400 en lugar de Equitable Holdings."
     },
     {
       "id": "798f039a41",
@@ -251,7 +290,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T19:07:05-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -264,7 +303,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T13:30:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Los seis partidos de oposición respaldaron al gobernador Orrego en su ofensiva contra Anglo American por Los Bronces. Él los invitó a una cena; algunos lo proyectan como candidato presidencial."
     },
@@ -277,22 +316,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-28T18:37:42-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Trump dice que es una primera fase y da margen a la diplomacia. La Habana niega negociaciones, rompe relaciones con Washington y asegura que no atacará a EE.UU."
-    },
-    {
-      "id": "e7e2f9426f",
-      "titulo": "Ya es oficial. 'Harry Potter' supera a 'La casa del dragón' y consigue el mejor estreno de la historia de HBO Max con 46 millones de visualizaciones",
-      "bajada": "Todo apuntaba a que la serie de 'Harry Potter' iba a arrasar en audiencias, pero seguramente nadie esperaba que fuera a hacerlo hasta tal punto que ha destrozado el récord de mejor estreno de la…",
-      "url": "https://www.espinof.com/estrenos/oficial-harry-potter-supera-a-casa-dragon-consigue-mejor-estreno-historia-hbo-max-46-millones-visualizaciones",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-28T19:00:52-03:00",
       "puntaje": 55,
       "destacada": false,
-      "resumen": "La serie logró 46,8 millones de reproducciones en tres días en HBO Max, récord de la plataforma, unos 18 millones más que La casa del dragón."
+      "resumen": "Trump dice que es una primera fase y da margen a la diplomacia. La Habana niega negociaciones, rompe relaciones con Washington y asegura que no atacará a EE.UU."
     },
     {
       "id": "9757848d5c",
@@ -303,61 +329,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T16:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Los republicanos reemplazaron a José Antonio Kast Adriasola por Javiera Rodríguez en la comisión por el derrame de Los Bronces, para evitar cuestionamientos por ser hijo del Presidente."
     },
     {
-      "id": "68b77e0488",
-      "titulo": "El dólar y el peso bailan juntos al ritmo de bitcoin en Argentina",
-      "bajada": "Lo que ocurre en los exchanges de bitcoin puede afectar el bolsillo de los argentinos incluso si jamás adquirieron criptomonedas. La nota El dólar y el peso bailan juntos al ritmo de bitcoin en…",
-      "url": "https://www.criptonoticias.com/mercados/dolar-peso-bailan-ritmo-bitcoin-argentina/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-28T17:53:45-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "En la peor semana del año para el peso argentino, el dólar subió de 1.672 a 1.806 pesos mientras bitcoin caía bajo los 59.000 dólares, según CriptoNoticias."
-    },
-    {
-      "id": "e086c80a4e",
-      "titulo": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
-      "bajada": "El padre de Justin Sun está vendiendo $223M en acciones de Tron, más de lo que le costó toda su participación. Los demás accionistas no pueden superarlo en votos. El post El padre de Justin Sun…",
-      "url": "https://es.beincrypto.com/padre-de-justin-sun-vendiendo-acciones-de-tron/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-28T18:00:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f7d50b6700",
-      "titulo": "¿Qué tiene que ver Robert Pattinson con un cerdo en 'Dune: Parte Tres'? El secreto sobre sus transformaciones",
-      "bajada": "Convertirse en otra persona nunca había sonado tan desagradable. Robert Pattinson se mete en la piel de Scytale en 'Dune: Parte Tres' , el asesino capaz de modificar su apariencia física para…",
-      "url": "https://www.espinof.com/actores-y-actrices/que-tiene-que-ver-robert-pattinson-cerdo-dune-3-secreto-sus-transformaciones",
+      "id": "e7e2f9426f",
+      "titulo": "Ya es oficial. 'Harry Potter' supera a 'La casa del dragón' y consigue el mejor estreno de la historia de HBO Max con 46 millones de visualizaciones",
+      "bajada": "Todo apuntaba a que la serie de 'Harry Potter' iba a arrasar en audiencias, pero seguramente nadie esperaba que fuera a hacerlo hasta tal punto que ha destrozado el récord de mejor estreno de la…",
+      "url": "https://www.espinof.com/estrenos/oficial-harry-potter-supera-a-casa-dragon-consigue-mejor-estreno-historia-hbo-max-46-millones-visualizaciones",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-28T18:30:00-03:00",
-      "puntaje": 53,
+      "publicado": "2026-12-28T19:00:52-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Pattinson interpreta a Scytale, un asesino que cambia de rostro. Para recrear sus transformaciones, el equipo de sonido grabó una cabeza de cerdo comprada en una carnicería."
-    },
-    {
-      "id": "c0eca51d42",
-      "titulo": "Nick Frost, el nuevo Hagrid de la serie de 'Harry Potter': \"Ahora ya no bebo, pero antes me gustaba tomarme una buena jarra de cerveza como él\"",
-      "bajada": "Antes de su estreno el pasado 25 de diciembre, Fotogramas accedió en primicia al rodaje de 'Harry Potter y la piedra filosofal' en Londres y habló en exclusiva con el actor encargado de dar vida a…",
-      "url": "https://www.fotogramas.es/series-tv-noticias/a74463248/nick-frost-actor-hagrid-harry-potter-serie-hbo-max-entrevista-robbie-coltrane-peliculas-personaje/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-28T18:30:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La serie logró 46,8 millones de reproducciones en tres días en HBO Max, récord de la plataforma, unos 18 millones más que La casa del dragón."
     },
     {
       "id": "6945938c96",
@@ -370,22 +357,61 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-28T06:32:33-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8f07f876ec",
-      "titulo": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
-      "bajada": "Hablar de calidad tiene siempre un componente subjetivo, uno que se vuelve especialmente delicado cuando afrontamos realidades tan poliédricas como una ciudad. ¿Es posible medir la calidad de un…",
-      "url": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
-      "fuente": "Xataka",
+      "id": "68b77e0488",
+      "titulo": "El dólar y el peso bailan juntos al ritmo de bitcoin en Argentina",
+      "bajada": "Lo que ocurre en los exchanges de bitcoin puede afectar el bolsillo de los argentinos incluso si jamás adquirieron criptomonedas. La nota El dólar y el peso bailan juntos al ritmo de bitcoin en…",
+      "url": "https://www.criptonoticias.com/mercados/dolar-peso-bailan-ritmo-bitcoin-argentina/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-28T17:00:45-03:00",
-      "puntaje": 51,
+      "categoria": "cripto",
+      "publicado": "2026-12-28T17:53:45-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "La herramienta MACA mide la calidad urbana de la Comunidad de Madrid con 30 indicadores. Según Santamaría, municipios que parecen consolidados aún tienen carencias y deben generar sus propios datos."
+      "resumen": "En la peor semana del año para el peso argentino, el dólar subió de 1.672 a 1.806 pesos mientras bitcoin caía bajo los 59.000 dólares, según CriptoNoticias."
+    },
+    {
+      "id": "e086c80a4e",
+      "titulo": "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
+      "bajada": "El padre de Justin Sun está vendiendo $223M en acciones de Tron, más de lo que le costó toda su participación. Los demás accionistas no pueden superarlo en votos. El post El padre de Justin Sun…",
+      "url": "https://es.beincrypto.com/padre-de-justin-sun-vendiendo-acciones-de-tron/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-28T18:00:00-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f7d50b6700",
+      "titulo": "¿Qué tiene que ver Robert Pattinson con un cerdo en 'Dune: Parte Tres'? El secreto sobre sus transformaciones",
+      "bajada": "Convertirse en otra persona nunca había sonado tan desagradable. Robert Pattinson se mete en la piel de Scytale en 'Dune: Parte Tres' , el asesino capaz de modificar su apariencia física para…",
+      "url": "https://www.espinof.com/actores-y-actrices/que-tiene-que-ver-robert-pattinson-cerdo-dune-3-secreto-sus-transformaciones",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-28T18:30:00-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Pattinson interpreta a Scytale, un asesino que cambia de rostro. Para recrear sus transformaciones, el equipo de sonido grabó una cabeza de cerdo comprada en una carnicería."
+    },
+    {
+      "id": "c0eca51d42",
+      "titulo": "Nick Frost, el nuevo Hagrid de la serie de 'Harry Potter': \"Ahora ya no bebo, pero antes me gustaba tomarme una buena jarra de cerveza como él\"",
+      "bajada": "Antes de su estreno el pasado 25 de diciembre, Fotogramas accedió en primicia al rodaje de 'Harry Potter y la piedra filosofal' en Londres y habló en exclusiva con el actor encargado de dar vida a…",
+      "url": "https://www.fotogramas.es/series-tv-noticias/a74463248/nick-frost-actor-hagrid-harry-potter-serie-hbo-max-entrevista-robbie-coltrane-peliculas-personaje/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-28T18:30:00-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "2313057959",
@@ -396,7 +422,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-28T17:26:49-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Bitcoin acumula una fuerte caída en 2026; si el año cierra en negativo sería el primer caso de dos años seguidos a la baja. En 2014, 2018 y 2022 los años negativos fueron seguidos por alzas."
     },
@@ -409,7 +435,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T17:46:46-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "La quinta y última temporada de La Leyenda de Vox Machina llegará a Prime Video en abril de 2027, con tres episodios semanales. El grupo enfrentará al regresado Susurrado."
     },
@@ -422,7 +448,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T18:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Pedro Pascal contó que de niño en Orange County pidió que lo llamaran Peter por miedo a las burlas. No funcionó y siguió con Pedro. Aparece en Vengadores: Doomsday."
     },
@@ -435,35 +461,61 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T18:00:51-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Para Licántropo, de Robert Eggers, el actor entrenó seis meses a moverse en cuatro patas, comió unas 500 calorías diarias y pasó seis semanas sin hablar. Se estrena en España el 8 de enero."
     },
     {
-      "id": "9689daead2",
-      "titulo": "Peter Schiff ve un desastre en camino para MicroStrategy tras su última jugada con Bitcoin",
-      "bajada": "Peter Schiff advierte que las recompras de STRC por parte de MicroStrategy podrían costar a los accionistas de MSTR el 37% de su Bitcoin por acción. El post Peter Schiff ve un desastre en camino…",
-      "url": "https://es.beincrypto.com/peter-schiff-advertencia-bitcoin-microstrategy-strc/",
-      "fuente": "BeInCrypto",
+      "id": "8f07f876ec",
+      "titulo": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+      "bajada": "Hablar de calidad tiene siempre un componente subjetivo, uno que se vuelve especialmente delicado cuando afrontamos realidades tan poliédricas como una ciudad. ¿Es posible medir la calidad de un…",
+      "url": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-28T16:51:53-03:00",
-      "puntaje": 50,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-28T17:00:45-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "La herramienta MACA mide la calidad urbana de la Comunidad de Madrid con 30 indicadores. Según Santamaría, municipios que parecen consolidados aún tienen carencias y deben generar sus propios datos."
+    },
+    {
+      "id": "861cbbeb5a",
+      "titulo": "Las razones detrás de la cautela de Kast frente al ataque de Trump a Cuba",
+      "bajada": "El gobierno evitó condenar directamente la operación militar estadounidense. Aunque reafirmó su rechazo al uso de la fuerza, también puso énfasis en el carácter dictatorial del régimen cubano y en…",
+      "url": "https://www.latercera.com/politica/noticia/las-razones-detras-de-la-cautela-de-kast-frente-al-ataque-de-trump-a-cuba/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-28T13:32:55-03:00",
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "3a2a9e3c5d",
-      "titulo": "Resumen cripto del 28 de diciembre: jornada en rojo, Litecoin -8 %",
-      "bajada": "🆕 Jornada en rojo: 10 de las 10 mayores criptomonedas caen en las últimas 24 horas. Litecoin lidera las caídas (-7,86%) y Bitcoin cede un 3,02% hasta 45.474 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-28/",
-      "fuente": "Bit2Me News",
+      "id": "c58583a3fb",
+      "titulo": "BitMine ya posee el 5% del suministro de Ethereum",
+      "bajada": "La estrategia que convirtió a BitMine en la mayor tesorería corporativa de ETH llegó a su meta y abre una nueva etapa para la empresa. La nota BitMine ya posee el 5% del suministro de Ethereum se…",
+      "url": "https://www.criptonoticias.com/mercados/bitmine-posee-5-suministro-ethereum/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-28T17:00:43-03:00",
-      "puntaje": 50,
+      "publicado": "2026-12-28T16:44:30-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": "Las diez mayores criptomonedas cayeron en promedio 4,32% en 24 horas. Litecoin lideró con -7,86% y Bitcoin bajó 3,02% hasta unos 45.474 euros, en medio de la ofensiva de EE.UU. contra Cuba."
+      "resumen": ""
+    },
+    {
+      "id": "dc804e76f4",
+      "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
+      "bajada": "Juan Castro afirma que está recibiendo solicitudes de trabajo que superan sus posibilidades como electricista. Según afirma, ha trabajado en este sector durante 25 años y considera que será uno de…",
+      "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-28T16:00:45-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Un electricista con 25 años de oficio sostiene que la IA hará a electricistas y fontaneros de los mejor pagados y dice que ya ganan más de 2.000 €."
     },
     {
       "id": "d419c742fd",
@@ -476,35 +528,22 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-28T08:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Tras la captura de Maduro, EE.UU. negocia con Delcy Rodríguez y dejó de lado a Machado. Washington propone renovar el TSJ y el CNE y, luego, convocar elecciones, sin calendario aprobado."
     },
     {
-      "id": "dc804e76f4",
-      "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
-      "bajada": "Juan Castro afirma que está recibiendo solicitudes de trabajo que superan sus posibilidades como electricista. Según afirma, ha trabajado en este sector durante 25 años y considera que será uno de…",
-      "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
-      "fuente": "Genbeta",
+      "id": "0e37b2fab0",
+      "titulo": "Luis Carlos Battista, abogado cubanoamericano: “Si Cuba se convierte en otro Irán, se termina la carrera política de Marco Rubio”",
+      "bajada": "El especialista en las relaciones entre Washington y la isla estima que el ataque tendrá un impacto limitado sobre la cúpula de La Habana y advierte que, lejos de propiciar una revuelta interna…",
+      "url": "http://www.df.cl/internacional/politica/luis-carlos-battista-abogado-cubanoamericano-si-cuba-se-convierte-en",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-28T16:00:45-03:00",
-      "puntaje": 48,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-28T18:45:12-03:00",
+      "puntaje": 45,
       "destacada": false,
-      "resumen": "Un electricista con 25 años de oficio sostiene que la IA hará a electricistas y fontaneros de los mejor pagados y dice que ya ganan más de 2.000 €."
-    },
-    {
-      "id": "9ca85a26f9",
-      "titulo": "Envió una RTX 4090 defectuosa junto con 25 páginas de pruebas para su reparación en garantía, pero se la devolvieron con más problemas todavía",
-      "bajada": "A día de hoy, debido al precio tan extremadamente elevado de ciertos componentes de los ordenadores, se podría considerar a las tarjetas gráficas como un artículo de lujo que hay que conservar lo…",
-      "url": "https://www.vidaextra.com/pc/envio-rtx-4090-defectuosa-25-paginas-pruebas-para-su-reparacion-garantia-se-devolvieron-problemas-todavia",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-28T15:34:46-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Un usuario envió una RTX 4090 fallada con 25 páginas de pruebas y PNY la devolvió con más errores de VRAM. Tras las quejas públicas, le ofreció una RTX 5090 reacondicionada."
+      "resumen": ""
     },
     {
       "id": "1d787875fd",
@@ -515,22 +554,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T14:00:47-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Satya Nadella publicó un ensayo en X que compara la IA con el Renacimiento. Pide medir su avance por el impacto en la vida real de las personas y no solo por los benchmarks."
-    },
-    {
-      "id": "7f94dbd238",
-      "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
-      "bajada": "Anthropic se ha visto envuelta en una nueva polémica tras revelarse que las apps de escritorio de Claude recopilaban datos de los ordenadores en los que estaba instalada. Un módulo oculto llamado…",
-      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-28T14:03:19-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Anthropic desactivó Umber Finch, módulo oculto de las apps de escritorio de Claude acusado de ser spyware. La empresa dice que buscaba detectar granjas de cuentas y que no leía los chats."
     },
     {
       "id": "2806acaeca",
@@ -541,22 +567,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T14:46:51-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Investigadores del ETH de Zúrich crearon una sonda que excava y analiza el suelo, inspirada en los gusanos de Dune. Es un prototipo de laboratorio que falta probar en otros terrenos."
     },
     {
-      "id": "9e1e65a374",
-      "titulo": "La fontanería es un caramelo para nuestro cerebro y los juegos que recuperan oficios tradicionales lo han detectado",
-      "bajada": "Es un hecho que el auge de los v ideojuegos basados en trabajos de la vida real ha sido absoluto y las variantes son casi eternas. Probablemente muy pocos aceptarían trabajar de sol a sol cambiando…",
-      "url": "https://www.vidaextra.com/simuladores/fontaneria-caramelo-para-nuestro-cerebro-juegos-que-recuperan-oficios-tradicionales-han-detectado",
+      "id": "9ca85a26f9",
+      "titulo": "Envió una RTX 4090 defectuosa junto con 25 páginas de pruebas para su reparación en garantía, pero se la devolvieron con más problemas todavía",
+      "bajada": "A día de hoy, debido al precio tan extremadamente elevado de ciertos componentes de los ordenadores, se podría considerar a las tarjetas gráficas como un artículo de lujo que hay que conservar lo…",
+      "url": "https://www.vidaextra.com/pc/envio-rtx-4090-defectuosa-25-paginas-pruebas-para-su-reparacion-garantia-se-devolvieron-problemas-todavia",
       "fuente": "Vida Extra",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2026-12-28T15:05:35-03:00",
-      "puntaje": 45,
+      "publicado": "2026-12-28T15:34:46-03:00",
+      "puntaje": 43,
       "destacada": false,
-      "resumen": "El texto analiza el auge de los simuladores de oficios como la fontanería. Según un estudio, satisfacen la necesidad de autonomía y competencia sin el esfuerzo físico real."
+      "resumen": "Un usuario envió una RTX 4090 fallada con 25 páginas de pruebas y PNY la devolvió con más errores de VRAM. Tras las quejas públicas, le ofreció una RTX 5090 reacondicionada."
     },
     {
       "id": "79ca46efe4",
@@ -567,7 +593,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T14:46:51-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Doja Cat insultó a Square Enix tras perder su cuenta de Final Fantasy XIV. Luego reconoció que cayó en un phishing con un enlace falso, pidió disculpas y dio el tema por cerrado."
     },
@@ -580,9 +606,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T14:49:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "9e1e65a374",
+      "titulo": "La fontanería es un caramelo para nuestro cerebro y los juegos que recuperan oficios tradicionales lo han detectado",
+      "bajada": "Es un hecho que el auge de los v ideojuegos basados en trabajos de la vida real ha sido absoluto y las variantes son casi eternas. Probablemente muy pocos aceptarían trabajar de sol a sol cambiando…",
+      "url": "https://www.vidaextra.com/simuladores/fontaneria-caramelo-para-nuestro-cerebro-juegos-que-recuperan-oficios-tradicionales-han-detectado",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-28T15:05:35-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El texto analiza el auge de los simuladores de oficios como la fontanería. Según un estudio, satisfacen la necesidad de autonomía y competencia sin el esfuerzo físico real."
     },
     {
       "id": "35306f27e3",
@@ -593,7 +632,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T12:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Muse habilitó cuentas de correo @muse.ai, que se piden desde el chat y no se pueden cambiar. Son para uso interno del agente y los nombres se agotarían pronto."
     },
@@ -606,7 +645,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T13:30:49-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "BookedOS es un sistema libre basado en Android 17 y LineageOS 24 que busca reducir el ghosting en pantallas de tinta electrónica. Solo funciona en el Boox Go 7 y sus descargas están en pausa."
     },
@@ -619,48 +658,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T13:00:47-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Investigadores hallaron en León el ámbar más antiguo de la península, de unos 300 millones de años, con una química parecida a la del de Sumatra. Aún falta confirmar su ubicación exacta."
-    },
-    {
-      "id": "26fc3138bc",
-      "titulo": "El Primer Café: el ataque a Cuba, Los Bronces y encuestas",
-      "bajada": "",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/el-primer-cafe-el-ataque-a-cuba-los-bronces-y-encuestas/2026-12-28/140603.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-28T14:06:03-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "El programa reunió a cuatro analistas para comentar el ataque a Cuba y cómo el caso Los Bronces incide en la popularidad del Gobierno."
-    },
-    {
-      "id": "b81c817e76",
-      "titulo": "Bachelet condena ataque de EE.UU. a Cuba y apunta que el uso de la fuerza “no es el camino para resolver las diferencias”",
-      "bajada": "La expresidenta sostuvo que “la diplomacia y la solución pacífica de las controversias deben prevalecer, porque es un imperativo para proteger la dignidad, los derechos y el bienestar de nuestros…",
-      "url": "https://www.latercera.com/politica/noticia/bachelet-condena-ataque-de-eeuu-a-cuba-y-apunta-que-el-uso-de-la-fuerza-no-es-el-camino-para-resolver-las-diferencias/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-28T12:56:13-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": "Tras el ataque de EE.UU. a instalaciones militares en La Habana, Bachelet pidió salidas diplomáticas. Boric y la oposición también lo rechazaron y piden que el Gobierno de Kast se pronuncie."
-    },
-    {
-      "id": "59d8ec16f6",
-      "titulo": "Paulina Núñez hace balance de su rol como presidenta del Senado: “Me voy con el deber cumplido”",
-      "bajada": "La senadora también deslizó la posibilidad de convertirse en candidata presidencial para las próximas elecciones, y además, hizo un balance del primer año de gobierno de Kast, destacando que, aunque…",
-      "url": "https://www.latercera.com/politica/noticia/paulina-nunez-hace-balance-de-su-rol-como-presidenta-del-senado-me-voy-con-el-deber-cumplido/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-28T12:20:59-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": "Paulina Núñez, a semanas de dejar la presidencia del Senado, dice irse con deber cumplido y no descarta postular de nuevo. Pidió que Los Bronces repare el daño al Mapocho antes de operar."
+      "resumen": "Investigadores hallaron en León el ámbar más antiguo de la península, de unos 300 millones de años, con una química parecida a la del de Sumatra. Aún falta confirmar su ubicación exacta."
     },
     {
       "id": "02550a5bfb",
@@ -671,7 +671,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T06:30:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Un programador halló en Claude Desktop un módulo cifrado que analizaba su equipo. Anthropic dice que era una prueba antifraude ya desactivada, pero no aclara qué datos recibió."
     },
@@ -684,7 +684,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T06:00:00-03:00",
-      "puntaje": 25,
+      "puntaje": 24,
       "destacada": false,
       "resumen": "La FDA aprobó el primer ensayo en humanos de ALC01, un implante celular contra el párkinson de Westlake y Alibaba. Todavía no hay pacientes tratados."
     }
