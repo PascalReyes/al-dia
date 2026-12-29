@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-28T23:21:19-03:00",
+  "actualizado": "2026-12-29T00:21:08-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -14,27 +14,44 @@
         "El País América",
         "Bloomberg Línea",
         "France 24",
-        "DW Español"
+        "DW Español",
+        "Diario Financiero"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T07:42:04-03:00",
-      "puntaje": 98,
+      "puntaje": 97,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "4e43c41fb7",
-      "titulo": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
-      "bajada": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones.",
-      "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "0527f14068",
+      "titulo": "Cruceros, aerolíneas y el sector defensa: las acciones que reaccionan al ataque de EE.UU. a Cuba",
+      "bajada": "Las acciones vinculadas al turismo en el Caribe pierden terreno en Wall Street ante las restricciones aéreas y las advertencias de Donald Trump sobre nuevos ataques a Cuba.",
+      "url": "https://www.bloomberglinea.com/mercados/cruceros-aerolineas-y-el-sector-defensa-las-acciones-que-reaccionan-al-ataque-de-eeuu-a-cuba/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [
-        "El País América",
-        "France 24"
+        "BeInCrypto",
+        "Investing.com"
       ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-28T17:20:43-03:00",
-      "puntaje": 79,
+      "categoria": "acciones",
+      "publicado": "2026-12-28T11:42:49-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": "Tras el ataque a Cuba, caen las acciones de cruceros y aerolíneas y suben las de defensa, como Lockheed Martin. La minera Sherritt también cae por su negocio en la isla."
+    },
+    {
+      "id": "6945938c96",
+      "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
+      "bajada": "La Fiscalía acusa de “transferencia ilegal” de chips a la empresa para la que trabajó la presunta espía china y amante de Jensen Huang",
+      "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Investing.com"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-28T06:32:33-03:00",
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
     },
@@ -50,7 +67,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T09:33:06-03:00",
-      "puntaje": 77,
+      "puntaje": 74,
       "destacada": true,
       "resumen": ""
     },
@@ -67,7 +84,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T09:36:05-03:00",
-      "puntaje": 73,
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -83,40 +100,21 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-28T11:24:50-03:00",
-      "puntaje": 73,
+      "puntaje": 71,
       "destacada": true,
       "resumen": "Raby reemplaza a Muga, a quien Kast pidió renunciar por sumarse a la defensa del CEO de Anglo American. El Gobierno vio un conflicto de interés, aunque la ley permite ejercer la abogacía."
     },
     {
-      "id": "0527f14068",
-      "titulo": "Cruceros, aerolíneas y el sector defensa: las acciones que reaccionan al ataque de EE.UU. a Cuba",
-      "bajada": "Las acciones vinculadas al turismo en el Caribe pierden terreno en Wall Street ante las restricciones aéreas y las advertencias de Donald Trump sobre nuevos ataques a Cuba.",
-      "url": "https://www.bloomberglinea.com/mercados/cruceros-aerolineas-y-el-sector-defensa-las-acciones-que-reaccionan-al-ataque-de-eeuu-a-cuba/",
-      "fuente": "Bloomberg Línea",
+      "id": "4e43c41fb7",
+      "titulo": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
+      "bajada": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones.",
+      "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [
-        "BeInCrypto",
-        "Investing.com"
+        "France 24"
       ],
-      "categoria": "acciones",
-      "publicado": "2026-12-28T11:42:49-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": "Tras el ataque a Cuba, caen las acciones de cruceros y aerolíneas y suben las de defensa, como Lockheed Martin. La minera Sherritt también cae por su negocio en la isla."
-    },
-    {
-      "id": "0c35dc9d74",
-      "titulo": "Trump dice que la Fed es el \"mayor\" enemigo de Estados Unidos",
-      "bajada": "\"¡Estados Unidos de América debería tener el tipo de interés más bajo del mundo!\", alegó el magnate presidente, en un recurrente reclamo a la Reserva Federal de su país.",
-      "url": "https://www.dw.com/es/trump-dice-que-la-fed-es-el-mayor-enemigo-de-estados-unidos/a-80302560?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América",
-        "Cinco Días",
-        "BeInCrypto",
-        "La Tercera"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-27T23:48:00-03:00",
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-28T17:20:43-03:00",
       "puntaje": 68,
       "destacada": true,
       "resumen": ""
@@ -132,9 +130,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-28T12:27:18-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "Anglo American financiará ayuda urgente a los afectados por el vertido ácido y la remediación del cauce. Los Bronces seguirá detenida hasta que las autoridades aprueben el cierre de las obras."
+    },
+    {
+      "id": "f0c5c60f71",
+      "titulo": "EEUU destruye dron marítimo iraní sospechoso de colocar minas en Ormuz",
+      "bajada": "El ejército estadounidense reveló que un avión militar atacó la embarcación no tripulada con municiones de precisión.",
+      "url": "https://www.dw.com/es/eeuu-destruye-dron-marítimo-iraní-sospechoso-de-colocar-minas-en-ormuz/a-80311182?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-28T23:06:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "64bec7be85",
@@ -147,9 +158,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-28T18:10:46-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "El TC rechazó el requerimiento contra el decreto del Minvu que modifica la Ordenanza General de Urbanismo. Gremios celebran; la oposición dice que buscará otras vías jurídicas."
+    },
+    {
+      "id": "e1a06dbbdc",
+      "titulo": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-28T23:37:37-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "59842cc759",
@@ -160,37 +184,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-28T22:51:47-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "6cc1068854",
-      "titulo": "El balance de palestinos muertos en la guerra en Gaza sube a 75.000",
-      "bajada": "La muerte de un enfermero a disparos de las tropas israelíes eleva la cifra de víctimas mortales palestinas en la Franja de Gaza desde los ataques terroristas del 7 de octubre de 2023.",
-      "url": "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-28T16:14:00-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "163fc6d0bf",
-      "titulo": "NEXTDC rechaza el plan de Goodman y Digital Realty por preocupaciones de control",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/nextdc-rechaza-el-plan-de-goodman-y-digital-realty-por-preocupaciones-de-control-3975191",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-28T22:39:19-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Standard Chartered restauró su banca digital tras otro apagón en Asia, el segundo del mes. Malasia sigue sin servicio y el regulador de Singapur investiga la causa."
     },
     {
       "id": "59d8ec16f6",
@@ -201,35 +197,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T12:20:59-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Paulina Núñez, a semanas de dejar la presidencia del Senado, dice irse con deber cumplido y no descarta postular de nuevo. Pidió que Los Bronces repare el daño al Mapocho antes de operar."
     },
     {
-      "id": "50a073afb0",
-      "titulo": "¿Por qué sube hoy la acción de Under Armour?",
+      "id": "163fc6d0bf",
+      "titulo": "NEXTDC rechaza el plan de Goodman y Digital Realty por preocupaciones de control",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-under-armour-93CH-3975104",
+      "url": "https://es.investing.com/news/stock-market-news/nextdc-rechaza-el-plan-de-goodman-y-digital-realty-por-preocupaciones-de-control-3975191",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-28T19:06:46-03:00",
-      "puntaje": 60,
+      "publicado": "2026-12-28T22:39:19-03:00",
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "La acción subió cerca de 3,8 % fuera de horario, hasta US$4,40, tras conocerse que Fairfax y Prem Watsa compraron unos 6,7 millones de títulos por unos US$29 millones desde mayo."
-    },
-    {
-      "id": "46dede1d84",
-      "titulo": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar",
-      "bajada": "La obra, que contemplaba la construcción de cerca de 1.700 viviendas en la comuna de Talcahuano, había sido aprobado a comienzos de 2025 por el Servicio de Evaluación Ambiental, pese a la oposición…",
-      "url": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T21:40:12-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "El Tribunal Ambiental acogió por unanimidad el reclamo de vecinos contra un proyecto de unas 1.700 viviendas en Talcahuano, citando impactos viales y falta de respaldo técnico."
+      "resumen": "El consejo de NEXTDC rechazó por unanimidad que Goodman y Digital Realty sumen a sus CEO al directorio, por temor a perder el control. Sigue abierto a ofertas con prima."
     },
     {
       "id": "0e55db9275",
@@ -240,33 +223,33 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T20:35:10-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El Gobierno busca llevar la crisis del Mapocho a una fase de contención, pero Anglo American informó otro vertimiento de 86.400 litros en Navidad y el deshielo preocupa."
     },
     {
-      "id": "6704d7a68e",
-      "titulo": "El activo rol de asesor del senador Calisto contra el proyecto de ampliación del puerto de San Antonio",
-      "bajada": "Pablo Christie es un abogado con trayectoria en organizaciones ambientalistas y cercano al senador Miguel Ángel Calisto, a quien asesora en materias medioambientales. La reclamación… Lee la nota…",
-      "url": "https://www.ex-ante.cl/negocios/asesor-calisto-puerto-san-antonio-proyecto/",
-      "fuente": "Ex-Ante",
+      "id": "46dede1d84",
+      "titulo": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar",
+      "bajada": "La obra, que contemplaba la construcción de cerca de 1.700 viviendas en la comuna de Talcahuano, había sido aprobado a comienzos de 2025 por el Servicio de Evaluación Ambiental, pese a la oposición…",
+      "url": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-28T20:58:56-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-28T21:40:12-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Tribunal Ambiental acogió por unanimidad el reclamo de vecinos contra un proyecto de unas 1.700 viviendas en Talcahuano, citando impactos viales y falta de respaldo técnico."
     },
     {
-      "id": "896f4ef2a8",
-      "titulo": "Tensión bursátil en 2027 por los chips europeos y los de Estados Unidos",
-      "bajada": "Los valores de semiconductores y chips europeos superan en rentabilidad a los de Estados Unidos este año. Hay buenas perspectivas para ellos de cara a 2027, pero la misión de repetir la hazaña será…",
-      "url": "https://www.expansion.com/inversion/2026/12/28/tension-bursatil-2027-chips-europeos-estados-unidos.html",
-      "fuente": "Expansión",
+      "id": "9fac85aa2c",
+      "titulo": "Inmobiliarias ya comienzan a ver mayor demanda ante la entrada en vigencia de la exención del IVA",
+      "bajada": "Desde la CChC señalan que hay un \"renovado interés de las personas por cotizar viviendas aprovechando incentivos clave\". Aunque se ha visto una mejora en el nivel de stock en entrega inmediata…",
+      "url": "https://www.latercera.com/pulso/noticia/inmobiliarias-ya-comienzan-a-ver-mayor-demanda-ante-la-entrada-en-vigencia-de-la-exencion-del-iva/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-28T19:47:29-03:00",
-      "puntaje": 52,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-28T20:40:00-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -279,9 +262,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T13:30:00-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Los seis partidos de oposición respaldaron al gobernador Orrego en su ofensiva contra Anglo American por Los Bronces. Él los invitó a una cena; algunos lo proyectan como candidato presidencial."
+    },
+    {
+      "id": "896f4ef2a8",
+      "titulo": "Tensión bursátil en 2027 por los chips europeos y los de Estados Unidos",
+      "bajada": "Los valores de semiconductores y chips europeos superan en rentabilidad a los de Estados Unidos este año. Hay buenas perspectivas para ellos de cara a 2027, pero la misión de repetir la hazaña será…",
+      "url": "https://www.expansion.com/inversion/2026/12/28/tension-bursatil-2027-chips-europeos-estados-unidos.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-28T19:47:29-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "dc518ddbcf",
@@ -292,7 +288,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-28T14:59:32-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -305,24 +301,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T16:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Los republicanos reemplazaron a José Antonio Kast Adriasola por Javiera Rodríguez en la comisión por el derrame de Los Bronces, para evitar cuestionamientos por ser hijo del Presidente."
-    },
-    {
-      "id": "6945938c96",
-      "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
-      "bajada": "La Fiscalía acusa de “transferencia ilegal” de chips a la empresa para la que trabajó la presunta espía china y amante de Jensen Huang",
-      "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
-      "fuente": "El País",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-28T06:32:33-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "e7e2f9426f",
@@ -333,9 +314,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T19:00:52-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La serie logró 46,8 millones de reproducciones en tres días en HBO Max, récord de la plataforma, unos 18 millones más que La casa del dragón."
+    },
+    {
+      "id": "861cbbeb5a",
+      "titulo": "Las razones detrás de la cautela de Kast frente al ataque de Trump a Cuba",
+      "bajada": "El gobierno evitó condenar directamente la operación militar estadounidense. Aunque reafirmó su rechazo al uso de la fuerza, también puso énfasis en el carácter dictatorial del régimen cubano y en…",
+      "url": "https://www.latercera.com/politica/noticia/las-razones-detras-de-la-cautela-de-kast-frente-al-ataque-de-trump-a-cuba/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-28T13:32:55-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "El Gobierno de Kast evitó condenar el ataque y pidió moderación y diplomacia, reafirmando su rechazo a la dictadura cubana. Boric lo calificó de inaceptable y hubo críticas internas."
     },
     {
       "id": "68b77e0488",
@@ -346,7 +340,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-28T17:53:45-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "En la peor semana del año para el peso argentino, el dólar subió de 1.672 a 1.806 pesos mientras bitcoin caía bajo los 59.000 dólares, según CriptoNoticias."
     },
@@ -359,7 +353,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-28T18:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
     },
@@ -372,7 +366,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T18:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Pattinson interpreta a Scytale, un asesino que cambia de rostro. Para recrear sus transformaciones, el equipo de sonido grabó una cabeza de cerdo comprada en una carnicería."
     },
@@ -385,22 +379,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T18:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "861cbbeb5a",
-      "titulo": "Las razones detrás de la cautela de Kast frente al ataque de Trump a Cuba",
-      "bajada": "El gobierno evitó condenar directamente la operación militar estadounidense. Aunque reafirmó su rechazo al uso de la fuerza, también puso énfasis en el carácter dictatorial del régimen cubano y en…",
-      "url": "https://www.latercera.com/politica/noticia/las-razones-detras-de-la-cautela-de-kast-frente-al-ataque-de-trump-a-cuba/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-28T13:32:55-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "El Gobierno de Kast evitó condenar el ataque y pidió moderación y diplomacia, reafirmando su rechazo a la dictadura cubana. Boric lo calificó de inaceptable y hubo críticas internas."
     },
     {
       "id": "8f07f876ec",
@@ -411,7 +392,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T17:00:45-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La herramienta MACA mide la calidad urbana de la Comunidad de Madrid con 30 indicadores. Según Santamaría, municipios que parecen consolidados aún tienen carencias y deben generar sus propios datos."
     },
@@ -424,7 +405,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-28T17:26:49-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Bitcoin acumula una fuerte caída en 2026; si el año cierra en negativo sería el primer caso de dos años seguidos a la baja. En 2014, 2018 y 2022 los años negativos fueron seguidos por alzas."
     },
@@ -437,7 +418,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T17:46:46-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La quinta y última temporada de La Leyenda de Vox Machina llegará a Prime Video en abril de 2027, con tres episodios semanales. El grupo enfrentará al regresado Susurrado."
     },
@@ -450,7 +431,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T18:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Pedro Pascal contó que de niño en Orange County pidió que lo llamaran Peter por miedo a las burlas. No funcionó y siguió con Pedro. Aparece en Vengadores: Doomsday."
     },
@@ -463,7 +444,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-28T18:00:51-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Para Licántropo, de Robert Eggers, el actor entrenó seis meses a moverse en cuatro patas, comió unas 500 calorías diarias y pasó seis semanas sin hablar. Se estrena en España el 8 de enero."
     },
@@ -476,7 +457,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-28T16:44:30-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "La firma acumula 6,1 millones de ETH tras 76 semanas de compras. Detiene las adquisiciones sistemáticas para recomprar acciones propias y obtener rendimiento con staking."
     },
@@ -491,7 +472,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-28T08:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Tras la captura de Maduro, EE.UU. negocia con Delcy Rodríguez y dejó de lado a Machado. Washington propone renovar el TSJ y el CNE y, luego, convocar elecciones, sin calendario aprobado."
     },
@@ -504,7 +485,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T16:00:45-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Un electricista con 25 años de oficio sostiene que la IA hará a electricistas y fontaneros de los mejor pagados y dice que ya ganan más de 2.000 €."
     },
@@ -517,7 +498,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T14:00:47-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Satya Nadella publicó un ensayo en X que compara la IA con el Renacimiento. Pide medir su avance por el impacto en la vida real de las personas y no solo por los benchmarks."
     },
@@ -530,7 +511,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T14:03:19-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Anthropic desactivó Umber Finch, módulo oculto de las apps de escritorio de Claude acusado de ser spyware. La empresa dice que buscaba detectar granjas de cuentas y que no leía los chats."
     },
@@ -543,61 +524,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T14:46:51-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Investigadores del ETH de Zúrich crearon una sonda que excava y analiza el suelo, inspirada en los gusanos de Dune. Es un prototipo de laboratorio que falta probar en otros terrenos."
-    },
-    {
-      "id": "9ca85a26f9",
-      "titulo": "Envió una RTX 4090 defectuosa junto con 25 páginas de pruebas para su reparación en garantía, pero se la devolvieron con más problemas todavía",
-      "bajada": "A día de hoy, debido al precio tan extremadamente elevado de ciertos componentes de los ordenadores, se podría considerar a las tarjetas gráficas como un artículo de lujo que hay que conservar lo…",
-      "url": "https://www.vidaextra.com/pc/envio-rtx-4090-defectuosa-25-paginas-pruebas-para-su-reparacion-garantia-se-devolvieron-problemas-todavia",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-28T15:34:46-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Un usuario envió una RTX 4090 fallada con 25 páginas de pruebas y PNY la devolvió con más errores de VRAM. Tras las quejas públicas, le ofreció una RTX 5090 reacondicionada."
-    },
-    {
-      "id": "5ae2e64781",
-      "titulo": "Trump advierte que la operación contra Cuba es solo una primera fase y Díaz-Canel asegura que la isla \"nunca atacará a EEUU\"",
-      "bajada": "El Presidente de EEUU advirtió que dará un breve margen a la vía diplomática antes de volver a actuar. En tanto, La Habana negó que existan conversaciones y anunció la ruptura de relaciones…",
-      "url": "http://www.df.cl/internacional/politica/trump-afirma-que-eeuu-lanzo-un-ataque-de-precision-contra-objetivos",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-28T18:37:42-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0e37b2fab0",
-      "titulo": "Luis Carlos Battista, abogado cubanoamericano: “Si Cuba se convierte en otro Irán, se termina la carrera política de Marco Rubio”",
-      "bajada": "El especialista en las relaciones entre Washington y la isla estima que el ataque tendrá un impacto limitado sobre la cúpula de La Habana y advierte que, lejos de propiciar una revuelta interna…",
-      "url": "http://www.df.cl/internacional/politica/luis-carlos-battista-abogado-cubanoamericano-si-cuba-se-convierte-en",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-28T18:45:12-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "El abogado ve el ataque a Cuba como una operación limitada para guardar apariencias. Descarta una revuelta o cambio de régimen cercano y prevé más represión en la isla."
-    },
-    {
-      "id": "912eed3f63",
-      "titulo": "Mortal Shell II supera el millón de copias",
-      "bajada": "Playstack ha actualizado las cifras de ventas de Mortal Shell II. Leer más",
-      "url": "https://www.eurogamer.es/mortal-shell-ii-supera-el-millon-de-copias",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-28T14:49:00-03:00",
       "puntaje": 39,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Investigadores del ETH de Zúrich crearon una sonda que excava y analiza el suelo, inspirada en los gusanos de Dune. Es un prototipo de laboratorio que falta probar en otros terrenos."
     },
     {
       "id": "9e1e65a374",
@@ -608,9 +537,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T15:05:35-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El texto analiza el auge de los simuladores de oficios como la fontanería. Según un estudio, satisfacen la necesidad de autonomía y competencia sin el esfuerzo físico real."
+    },
+    {
+      "id": "9ca85a26f9",
+      "titulo": "Envió una RTX 4090 defectuosa junto con 25 páginas de pruebas para su reparación en garantía, pero se la devolvieron con más problemas todavía",
+      "bajada": "A día de hoy, debido al precio tan extremadamente elevado de ciertos componentes de los ordenadores, se podría considerar a las tarjetas gráficas como un artículo de lujo que hay que conservar lo…",
+      "url": "https://www.vidaextra.com/pc/envio-rtx-4090-defectuosa-25-paginas-pruebas-para-su-reparacion-garantia-se-devolvieron-problemas-todavia",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-28T15:34:46-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Un usuario envió una RTX 4090 fallada con 25 páginas de pruebas y PNY la devolvió con más errores de VRAM. Tras las quejas públicas, le ofreció una RTX 5090 reacondicionada."
+    },
+    {
+      "id": "0e37b2fab0",
+      "titulo": "Luis Carlos Battista, abogado cubanoamericano: “Si Cuba se convierte en otro Irán, se termina la carrera política de Marco Rubio”",
+      "bajada": "El especialista en las relaciones entre Washington y la isla estima que el ataque tendrá un impacto limitado sobre la cúpula de La Habana y advierte que, lejos de propiciar una revuelta interna…",
+      "url": "http://www.df.cl/internacional/politica/luis-carlos-battista-abogado-cubanoamericano-si-cuba-se-convierte-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-28T18:45:12-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "El abogado ve el ataque a Cuba como una operación limitada para guardar apariencias. Descarta una revuelta o cambio de régimen cercano y prevé más represión en la isla."
     },
     {
       "id": "35306f27e3",
@@ -621,22 +576,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-28T12:30:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Muse habilitó cuentas de correo @muse.ai, que se piden desde el chat y no se pueden cambiar. Son para uso interno del agente y los nombres se agotarían pronto."
-    },
-    {
-      "id": "9755ce806f",
-      "titulo": "Hemos encontrado el ámbar más antiguo de la península ibérica en León. Tiene 300 millones de años y un parecido químico desconcertante con el de Sumatra",
-      "bajada": "Cuando pensamos en ámbar español, la mente suele viajar a los célebres yacimientos del Cretácico, cuando los dinosaurios aún caminaban por la tierra. Sin embargo, un equipo de investigadores ha dado…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-28T13:00:47-03:00",
-      "puntaje": 38,
-      "destacada": false,
-      "resumen": "Investigadores hallaron en León el ámbar más antiguo de la península, de unos 300 millones de años, con una química parecida a la del de Sumatra. Aún falta confirmar su ubicación exacta."
     },
     {
       "id": "df724591da",
@@ -647,7 +589,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-28T13:30:49-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "BookedOS es un sistema libre basado en Android 17 y LineageOS 24 que busca reducir el ghosting en pantallas de tinta electrónica. Solo funciona en el Boox Go 7 y sus descargas están en pausa."
     },
@@ -660,9 +602,61 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-28T14:46:51-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Doja Cat insultó a Square Enix tras perder su cuenta de Final Fantasy XIV. Luego reconoció que cayó en un phishing con un enlace falso, pidió disculpas y dio el tema por cerrado."
+    },
+    {
+      "id": "912eed3f63",
+      "titulo": "Mortal Shell II supera el millón de copias",
+      "bajada": "Playstack ha actualizado las cifras de ventas de Mortal Shell II. Leer más",
+      "url": "https://www.eurogamer.es/mortal-shell-ii-supera-el-millon-de-copias",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-28T14:49:00-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b5652fb163",
+      "titulo": "Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezuela",
+      "bajada": "La compañía, que opera a través de su plataforma AgroClabe, tiene presencia en 22 estados y proyecta incorporar a 4.000 productores adicionales.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/fondo-de-inversion-privado-amplia-el-financiamiento-a-productores-en-22-estados-de-venezuela/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-28T18:28:30-03:00",
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "406f596c9e",
+      "titulo": "Ocho de cada 10 euros del turismo español en el extranjero se quedan en Europa",
+      "bajada": "Los españoles gastan anualmente casi 15.000 millones en viajes internacionales, según los últimos datos del INE. Los mayores desembolsos se registran en Francia, Italia y Portugal",
+      "url": "https://elpais.com/economia/2026-12-28/ocho-de-cada-10-euros-del-turismo-espanol-en-el-extranjero-se-quedan-en-europa.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-28T09:28:47-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9091f8b9e3",
+      "titulo": "Ojo si tienes un móvil Motorola: se están muriendo de golpe y repararlos puede costar más que uno nuevo",
+      "bajada": "Un problema inesperado está golpeando a los dueños de móviles Motorola. Según recoge Android Authority, múltiples reportes de fallos repentinos se vinculan en su mayoría con la placa base. Esta…",
+      "url": "https://hipertextual.com/mobile/fallo-moviles-motorola-placa-base/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-28T12:21:47-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "02550a5bfb",
