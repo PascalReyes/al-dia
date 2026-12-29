@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T16:21:35-03:00",
+  "actualizado": "2026-12-29T17:22:14-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -29,14 +29,29 @@
       "url": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
       "fuente": "El País América",
       "otras_fuentes": [
-        "Investing.com",
-        "La Tercera"
+        "La Tercera",
+        "Diario Financiero"
       ],
-      "categoria": "acciones",
+      "categoria": "politica_mundo",
       "publicado": "2026-12-29T14:39:23-03:00",
-      "puntaje": 78,
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "5e82aa9fb6",
+      "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
+      "bajada": "El empresario Henry Purcell, fundador del Hotel Portillo y pionero del esquí en Chile, falleció a los 92 años tras dedicar décadas a transformar el icónico recinto andino en un refugio familiar.",
+      "url": "https://www.latercera.com/pulso/noticia/a-la-edad-de-92-anos-muere-empresario-henry-purcell-fundador-del-hotel-portillo-y-pionero-del-negocio-del-sky/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Ex-Ante"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T12:22:47-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
     },
     {
       "id": "9eac8bc478",
@@ -50,24 +65,9 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T12:16:58-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Felipe VI propuso a Feijóo (PP) como candidato a presidir el Gobierno; su investidura sería entre el 11 y el 15 de enero, mientras PP y Vox negocian si Vox entra al Ejecutivo."
-    },
-    {
-      "id": "5e82aa9fb6",
-      "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
-      "bajada": "El empresario Henry Purcell, fundador del Hotel Portillo y pionero del esquí en Chile, falleció a los 92 años tras dedicar décadas a transformar el icónico recinto andino en un refugio familiar.",
-      "url": "https://www.latercera.com/pulso/noticia/a-la-edad-de-92-anos-muere-empresario-henry-purcell-fundador-del-hotel-portillo-y-pionero-del-negocio-del-sky/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T12:22:47-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
     },
     {
       "id": "46e425891e",
@@ -81,7 +81,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
     },
@@ -96,7 +96,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T13:34:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -111,8 +111,8 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T13:46:53-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -126,7 +126,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T13:14:31-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "Kast designó a Andrés Roccatagliata presidente del directorio de Enap tras la salida de Cristián Muga. Fue gerente general de la petrolera estatal entre 2018 y 2022."
     },
@@ -141,9 +141,61 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T13:23:18-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "El SEA admitió a trámite el estudio ambiental del parque eólico en Los Ángeles: hasta 39 aerogeneradores y 312 MW de capacidad."
+    },
+    {
+      "id": "641abc2b31",
+      "titulo": "El programa de Corfo que impulsa a las firmas a doblar sus ventas y abrirse al extranjero",
+      "bajada": "En una nueva edición de Esa es la idea en Cooperativa, Maricho Gálvez, gerenta de Emprendimiento Dinámico de Corfo, explicó cómo el programa Escalamiento 2026 impulsa a firmas consolidadas a…",
+      "url": "https://www.cooperativa.cl/noticias/economia/pymes/el-programa-de-corfo-que-impulsa-a-las-firmas-a-doblar-sus-ventas-y/2026-12-29/163716.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T16:37:16-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0fb64e7f3d",
+      "titulo": "Municipalidad de Pucón invierte $ 43 millones en celebración de Año Nuevo y proyecta llegada 20 mil turistas",
+      "bajada": "Mientras la Región de Valparaiso lidera las preferencias de los viajeros con el 32,1% de los desplazamientos, la zona lacustre de La Araucanía figura entre las 10 comunas más visitadas de Chile…",
+      "url": "http://www.df.cl/regiones/la-araucania/municipalidad-de-pucon-invierte-43-millones-en-celebracion-de-ano-nuevo-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T16:42:56-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e03ba415f5",
+      "titulo": "Justicia inhibe los bienes de Adorni y le prohíbe salir de Argentina por presunta evasión",
+      "bajada": "La medida alcanza a Bettina Angeletti, esposa del exjefe de Gabinete de Milei. El juez Javier López Biscayart pidió a la DGI calcular cuánto habrían dejado de pagar en impuestos, según TN.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T16:53:31-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "de89e4fcb3",
+      "titulo": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
+      "bajada": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los…",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-29T16:58:44-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "941ffe2445",
@@ -156,22 +208,22 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T06:30:00-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
     },
     {
-      "id": "575f8e37f9",
-      "titulo": "Arturo López-Levy, exanalista del gobierno cubano: “Creer que la familia Castro controla Cuba es un error de diagnóstico muy serio de la administración Trump”",
-      "bajada": "El actual investigador de la U. de Denver cuestionó las motivaciones de la ofensiva militar estadounidense y advirtió que la transición hacia una economía mixta en la isla sería incompatible con la…",
-      "url": "http://www.df.cl/internacional/politica/arturo-lopez-levy-exanalista-del-gobierno-cubano-creer-que-la-familia",
-      "fuente": "Diario Financiero",
+      "id": "5e4d9a837d",
+      "titulo": "¿Por qué sube hoy la acción de Cboe Global Markets?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cboe-global-markets-93CH-3975586",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T16:12:54-03:00",
-      "puntaje": 64,
+      "categoria": "acciones",
+      "publicado": "2026-12-29T15:25:09-03:00",
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Cboe Global Markets subió cerca de 1,4%, hasta unos US$ 380,85, por la búsqueda de refugio ante la aversión al riesgo y la caída de las tecnológicas. No hubo noticia concreta de la compañía."
     },
     {
       "id": "caf678eea3",
@@ -182,33 +234,46 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T16:20:53-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f3667e1715",
-      "titulo": "Dólar cierra con fuerte alza sobre los $ 1.020 mientras siguen las compras globales tras el ataque de EEUU a Cuba",
-      "bajada": "Si bien los montos transados han sido bajos estos días, poco antes de las fiestas de Año Nuevo, el mercado doméstico hizo una excepción, y las compraventas de dólares superaron los US$ 2.400…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-lr7zv",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T16:17:37-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La morosidad de las empresas brasileñas es la mayor en una década, con deudas vencidas por US$ 44.900 millones en octubre. Las altas tasas de interés presionan y Moody's prevé más quiebras."
     },
     {
       "id": "9be22737c5",
-      "titulo": "Bolsa chilena cierra estable mientras Wall Street pierde terreno a medida en que se acerca el término del 2026",
+      "titulo": "Bolsa chilena cierra estable mientras Wall Street pierde terreno a medida en que se acerca el término de 2026",
       "bajada": "La plaza local tendrá un cierre anticipado este miércoles, y al día siguiente permanecerá cerrada por feriado bancario. Otros mercados tendrán este jueves su cierre anticipado, antes del feriado del…",
       "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-g6ui7",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-29T16:20:30-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-29T16:22:50-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "La Bolsa de Santiago cerró estable, con el IPSA en 10.526,95 puntos, mientras Wall Street caía por tensiones geopolíticas tras el ataque de EE.UU. a Cuba: Nasdaq -0,7% y S&P 500 -0,5%."
+    },
+    {
+      "id": "20a4a4766e",
+      "titulo": "Resumen cripto del 29 de diciembre: mercado mixto, Algorand +9 %",
+      "bajada": "🆕 Mercado mixto: 4 de las 10 mayores criptomonedas suben y 5 caen en las últimas 24 horas. Algorand lidera las subidas (+8,89%) y Bitcoin cede un 1,10% hasta 44.…",
+      "url": "https://news.bit2me.com/resumen-mercado-2026-12-29/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T17:00:44-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "95ede6591f",
+      "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
+      "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T17:07:55-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -223,7 +288,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T10:30:53-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor."
     },
@@ -236,33 +301,33 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T14:45:35-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "87ff1815ef",
-      "titulo": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en Zaporiyia",
-      "bajada": "Los ataques dejan también al menos nueve heridos. Zelenski había advertido de una intensificación de los ataques rusos.",
-      "url": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T15:02:00-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "09398ad22d",
-      "titulo": "¿Por qué caen hoy las acciones de Chime Financial?",
+      "id": "6fbdf655ef",
+      "titulo": "Italia multa a fabricantes de cables con 218 millones de euros por cartel",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-chime-financial-93CH-3975584",
+      "url": "https://es.investing.com/news/stock-market-news/italia-multa-a-fabricantes-de-cables-con-218-millones-de-euros-por-cartel-93CH-3975604",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-29T15:22:12-03:00",
-      "puntaje": 62,
+      "publicado": "2026-12-29T16:16:54-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "cd53bc8c2b",
+      "titulo": "Ha fallecido uno de los mangakas que inspiraron al creador de Silent Hill, y su legado va mucho más allá del terror japonés",
+      "bajada": "El terror japonés siempre ha destacado por tener la habilidad de transmitir las facetas más desagradables del ser humano, ya sea a través del manga, el cine o cualquier otro formato. En 1999, el…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/ha-fallecido-uno-mangakas-que-inspiraron-al-creador-silent-hill-su-legado-va-mucho-alla-terror-japones",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T17:00:49-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -275,33 +340,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:00:00-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Comité Permanente de la Asamblea Popular Nacional de China inició la primera deliberación de un borrador de ley general de IA. Aún no hay fecha de aprobación ni detalle de sanciones."
     },
     {
-      "id": "5e4d9a837d",
-      "titulo": "¿Por qué sube hoy la acción de Cboe Global Markets?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-cboe-global-markets-93CH-3975586",
-      "fuente": "Investing.com",
+      "id": "7e6dd2a36a",
+      "titulo": "Elegimos los 25 mejores planos del año. Las imágenes más memorables de las películas que han marcado 2026",
+      "bajada": "Un año más, 2026 nos ha dejado momentos de cine de lo más memorables. Y conforme se incrementa la fetichización del “One Perfect Shot” desde las redes sociales, más se intenta dejar el plano…",
+      "url": "https://www.espinof.com/listas/mejores-planos-2026",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T15:25:09-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "bc51d2bcf6",
-      "titulo": "Quiebras de franquicias de comida rápida en EEUU surgen producto de la inflación y los costos de la deuda",
-      "bajada": "La combinación de deuda, alzas de costos y guerra de promociones superó en 2026 las quiebras de franquicias.",
-      "url": "http://www.df.cl/internacional/multinacionales/quiebras-de-franquicias-de-comida-rapida-en-eeuu-surgen-producto-de-la",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T15:25:44-03:00",
-      "puntaje": 61,
+      "categoria": "cine",
+      "publicado": "2026-12-29T17:00:49-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -314,9 +366,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Arqueólogos del CSIC hallaron en el Cerro del Sol, en Granada, restos de un posible palacio nazarí que podría corresponder a las marcas de un mapa de 1924. Falta estudiar la estructura."
     },
     {
       "id": "cb5e3772f7",
@@ -327,48 +379,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d95ce3a2e4",
-      "titulo": "Dólar cerrará 2026 sobre los mil pesos y se prevé impacto en los viajes de vacaciones al extranjero",
-      "bajada": "A dos días de que termine 2026, el dólar se cotizó este martes en torno a los 1.026 pesos chilenos y podría mantener ese nivel a inicios de 2027, lo que -se prevé- puede afectar al rubro del turismo…",
-      "url": "https://www.cooperativa.cl/noticias/economia/divisas/dolar/dolar-cerrara-2026-sobre-los-mil-pesos-y-se-preve-impacto-en-los-viajes/2026-12-29/144046.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T14:40:46-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2b273ac5ef",
-      "titulo": "Reino Unido aclara impuesto del 0,5% a fondos tokenizados",
-      "bajada": "🆕 Reino Unido aclara la exención del impuesto del 0,5% en transferencias de fondos tokenizados y define su marco fiscal para acelerar la innovación financiera.",
-      "url": "https://news.bit2me.com/reino-unido-aclara-impuesto-fondos-tokenizados/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T16:00:28-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "857384ccf8",
-      "titulo": "Los ETF de bitcoin pierden una fuente de demanda que no apuesta por su precio",
-      "bajada": "Parte de la demanda institucional de ETF provenía del arbitraje, una estrategia que pierde atractivo frente al rendimiento de los bonos del Tesoro. La nota Los ETF de bitcoin pierden una fuente de…",
-      "url": "https://www.criptonoticias.com/mercados/etf-bitcoin-pierden-fuente-demanda-no-apuesta-su/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T16:04:16-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El exmilitar Samuel Morales afirma que el ejército marroquí cambió mucho y que la ventaja de España es hoy menor. Marruecos sube su gasto y apunta a producir 40% de su defensa en casa al 2035."
     },
     {
       "id": "729b9bada7",
@@ -379,37 +392,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T16:08:03-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "32b2099b67",
-      "titulo": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año",
-      "bajada": "Cambio de planes con Warhammer 40.000: Dark Heresy . A menos de un mes de su lanzamiento original, Owlcat Games anuncia que el RPG de ciencia ficción necesita más tiempo de pulido ; decisión que…",
-      "url": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T16:16:50-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "00e9eb1314",
-      "titulo": "Los Bronces: gobierno evalúa fondo para compensar a agricultores y espera primeros pagos en el verano",
-      "bajada": "El ministro de Minería, Daniel Mas, dijo que el mecanismo permitiría acelerar la reparación al agro y puso enero como fecha tentativa.",
-      "url": "https://www.latercera.com/pulso/noticia/ministro-mas-reparaciones-a-agricultores-por-crisis-de-los-bronces-empezarian-a-entregarse-en-enero/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T07:52:11-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Google reforzó los controles de Gemini para que no se use contra sistemas criptográficos y actualizará su política de uso. Advirtió que podría bloquear consultas matemáticas legítimas."
     },
     {
       "id": "8293c3b606",
@@ -420,7 +405,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:45:32-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
     },
@@ -433,7 +418,46 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T15:53:26-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Trezor confirmó que una filtración en su socio logístico Skladon expuso nombres, domicilios y teléfonos de unos 104.000 pedidos antiguos, la mayoría de 2021. El alcance varió según el envío."
+    },
+    {
+      "id": "2b273ac5ef",
+      "titulo": "Reino Unido aclara impuesto del 0,5% a fondos tokenizados",
+      "bajada": "🆕 Reino Unido aclara la exención del impuesto del 0,5% en transferencias de fondos tokenizados y define su marco fiscal para acelerar la innovación financiera.",
+      "url": "https://news.bit2me.com/reino-unido-aclara-impuesto-fondos-tokenizados/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T16:00:28-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "La autoridad fiscal británica aclaró que las transferencias de fondos tokenizados pueden quedar exentas del impuesto de timbre de 0,5% si se notifican al gestor y se actualiza el registro."
+    },
+    {
+      "id": "32b2099b67",
+      "titulo": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año",
+      "bajada": "Cambio de planes con Warhammer 40.000: Dark Heresy . A menos de un mes de su lanzamiento original, Owlcat Games anuncia que el RPG de ciencia ficción necesita más tiempo de pulido ; decisión que…",
+      "url": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T16:16:50-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Owlcat Games aplazó Warhammer 40.000: Dark Heresy para pulir mecánicas. Ahora saldrá el 25 de febrero de 2027 en PC, PS5 y Xbox Series, en un mes saturado de lanzamientos importantes."
+    },
+    {
+      "id": "05a6a2b248",
+      "titulo": "'Los Bridgerton' y la historia de amor más pausada en la temporada 5 con Francesca y Michaela protagonizando \"un anhelo intenso y desgarrador\"",
+      "bajada": "La alta sociedad londinense volverá a llenarse de secretos, miradas y rumores, pero la quinta temporada de 'Los Bridgerton' tiene preparado un cambio especialmente significativo. Netflix pondrá el…",
+      "url": "https://www.espinof.com/netflix/bridgerton-historia-amor-pausada-temporada-5-francesca-michaela-protagonizando-anhelo-intenso-desgarrador",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T16:30:48-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -446,9 +470,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-28T17:31:43-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Comenzó en la Cámara la comisión investigadora por el derrame de Los Bronces, con tres ministros y el gobernador Orrego. El ministro Mas reconoció filtraciones de cerca de un litro por segundo."
     },
     {
       "id": "3210ebb5bb",
@@ -459,7 +483,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "La oposición debate si sus dirigentes deben sumarse a las marchas por la crisis ambiental contra Anglo American y el gobierno de Kast. Algunos ya participan."
     },
@@ -472,7 +496,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Kast invitó a Bachelet y Boric a la asunción de Lula. Boric asistirá, pero no en el avión presidencial; Bachelet aún evalúa la invitación."
     },
@@ -485,20 +509,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T14:38:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a4715a5ab1",
-      "titulo": "Un juez sacude el plan de Hyperliquid para América, pero hay un beneficio inesperado",
-      "bajada": "Un juez de Estados Unidos bloqueó los perps de acciones y HYPE cayó. Descubre por qué el plan de Hyperliquid para América está en duda y dónde podría ganar. El post Un juez sacude el plan de…",
-      "url": "https://es.beincrypto.com/hype-drops-fallos-perpetuos-de-acciones-hyperliquid/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T15:28:52-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -511,7 +522,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T14:17:55-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -524,9 +535,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T15:30:52-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "WipEout nació cuando su creador, Nick Burcombe, intentaba ganar un campeonato de Super Mario Kart. Salió en 1995 junto a PlayStation, con carreras futuristas y música electrónica."
+    },
+    {
+      "id": "9c6e373893",
+      "titulo": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
+      "bajada": "La distancia entre los tipos de la Fed y del BCE lastra la moneda única. Los inversores restan importancia al ataque a Cuba y el Ibex sube un 0,07%, hasta los 19.551,8 puntos",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T14:09:53-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "6972d3753c",
@@ -537,7 +561,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T15:11:27-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "En la presentación del iPhone de 2007 el equipo ocultó fallas: solo funcionaba siguiendo un orden concreto, mostraba barras de señal falsas y se usó una torre portátil."
     },
@@ -550,9 +574,35 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T15:30:52-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Espinof repasa siete estrenos en formato físico de diciembre de 2026, con ediciones 4K, steelbooks y Blu-ray, entre ellos Jungla de Cristal III y un thriller de Jason Statham."
+    },
+    {
+      "id": "826994701f",
+      "titulo": "Nu, Sura y Femsa: Jefferies recomienda estas 20 acciones para invertir en América Latina en 2027",
+      "bajada": "Las recomendaciones del banco incluyen compañías financieras, mineras, industriales y de consumo, con precios objetivo y perspectivas de ganancias para el próximo año.",
+      "url": "https://www.bloomberglinea.com/mercados/nu-sura-y-femsa-jefferies-recomienda-estas-20-acciones-para-invertir-en-america-latina-en-2027/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T13:33:06-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1a73b69b25",
+      "titulo": "Pakistán está instalando tantos paneles solares en sus tejados que ha conseguido hundir la demanda eléctrica de la red por debajo de los niveles de 2021",
+      "bajada": "Cada vez son más los hogares y empresas pakistaníes que están apostando por llenar sus tejados de paneles fotovoltaicos, ante una red eléctrica cara y poco fiable. Como consecuencia, la demanda de…",
+      "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-29T14:00:55-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
     },
     {
       "id": "ac4695208e",
@@ -563,7 +613,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T14:46:46-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Epic Games Store regala The Survivalists, juego de supervivencia en una isla desierta de Team17, hasta el 30 de diciembre a las 17:00 hora peninsular española."
     },
@@ -576,7 +626,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T15:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Doce monos, de Terry Gilliam con Bruce Willis y Brad Pitt, cumple 30 años. Mezcla ciencia ficción y thriller psicológico; se puede alquilar en Prime Video, Apple TV y Rakuten TV."
     },
@@ -588,23 +638,23 @@
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-29T15:00:49-03:00",
-      "puntaje": 55,
+      "publicado": "2026-12-29T15:00:00-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Meryl Streep recordó que Clint Eastwood alzó la voz solo una vez durante el rodaje de Los puentes de Madison, cuando alguien habló en plena toma."
     },
     {
-      "id": "1a73b69b25",
-      "titulo": "Pakistán está instalando tantos paneles solares en sus tejados que ha conseguido hundir la demanda eléctrica de la red por debajo de los niveles de 2021",
-      "bajada": "Cada vez son más los hogares y empresas pakistaníes que están apostando por llenar sus tejados de paneles fotovoltaicos, ante una red eléctrica cara y poco fiable. Como consecuencia, la demanda de…",
-      "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
-      "fuente": "Xataka",
+      "id": "94b21cfd63",
+      "titulo": "Colombia facilitará la importación de paneles solares: los cambios que ordenó De la Espriella",
+      "bajada": "El Gobierno busca eliminar certificaciones redundantes, reducir los costos de importación y simplificar el acceso a los beneficios tributarios y arancelarios para los equipos de generación de…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-facilitara-la-importacion-de-paneles-solares-los-cambios-que-ordeno-de-la-espriella/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 54,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T12:45:22-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
+      "resumen": ""
     },
     {
       "id": "bd6ec5b074",
@@ -615,48 +665,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:40:48-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Cicerón sostenía en De senectute que la vejez llega antes si se pierde la curiosidad. Un estudio de Yale asoció una visión positiva del envejecer con 7,6 años más de vida."
-    },
-    {
-      "id": "e635a407ca",
-      "titulo": "Una editora quiere convencer a todos de que no usen tarjetas llave en Nintendo Switch 2",
-      "bajada": "Un asunto peliagudo para los jugadores y las editoras de videojuegos en Nintendo Switch 2 es la existencia de las tarjetas llave de juego . Estamos hablando de un cartucho físico que, en lugar de…",
-      "url": "https://www.vidaextra.com/nintendo-switch-2/editora-quiere-convencer-a-todos-que-no-usen-tarjetas-llave-nintendo-switch-2",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "PM Studios rechaza las tarjetas llave de Switch 2. Su CEO, Michael Yum, quiere cartuchos con el juego completo, aunque algunos socios las prefieran por sus beneficios."
-    },
-    {
-      "id": "cbde5edfe4",
-      "titulo": "Hace 10 años no dábamos un duro por su reinicio, pero la cuarta entrega de esta franquicia de aventuras ya es un hit del 2026",
-      "bajada": "El estudio ha confirmado que se trata de la última entrega de la saga",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239163/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T14:00:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Jumanji: Mundo abierto, cuarta entrega de la saga, debutó con 114 millones de dólares globales frente a un presupuesto de 150 millones. Sony confirma que será la última."
-    },
-    {
-      "id": "b9f9d14d22",
-      "titulo": "'Cobarde' pretende ser la gran película sobre el amor LGTB en la guerra, pero palidece ante 'La bola negra'. Lukas Dhont no puede evitar caer en el folletín y la telenovela",
-      "bajada": "Tengo que reconocer que me moría de ganas de ver lo nuevo de Lukas Dhont. Tras sus fabulosas 'Girl' y 'Close' , uno solo podía esperar que 'Cobarde' diera en el clavo con su visión del arte y el…",
-      "url": "https://www.espinof.com/criticas/cobarde-pretende-ser-gran-pelicula-amor-lgtb-guerra-palidece-bola-negra-lukas-dhont-no-puede-evitar-caer-folletin-telenovela",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T14:00:56-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Espinof critica Cobarde, de Lukas Dhont, un romance gay en la I Guerra Mundial con buenos protagonistas, pero tópico y con una guerra edulcorada, inferior a La bola negra."
     },
     {
       "id": "eb709bf498",
@@ -667,22 +678,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T12:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes."
-    },
-    {
-      "id": "c237bc1806",
-      "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
-      "bajada": "OpenAI ha añadido a Codex Cloud , su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en…",
-      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-29T09:46:56-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Codex Cloud de OpenAI permite describir una app de iPhone en ChatGPT, probarla en el navegador y pedir cambios desde el móvil. No la publica ni instala: para eso aún se necesita un Mac con Xcode."
     }
   ]
 }
