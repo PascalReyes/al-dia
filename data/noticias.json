@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T18:21:46-03:00",
+  "actualizado": "2026-12-29T19:21:32-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,13 +12,44 @@
       "fuente": "BBC Mundo",
       "otras_fuentes": [
         "El País América",
-        "France 24",
-        "El País",
-        "DW Español"
+        "DW Español",
+        "France 24"
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T19:58:02-03:00",
-      "puntaje": 94,
+      "puntaje": 89,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9eac8bc478",
+      "titulo": "El rey de España nomina a Feijóo en medio de complejas negociaciones con Vox para formar gobierno",
+      "bajada": "El líder del Partido Popular espera someterse a la votación de investidura entre el 11 y el 15 de enero, mientras persisten diferencias programáticas con la formación de ultraderecha y sigue sin…",
+      "url": "http://www.df.cl/internacional/politica/el-rey-de-espana-nomina-a-feijoo-en-medio-de-complejas-negociaciones-con",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "DW Español",
+        "El País América",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T12:16:58-03:00",
+      "puntaje": 89,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4008a7008e",
+      "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras la segunda entrada de misiles en suelo europeo en apenas un mes",
+      "bajada": "Putin ofrece unas inéditas explicaciones al presidente finés, atribuye el incidente a un “fallo técnico” y le promete que hará todo lo posible para que no se repita",
+      "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T06:56:09-03:00",
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -34,7 +65,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T14:39:23-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "fa612734a1",
+      "titulo": "Ataque de EE.UU. a Cuba desafía el regreso del rally de Santa Claus a Wall Street",
+      "bajada": "Las tensiones entre Washington y La Habana se suman a las restricciones a la exportación de chips a China y a las expectativas de nuevas alzas de tasas de la Fed.",
+      "url": "https://www.bloomberglinea.com/mercados/ataque-de-eeuu-a-cuba-desafia-el-regreso-del-rally-de-santa-claus-a-wall-street/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T05:08:02-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -49,22 +95,20 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T12:22:47-03:00",
-      "puntaje": 71,
+      "puntaje": 67,
       "destacada": true,
       "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
     },
     {
-      "id": "99c3c92cd3",
-      "titulo": "S&P 500 rompe racha de dos días al alza tras ataque a Cuba y restricciones a chips para China",
-      "bajada": "Wall Street recortó parte de las pérdidas durante la tarde, mientras los inversionistas evaluaron el riesgo de nuevos ataques a Cuba y de represalias comerciales de Beijing.",
-      "url": "https://www.bloomberglinea.com/mercados/el-sp-500-cae-y-el-dolar-sube-tras-el-ataque-de-eeuu-a-cuba-y-restricciones-a-china/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-28T18:36:08-03:00",
-      "puntaje": 70,
+      "id": "b4d8bbbc7d",
+      "titulo": "Gremios de camioneros envían carta abierta a Kast denunciando incumplimiento de acuerdos alcanzados para deponer el paro de noviembre",
+      "bajada": "“No queremos volver a la situación previa al paro, y sin embargo expresamos que hay inquietud en nuestras bases, las cuales están firmemente organizadas, en un clima de concordancia gremial, por las…",
+      "url": "http://www.df.cl/regiones/gremios-de-camioneros-envian-carta-abierta-a-presidente-kast-denunciando",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T19:17:18-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -80,20 +124,46 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 66,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
     },
     {
-      "id": "853d0e293d",
-      "titulo": "Cecilia Karlezi vende acciones de Cruzados a la familia Pavez, que eleva su participación a más del 15%",
-      "bajada": "La operación -de acuerdo a los registros en la bolsa- consideró un traspaso de 16.279.741 acciones por un monto de $ 1.140 millones.",
-      "url": "http://www.df.cl/mercados/cecilia-karlezi-vende-acciones-de-cruzados-a-la-familia-pavez-que-eleva-su",
+      "id": "64ee885432",
+      "titulo": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
+      "bajada": "Cuba cuenta con importantes reservas de minerales críticos, que son codiciados en el sector tecnológico, la fabricación de acero inoxidable y la industria aeroespacial, entre otros sectores. Si bien…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T16:34:19-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": "EE.UU. atacó instalaciones militares en Cuba el 28 de diciembre. Expertos ven en sus reservas de níquel y cobalto, claves para la tecnología, un posible interés frente a China."
+    },
+    {
+      "id": "19530985cb",
+      "titulo": "Tribunal de la Competencia da luz verde a la operación conjunta de los dos terminales del Puerto de Valparaíso bajo un solo operador",
+      "bajada": "El organismo antimonopolio concluyó que el proyecto no genera riesgos sustanciales a la competencia, pero ordenó cambios a las bases: eliminó el modelo de \"dos cajas\" y levantó el límite a la…",
+      "url": "http://www.df.cl/empresas/industria/tdlc-da-luz-verde-a-la-operacion-conjunta-de-los-dos-terminales-del-puerto",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-29T18:15:05-03:00",
-      "puntaje": 65,
+      "publicado": "2026-12-29T18:37:45-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "f72c070364",
+      "titulo": "Gremios de Transportistas envían carta al Presidente acusando “sensación de estancamiento” y ”falta de voluntad del Ejecutivo”",
+      "bajada": "Aunque la afirmación se basa principalmente en \"compromisos incumplidos\" por parte de ministros, también acusan falta de seguridad en carreteras.",
+      "url": "https://www.latercera.com/pulso/noticia/gremios-de-transportistas-envian-carta-al-presidente-acusando-sensacion-de-estancamiento-y-falta-de-voluntad-del-ejecutivo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T18:40:11-03:00",
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -106,37 +176,63 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T18:15:25-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "El ministro Mas afirmó que ya no hay filtraciones en Los Bronces y que no faltan recursos para fiscalizar. Senapred y Sernageomin monitorean el tranque."
     },
     {
-      "id": "f531d98f89",
-      "titulo": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
-      "bajada": "El presidente estadounidense afirma que 1.400 prisioneros rusos y ucranianos serán intercambiados los días 30 y 31 de diciembre a través de Bielorrusia gracias a la mediación de Estados Unidos.",
-      "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T13:34:00-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "5e447b5fbd",
-      "titulo": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-      "bajada": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos",
-      "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
-      "fuente": "El País América",
+      "id": "41205fc40f",
+      "titulo": "New Stratus Energy amplía su apuesta petrolera en Venezuela y busca destrabar negocio en Colombia",
+      "bajada": "La petrolera canadiense alcanzó un acuerdo para tener una participación mayoritaria en dos proyectos de producción de crudo en Venezuela, mientras avanza en las negociaciones para ingresar a un…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/new-stratus-energy-amplia-su-apuesta-petrolera-en-venezuela-y-busca-destrabar-negocio-en-colombia/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T17:32:58-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T18:46:20-03:00",
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "c5821d1bed",
+      "titulo": "Barclays: “El sentimiento sobre España es constructivo”",
+      "bajada": "Emmanuel Cau, managing director y responsable de Estrategia de renta variable para Europa y Asia-Pacífico de Barclays, cuenta a EXPANSIÓN que la entidad británica es optimista con el próximo…",
+      "url": "https://www.expansion.com/inversion/2026/12/29/barclays-sentimiento-sobre-espana-constructivo.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T19:02:30-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "de0c363aca",
+      "titulo": "Pimco aconseja bonos de firmas sólidas para 2027",
+      "bajada": "La gestora ve clave elegir deuda con calidad crediticia y alerta de riesgos para emisores endeudados. Leer",
+      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/29/pimco-aconseja-bonos-firmas-solidas-2027.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T19:03:20-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e03ba415f5",
+      "titulo": "Justicia inhibe los bienes de Adorni y le prohíbe salir de Argentina por presunta evasión",
+      "bajada": "La medida alcanza a Bettina Angeletti, esposa del exjefe de Gabinete de Milei. El juez Javier López Biscayart pidió a la DGI calcular cuánto habrían dejado de pagar en impuestos, según TN.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T16:53:31-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000."
     },
     {
       "id": "34629c4dcb",
@@ -147,35 +243,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T18:06:33-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "0e50b21895",
-      "titulo": "El jefe de IA de Meta dijo que la IA superará a los humanos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T18:08:42-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "95c869aa0a",
-      "titulo": "El S&P 500 está cerca de cerrar 2026 con su racha de ganancias más larga desde 2007",
-      "bajada": "El principal índice de Wall Street se encamina a cerrar 2026 con su cuarto año consecutivo de ganancias. La rotación sectorial y las perspectivas de utilidades empresariales serán claves para…",
-      "url": "https://www.bloomberglinea.com/mercados/el-sp-500-esta-cerca-de-cerrar-2026-con-su-racha-de-ganancias-mas-larga-desde-2007/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T18:11:36-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Rawayana agotó seis fechas en Caracas en horas y sumó tres en abril de 2027. Economistas estiman que el efecto en la economía venezolana sería coyuntural y limitado."
     },
     {
       "id": "9be22737c5",
@@ -186,65 +256,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T18:20:27-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "La Bolsa de Santiago cerró estable, con el IPSA en 10.526,95 puntos, mientras Wall Street caía por tensiones geopolíticas tras el ataque de EE.UU. a Cuba: Nasdaq -0,7% y S&P 500 -0,5%."
     },
     {
-      "id": "75b9de394e",
-      "titulo": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
+      "id": "0e50b21895",
+      "titulo": "El jefe de IA de Meta dijo que la IA superará a los humanos",
       "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
+      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
       "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-29T18:00:03-03:00",
-      "puntaje": 62,
+      "publicado": "2026-12-29T18:08:42-03:00",
+      "puntaje": 59,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5c83760402",
-      "titulo": "Roccatagliata vuelve a Enap: Kast lo nombra presidente del directorio tras la salida de Muga",
-      "bajada": "El ingeniero comercial encabezó la administración de la petrolera entre 2018 y 2022. Su designación se conoce seis días después de la salida de Cristián Muga y el decreto debe pasar por la…",
-      "url": "https://www.latercera.com/pulso/noticia/presidente-kast-designa-a-andres-roccatagliata-como-presidente-del-directorio-de-enap/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T13:14:31-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "Kast designó a Andrés Roccatagliata presidente del directorio de Enap tras la salida de Cristián Muga. Fue gerente general de la petrolera estatal entre 2018 y 2022."
-    },
-    {
-      "id": "88adcc3ccf",
-      "titulo": "SEA declara admisible Estudio de Impacto Ambiental de parque eólico Viento Lomas de Arauco por US$ 450 millones",
-      "bajada": "La iniciativa, emplazada en Los Ángeles, contempla hasta 39 aerogeneradores, una potencia instalada de hasta 312 MW y sistemas de almacenamiento de energía en predios forestales.",
-      "url": "http://www.df.cl/regiones/biobio/empresas/sea-declara-admisible-estudio-de-impacto-ambiental-de-parque-eolico-viento",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "Ex-Ante"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T13:23:18-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "El SEA admitió a trámite el estudio ambiental del parque eólico en Los Ángeles: hasta 39 aerogeneradores y 312 MW de capacidad."
-    },
-    {
-      "id": "64ee885432",
-      "titulo": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
-      "bajada": "Cuba cuenta con importantes reservas de minerales críticos, que son codiciados en el sector tecnológico, la fabricación de acero inoxidable y la industria aeroespacial, entre otros sectores. Si bien…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T16:34:19-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Según una grabación citada por The New York Times, el jefe de IA de Meta dijo que la IA superará a los humanos y podría dañar a la sociedad, en contraste con Zuckerberg."
     },
     {
       "id": "719bf99aa5",
@@ -255,22 +282,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T17:38:48-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Argentina subió de US$ 350.000 a US$ 500.000 la inversión mínima para la ciudadanía por inversión y exige residencia legal previa. Hay otra vía: bonos soberanos por US$ 1 millón."
     },
     {
-      "id": "e03ba415f5",
-      "titulo": "Justicia inhibe los bienes de Adorni y le prohíbe salir de Argentina por presunta evasión",
-      "bajada": "La medida alcanza a Bettina Angeletti, esposa del exjefe de Gabinete de Milei. El juez Javier López Biscayart pidió a la DGI calcular cuánto habrían dejado de pagar en impuestos, según TN.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
-      "fuente": "Bloomberg Línea",
+      "id": "179df247fe",
+      "titulo": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años",
+      "bajada": "Minority Report surgió en 2002 de la mano de Steven Spielberg y Tom Cruise para dar lugar a una revolucionaria idea: ¿qué pasa si en un mundo futurista la ciencia es capaz de detener a los…",
+      "url": "https://www.3djuegos.com/puzle/noticias/escena-minority-report-tom-cruise-dio-origen-a-uno-juegos-cozy-originales-ultimos-anos",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T16:53:31-03:00",
-      "puntaje": 59,
+      "categoria": "gaming",
+      "publicado": "2026-12-29T18:30:49-03:00",
+      "puntaje": 57,
       "destacada": false,
-      "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000."
+      "resumen": ""
     },
     {
       "id": "941ffe2445",
@@ -283,9 +310,22 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T06:30:00-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
+    },
+    {
+      "id": "6c342e9d89",
+      "titulo": "Los hermanos Russo hablan sobre la aparición de Spider-Man en 'Vengadores: Doomsday': \"Si estás atento, hay pistas\"",
+      "bajada": "La nostalgia superheroica tiene un papel importante en 'Vengadores: Doomsday' . Una de las grandes sorpresas de la película es el regreso de Tobey Maguire como Spider-Man , que protagoniza un…",
+      "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T18:30:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "de89e4fcb3",
@@ -296,7 +336,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:58:44-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento."
     },
@@ -309,9 +349,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T17:46:45-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "RGG Studio informa que Stranger Than Heaven superó 1,5 millones de añadidos a listas de deseos, su récord, pese a las críticas a la demo. El juego sale el 15 de enero de 2027."
     },
     {
       "id": "629c0793cd",
@@ -322,22 +362,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T18:00:48-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "95ede6591f",
-      "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
-      "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T17:07:55-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins."
+      "resumen": "Jacob Tierney, creador de la serie, adelanta que la temporada 2 de 'Más que rivales' mostrará a Shane e Ilya más maduros, sin dejar el contenido erótico. Llegaría en primavera."
     },
     {
       "id": "3dd89afb81",
@@ -348,7 +375,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T14:45:35-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "8ec01c0d5c",
+      "titulo": "El ataque de Trump a Cuba abre un nuevo foco de riesgo para el comercio energético mundial",
+      "bajada": "S&P Global advierte de posibles alzas en los costos de transporte y seguros marítimos si escalan las tensiones en una región por la que transita el 94% de las exportaciones estadounidenses de GNL…",
+      "url": "http://www.df.cl/internacional/economia/el-ataque-de-trump-a-cuba-abre-un-nuevo-foco-de-riesgo-para-el-comercio",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T19:14:50-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -361,9 +401,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T17:00:44-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El mercado cripto cerró mixto: Algorand subió 8,9%, Bitcoin cedió 1,1% e Hyperliquid cayó 5,9% tras la suspensión judicial de la aprobación de la CFTC para futuros perpetuos de acciones."
+    },
+    {
+      "id": "95ede6591f",
+      "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
+      "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T17:07:55-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins."
     },
     {
       "id": "fb0ad7fa5b",
@@ -374,7 +427,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El Comité Permanente de la Asamblea Popular Nacional de China inició la primera deliberación de un borrador de ley general de IA. Aún no hay fecha de aprobación ni detalle de sanciones."
     },
@@ -387,61 +440,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T17:00:49-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Murió a los 80 años Hideshi Hino, mangaka del terror con casi seis décadas de carrera. Influyó en Junji Ito y en Keiichiro Toyama, creador del primer Silent Hill."
-    },
-    {
-      "id": "7e6dd2a36a",
-      "titulo": "Elegimos los 25 mejores planos del año. Las imágenes más memorables de las películas que han marcado 2026",
-      "bajada": "Un año más, 2026 nos ha dejado momentos de cine de lo más memorables. Y conforme se incrementa la fetichización del “One Perfect Shot” desde las redes sociales, más se intenta dejar el plano…",
-      "url": "https://www.espinof.com/listas/mejores-planos-2026",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T17:00:49-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Espinof reúne 25 planos destacados del cine de 2026, de películas como Altas capacidades, El agente secreto y La odisea, con un comentario sobre qué hace memorable a cada uno."
-    },
-    {
-      "id": "8293c3b606",
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
-      "bajada": "El gobernador de la RM encabezó este martes una nueva sesión de la mesa multidisciplinaria de expertos para abordar la emergencia ecológica. En la cita, un centenar de especialistas trabajaron en la…",
-      "url": "https://www.latercera.com/politica/noticia/orrego-intensifica-despliegue-para-capitalizar-crisis-ambiental-y-refuerza-emplazamiento-a-kast-para-intervenir-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T13:45:32-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
-    },
-    {
-      "id": "c3a05c42a3",
-      "titulo": "Los arqueólogos llevan décadas intrigados por unas líneas en un mapa de Granada de 1924. Ahora creen que señala un palacio nazarí",
-      "bajada": "“Pese a ser uno de los monumentos más estudiados del mundo, la Alhambra todavía guarda capítulos de su historia por descubrir”. La frase es de Patricia del Pozo, consejera de la Junta de Andalucía…",
-      "url": "https://www.xataka.com/magnet/arqueologos-llevan-decadas-intrigados-unas-lineas-mapa-granada-1924-ahora-creen-que-senala-palacio-nazari",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Arqueólogos del CSIC hallaron en el Cerro del Sol, en Granada, restos de un posible palacio nazarí que podría corresponder a las marcas de un mapa de 1924. Falta estudiar la estructura."
-    },
-    {
-      "id": "cb5e3772f7",
-      "titulo": "Samuel Morales, teniente coronel español: “El ejército de Marruecos que yo conocí hace 30 años no es el ejército de hoy”",
-      "bajada": "Samuel Morales fue teniente de Infantería de Marina y tuvo la oportunidad de realizar ejercicios conjuntos con el personal militar del otro lado del Estrecho. Hace algunas décadas existían…",
-      "url": "https://www.genbeta.com/protagonista/samuel-morales-teniente-coronel-espanol-ejercito-marruecos-que-yo-conoci-hace-30-anos-no-ejercito-hoy",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El exmilitar Samuel Morales afirma que el ejército marroquí cambió mucho y que la ventaja de España es hoy menor. Marruecos sube su gasto y apunta a producir 40% de su defensa en casa al 2035."
     },
     {
       "id": "3210ebb5bb",
@@ -452,7 +453,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La oposición debate si sus dirigentes deben sumarse a las marchas por la crisis ambiental contra Anglo American y el gobierno de Kast. Algunos ya participan."
     },
@@ -465,7 +466,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Kast invitó a Bachelet y Boric a la asunción de Lula. Boric asistirá, pero no en el avión presidencial; Bachelet aún evalúa la invitación."
     },
@@ -478,9 +479,61 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:31:25-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El superintendente de Medio Ambiente declaró ante la comisión investigadora que los recortes debilitaron la fiscalización, lo que contradice a la ministra Toledo."
+    },
+    {
+      "id": "8293c3b606",
+      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
+      "bajada": "El gobernador de la RM encabezó este martes una nueva sesión de la mesa multidisciplinaria de expertos para abordar la emergencia ecológica. En la cita, un centenar de especialistas trabajaron en la…",
+      "url": "https://www.latercera.com/politica/noticia/orrego-intensifica-despliegue-para-capitalizar-crisis-ambiental-y-refuerza-emplazamiento-a-kast-para-intervenir-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T13:45:32-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
+    },
+    {
+      "id": "c3a05c42a3",
+      "titulo": "Los arqueólogos llevan décadas intrigados por unas líneas en un mapa de Granada de 1924. Ahora creen que señala un palacio nazarí",
+      "bajada": "“Pese a ser uno de los monumentos más estudiados del mundo, la Alhambra todavía guarda capítulos de su historia por descubrir”. La frase es de Patricia del Pozo, consejera de la Junta de Andalucía…",
+      "url": "https://www.xataka.com/magnet/arqueologos-llevan-decadas-intrigados-unas-lineas-mapa-granada-1924-ahora-creen-que-senala-palacio-nazari",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-29T16:00:51-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Arqueólogos del CSIC hallaron en el Cerro del Sol, en Granada, restos de un posible palacio nazarí que podría corresponder a las marcas de un mapa de 1924. Falta estudiar la estructura."
+    },
+    {
+      "id": "cb5e3772f7",
+      "titulo": "Samuel Morales, teniente coronel español: “El ejército de Marruecos que yo conocí hace 30 años no es el ejército de hoy”",
+      "bajada": "Samuel Morales fue teniente de Infantería de Marina y tuvo la oportunidad de realizar ejercicios conjuntos con el personal militar del otro lado del Estrecho. Hace algunas décadas existían…",
+      "url": "https://www.genbeta.com/protagonista/samuel-morales-teniente-coronel-espanol-ejercito-marruecos-que-yo-conoci-hace-30-anos-no-ejercito-hoy",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-29T16:00:51-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El exmilitar Samuel Morales afirma que el ejército marroquí cambió mucho y que la ventaja de España es hoy menor. Marruecos sube su gasto y apunta a producir 40% de su defensa en casa al 2035."
+    },
+    {
+      "id": "7e6dd2a36a",
+      "titulo": "Elegimos los 25 mejores planos del año. Las imágenes más memorables de las películas que han marcado 2026",
+      "bajada": "Un año más, 2026 nos ha dejado momentos de cine de lo más memorables. Y conforme se incrementa la fetichización del “One Perfect Shot” desde las redes sociales, más se intenta dejar el plano…",
+      "url": "https://www.espinof.com/listas/mejores-planos-2026",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T17:00:49-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Espinof reúne 25 planos destacados del cine de 2026, de películas como Altas capacidades, El agente secreto y La odisea, con un comentario sobre qué hace memorable a cada uno."
     },
     {
       "id": "fbb02207b8",
@@ -491,7 +544,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T15:53:26-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Trezor confirmó que una filtración en su socio logístico Skladon expuso nombres, domicilios y teléfonos de unos 104.000 pedidos antiguos, la mayoría de 2021. El alcance varió según el envío."
     },
@@ -504,7 +557,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T16:00:28-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La autoridad fiscal británica aclaró que las transferencias de fondos tokenizados pueden quedar exentas del impuesto de timbre de 0,5% si se notifican al gestor y se actualiza el registro."
     },
@@ -517,9 +570,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T16:04:16-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los ETF de bitcoin en EE.UU. acumulan salidas netas por US$ 6.800 millones en 2026. Parte de su demanda venía del arbitraje, que pierde atractivo frente a los bonos del Tesoro."
     },
     {
       "id": "32b2099b67",
@@ -530,7 +583,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T16:16:50-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Owlcat Games aplazó Warhammer 40.000: Dark Heresy para pulir mecánicas. Ahora saldrá el 25 de febrero de 2027 en PC, PS5 y Xbox Series, en un mes saturado de lanzamientos importantes."
     },
@@ -543,35 +596,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T16:30:48-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "La quinta temporada de Los Bridgerton se centra en Francesca y Michaela, la primera gran historia romántica entre mujeres de la serie. Su estreno en Netflix está previsto para el 13 de mayo de 2027."
-    },
-    {
-      "id": "924ba69217",
-      "titulo": "Por qué se está hundiendo la economía de Cuba",
-      "bajada": "Los ataques aéreos de Donald Trump contra Cuba han suscitado condenas internacionales y amenazan con agravar una crisis económica y humanitaria ya exacerbada por las sanciones de EE. UU. y la…",
-      "url": "https://www.dw.com/es/por-qué-se-está-hundiendo-la-economía-de-cuba/a-80316135?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T14:38:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9b225c064e",
-      "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-      "bajada": "El ataque se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
-      "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T14:17:55-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "3266e88252",
@@ -582,22 +609,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T15:30:52-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "WipEout nació cuando su creador, Nick Burcombe, intentaba ganar un campeonato de Super Mario Kart. Salió en 1995 junto a PlayStation, con carreras futuristas y música electrónica."
-    },
-    {
-      "id": "6972d3753c",
-      "titulo": "Steve Jobs nos engañó a todos en la presentación del iPhone: el smartphone de Apple era una catarata de errores constante",
-      "bajada": "Pocos eventos tecnológicos en la historia están a la altura de lo que sucedió en el escenario de Macworld en el 2007. Steve Jobs se subió a aquel lugar para presentar el iPhone , la revolución total…",
-      "url": "https://www.vidaextra.com/ios/steve-jobs-nos-engano-a-todos-presentacion-iphone-smartphone-apple-era-catarata-errores-constante",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T15:11:27-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "En la presentación del iPhone de 2007 el equipo ocultó fallas: solo funcionaba siguiendo un orden concreto, mostraba barras de señal falsas y se usó una torre portátil."
     },
     {
       "id": "65f763c94f",
@@ -608,7 +622,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T15:30:52-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Espinof repasa siete estrenos en formato físico de diciembre de 2026, con ediciones 4K, steelbooks y Blu-ray, entre ellos Jungla de Cristal III y un thriller de Jason Statham."
     },
@@ -621,22 +635,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
-    },
-    {
-      "id": "becfc7c137",
-      "titulo": "Hace treinta años se estrenó una de las mejores películas de ciencia ficción y la mayor obra maestra del cine de viajes en el tiempo",
-      "bajada": "Este 'thriller' está protagonizado por Bruce Willis y Brad Pitt y ha pasado a la historia por ser una joya del género",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239185/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T15:00:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Doce monos, de Terry Gilliam con Bruce Willis y Brad Pitt, cumple 30 años. Mezcla ciencia ficción y thriller psicológico; se puede alquilar en Prime Video, Apple TV y Rakuten TV."
     },
     {
       "id": "bd6ec5b074",
@@ -647,7 +648,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:40:48-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Cicerón sostenía en De senectute que la vejez llega antes si se pierde la curiosidad. Un estudio de Yale asoció una visión positiva del envejecer con 7,6 años más de vida."
     },
@@ -662,7 +663,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T10:30:53-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor."
     },
@@ -675,7 +676,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T12:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes."
     }
