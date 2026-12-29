@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T15:22:06-03:00",
+  "actualizado": "2026-12-29T15:43:32-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,25 +18,25 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-28T17:34:59-03:00",
-      "puntaje": 97,
+      "puntaje": 98,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "46e425891e",
-      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-      "bajada": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión…",
-      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-      "fuente": "Xataka",
+      "id": "a86ae1bcf7",
+      "titulo": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
+      "bajada": "La empresa pide permiso al regulador para lanzar una nueva constelación de satélites para ofrecer el servicio. Sus acciones suben más de un 2,5%",
+      "url": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "Hipertextual",
-        "El País América"
+        "Investing.com",
+        "La Tercera"
       ],
-      "categoria": "ia",
-      "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 76,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T14:39:23-03:00",
+      "puntaje": 82,
       "destacada": true,
-      "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
+      "resumen": ""
     },
     {
       "id": "9eac8bc478",
@@ -50,9 +50,40 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T12:16:58-03:00",
-      "puntaje": 75,
+      "puntaje": 74,
       "destacada": true,
       "resumen": "Felipe VI propuso a Feijóo (PP) como candidato a presidir el Gobierno; su investidura sería entre el 11 y el 15 de enero, mientras PP y Vox negocian si Vox entra al Ejecutivo."
+    },
+    {
+      "id": "46e425891e",
+      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+      "bajada": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión…",
+      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "Hipertextual",
+        "El País América"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-29T13:13:21-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
+    },
+    {
+      "id": "5e82aa9fb6",
+      "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
+      "bajada": "El empresario Henry Purcell, fundador del Hotel Portillo y pionero del esquí en Chile, falleció a los 92 años tras dedicar décadas a transformar el icónico recinto andino en un refugio familiar.",
+      "url": "https://www.latercera.com/pulso/noticia/a-la-edad-de-92-anos-muere-empresario-henry-purcell-fundador-del-hotel-portillo-y-pionero-del-negocio-del-sky/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T12:22:47-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
     },
     {
       "id": "f531d98f89",
@@ -65,22 +96,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T13:34:00-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a86ae1bcf7",
-      "titulo": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
-      "bajada": "La empresa pide permiso al regulador para lanzar una nueva constelación de satélites para ofrecer el servicio. Sus acciones suben más de un 2,5%",
-      "url": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T14:39:23-03:00",
-      "puntaje": 73,
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -95,7 +111,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T13:46:53-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": false,
       "resumen": ""
     },
@@ -110,7 +126,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T13:14:31-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -125,39 +141,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T13:23:18-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "5e82aa9fb6",
-      "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
-      "bajada": "El empresario Henry Purcell, fundador del Hotel Portillo y pionero del esquí en Chile, falleció a los 92 años tras dedicar décadas a transformar el icónico recinto andino en un refugio familiar.",
-      "url": "https://www.latercera.com/pulso/noticia/a-la-edad-de-92-anos-muere-empresario-henry-purcell-fundador-del-hotel-portillo-y-pionero-del-negocio-del-sky/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T12:22:47-03:00",
       "puntaje": 69,
       "destacada": true,
-      "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
-    },
-    {
-      "id": "2ae34c06b1",
-      "titulo": "Anglo American reporta sus últimos resultados en Chile en medio de la crisis: ganó US$ 523 millones a septiembre",
-      "bajada": "Anglo American Sur, la matriz de Los Bronces, aumentó sus ganancias 379% a septiembre, desde los US$ 109 millones obtenidos en los primeros nueve meses del año anterior. Sus ventas crecieron hasta…",
-      "url": "https://www.latercera.com/pulso/noticia/anglo-american-reporta-sus-ultimos-resultados-en-chile-en-medio-de-la-crisis-gano-us-523-millones-a-septiembre/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T12:12:41-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": "Anglo American Sur (Los Bronces) ganó US$ 523 millones a septiembre, un 379% más, pese a la crisis ambiental y a las paralizaciones ordenadas por la SMA y Sernageomin."
+      "resumen": ""
     },
     {
       "id": "941ffe2445",
@@ -170,21 +156,21 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T06:30:00-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
     },
     {
-      "id": "3dd89afb81",
-      "titulo": "Lo que dice la impugnación a la lista de Alessandri y Longueira y cómo eleva la tensión interna en la UDI",
-      "bajada": "Constanza Hube y Gustavo Sanhueza sostienen que Longueira perdió el derecho a sufragio —y con él la militancia— cuando la Corte de Apelaciones anuló su… Lee la nota completa en Ex-Ante | Las…",
-      "url": "https://www.ex-ante.cl/politica/impugnacion-longueira-tension-udi/",
-      "fuente": "Ex-Ante",
+      "id": "b2697a4fa8",
+      "titulo": "Alimentar 30 millones de peces a kilómetros de distancia con máxima eficiencia: Mowi destaca logros de nueva Sala de Operaciones Remotas en Chiloé",
+      "bajada": "En su primer año de operaciones. el avanzado sistema tecnológico, que demandó una inversión de más de US$ 4 millones, redujo a menos de 2% los días sin entrega de alimentos por factores climáticos…",
+      "url": "http://www.df.cl/regiones/alimentar-30-millones-de-peces-a-kilometros-de-distancia-y-con-maxima",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T14:45:35-03:00",
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T15:42:56-03:00",
       "puntaje": 66,
-      "destacada": false,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -198,9 +184,22 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T10:30:53-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
       "destacada": false,
       "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor."
+    },
+    {
+      "id": "3dd89afb81",
+      "titulo": "Lo que dice la impugnación a la lista de Alessandri y Longueira y cómo eleva la tensión interna en la UDI",
+      "bajada": "Constanza Hube y Gustavo Sanhueza sostienen que Longueira perdió el derecho a sufragio —y con él la militancia— cuando la Corte de Apelaciones anuló su… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/politica/impugnacion-longueira-tension-udi/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T14:45:35-03:00",
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "9241d24aae",
@@ -211,7 +210,59 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T15:16:37-03:00",
-      "puntaje": 65,
+      "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "68533d3527",
+      "titulo": "Shopify repunta y alcanza un nuevo máximo histórico gracias al optimismo generado por la IA",
+      "bajada": "La firma de comercio electrónico superó su récord de octubre, impulsada por las sólidas ventas de sus comerciantes y la apuesta de que los agentes de compra con IA serán un aliado, y no una amenaza…",
+      "url": "http://www.df.cl/internacional/multinacionales/shopify-repunta-y-alcanza-un-nuevo-maximo-historico-gracias-al-optimismo",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T15:23:03-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0235692806",
+      "titulo": "Las acciones de Evolus suben tras la aprobación del relleno Evolysse Sculpt por la FDA",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-evolus-suben-tras-la-aprobacion-del-relleno-evolysse-sculpt-por-la-fda-93CH-3975588",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T15:29:11-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7d178293ae",
+      "titulo": "¿Por qué se dispara hoy la acción de SES AI?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-ses-ai-93CH-3975546",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T13:36:07-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5244464f1d",
+      "titulo": "J&J avanza con un acuerdo de 5.500 millones de dólares por el talco",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/jj-avanza-con-un-acuerdo-de-5500-millones-de-dolares-por-el-talco-3975552",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T13:46:54-03:00",
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -224,7 +275,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T15:07:37-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": false,
       "resumen": ""
     },
@@ -237,22 +288,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:45:32-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
-    },
-    {
-      "id": "eebe097472",
-      "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
-      "bajada": "Los ministros Claudio Alvarado, Daniel Mas y Francisca Toledo detallaron las acciones del Ejecutivo frente a la emergencia. Por su parte, el gobernador Claudio Orrego abordó las posturas del Gore y…",
-      "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-28T17:31:43-03:00",
       "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
     },
     {
       "id": "3210ebb5bb",
@@ -263,7 +301,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "La oposición debate si sus dirigentes deben sumarse a las marchas por la crisis ambiental contra Anglo American y el gobierno de Kast. Algunos ya participan."
     },
@@ -276,9 +314,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "Kast invitó a Bachelet y Boric a la asunción de Lula. Boric asistirá, pero no en el avión presidencial; Bachelet aún evalúa la invitación."
+    },
+    {
+      "id": "682b39e91f",
+      "titulo": "“Nos recortaron el presupuesto”: versión de superintendente ante comisión investigadora Los Bronces contradice al gobierno",
+      "bajada": "En días previos, la ministra del Medio Ambiente, Francisca Toledo, había defendido la gestión presupuestaria de su cartera, descartando que los ajustes hubieran debilitado la capacidad de…",
+      "url": "https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T13:31:25-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "924ba69217",
@@ -289,7 +340,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T14:38:00-03:00",
-      "puntaje": 61,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3266e88252",
+      "titulo": "Uno de los juegos que definieron la primera PlayStation nació mientras su creador intentaba ganar una carrera de Super Mario Kart",
+      "bajada": "En la década de los noventa, Sony tenía muchos retos que afrontar para competir contra Nintendo y SEGA. Uno de ellos fue el nacimiento de mascotas icónicas, como el caso de Spyro , pero el género de…",
+      "url": "https://www.3djuegos.com/retro-gaming/noticias/uno-juegos-que-definieron-primera-playstation-nacio-su-creador-intentaba-ganar-carrera-super-mario-kart",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T15:30:52-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -304,7 +368,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-28T16:42:44-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": "Las bolsas mundiales cayeron por la incertidumbre tras el ataque a Cuba (MSCI World -0,14%). En Chile, el IPSA bajó 0,06% a 10.533 puntos y Molymet subió 4% tras fracasar la OPA de Plansee."
     },
@@ -317,32 +381,32 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T14:17:55-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "6972d3753c",
-      "titulo": "Steve Jobs nos engañó a todos en la presentación del iPhone: el smartphone de Apple era una catarata de errores constante",
-      "bajada": "Pocos eventos tecnológicos en la historia están a la altura de lo que sucedió en el escenario de Macworld en el 2007. Steve Jobs se subió a aquel lugar para presentar el iPhone , la revolución total…",
-      "url": "https://www.vidaextra.com/ios/steve-jobs-nos-engano-a-todos-presentacion-iphone-smartphone-apple-era-catarata-errores-constante",
-      "fuente": "Vida Extra",
+      "id": "f03abef734",
+      "titulo": "Brasil gana el título mundial en el hackathon de Solana y asegura cerca de 1 millón de dólares",
+      "bajada": "Brasil termina 2026 con resultados históricos en el mercado global de startups cripto. Además de ganar el título mundial en la Crypto World’s Fair, el hackathon cripto más grande de la historia, el…",
+      "url": "https://es.beincrypto.com/brasil-gana-titulo-mundial-en-hackathon-de-solana-y-asegura-casi-un-millon-de-dolares/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T15:11:27-03:00",
-      "puntaje": 60,
+      "categoria": "cripto",
+      "publicado": "2026-12-29T15:07:51-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "a5da59ef81",
-      "titulo": "Las acciones de Firefly Aerospace suben tras acuerdo del sistema Solux con Lunar Outpost",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-firefly-aerospace-suben-tras-acuerdo-del-sistema-solux-con-lunar-outpost-3975534",
-      "fuente": "Investing.com",
+      "id": "65f763c94f",
+      "titulo": "El último thriller de acción de Jason Statham, la nueva película de un maestro de la ciencia ficción y más. 7 estrenos imprescindibles de cine en casa de diciembre de 2026",
+      "bajada": "En Espinof no podíamos permitir que el año llegase a su final sin mantener una de nuestra grandes tradiciones, por lo que aquí os traemos un repaso a los 7 estrenos imprescindibles de cine en casa…",
+      "url": "https://www.espinof.com/listas/ultimo-thriller-accion-jason-statham-nueva-pelicula-maestro-ciencia-ficcion-7-estrenos-imprescindibles-cine-casa-diciembre-2026",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T13:24:11-03:00",
+      "categoria": "cine",
+      "publicado": "2026-12-29T15:30:52-03:00",
       "puntaje": 59,
       "destacada": false,
       "resumen": ""
@@ -356,7 +420,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T14:09:53-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -369,22 +433,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T14:48:33-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "a8f20daad9",
-      "titulo": "Royalty Management sube un 4,9% tras reautorizar la recompra de acciones por 2 millones de dólares",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/royalty-management-sube-un-49-tras-reautorizar-la-recompra-de-acciones-por-2-millones-de-dolares-3975538",
-      "fuente": "Investing.com",
+      "id": "6972d3753c",
+      "titulo": "Steve Jobs nos engañó a todos en la presentación del iPhone: el smartphone de Apple era una catarata de errores constante",
+      "bajada": "Pocos eventos tecnológicos en la historia están a la altura de lo que sucedió en el escenario de Macworld en el 2007. Steve Jobs se subió a aquel lugar para presentar el iPhone , la revolución total…",
+      "url": "https://www.vidaextra.com/ios/steve-jobs-nos-engano-a-todos-presentacion-iphone-smartphone-apple-era-catarata-errores-constante",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T13:27:37-03:00",
+      "categoria": "gaming",
+      "publicado": "2026-12-29T15:11:27-03:00",
       "puntaje": 58,
       "destacada": false,
-      "resumen": "Royalty Management subió 4,9% tras reautorizar una recompra de acciones de hasta 2 millones de dólares durante 36 meses."
+      "resumen": ""
     },
     {
       "id": "b3d20612b0",
@@ -395,7 +459,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T14:30:49-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -408,7 +472,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T14:46:46-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -421,7 +485,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T15:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -434,22 +498,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T15:00:49-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "826994701f",
-      "titulo": "Nu, Sura y Femsa: Jefferies recomienda estas 20 acciones para invertir en América Latina en 2027",
-      "bajada": "Las recomendaciones del banco incluyen compañías financieras, mineras, industriales y de consumo, con precios objetivo y perspectivas de ganancias para el próximo año.",
-      "url": "https://www.bloomberglinea.com/mercados/nu-sura-y-femsa-jefferies-recomienda-estas-20-acciones-para-invertir-en-america-latina-en-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T13:33:06-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": "Jefferies recomienda 20 acciones latinoamericanas para 2027: ocho brasileñas, cinco mexicanas y una colombiana. Prefiere las compañías financieras y de consumo."
+      "resumen": ""
     },
     {
       "id": "1a73b69b25",
@@ -460,7 +511,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
     },
@@ -473,7 +524,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T14:19:02-03:00",
-      "puntaje": 57,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Nadim Kobeissi reveló hallazgos de una investigación de Anthropic para frenar rumores cuánticos que asustaban a inversionistas. Afirma que Bitcoin no corre peligro."
     },
@@ -486,7 +537,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:40:48-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Cicerón sostenía en De senectute que la vejez llega antes si se pierde la curiosidad. Un estudio de Yale asoció una visión positiva del envejecer con 7,6 años más de vida."
     },
@@ -499,7 +550,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T14:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -512,22 +563,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T12:45:22-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El presidente De la Espriella ordenó simplificar la importación de paneles solares y baterías para uso propio, reconociendo certificaciones internacionales para bajar costos."
-    },
-    {
-      "id": "cbde5edfe4",
-      "titulo": "Hace 10 años no dábamos un duro por su reinicio, pero la cuarta entrega de esta franquicia de aventuras ya es un hit del 2026",
-      "bajada": "El estudio ha confirmado que se trata de la última entrega de la saga",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239163/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T14:00:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Jumanji: Mundo abierto, cuarta entrega de la saga, debutó con 114 millones de dólares globales frente a un presupuesto de 150 millones. Sony confirma que será la última."
     },
     {
       "id": "e635a407ca",
@@ -538,22 +576,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "PM Studios rechaza las tarjetas llave de Switch 2. Su CEO, Michael Yum, quiere cartuchos con el juego completo, aunque algunos socios las prefieran por sus beneficios."
-    },
-    {
-      "id": "b9f9d14d22",
-      "titulo": "'Cobarde' pretende ser la gran película sobre el amor LGTB en la guerra, pero palidece ante 'La bola negra'. Lukas Dhont no puede evitar caer en el folletín y la telenovela",
-      "bajada": "Tengo que reconocer que me moría de ganas de ver lo nuevo de Lukas Dhont. Tras sus fabulosas 'Girl' y 'Close' , uno solo podía esperar que 'Cobarde' diera en el clavo con su visión del arte y el…",
-      "url": "https://www.espinof.com/criticas/cobarde-pretende-ser-gran-pelicula-amor-lgtb-guerra-palidece-bola-negra-lukas-dhont-no-puede-evitar-caer-folletin-telenovela",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T14:00:56-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Espinof critica Cobarde, de Lukas Dhont, un romance gay en la I Guerra Mundial con buenos protagonistas, pero tópico y con una guerra edulcorada, inferior a La bola negra."
     },
     {
       "id": "555a726b70",
@@ -564,22 +589,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:10:25-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La Comunidad de Madrid encargó un estudio de viabilidad para una autopista al oeste, la futura M-55, entre la A-4 y la A-6, con el fin de aliviar atascos."
-    },
-    {
-      "id": "13729a9cd5",
-      "titulo": "Los bonos globales caen antes de las actas de la FOMC. ¿Por qué Bitcoin no sigue la tendencia?",
-      "bajada": "La venta masiva de bonos globales elevó los rendimientos de EE. UU. al 5,10%, pero Bitcoin se mantuvo cerca de $48,000. Vea qué podría cambiar el miércoles. El post Los bonos globales caen antes de…",
-      "url": "https://es.beincrypto.com/bitcoin-venta-mundial-de-bonos-rendimientos-del-tesoro/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T13:12:49-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "e6b91bc723",
@@ -590,48 +602,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T13:32:21-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La expansión Forsaken Kingdom de Warcraft 3 incluye Silverpine Sprint, una carrera tipo Mario Kart. Por límites del editor, su creador debió reducir el proyecto a una sola pista."
     },
     {
-      "id": "edca359458",
-      "titulo": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
-      "bajada": "El Gobierno autónomo aprobará una figura de áreas de “alta densidad residencial acreditada” para mantener las ayudas y programas que son de su competencia",
-      "url": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T12:07:58-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "13278549ac",
-      "titulo": "Ataque a los Titanes recuperará una aventura de hace casi 10 años y esta vez no habrá que estar pendiente del calendario",
-      "bajada": "Aunque Ataque a los Titanes terminó en el año 2023, los fans de la obra de Isayama todavía buscan maneras de encontrar más detalles interesantes sobre la misma. Tenemos el reciente A.O.T 3 , del que…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/ataque-a-titanes-recuperara-aventura-hace-casi-10-anos-esta-vez-no-habra-que-estar-pendiente-calendario",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T13:16:50-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Cygames volverá a ofrecer en Granblue Fantasy la colaboración de 2017 con Ataque a los Titanes, Titanic Yeager, como historia permanente. Aún sin fecha."
-    },
-    {
-      "id": "a7472aeee4",
-      "titulo": "En 3 días se estrena en ‘streaming’ este gran fenómeno de terror después de triunfar en cines cuando nadie lo esperaba",
-      "bajada": "Una de las propuestas más adictivas del género este año",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239245/",
+      "id": "cbde5edfe4",
+      "titulo": "Hace 10 años no dábamos un duro por su reinicio, pero la cuarta entrega de esta franquicia de aventuras ya es un hit del 2026",
+      "bajada": "El estudio ha confirmado que se trata de la última entrega de la saga",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239163/",
       "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-29T13:30:00-03:00",
+      "publicado": "2026-12-29T14:00:00-03:00",
       "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jumanji: Mundo abierto, cuarta entrega de la saga, debutó con 114 millones de dólares globales frente a un presupuesto de 150 millones. Sony confirma que será la última."
+    },
+    {
+      "id": "b9f9d14d22",
+      "titulo": "'Cobarde' pretende ser la gran película sobre el amor LGTB en la guerra, pero palidece ante 'La bola negra'. Lukas Dhont no puede evitar caer en el folletín y la telenovela",
+      "bajada": "Tengo que reconocer que me moría de ganas de ver lo nuevo de Lukas Dhont. Tras sus fabulosas 'Girl' y 'Close' , uno solo podía esperar que 'Cobarde' diera en el clavo con su visión del arte y el…",
+      "url": "https://www.espinof.com/criticas/cobarde-pretende-ser-gran-pelicula-amor-lgtb-guerra-palidece-bola-negra-lukas-dhont-no-puede-evitar-caer-folletin-telenovela",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T14:00:56-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Espinof critica Cobarde, de Lukas Dhont, un romance gay en la I Guerra Mundial con buenos protagonistas, pero tópico y con una guerra edulcorada, inferior a La bola negra."
     },
     {
       "id": "eb709bf498",
@@ -642,7 +641,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T12:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes."
     },
@@ -655,7 +654,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T12:30:47-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un trineo impulsado por cometas gigantes, ideado por el explorador Ramón Larramendi, cruza la Antártida sin combustible y lleva 16 proyectos científicos."
     },
@@ -668,22 +667,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T09:46:56-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Codex Cloud de OpenAI permite describir una app de iPhone en ChatGPT, probarla en el navegador y pedir cambios desde el móvil. No la publica ni instala: para eso aún se necesita un Mac con Xcode."
     },
     {
-      "id": "abb552f121",
-      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
-      "bajada": "La Comunidad de Madrid ha presentado su Estrategia de Digitalización 2026-2028, un plan en el que pretende invertir un total de 877,8 millones de euros. En él se reúnen 54 medidas y 18 iniciativas…",
-      "url": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
-      "fuente": "Xataka",
+      "id": "d3451a280d",
+      "titulo": "Mistral AI confirma un ciberataque de noviembre contra entornos de trabajo de su asistente Vibe",
+      "bajada": "Mistral AI confirma una intrusión en entornos de Vibe creados el 3 y 4 de noviembre. Se desconoce cuántos clientes hay afectados y qué datos se copiaron. La noticia Mistral AI confirma un…",
+      "url": "https://wwwhatsnew.com/2026/12/29/mistral-ai-confirma-ciberataque-noviembre-entornos-vibe-sandbox/",
+      "fuente": "WWWhat's new",
       "otras_fuentes": [],
       "categoria": "ia",
-      "publicado": "2026-12-29T06:27:00-03:00",
-      "puntaje": 41,
+      "publicado": "2026-12-29T06:00:00-03:00",
+      "puntaje": 40,
       "destacada": false,
-      "resumen": "Madrid presentó su Estrategia de Digitalización 2026-2028 con 877,8 millones de euros y 54 medidas: más trámites automatizados, uso de IA y unos 70 millones destinados a ciberseguridad."
+      "resumen": ""
     }
   ]
 }
