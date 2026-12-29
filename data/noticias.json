@@ -1,26 +1,42 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T14:22:01-03:00",
+  "actualizado": "2026-12-29T15:22:06-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "9b184f7bb1",
-      "titulo": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
-      "bajada": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
-      "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+      "id": "c239044521",
+      "titulo": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar contra la isla",
+      "bajada": "Tras meses de creciente tensión, Estados Unidos lanzó una operación militar contra instalaciones militares en La Habana. Pero ¿qué llevó a Washington a dar este paso y qué puede pasar ahora?",
+      "url": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "otras_fuentes": [
         "France 24",
-        "El País",
         "El País América",
+        "El País",
         "DW Español"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-28T15:14:21-03:00",
-      "puntaje": 98,
+      "publicado": "2026-12-28T17:34:59-03:00",
+      "puntaje": 97,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "46e425891e",
+      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+      "bajada": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión…",
+      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "fuente": "Xataka",
+      "otras_fuentes": [
+        "Hipertextual",
+        "El País América"
+      ],
+      "categoria": "ia",
+      "publicado": "2026-12-29T13:13:21-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
     },
     {
       "id": "9eac8bc478",
@@ -34,7 +50,82 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T12:16:58-03:00",
-      "puntaje": 78,
+      "puntaje": 75,
+      "destacada": true,
+      "resumen": "Felipe VI propuso a Feijóo (PP) como candidato a presidir el Gobierno; su investidura sería entre el 11 y el 15 de enero, mientras PP y Vox negocian si Vox entra al Ejecutivo."
+    },
+    {
+      "id": "f531d98f89",
+      "titulo": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
+      "bajada": "El presidente estadounidense afirma que 1.400 prisioneros rusos y ucranianos serán intercambiados los días 30 y 31 de diciembre a través de Bielorrusia gracias a la mediación de Estados Unidos.",
+      "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T13:34:00-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "a86ae1bcf7",
+      "titulo": "Elon Musk quiere encender internet en la Luna: SpaceX lanza Lunarlink",
+      "bajada": "La empresa pide permiso al regulador para lanzar una nueva constelación de satélites para ofrecer el servicio. Sus acciones suben más de un 2,5%",
+      "url": "https://elpais.com/economia/2026-12-29/elon-musk-quiere-encender-internet-en-la-luna-spacex-lanza-lunarlink.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T14:39:23-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ce5f3675ac",
+      "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
+      "bajada": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones.",
+      "url": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T13:46:53-03:00",
+      "puntaje": 72,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5c83760402",
+      "titulo": "Roccatagliata vuelve a Enap: Kast lo nombra presidente del directorio tras la salida de Muga",
+      "bajada": "El ingeniero comercial encabezó la administración de la petrolera entre 2018 y 2022. Su designación se conoce seis días después de la salida de Cristián Muga y el decreto debe pasar por la…",
+      "url": "https://www.latercera.com/pulso/noticia/presidente-kast-designa-a-andres-roccatagliata-como-presidente-del-directorio-de-enap/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T13:14:31-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "88adcc3ccf",
+      "titulo": "SEA declara admisible Estudio de Impacto Ambiental de parque eólico Viento Lomas de Arauco por US$ 450 millones",
+      "bajada": "La iniciativa, emplazada en Los Ángeles, contempla hasta 39 aerogeneradores, una potencia instalada de hasta 312 MW y sistemas de almacenamiento de energía en predios forestales.",
+      "url": "http://www.df.cl/regiones/biobio/empresas/sea-declara-admisible-estudio-de-impacto-ambiental-de-parque-eolico-viento",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Ex-Ante"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T13:23:18-03:00",
+      "puntaje": 71,
       "destacada": true,
       "resumen": ""
     },
@@ -49,24 +140,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T12:22:47-03:00",
-      "puntaje": 73,
+      "puntaje": 69,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "12e455f3df",
-      "titulo": "Quién es Consuelo Raby, la abogada ex Carey y Parque Arauco que liderará Enap tras la polémica salida de Muga",
-      "bajada": "La abogada de la Universidad Católica y máster de Duke University asumió de manera interina la presidencia de Enap tras la salida de Cristián Muga.… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/negocios/consuelo-raby-presidenta-interina-enap/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-28T21:00:08-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
     },
     {
       "id": "2ae34c06b1",
@@ -79,24 +155,37 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T12:12:41-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
-      "resumen": ""
+      "resumen": "Anglo American Sur (Los Bronces) ganó US$ 523 millones a septiembre, un 379% más, pese a la crisis ambiental y a las paralizaciones ordenadas por la SMA y Sernageomin."
     },
     {
-      "id": "46e425891e",
-      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
-      "bajada": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión…",
-      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "id": "941ffe2445",
+      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+      "bajada": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como…",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
       "fuente": "Xataka",
       "otras_fuentes": [
-        "Hipertextual"
+        "BeInCrypto"
       ],
       "categoria": "ia",
-      "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 70,
+      "publicado": "2026-12-29T06:30:00-03:00",
+      "puntaje": 67,
       "destacada": true,
-      "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
+      "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
+    },
+    {
+      "id": "3dd89afb81",
+      "titulo": "Lo que dice la impugnación a la lista de Alessandri y Longueira y cómo eleva la tensión interna en la UDI",
+      "bajada": "Constanza Hube y Gustavo Sanhueza sostienen que Longueira perdió el derecho a sufragio —y con él la militancia— cuando la Corte de Apelaciones anuló su… Lee la nota completa en Ex-Ante | Las…",
+      "url": "https://www.ex-ante.cl/politica/impugnacion-longueira-tension-udi/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T14:45:35-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "145607c244",
@@ -109,24 +198,35 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T10:30:53-03:00",
-      "puntaje": 69,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor."
+    },
+    {
+      "id": "9241d24aae",
+      "titulo": "El calendario de la banca chilena en 2027: los nuevos CEO que debutan y los hitos que vienen en el sector",
+      "bajada": "Durante los primeros meses del año, tres de las principales entidades del país estrenarán gerentes generales, mientras otros avanzarán en reorganizaciones e integraciones.",
+      "url": "http://www.df.cl/mercados/banca-fintech/el-calendario-de-la-banca-chilena-en-2027-los-nuevos-ceo-que-debutan-y-los",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T15:16:37-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "c262dc2156",
-      "titulo": "Navarro de Empresas Copec de cara al 2027: “Esperamos que vengan tiempos con esperanzadores resultados”",
-      "bajada": "El alto ejecutivo del holding del grupo Angelini, Eduardo Navarro, hizo un balance del 2026 y entregó su mirada para lo que debe ser el 2027 del país en el área económica.",
-      "url": "https://www.latercera.com/pulso/noticia/navarro-de-empresas-copec-de-cara-al-2027-esperamos-que-vengan-tiempos-con-esperanzadores-resultados/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T12:31:38-03:00",
-      "puntaje": 69,
-      "destacada": true,
-      "resumen": "El gerente general de Copec, Eduardo Navarro, pide que 2027 traiga más empleo y mayor actividad, tras un 2026 marcado por el pesimismo y una desocupación de 10%."
+      "id": "8ec01c0d5c",
+      "titulo": "El ataque de Trump a Cuba abre un nuevo foco de riesgo para el comercio energético mundial",
+      "bajada": "S&P Global advierte de posibles alzas en los costos de transporte y seguros marítimos si escalan las tensiones en una región por la que transita el 94% de las exportaciones estadounidenses de GNL…",
+      "url": "http://www.df.cl/internacional/economia/el-ataque-de-trump-a-cuba-abre-un-nuevo-foco-de-riesgo-para-el-comercio",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T15:07:37-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "8293c3b606",
@@ -137,21 +237,21 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:45:32-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
     },
     {
-      "id": "86d9cb8e1a",
-      "titulo": "Derrame en río Mapocho: oposición critica gestión del gobierno en medio de la crisis, pero se aleja de idea de AC a Toledo",
-      "bajada": "Los líderes de las colectividades progresistas realizaron la cita de coordinación de este lunes en el edificio del Gobierno Regional Metropolitano, junto al gobernador Claudio Orrego, a quien…",
-      "url": "https://www.latercera.com/politica/noticia/derrame-en-rio-mapocho-oposicion-critica-gestion-del-gobierno-en-medio-de-la-crisis-pero-se-aleja-de-idea-de-ac-a-toledo/",
+      "id": "eebe097472",
+      "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
+      "bajada": "Los ministros Claudio Alvarado, Daniel Mas y Francisca Toledo detallaron las acciones del Ejecutivo frente a la emergencia. Por su parte, el gobernador Claudio Orrego abordó las posturas del Gore y…",
+      "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-28T15:44:57-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "publicado": "2026-12-28T17:31:43-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -163,9 +263,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La oposición debate si sus dirigentes deben sumarse a las marchas por la crisis ambiental contra Anglo American y el gobierno de Kast. Algunos ya participan."
     },
     {
       "id": "061f673e8e",
@@ -176,59 +276,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Kast invitó a Bachelet y Boric a la asunción de Lula. Boric asistirá, pero no en el avión presidencial; Bachelet aún evalúa la invitación."
     },
     {
-      "id": "ce5f3675ac",
-      "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-      "bajada": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones.",
-      "url": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T13:46:53-03:00",
-      "puntaje": 64,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "689d65ba93",
-      "titulo": "¿Por qué sube hoy la acción de Rigetti Computing?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-rigetti-computing-93CH-3975533",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T13:12:51-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f531d98f89",
-      "titulo": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
-      "bajada": "El presidente estadounidense afirma que 1.400 prisioneros rusos y ucranianos serán intercambiados los días 30 y 31 de diciembre a través de Bielorrusia gracias a la mediación de Estados Unidos.",
-      "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "924ba69217",
+      "titulo": "Por qué se está hundiendo la economía de Cuba",
+      "bajada": "Los ataques aéreos de Donald Trump contra Cuba han suscitado condenas internacionales y amenazan con agravar una crisis económica y humanitaria ya exacerbada por las sanciones de EE. UU. y la…",
+      "url": "https://www.dw.com/es/por-qué-se-está-hundiendo-la-economía-de-cuba/a-80316135?maca=spa-rss-sp-eco-1009-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T13:34:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9c6e373893",
-      "titulo": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
-      "bajada": "La distancia entre los tipos de la Fed y del BCE lastra la moneda única. Los inversores restan importancia al ataque a Cuba y el Ibex sube un 0,07%, hasta los 19.551,8 puntos",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T14:09:53-03:00",
-      "puntaje": 63,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T14:38:00-03:00",
+      "puntaje": 61,
       "destacada": false,
       "resumen": ""
     },
@@ -243,9 +304,74 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-28T16:42:44-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": false,
       "resumen": "Las bolsas mundiales cayeron por la incertidumbre tras el ataque a Cuba (MSCI World -0,14%). En Chile, el IPSA bajó 0,06% a 10.533 puntos y Molymet subió 4% tras fracasar la OPA de Plansee."
+    },
+    {
+      "id": "9b225c064e",
+      "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
+      "bajada": "El ataque se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
+      "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T14:17:55-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6972d3753c",
+      "titulo": "Steve Jobs nos engañó a todos en la presentación del iPhone: el smartphone de Apple era una catarata de errores constante",
+      "bajada": "Pocos eventos tecnológicos en la historia están a la altura de lo que sucedió en el escenario de Macworld en el 2007. Steve Jobs se subió a aquel lugar para presentar el iPhone , la revolución total…",
+      "url": "https://www.vidaextra.com/ios/steve-jobs-nos-engano-a-todos-presentacion-iphone-smartphone-apple-era-catarata-errores-constante",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T15:11:27-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a5da59ef81",
+      "titulo": "Las acciones de Firefly Aerospace suben tras acuerdo del sistema Solux con Lunar Outpost",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-firefly-aerospace-suben-tras-acuerdo-del-sistema-solux-con-lunar-outpost-3975534",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T13:24:11-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "9c6e373893",
+      "titulo": "El euro se hunde a mínimos de 21 meses frente al dólar mientras las Bolsas mantienen la calma",
+      "bajada": "La distancia entre los tipos de la Fed y del BCE lastra la moneda única. Los inversores restan importancia al ataque a Cuba y el Ibex sube un 0,07%, hasta los 19.551,8 puntos",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T14:09:53-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3eced87499",
+      "titulo": "Lo que la apuesta sobre Cuba en Polymarket revela (y lo que la ley no puede frenar)",
+      "bajada": "Si usás mercados predictivos para medir crisis, compites contra usuarios anónimos con ventaja previa. La nota Lo que la apuesta sobre Cuba en Polymarket revela (y lo que la ley no puede frenar) se…",
+      "url": "https://www.criptonoticias.com/regulacion/lo-apuesta-sobre-cuba-polymarket-revela-lo-ley/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T14:48:33-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "a8f20daad9",
@@ -256,61 +382,59 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T13:27:37-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Royalty Management subió 4,9% tras reautorizar una recompra de acciones de hasta 2 millones de dólares durante 36 meses."
     },
     {
-      "id": "18fc9da074",
-      "titulo": "Las grandes noticias que marcaron al mundo en 2026",
-      "bajada": "La derrota de Donald Trump y los republicanos en las 'midterms' de Estados Unidos, la captura de Nicolás Maduro el 3 de enero, la guerra en Irán, que ha hecho subir los precios del petróleo; o la…",
-      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261228-las-grandes-noticias-que-marcaron-al-mundo-en-2026",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-28T15:38:10-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6d999922ab",
-      "titulo": "Efecto elecciones: ¿Por qué el Imacec de noviembre tendrá un alza?",
-      "bajada": "\"Claramente una golondrina no hace verano, pero hace tiempo que no veíamos una golondrina\", comentó en Cooperativa el economista Rodrigo Wagner respecto a las cifras de crecimiento de noviembre…",
-      "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/efecto-elecciones-por-que-el-imacec-de-noviembre-tendra-un-alza/2026-12-29/125819.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T12:58:19-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": "El economista Rodrigo Wagner anticipa que el Imacec de noviembre subirá tras la caída de octubre, porque se compara con noviembre de 2025, mes de elecciones."
-    },
-    {
-      "id": "1a73b69b25",
-      "titulo": "Pakistán está instalando tantos paneles solares en sus tejados que ha conseguido hundir la demanda eléctrica de la red por debajo de los niveles de 2021",
-      "bajada": "Cada vez son más los hogares y empresas pakistaníes que están apostando por llenar sus tejados de paneles fotovoltaicos, ante una red eléctrica cara y poco fiable. Como consecuencia, la demanda de…",
-      "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fe507e18d7",
-      "titulo": "El criptógrafo que filtró los hallazgos de Anthropic afirma que Bitcoin no corre peligro",
-      "bajada": "Nadim Kobeissi relata cómo la desinformación sobre los avances cuánticos llegó a generar temor entre los inversionistas. La nota El criptógrafo que filtró los hallazgos de Anthropic afirma que…",
-      "url": "https://www.criptonoticias.com/tecnologia/criptografo-filtro-hallazgos-anthropic-afirma-bitcoin-no-peligro/",
-      "fuente": "CriptoNoticias",
+      "id": "b3d20612b0",
+      "titulo": "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
+      "bajada": "Un juez de EE. UU. bloqueó los perpetuos de acciones en Coinbase, Kalshi y Bitnomial. La Comisión de Negociación de Futuros de Productos Básicos tiene siete días para cumplir. El post Juez de EE…",
+      "url": "https://es.beincrypto.com/juez-bloquea-coinbase-kalshi-perpetuos-de-acciones/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-29T14:19:02-03:00",
-      "puntaje": 61,
+      "publicado": "2026-12-29T14:30:49-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ac4695208e",
+      "titulo": "¿Crees que puedes sobrevivir en una isla desierta? Demuéstralo con el nuevo regalo de Epic Games, porque ahora puedes reclamar The Survivalists gratis",
+      "bajada": "El equipo de Epic Games ya ha habilitado su nuevo regalo misterioso . Una vez más, y como se ha estado desarrollando a lo largo de las fiestas navideñas, los jugadores de PC tienen la oportunidad de…",
+      "url": "https://www.3djuegos.com/juegos/the-survivalists/noticias/crees-que-puedes-sobrevivir-isla-desierta-demuestralo-nuevo-regalo-epic-games-porque-ahora-puedes-reclamar-the-survivalists-gratis",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T14:46:46-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "becfc7c137",
+      "titulo": "Hace treinta años se estrenó una de las mejores películas de ciencia ficción y la mayor obra maestra del cine de viajes en el tiempo",
+      "bajada": "Este 'thriller' está protagonizado por Bruce Willis y Brad Pitt y ha pasado a la historia por ser una joya del género",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239185/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T15:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1e97ba86d9",
+      "titulo": "\"Gritó tan fuerte\": Meryl Streep recuerda a Clint Eastwood en el rodaje de una de sus mejores películas, estrenada hace 31 años",
+      "bajada": "Con 77 años y más de medio centenar de películas, Meryl Streep puede presumir de haber trabajado con muchos de los más grandes directores de las últimas cinco décadas, y eso incluye a Clint Eastwood…",
+      "url": "https://www.espinof.com/actores-y-actrices/grito-fuerte-meryl-streep-recuerda-a-clint-eastwood-rodaje-sus-mejores-peliculas-estrenada-hace-31-anos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T15:00:49-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -323,9 +447,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T13:33:06-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jefferies recomienda 20 acciones latinoamericanas para 2027: ocho brasileñas, cinco mexicanas y una colombiana. Prefiere las compañías financieras y de consumo."
+    },
+    {
+      "id": "1a73b69b25",
+      "titulo": "Pakistán está instalando tantos paneles solares en sus tejados que ha conseguido hundir la demanda eléctrica de la red por debajo de los niveles de 2021",
+      "bajada": "Cada vez son más los hogares y empresas pakistaníes que están apostando por llenar sus tejados de paneles fotovoltaicos, ante una red eléctrica cara y poco fiable. Como consecuencia, la demanda de…",
+      "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-29T14:00:55-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
+    },
+    {
+      "id": "fe507e18d7",
+      "titulo": "El criptógrafo que filtró los hallazgos de Anthropic afirma que Bitcoin no corre peligro",
+      "bajada": "Nadim Kobeissi relata cómo la desinformación sobre los avances cuánticos llegó a generar temor entre los inversionistas. La nota El criptógrafo que filtró los hallazgos de Anthropic afirma que…",
+      "url": "https://www.criptonoticias.com/tecnologia/criptografo-filtro-hallazgos-anthropic-afirma-bitcoin-no-peligro/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T14:19:02-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Nadim Kobeissi reveló hallazgos de una investigación de Anthropic para frenar rumores cuánticos que asustaban a inversionistas. Afirma que Bitcoin no corre peligro."
     },
     {
       "id": "bd6ec5b074",
@@ -336,20 +486,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:40:48-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Cicerón sostenía en De senectute que la vejez llega antes si se pierde la curiosidad. Un estudio de Yale asoció una visión positiva del envejecer con 7,6 años más de vida."
     },
     {
-      "id": "e635a407ca",
-      "titulo": "Una editora quiere convencer a todos de que no usen tarjetas llave en Nintendo Switch 2",
-      "bajada": "Un asunto peliagudo para los jugadores y las editoras de videojuegos en Nintendo Switch 2 es la existencia de las tarjetas llave de juego . Estamos hablando de un cartucho físico que, en lugar de…",
-      "url": "https://www.vidaextra.com/nintendo-switch-2/editora-quiere-convencer-a-todos-que-no-usen-tarjetas-llave-nintendo-switch-2",
-      "fuente": "Vida Extra",
+      "id": "bdfa5832e9",
+      "titulo": "El rebote del precio de Bitcoin parece fuerte, pero la historia sugiere que el verdadero rally está a meses de distancia",
+      "bajada": "El rebote de Bitcoin está aproximadamente un 18% por encima de su mínimo, pero datos de VanEck muestran que las mayores ganancias llegaron entre 6 y 12 meses después. El post El rebote del precio de…",
+      "url": "https://es.beincrypto.com/historial-repunte-bitcoin-rally-meses-lejos/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 59,
+      "categoria": "cripto",
+      "publicado": "2026-12-29T14:00:00-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -362,7 +512,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T12:45:22-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El presidente De la Espriella ordenó simplificar la importación de paneles solares y baterías para uso propio, reconociendo certificaciones internacionales para bajar costos."
     },
@@ -375,9 +525,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T14:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jumanji: Mundo abierto, cuarta entrega de la saga, debutó con 114 millones de dólares globales frente a un presupuesto de 150 millones. Sony confirma que será la última."
+    },
+    {
+      "id": "e635a407ca",
+      "titulo": "Una editora quiere convencer a todos de que no usen tarjetas llave en Nintendo Switch 2",
+      "bajada": "Un asunto peliagudo para los jugadores y las editoras de videojuegos en Nintendo Switch 2 es la existencia de las tarjetas llave de juego . Estamos hablando de un cartucho físico que, en lugar de…",
+      "url": "https://www.vidaextra.com/nintendo-switch-2/editora-quiere-convencer-a-todos-que-no-usen-tarjetas-llave-nintendo-switch-2",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T14:00:55-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "PM Studios rechaza las tarjetas llave de Switch 2. Su CEO, Michael Yum, quiere cartuchos con el juego completo, aunque algunos socios las prefieran por sus beneficios."
     },
     {
       "id": "b9f9d14d22",
@@ -388,22 +551,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T14:00:56-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ec9aaf4323",
-      "titulo": "Embajador de Cuba en Chile por declaración de Cancillería tras ataque de EE.UU.: “Nos hubiera gustado también ver un rechazo”",
-      "bajada": "El representante de La Habana sí agradeció los pronunciamientos de los expresidentes Michelle Bachelet (PS) y Gabriel Boric (FA), y de otras figuras de la izquierda chilena, como la comunista…",
-      "url": "https://www.latercera.com/politica/noticia/embajador-de-cuba-en-chile-por-declaracion-de-cancilleria-tras-ataque-de-eeuu-nos-hubiera-gustado-tambien-ver-un-rechazo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T11:05:57-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "El embajador cubano Óscar Cornelio Oliva dijo que esperaban un rechazo más explícito de Chile al ataque estadounidense, valoró dichos de Bachelet, Boric y Jara y negó que en Cuba se fabriquen drones."
+      "resumen": "Espinof critica Cobarde, de Lukas Dhont, un romance gay en la I Guerra Mundial con buenos protagonistas, pero tópico y con una guerra edulcorada, inferior a La bola negra."
     },
     {
       "id": "555a726b70",
@@ -414,7 +564,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:10:25-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "La Comunidad de Madrid encargó un estudio de viabilidad para una autopista al oeste, la futura M-55, entre la A-4 y la A-6, con el fin de aliviar atascos."
     },
@@ -427,7 +577,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T13:12:49-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -440,9 +590,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T13:32:21-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La expansión Forsaken Kingdom de Warcraft 3 incluye Silverpine Sprint, una carrera tipo Mario Kart. Por límites del editor, su creador debió reducir el proyecto a una sola pista."
     },
     {
       "id": "edca359458",
@@ -453,22 +603,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T12:07:58-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "49ad8218c3",
-      "titulo": "Nomura venderá su filial Laser Digital a Marex",
-      "bajada": "🆕 Nomura acuerda la venta de Laser Digital al bróker Marex. La operación se cerrará en 2027 tras registrar pérdidas en su división cripto.",
-      "url": "https://news.bit2me.com/nomura-vende-laser-digital-marex/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T13:00:23-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Nomura venderá su filial cripto Laser Digital al bróker Marex, con cierre previsto para 2027, tras pérdidas en 2025. Muestra la reorganización de la banca en cripto."
     },
     {
       "id": "13278549ac",
@@ -479,7 +616,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T13:16:50-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Cygames volverá a ofrecer en Granblue Fantasy la colaboración de 2017 con Ataque a los Titanes, Titanic Yeager, como historia permanente. Aún sin fecha."
     },
@@ -492,20 +629,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0c380f8143",
-      "titulo": "La incómoda primera experiencia de Emily Blunt en el cine con solo 19 años: \"Imagina a tu padre con su secretaria\"",
-      "bajada": "En ocasiones, el trabajo de un director de cine consiste en llevar a sus actores a lugares incómodos e indeseados para sumirles en el estado mental que les permita obtener las interpretaciones y…",
-      "url": "https://www.espinof.com/actores-y-actrices/asi-fue-incomodo-primer-casting-emily-blunt-cuando-tenia-19-anos-imagina-a-tu-padre-su-secretaria",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T13:30:46-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -518,7 +642,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T12:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes."
     },
@@ -531,74 +655,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T12:30:47-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un trineo impulsado por cometas gigantes, ideado por el explorador Ramón Larramendi, cruza la Antártida sin combustible y lleva 16 proyectos científicos."
-    },
-    {
-      "id": "281d78dfdb",
-      "titulo": "Comprar bitcoin o sostener sus acciones: el dilema financiero de Strategy de cara al 2027",
-      "bajada": "La firma sigue acumulando bitcoin, pero sus compromisos financieros y el costo de captar capital compiten con esa estrategia. La nota Comprar bitcoin o sostener sus acciones: el dilema financiero de…",
-      "url": "https://www.criptonoticias.com/mercados/comprar-bitcoin-sostener-acciones-dilema-financiero-strategy/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T12:35:05-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "eb098bbd01",
-      "titulo": "Por qué la conexión bancaria entre Venezuela y EE. UU. no elimina el riesgo de tus pagos",
-      "bajada": "Si pagas o cobras desde Venezuela, confiar solo en un anuncio puede frenar tus fondos. ¿Qué muestran los documentos legales y qué debes preguntar?. La nota Por qué la conexión bancaria entre…",
-      "url": "https://www.criptonoticias.com/regulacion/conexion-bancaria-entre-venezuela-ee-uu-no-elimina/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T12:15:20-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "El Banco del Tesoro de Venezuela anunció un acuerdo de corresponsalía con Amerant Bank para reactivar pagos al exterior. No se confirma que ya opere ni el alcance de las sanciones de EE.UU."
-    },
-    {
-      "id": "305d9c7261",
-      "titulo": "El antiguo jefe de PlayStation quiere que Xbox vuelva a ser potente: \"Hará que ambos sean más fuertes\"",
-      "bajada": "No pierde el tiempo Shawn Layden para regalarnos su visión acerca de los asuntos más candentes en el mundo de los videojuegos y desde luego que se trata de una voz autorizada. El que fuera dirigente…",
-      "url": "https://www.vidaextra.com/industria/antiguo-jefe-playstation-quiere-que-xbox-vuelva-a-ser-potente-hara-que-ambos-sean-fuertes",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T12:12:05-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Shawn Layden, exjefe de Sony Interactive Entertainment, dice que la competencia fortalece a las consolas y espera que Xbox vuelva a ser un rival fuerte, pese a sus cambios de liderazgo y cierres."
-    },
-    {
-      "id": "4214eb8314",
-      "titulo": "Me niego a ver la serie de 'Harry Potter', y la culpable directa es J.K. Rowling",
-      "bajada": "Tener una etapa de obsesión con 'Harry Potter' forma parte de la vida de la mayoría de los millennials. Sí, yo también devoré sus libros, vi con avidez las películas, jugué a algún (terrible)…",
-      "url": "https://www.espinof.com/series-de-ficcion/me-niego-a-ver-serie-harry-potter-culpable-directa-jk-rowling",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T12:30:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Un redactor de Espinof explica por qué no verá la serie de Harry Potter de HBO: rechaza las posturas de J.K. Rowling sobre las personas trans."
-    },
-    {
-      "id": "703144c98e",
-      "titulo": "¿La tercera temporada de Daredevil: Born Again ocurre antes o después de Doomsday?",
-      "bajada": "Aunque los fans de Marvel Studios no podrán volver al cine hasta diciembre del próximo año, la compañía tiene la mejor forma de esperar la película que cerrará décadas de historia de la compañía…",
-      "url": "https://www.vidaextra.com/series/tercera-temporada-daredevil-born-again-ocurre-antes-despues-doomsday",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T11:14:52-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Una productora dijo a Polygon que la tercera temporada de Daredevil: Born Again ocurriría antes de Doomsday, aunque coordinada con hechos del UCM. Lo del posible final con multiverso es especulación."
     },
     {
       "id": "c237bc1806",
@@ -609,7 +668,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T09:46:56-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Codex Cloud de OpenAI permite describir una app de iPhone en ChatGPT, probarla en el navegador y pedir cambios desde el móvil. No la publica ni instala: para eso aún se necesita un Mac con Xcode."
     },
@@ -622,61 +681,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T06:27:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Madrid presentó su Estrategia de Digitalización 2026-2028 con 877,8 millones de euros y 54 medidas: más trámites automatizados, uso de IA y unos 70 millones destinados a ciberseguridad."
-    },
-    {
-      "id": "941ffe2445",
-      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
-      "bajada": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como…",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-29T06:30:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
-    },
-    {
-      "id": "c9cdfec59b",
-      "titulo": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-      "bajada": "La escasez de oferta amenaza con prolongar el encarecimiento en 2027, según la tasadora Tinsa",
-      "url": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T05:15:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "faf6971d45",
-      "titulo": "México se aproxima a cerrar el año con déficit petrolero récord",
-      "bajada": "El país acumuló un déficit petrolero de US$25.684 millones en la balanza comercial de enero a noviembre de 2026.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-aproxima-a-cerrar-el-ano-con-deficit-petrolero-record/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T10:05:17-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "De enero a noviembre el déficit petrolero de México suma US$33.389 millones, el mayor en cuatro años. Las importaciones subieron 24% y las exportaciones solo 0,6%."
-    },
-    {
-      "id": "835cc307a6",
-      "titulo": "Los seis líderes que gobiernan Cuba",
-      "bajada": "La compleja estructura de poder del régimen comunista ha obstaculizado las negociaciones con EEUU.",
-      "url": "http://www.df.cl/internacional/ft/los-seis-lideres-que-gobiernan-cuba",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T09:53:54-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
     }
   ]
 }
