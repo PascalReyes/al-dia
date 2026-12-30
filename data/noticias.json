@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-30T09:21:48-03:00",
+  "actualizado": "2026-12-30T10:21:56-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,9 +17,26 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T16:02:03-03:00",
-      "puntaje": 90,
+      "puntaje": 86,
       "destacada": true,
       "resumen": "Tras el ataque de EE.UU. a Cuba, que Trump justificó por una supuesta amenaza directa, hubo protestas en ciudades de Estados Unidos y Europa y reacciones de varios gobiernos."
+    },
+    {
+      "id": "77e5ef512f",
+      "titulo": "SpaceX pide permiso para “iluminar” la Luna con internet: quiere desplegar 605 satélites",
+      "bajada": "La compañía de Elon Musk presentó la solicitud ante el regulador de las comunicaciones de Estados Unidos. La red, llamada Lunarlink, daría conexión en la superficie lunar y a las naves en ruta…",
+      "url": "https://www.latercera.com/pulso/noticia/spacex-pide-permiso-para-iluminar-la-luna-con-internet-quiere-desplegar-605-satelites/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero",
+        "Xataka",
+        "BeInCrypto"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T15:37:46-03:00",
+      "puntaje": 84,
+      "destacada": true,
+      "resumen": "SpaceX pidió a la FCC autorizar Lunarlink, red de 605 satélites para dar conectividad en la Luna. No hay costo ni fecha de lanzamiento definidos y falta la aprobación del regulador."
     },
     {
       "id": "46e425891e",
@@ -34,9 +51,116 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 83,
+      "puntaje": 80,
       "destacada": true,
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
+    },
+    {
+      "id": "f0bb2edb9e",
+      "titulo": "Wall Street tras el ataque a Cuba: cómo reaccionó el S&P 500 ante nueve conflictos militares",
+      "bajada": "Desde la invasión rusa a Ucrania hasta los ataques de EE.UU. contra Venezuela, los antecedentes muestran cuánto han durado las presiones sobre las acciones estadounidenses.",
+      "url": "https://www.bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "El País América",
+        "Investing.com"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T10:59:15-03:00",
+      "puntaje": 78,
+      "destacada": true,
+      "resumen": "Tras nueve episodios de tensión militar desde 2019, el S&P 500 subió en seis un mes después (+1,11% en promedio). La guerra con Irán fue la excepción, con una caída de 7,41%."
+    },
+    {
+      "id": "b01a01bf58",
+      "titulo": "Ministro Schalper destaca desempleo bajo el 10%: “Tenemos una buena noticia”",
+      "bajada": "El ministro del Trabajo, Diego Schalper, estimó que las medidas del Ejecutivo estarían dando furtos y resaltó el nuevo plan que está elaborando el gobierno para reducir la desocupación.",
+      "url": "https://www.latercera.com/pulso/noticia/ministro-schalper-por-caida-de-la-tasa-de-desempleo-del-10-tenemos-una-buena-noticia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T09:38:31-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8c63b1ae5e",
+      "titulo": "Dos astronautas de la Estación Internacional culminan su reparación de emergencia tras tres paseos espaciales",
+      "bajada": "Un conector atascado en Nochebuena obligó al centro de control de Houston a buscar una nueva solución para la avería del sistema de refrigeración",
+      "url": "https://elpais.com/ciencia/2026-12-29/dos-astronautas-de-la-estacion-internacional-culminan-su-reparacion-de-emergencia-tras-tres-paseos-espaciales.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "Xataka"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T14:37:37-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2cd1112048",
+      "titulo": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
+      "bajada": "Los equipos de rescate han recuperado ocho cadáveres entre los escombros de un edificio de Leverkusen. La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.",
+      "url": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-30T05:49:00-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0d7bd5a2b8",
+      "titulo": "\"Los humanos somos retrasados\" y la IA será quien controle el mercado. Se filtra lo que piensa de nosotros el fichaje estrella de Zuckerberg",
+      "bajada": "Mientras buena parte de la industria tecnológica quiere hacer ver a los detractores de la IA las capacidades de esta tecnología, uno de los máximos responsables de su desarrollo en Meta ha preferido…",
+      "url": "https://www.3djuegos.com/tecnologia/noticias/humanos-somos-retrasados-ia-sera-quien-controle-mercado-se-filtra-que-piensa-nosotros-fichaje-estrella-zuckerberg",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [
+        "El País América",
+        "Diario Financiero"
+      ],
+      "categoria": "gaming",
+      "publicado": "2026-12-30T06:30:47-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "Alexandr Wang, jefe de IA de Meta, habría dicho en una reunión privada que la IA superará a los humanos también en generar dinero. Luego pidió disculpas y dijo que se sacó de contexto."
+    },
+    {
+      "id": "bc43a9faf3",
+      "titulo": "Operadores financieros esperan una nueva alza de tasa en enero y suben proyección de inflación a 12 meses",
+      "bajada": "Según la encuesta del Banco Central, el promedio de los encuestados considera que en la próxima reunión el ente rector aumentará la TPM nuevamente en 25 puntos base hasta llegar a 5%",
+      "url": "http://www.df.cl/economia-y-politica/macro/operadores-financieros-esperan-una-nueva-alza-de-tasa-en-enero-y-suben",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T09:50:13-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6a022bd6a5",
+      "titulo": "Desempleo baja del 10% en trimestre septiembre-noviembre, pero desocupados se mantienen sobre el millón",
+      "bajada": "De acuerdo al INE, si bien los desocupados bajaron se mantienen sobre el millón de personas. Asimismo, después de cuatro meses el empleo volvió a crecer: en un año se crearon 32.472 puestos de…",
+      "url": "https://www.latercera.com/pulso/noticia/desempleo-baja-del-10-en-trimestre-septiembre-noviembre-pero-desocupados-se-mantienen-sobre-el-millon/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T09:09:17-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "307b3e69ed",
@@ -45,14 +169,26 @@
       "url": "https://www.latercera.com/pulso/noticia/la-tasa-de-desempleo-en-brasil-cae-a-su-minimo-historico/",
       "fuente": "La Tercera",
       "otras_fuentes": [
-        "El País",
-        "Diario Financiero"
+        "El País"
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T11:10:36-03:00",
-      "puntaje": 81,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "El desempleo en Brasil bajó a 5,0% en el trimestre a noviembre, el nivel más bajo desde 2012, según el IBGE. Hay 103,8 millones de ocupados y la informalidad llega a 37,4%."
+    },
+    {
+      "id": "77ac9b782d",
+      "titulo": "Kast critica hechos de violencia durante protestas: “Aprovechan instancias terribles para nuestra nación, como situaciones medioambientales”",
+      "bajada": "En la firma de proyectos de modernización de la PDI, el Presidente se refirió a las manifestaciones registradas durante los últimos días debido a la crisis ambiental que afecta a la capital del país.",
+      "url": "https://www.latercera.com/politica/noticia/kast-critica-hechos-de-violencia-durante-protestas-aprovechan-instancias-terribles-para-nuestra-nacion-como-situaciones-medioambientales/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-30T09:42:08-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "924ba69217",
@@ -65,36 +201,62 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T14:38:00-03:00",
-      "puntaje": 66,
-      "destacada": true,
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "0d7bd5a2b8",
-      "titulo": "\"Los humanos somos retrasados\" y la IA será quien controle el mercado. Se filtra lo que piensa de nosotros el fichaje estrella de Zuckerberg",
-      "bajada": "Mientras buena parte de la industria tecnológica quiere hacer ver a los detractores de la IA las capacidades de esta tecnología, uno de los máximos responsables de su desarrollo en Meta ha preferido…",
-      "url": "https://www.3djuegos.com/tecnologia/noticias/humanos-somos-retrasados-ia-sera-quien-controle-mercado-se-filtra-que-piensa-nosotros-fichaje-estrella-zuckerberg",
-      "fuente": "3DJuegos",
+      "id": "87ff1815ef",
+      "titulo": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en Zaporiyia",
+      "bajada": "Los ataques dejan también al menos nueve heridos. Zelenski había advertido de una intensificación de los ataques rusos.",
+      "url": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
         "El País América"
       ],
-      "categoria": "gaming",
-      "publicado": "2026-12-30T06:30:47-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": "Alexandr Wang, jefe de IA de Meta, habría dicho en una reunión privada que la IA superará a los humanos también en generar dinero. Luego pidió disculpas y dijo que se sacó de contexto."
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T15:02:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
     },
     {
-      "id": "88595b7f64",
-      "titulo": "Camanchaca enfrenta cargo gravísimo de la SMA por no reportar emisiones de olores durante un año y medio",
-      "bajada": "La autoridad ambiental formuló tres cargos contra la pesquera tras una investigación iniciada por denuncias de vecinos de Iquique, en la que detectó, además, al menos 138 días de sobreproducción de…",
-      "url": "http://www.df.cl/empresas/industria/camanchaca-enfrenta-cargo-gravisimo-de-la-sma-por-no-reportar-emisiones-de",
-      "fuente": "Diario Financiero",
+      "id": "4c0d288f1c",
+      "titulo": "Gobierno ordena pagos a Grupo Ecopetrol por COP$9,9 billones en 2027: este es el cronograma",
+      "bajada": "Los recursos corresponden a las obligaciones del Fondo de Estabilización de Precios de los Combustibles (FEPC) de los tres primeros trimestres de 2026. Los desembolsos están previstos para abril y…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/gobierno-ordena-pagos-a-grupo-ecopetrol-por-cop99-billones-en-2027-este-es-el-cronograma/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T09:12:02-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T09:45:14-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "45cabd24a4",
+      "titulo": "Bolsas estables y petróleo a la baja en la recta final del año",
+      "bajada": "El barril de ‘brent’ cae más del 2%. El Ibex cotiza plano y los índices europeos suben ligeramente pese a las dudas sobre la IA y con el foco en las actas de la Fed",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T09:52:55-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "620f3a2a36",
+      "titulo": "¿Por qué se dispara hoy la acción de Okta?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-okta-93CH-3975955",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T09:53:03-03:00",
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -108,21 +270,34 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-30T06:30:43-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "6ef37765a8",
-      "titulo": "Ministro Campos descarta riesgo en verduras regadas por el Mapocho y dice que Anglo American “tendrá que pagar todos los daños”",
-      "bajada": "Jaime Campos reconoció que hoy nadie sabe cuál es el daño que la emergencia de Los Bronces provocó en la cuenca y calificó de “precipitada” la idea de exigir un catastro definitivo al 15 de enero…",
-      "url": "https://www.latercera.com/pulso/noticia/ministro-campos-descarta-riesgo-en-verduras-regadas-por-el-mapocho-y-dice-que-anglo-american-tendra-que-pagar-todos-los-danos/",
-      "fuente": "La Tercera",
+      "id": "8d52effb7a",
+      "titulo": "Acciones de Sharon AI se disparan por nueva financiación y acuerdo de 920 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/acciones-de-sharon-ai-se-disparan-por-nueva-financiacion-y-acuerdo-de-920-millones-de-dolares-3975948",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T08:47:33-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "categoria": "acciones",
+      "publicado": "2026-12-30T09:40:59-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "44ff59b3fd",
+      "titulo": "Warren Spector dice tener \"el 70% de la culpa\" de que System Shock no sea una trilogía",
+      "bajada": "Este final de año 2026 estamos hablando mucho de Bioshock, y parece que seguiremos haciéndolo a lo largo de los próximos. El anuncio de la secuela, Memento Mori, el remake del primero y la ansiada…",
+      "url": "https://www.vidaextra.com/accion/warren-spector-dice-tener-70-culpa-que-system-shock-no-sea-trilogia",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-30T10:16:53-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -136,9 +311,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T19:33:36-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Gobierno Digital contuvo un ataque a entornos de prueba de PISEE, donde se tomaron archivos de código ligados a ClaveÚnica. Los sistemas en producción no fueron afectados ni hubo filtración de datos."
     },
     {
       "id": "e66cda1ba3",
@@ -149,93 +324,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-30T08:23:58-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "f0bb2edb9e",
-      "titulo": "Wall Street tras el ataque a Cuba: cómo reaccionó el S&P 500 ante nueve conflictos militares",
-      "bajada": "Desde la invasión rusa a Ucrania hasta los ataques de EE.UU. contra Venezuela, los antecedentes muestran cuánto han durado las presiones sobre las acciones estadounidenses.",
-      "url": "https://www.bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T10:59:15-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Tras nueve episodios de tensión militar desde 2019, el S&P 500 subió en seis un mes después (+1,11% en promedio). La guerra con Irán fue la excepción, con una caída de 7,41%."
-    },
-    {
-      "id": "5e82aa9fb6",
-      "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
-      "bajada": "El empresario Henry Purcell, fundador del Hotel Portillo y pionero del esquí en Chile, falleció a los 92 años tras dedicar décadas a transformar el icónico recinto andino en un refugio familiar.",
-      "url": "https://www.latercera.com/pulso/noticia/a-la-edad-de-92-anos-muere-empresario-henry-purcell-fundador-del-hotel-portillo-y-pionero-del-negocio-del-sky/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T12:22:47-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
-    },
-    {
-      "id": "77e5ef512f",
-      "titulo": "SpaceX pide permiso para “iluminar” la Luna con internet: quiere desplegar 605 satélites",
-      "bajada": "La compañía de Elon Musk presentó la solicitud ante el regulador de las comunicaciones de Estados Unidos. La red, llamada Lunarlink, daría conexión en la superficie lunar y a las naves en ruta…",
-      "url": "https://www.latercera.com/pulso/noticia/spacex-pide-permiso-para-iluminar-la-luna-con-internet-quiere-desplegar-605-satelites/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero",
-        "Xataka"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T15:37:46-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": "SpaceX pidió a la FCC autorizar Lunarlink, red de 605 satélites para dar conectividad en la Luna. No hay costo ni fecha de lanzamiento definidos y falta la aprobación del regulador."
-    },
-    {
-      "id": "f3667e1715",
-      "titulo": "Dólar cierra con fuerte alza sobre los $ 1.020 mientras siguen las compras globales tras el ataque de EEUU a Cuba",
-      "bajada": "Si bien los montos transados han sido bajos estos días, poco antes de las fiestas de Año Nuevo, el mercado doméstico hizo una excepción, y las compraventas de dólares superaron los US$ 2.400…",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-lr7zv",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T16:17:37-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8523e36816",
-      "titulo": "Las acciones de ciberseguridad suben antes de la apertura por ataques con IA",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-ciberseguridad-suben-antes-de-la-apertura-por-ataques-con-ia-3975917",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T08:54:51-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "d7901011e0",
-      "titulo": "Las mejores apuestas de Morgan Stanley: Fresenius y Carl Zeiss Meditec",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-mejores-apuestas-de-morgan-stanley-fresenius-y-carl-zeiss-meditec-3975919",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T08:59:30-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -248,7 +337,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T09:16:48-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Una psicóloga explica que los padres pueden vivir sin sentir rechazo que sus hijos pasen las fiestas con la familia política, y sugiere alternar años o celebrar en otra fecha."
+    },
+    {
+      "id": "d1b06ab971",
+      "titulo": "La película de ciencia ficción que enfrentó a Brad Pitt con su director. Fue un fracaso de taquilla y Quentin Tarantino le hizo una crítica tan demoledora como certera",
+      "bajada": "El proceso de hacer una película no es precisamente sencillo, ya sea por las dificultades para sacar el proyecto adelante o por las intromisiones que se hacen a lo largo de su producción, pudiendo…",
+      "url": "https://www.espinof.com/actores-y-actrices/pelicula-ciencia-ficcion-que-enfrento-a-brad-pitt-su-director-fue-fracaso-taquilla-quentin-tarantino-le-hizo-critica-demoledora-como-certera",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T10:00:54-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -261,9 +363,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T09:00:51-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Investigadores de Sussex modelaron el ronroneo como un oscilador en la laringe: una señal lo inicia y otra más lenta lo mantiene. Falta comprobarlo con gatos reales."
     },
     {
       "id": "222d9157de",
@@ -274,48 +376,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-30T09:19:57-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7a8a912f4b",
-      "titulo": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
-      "bajada": "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
-      "url": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T07:38:40-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2f2fea7c2f",
-      "titulo": "Es oficial: el cartel que verás en las gasolineras a partir del 1 de enero para informar de los descuentos del diésel y la gasolina",
-      "bajada": "El 21 de diciembre se confirmó la noticia: las ayudas al combustible se extenderán hasta finales de enero. La medida, que lleva aplicándose desde que comenzaran las tensiones en el estrecho de Ormuz…",
-      "url": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-30T08:48:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3ec24a1d6e",
-      "titulo": "Reporte WAGMI: la mala prensa de Bitcoin medida en números",
-      "bajada": "Un informe documentó la magnitud con la que se desinforma en los medios no especializados de Estados Unidos La nota Reporte WAGMI: la mala prensa de Bitcoin medida en números se publicó primero en…",
-      "url": "https://www.criptonoticias.com/negocios/reporte-wagmi-mala-prensa-bitcoin-medida-numeros/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T09:00:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Binance cerrará el 31 de diciembre las cuentas de Binance Spain por no obtener la autorización MiCA. Los fondos no se pierden, pero recuperarlos puede requerir controles y costes."
     },
     {
       "id": "f32f50b091",
@@ -326,9 +389,35 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T08:07:25-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Wang, jefe de IA de Meta, dijo ante fundadores de startups que la IA superará a los humanos creando empresas, según una grabación del NYT. Pidió disculpas por el tono y alegó descontexto."
+    },
+    {
+      "id": "2f2fea7c2f",
+      "titulo": "Es oficial: el cartel que verás en las gasolineras a partir del 1 de enero para informar de los descuentos del diésel y la gasolina",
+      "bajada": "El 21 de diciembre se confirmó la noticia: las ayudas al combustible se extenderán hasta finales de enero. La medida, que lleva aplicándose desde que comenzaran las tensiones en el estrecho de Ormuz…",
+      "url": "https://www.xataka.com/movilidad/oficial-cartel-que-veras-gasolineras-a-partir-1-enero-para-informar-descuentos-diesel-gasolina",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-30T08:48:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Las ayudas al combustible se prorrogan en enero: 20 céntimos por litro en diésel y 15 en gasolina. Las estaciones deberán exhibir un cartel que indique que el descuento es una medida del Gobierno."
+    },
+    {
+      "id": "3ec24a1d6e",
+      "titulo": "Reporte WAGMI: la mala prensa de Bitcoin medida en números",
+      "bajada": "Un informe documentó la magnitud con la que se desinforma en los medios no especializados de Estados Unidos La nota Reporte WAGMI: la mala prensa de Bitcoin medida en números se publicó primero en…",
+      "url": "https://www.criptonoticias.com/negocios/reporte-wagmi-mala-prensa-bitcoin-medida-numeros/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-30T09:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El investigador Daniel Batten mide con datos el sesgo negativo de la prensa hacia Bitcoin: lo favorable tendría muchos menos clics que lo negativo. Propone una campaña para contrarrestarlo."
     },
     {
       "id": "a998d51c5d",
@@ -339,9 +428,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T09:04:48-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según el dataminer Tex2, una actualización de GTA 6 redujo los puntos de la relación Jason-Lucia y acortó su temporizador de desgaste de 6 a 3 horas, sin avisarlo en las notas oficiales."
     },
     {
       "id": "c7d78b9f4b",
@@ -352,22 +441,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T08:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El comité de Energía y Comercio de la Cámara de EE. UU. citó para el 9 de febrero de 2027 a los líderes de Anthropic, Google, Meta, OpenAI y SpaceX para hablar de IA, con miras a legislar."
     },
     {
       "id": "29d08ad0c6",
-      "titulo": "China vuelve a las ayudas al coche eléctrico en 2027 tras caer un 22% sus ventas",
+      "titulo": "En China, las ventas de coches cayeron un 22% en 2026. Acto seguido, el Gobierno tomó una decisión: descuentos para el eléctrico",
       "bajada": "El mercado del automóvil en China presenta dos caras muy diferentes. A falta de conocer los datos consolidados a final de año pero con cifras ya de diciembre de 2026, siete de cada 10 coches que se…",
       "url": "https://www.xataka.com/movilidad/china-vuelve-a-ayudas-al-coche-electrico-2027-caer-22-sus-ventas",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-30T08:24:11-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-30T08:24:00-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Las ventas de autos en China caerían cerca de 22% en 2026. El Gobierno confirma nuevas ayudas para híbridos enchufables y eléctricos, con descuentos de 6% a 12% del precio."
     },
     {
       "id": "a24283572b",
@@ -378,9 +467,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T08:45:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Recomiendan 'La última parada en Arizona', thriller de 90 minutos en Prime Video y Filmin sobre un vendedor atrapado en una cafetería durante un atraco. La codicia mueve la trama."
     },
     {
       "id": "ab71dd852e",
@@ -391,35 +480,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T09:00:51-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9bc0e10a76",
-      "titulo": "Roberto Veiga, sobre una propuesta de transición tras el ataque a Cuba: “Hay potencial social suficiente para asumir la reconstrucción”",
-      "bajada": "Cuba Próxima, el Consejo para la Transición Democrática en Cuba y la Asociación Francia por la Democracia en Cuba lanzaron este 29 de diciembre una hoja de ruta para un futuro próximo en un momento…",
-      "url": "https://elpais.com/us/2026-12-30/roberto-veiga-sobre-una-propuesta-de-transicion-tras-el-ataque-a-cuba-hay-potencial-social-suficiente-para-asumir-la-reconstruccion.html",
-      "fuente": "El País América",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T06:30:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "dc146082ae",
-      "titulo": "España va a despedir 2026 bajo una masa de aire polar con un desplome térmico que traerá heladas y bajas cotas de nieve",
-      "bajada": "Tras un arranque de semana marcado por la estabilidad y temperaturas sorprendentemente suaves, el tiempo en España está a punto de dar un giro brusco. A partir de hoy mismo, la retirada del…",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/espana-va-a-despedir-2026-masa-aire-polar-desplome-termico-que-traera-heladas-bajas-cotas-nieve",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-30T08:00:51-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Una masa de aire polar llegará a España en Nochevieja y Año Nuevo: máximas 2 a 5 ºC más bajas, heladas en el interior y nieve desde 900 a 1.200 m en el norte. El sur seguirá más suave."
+      "resumen": "'Primetime', con Robert Pattinson como presentador de un programa sobre depredadores, llegó por sorpresa a Prime Video en España. La crítica elogia su actuación, aunque cuestiona su sensacionalismo."
     },
     {
       "id": "1c3ea84470",
@@ -430,22 +493,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-30T08:19:52-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Bittensor detuvo la producción de bloques tras movimientos inusuales de TAO, con ventas cercanas a USD 12 millones. Además, un protocolo de préstamos en Solana cierra y 21Shares liquidará nueve ETF."
-    },
-    {
-      "id": "69daf12c78",
-      "titulo": "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasaría con los créditos",
-      "bajada": "Ocho entidades ven la tasa entre 10% y 11,5% al cierre de 2027. Los primeros recortes llegarían desde mediados de año y el crédito seguiría caro hasta entonces.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-del-banco-de-la-republica-en-2027-cuando-bajarian-segun-los-analistas-y-que-pasaria-con-los-creditos/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T07:00:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "El Banco de la República parte 2027 con tasa de 12,5% y analistas prevén que cierre entre 10% y 11,5%, con recortes desde mitad de año. El crédito seguiría caro por la inflación."
     },
     {
       "id": "ce274ecae6",
@@ -456,20 +506,33 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-30T07:00:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Según Grupo Cibest, Colombia tiene alto riesgo de racionamiento eléctrico en 2027, sobre todo entre febrero y mayo. Podría restar hasta 1 punto al PIB y elevar la inflación."
     },
     {
-      "id": "6c88e16643",
-      "titulo": "¿Puede el S&P 500 tener un rally sin un recorte de tasas en 2027? Argumentos a favor y en contra",
-      "bajada": "Las acciones podrían subir en 2027 sin que se recorte una sola vez la tasa de interés. El jefe de inversiones de Raymond James, Larry Adam, llama al fin de las subidas de tasas de la Reserva Federal…",
-      "url": "https://es.beincrypto.com/raymond-james-senal-fed-impulsa-acciones/",
-      "fuente": "BeInCrypto",
+      "id": "69daf12c78",
+      "titulo": "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasaría con los créditos",
+      "bajada": "Ocho entidades ven la tasa entre 10% y 11,5% al cierre de 2027. Los primeros recortes llegarían desde mediados de año y el crédito seguiría caro hasta entonces.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-del-banco-de-la-republica-en-2027-cuando-bajarian-segun-los-analistas-y-que-pasaria-con-los-creditos/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T07:50:24-03:00",
-      "puntaje": 56,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T07:00:00-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "El Banco de la República parte 2027 con tasa de 12,5% y analistas prevén que cierre entre 10% y 11,5%, con recortes desde mitad de año. El crédito seguiría caro por la inflación."
+    },
+    {
+      "id": "4f04db9af3",
+      "titulo": "Samsung Galaxy Z Fold8 y Galaxy AI: no sólo el mejor hardware, también el más inteligente",
+      "bajada": "De la Inteligencia Artificial se lleva hablando muchos años, pero no ha sido hasta que la hemos podido ver integrada en nuestro día a día, principalmente en nuestro teléfono, cuando hemos podido…",
+      "url": "https://hipertextual.com/brands/samsung-galaxy-ai/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-30T07:50:08-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -482,7 +545,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T08:29:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -495,20 +558,20 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T08:30:49-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En un programa de 1981 Clint Eastwood anticipó que la televisión de pago sería la opción más cómoda para las familias, aunque creía que el cine mantendría su lugar."
     },
     {
-      "id": "2cd1112048",
-      "titulo": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
-      "bajada": "Los equipos de rescate han recuperado ocho cadáveres entre los escombros de un edificio de Leverkusen. La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.",
-      "url": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "6c88e16643",
+      "titulo": "¿Puede el S&P 500 tener un rally sin un recorte de tasas en 2027? Argumentos a favor y en contra",
+      "bajada": "Las acciones podrían subir en 2027 sin que se recorte una sola vez la tasa de interés. El jefe de inversiones de Raymond James, Larry Adam, llama al fin de las subidas de tasas de la Reserva Federal…",
+      "url": "https://es.beincrypto.com/raymond-james-senal-fed-impulsa-acciones/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T05:49:00-03:00",
-      "puntaje": 55,
+      "categoria": "cripto",
+      "publicado": "2026-12-30T07:50:24-03:00",
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -521,35 +584,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T07:57:50-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "En Corea del Sur el alza de precios de RAM, SSD y tarjetas gráficas ha llevado a robos en fábricas y almacenes. Un empleado de SK Hynix fue condenado a 18 meses; las empresas refuerzan la seguridad."
-    },
-    {
-      "id": "3523efaae9",
-      "titulo": "Dave Filoni contesta a los fans que aseguran que 'Star Wars' está reciclando constantemente a sus personajes. \"Todos fueron nuevos en algún momento\"",
-      "bajada": "Una de las grandes quejas de parte del fandom de 'Star Wars' que comienza a estar —o que ya lleva una buena temporada— saturado del universo creado por George Lucas es la insistencia en que todo…",
-      "url": "https://www.espinof.com/directores-y-guionistas/dave-filoni-contesta-a-fans-que-aseguran-que-star-wars-esta-reciclando-constantemente-a-sus-personajes-todos-fueron-nuevos-algun-momento",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T08:00:51-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Dave Filoni, de Lucasfilm, respondió a quienes dicen que Star Wars recicla personajes: todos fueron nuevos alguna vez. Descartó además que Ahsoka sea una continuación de Rebels."
-    },
-    {
-      "id": "6dcb14196a",
-      "titulo": "Antes había que pagar para jugar a Fallout 4 con estos graficazos. Desde hoy es gratis y promete rejuvenecer al RPG como nunca",
-      "bajada": "Si hay algo que han demostrado los amantes de los RPG de Bethesda a lo largo de los años es que, por mucho que pasen las décadas, siempre habrá alguien dispuesto a mejorar y llevar más allá juegos…",
-      "url": "https://www.3djuegos.com/juegos/fallout-4/noticias/antes-habia-que-pagar-para-jugar-a-fallout-4-estos-graficazos-hoy-gratis-promete-rejuvenecer-al-rpg-como-nunca",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-30T08:00:52-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Fallout 4 RTX, mod con path tracing de la modder Kim2091, ya es gratis en PC tras la alfa 1.4.0. Mejora el rendimiento entre 7% y 47% y se recomienda una RTX 4070 o superior."
     },
     {
       "id": "7356e11879",
@@ -560,7 +597,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T08:11:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -573,35 +610,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-30T07:28:17-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La diputada Julia Strada presentó un proyecto para usar blockchain en el registro de compras del Estado argentino, tras presuntas irregularidades en la ANDIS. Reconoce límites."
-    },
-    {
-      "id": "c580435bea",
-      "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-      "bajada": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
-      "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T05:44:28-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "82a0ed217b",
-      "titulo": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA",
-      "bajada": "Matricular un coche nuevo está siendo una pesadilla en España: tras el ciberataque sufrido por la DGT , las matriculaciones han estado paralizadas. Por lo tanto, los coches que se vendían no podían…",
-      "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-30T06:00:12-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "682b39e91f",
@@ -614,22 +625,35 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:31:25-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El superintendente del Medio Ambiente admitió ante la comisión investigadora que los recortes afectaron la fiscalización, contradiciendo a la ministra. La comisión visitará la minera el 14 de enero."
     },
     {
-      "id": "35e93ae7db",
-      "titulo": "Las acciones de Nissan se despiden de un 2026 que marcó su peor año en casi dos décadas mientras persisten los problemas",
-      "bajada": "Los títulos de la compañía cayeron cerca de un 31% este año; se trata de su mayor retroceso desde el desplome del 74% registrado en 2008. Las similitudes entre aquel entonces y la actualidad son…",
-      "url": "http://www.df.cl/internacional/multinacionales/las-acciones-de-nissan-se-despiden-de-un-2026-que-marco-su-peor-ano-en-casi",
-      "fuente": "Diario Financiero",
+      "id": "c580435bea",
+      "titulo": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+      "bajada": "La variación del IPC se modera al nivel más bajo en seis meses, pero seguirá siendo elevada durante buena parte de 2027",
+      "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+      "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-30T08:23:47-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-30T05:44:28-03:00",
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "82a0ed217b",
+      "titulo": "Alguien entró sin permiso en la DGT y hubo coches que se quedaron salir del concesionario. El rastro ha llevado hasta Barcelona",
+      "bajada": "Matricular un coche nuevo está siendo una pesadilla en España: tras el ciberataque sufrido por la DGT , las matriculaciones han estado paralizadas. Por lo tanto, los coches que se vendían no podían…",
+      "url": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-30T06:00:00-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Detuvieron en Barcelona a un joven chino de 21 años por el ciberataque a la DGT, que habría usado una IA ofensiva. Las matriculaciones siguen solo parcialmente reactivadas."
     },
     {
       "id": "3f669d2e50",
@@ -640,7 +664,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:21:09-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Tras la protesta con 29 detenidos y 25 carabineros lesionados, la derecha teme un ciclo de movilizaciones como el de 2019. El Gobierno pide cautela y mantiene monitoreo."
     },
@@ -653,22 +677,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:25:19-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "El Gobierno dice que ningún estado de excepción permite intervenir una empresa privada, así que usará sus facultades ordinarias y sanciones de Sernageomin, pese a pedidos de Orrego y Mañalich."
-    },
-    {
-      "id": "ec9aaf4323",
-      "titulo": "Embajador de Cuba en Chile por declaración de Cancillería tras ataque de EE.UU.: “Nos hubiera gustado también ver un rechazo”",
-      "bajada": "El representante de La Habana sí agradeció los pronunciamientos de los expresidentes Michelle Bachelet (PS) y Gabriel Boric (FA), y de otras figuras de la izquierda chilena, como la comunista…",
-      "url": "https://www.latercera.com/politica/noticia/embajador-de-cuba-en-chile-por-declaracion-de-cancilleria-tras-ataque-de-eeuu-nos-hubiera-gustado-tambien-ver-un-rechazo/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T11:05:57-03:00",
       "puntaje": 41,
       "destacada": false,
-      "resumen": "El embajador de Cuba lamentó que la Cancillería chilena no rechazara con más firmeza el ataque de EE.UU. a La Habana, negó que Cuba tenga armamento ofensivo y pidió una salida pacífica."
+      "resumen": "El Gobierno dice que ningún estado de excepción permite intervenir una empresa privada, así que usará sus facultades ordinarias y sanciones de Sernageomin, pese a pedidos de Orrego y Mañalich."
     },
     {
       "id": "de89e4fcb3",
@@ -679,7 +690,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:58:44-03:00",
-      "puntaje": 34,
+      "puntaje": 33,
       "destacada": false,
       "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento."
     }
