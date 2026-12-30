@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T21:24:41-03:00",
+  "actualizado": "2026-12-29T22:21:27-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T12:16:58-03:00",
-      "puntaje": 85,
+      "puntaje": 82,
       "destacada": true,
       "resumen": "El rey Felipe VI propuso a Feijóo (PP) como candidato. Su investidura sería entre el 11 y el 15 de enero, mientras el PP sigue negociando con Vox."
     },
@@ -65,7 +65,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T10:30:53-03:00",
-      "puntaje": 73,
+      "puntaje": 70,
       "destacada": true,
       "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor."
     },
@@ -80,9 +80,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T19:35:48-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
       "resumen": "El TDLC aprobó licitar juntos los terminales 1 y 2 de Valparaíso con un solo concesionario, con ajustes a las bases, como levantar el límite a las navieras."
+    },
+    {
+      "id": "aa3ea36bfa",
+      "titulo": "Gobierno llamó a prevenir incendios para Año Nuevo ante pronóstico de altas temperaturas",
+      "bajada": "El Gobierno hizo un llamado a la ciudadanía a tomar medidas de prevención para Año Nuevo, dado el pronóstico de calor que aquejará a la zona centro sur del país y en especial a la Región…",
+      "url": "https://www.cooperativa.cl/noticias/pais/tiempo/gobierno-llamo-a-prevenir-incendios-para-ano-nuevo-ante-pronostico-de/2026-12-29/214755.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T21:47:55-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "4008a7008e",
@@ -95,8 +108,34 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T06:56:09-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4df21c0310",
+      "titulo": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona",
+      "bajada": "Los pilotos de ambos aviones salieron ilesos del incendio, que se produjo tras la colisión en la pista de la terminal aérea de Tucson.",
+      "url": "https://www.dw.com/es/dos-cazas-f-16-se-incendian-tras-chocar-en-aeropuerto-de-arizona/a-80317755?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T21:58:00-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "883aee6c4e",
+      "titulo": "Chile: miles protestan por derrames de residuos mineros en el río Mapocho",
+      "bajada": "Miles de personas salieron a protestar en Chile contra Anglo American tras los derrames de residuos mineros y soluciones ácidas que afectaron fuentes de agua cercanas a Santiago. Los manifestantes…",
+      "url": "https://www.france24.com/es/video/20261230-chile-miles-protestan-por-derrames-de-residuos-mineros-en-el-r%C3%ADo-mapocho",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T22:05:25-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -110,21 +149,34 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-29T13:12:49-03:00",
-      "puntaje": 68,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "b573f23347",
-      "titulo": "Zelenski advierte que Rusia prepara nuevos ataques masivos a Kiev",
-      "bajada": "El presidente ucraniano denuncia que Moscú prepara nuevos bombardeos contra infraestructuras de Kiev y reclama a Estados Unidos que acelere la entrega de misiles para reforzar sus defensas antiaéreas.",
-      "url": "https://www.dw.com/es/zelenski-advierte-que-rusia-prepara-nuevos-ataques-masivos-a-kiev/a-80314127?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "3f669d2e50",
+      "titulo": "Protestas por Los Bronces inquieta a la derecha y La Moneda pide cautela tras incidentes",
+      "bajada": "En los partidos ven con preocupación que esté empezando un nuevo proceso de movilizaciones masivas similar al de octubre de 2019, por tal razón piden la intervención del Ejecutivo. En Palacio, eso…",
+      "url": "https://www.latercera.com/politica/noticia/protestas-por-los-bronces-inquieta-a-la-derecha-y-la-moneda-pide-cautela-tras-incidentes/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T10:19:00-03:00",
-      "puntaje": 66,
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T21:21:09-03:00",
+      "puntaje": 64,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4dd61b8955",
+      "titulo": "Las razones de La Moneda para no decretar estado de catástrofe por la emergencia en Los Bronces",
+      "bajada": "En la interpretación jurídica del Ejecutivo, y a diferencia de lo que creen otros abogados, la medida no faculta al gobierno para intervenir la administración de una empresa privada, ni de manera…",
+      "url": "https://www.latercera.com/politica/noticia/las-razones-de-la-moneda-para-no-decretar-estado-de-catastrofe-por-la-emergencia-en-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T21:25:19-03:00",
+      "puntaje": 64,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -136,9 +188,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T11:05:57-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": "El embajador de Cuba lamentó que la Cancillería chilena no rechazara con más firmeza el ataque de EE.UU. a La Habana, negó que Cuba tenga armamento ofensivo y pidió una salida pacífica."
     },
     {
       "id": "165dc44825",
@@ -149,24 +201,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:00:00-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "2b395dd65a",
-      "titulo": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
-      "bajada": "La abrumadora mayoría de los participantes en el Consejo de Seguridad convocado de urgencia tras la operación militar de EE UU critica que vulnera la legalidad",
-      "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T16:20:19-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La alcaldesa de Las Condes pidió que el Estado tome el control de Los Bronces tras una nueva descarga ácida al estero San Francisco. Admite que un estado de catástrofe es de doble filo."
     },
     {
       "id": "4e369fa7fc",
@@ -177,22 +214,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T20:59:19-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8df9569b1d",
-      "titulo": "La filial chilena de Anglo American ha repartido más de US$ 8 mil millones en dos décadas",
-      "bajada": "Anglo American Sur, que opera Los Bronces, El Soldado y la fundición Chagres, ha repartido entre sus accionistas millonarios dividendos desde 2006, según sus reportes a la CMF. En 2002, Anglo…",
-      "url": "https://www.latercera.com/pulso/noticia/la-filial-chilena-de-anglo-american-ha-repartido-mas-de-us-8-mil-millones-en-dos-decadas/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T20:35:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Colliers identificó 10 grandes proyectos en Santiago, con unas 4.800 viviendas, que podrían sumar 35 % a 40 % más unidades tras el fallo del TC sobre la ordenanza urbanística."
     },
     {
       "id": "54d56e0e12",
@@ -203,22 +227,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T20:40:00-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El SII redujo las zonas homogéneas del reavalúo 2027 a 11.202, eliminó el factor de altura y sumó uno de incivilidades. El avalúo equivaldrá en promedio al 60 % del valor comercial."
     },
     {
-      "id": "6e987d1186",
-      "titulo": "Gobierno contuvo incidente de ciberseguridad en entornos de prueba de PISEE y ClaveÚnica",
-      "bajada": "La Secretaría de Gobierno Digital informó este martes que contuvo un \" incidente de ciberseguridad \" que afectó a parte de su infraestructura tecnológica. Aunque el episodio derivó en la sustracción…",
-      "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/gobierno-contuvo-incidente-de-ciberseguridad-en-entornos-de-prueba-de/2026-12-29/193336.html",
-      "fuente": "Cooperativa",
+      "id": "1604f14fe3",
+      "titulo": "Sector eléctrico en picada contra el Coordinador tras medidas para fortalecer la red: acusan restricción a renovables y fuerte aumento de costos",
+      "bajada": "Las cartas de las empresas y gremios se tomaron la bandeja del Coordinador Eléctrico. Es que la industria no recibió favorablemente las medidas impulsadas por la entidad un día antes de Navidad, las…",
+      "url": "https://www.latercera.com/pulso/noticia/sector-electrico-en-picada-contra-el-coordinador-tras-medidas-para-fortalecer-la-red-acusan-restriccion-a-renovables-y-fuerte-aumento-de-costos/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T19:33:36-03:00",
-      "puntaje": 61,
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T20:40:00-03:00",
+      "puntaje": 60,
       "destacada": false,
-      "resumen": "Gobierno Digital contuvo un ataque a entornos de prueba de PISEE: se sustrajo código de ClaveÚnica y FirmaGob. Dice que no hubo filtración de datos personales y renovó credenciales."
+      "resumen": ""
     },
     {
       "id": "46e425891e",
@@ -232,7 +256,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
     },
@@ -245,7 +269,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T20:04:20-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "La Ley de Rescate Económico, sancionada el 24 de diciembre, traspasa al fondo de justicia los CDT, cheques y dividendos sin cobrar tras tres años. No aclara cómo recuperarlos; generó críticas."
     },
@@ -258,9 +282,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T20:44:46-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La versión de Netflix de la película eliminó a dos vaqueros de espaldas, un fallo de IA generativa que sí se veía en cines. Fincher había defendido el uso de esta tecnología."
     },
     {
       "id": "47ad113247",
@@ -271,7 +295,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T19:16:29-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Lula designó a Rossano Maranhão para dirigir Banco do Brasil en lugar de Tarciana Medeiros. Debe pasar antes la revisión de los órganos del banco; Medeiros sigue de forma interina."
     },
@@ -284,7 +308,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T19:02:30-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -297,61 +321,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T19:03:20-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e03ba415f5",
-      "titulo": "Justicia inhibe los bienes de Adorni y le prohíbe salir de Argentina por presunta evasión",
-      "bajada": "La medida alcanza a Bettina Angeletti, esposa del exjefe de Gabinete de Milei. El juez Javier López Biscayart pidió a la DGI calcular cuánto habrían dejado de pagar en impuestos, según TN.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T16:53:31-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000."
-    },
-    {
-      "id": "95c869aa0a",
-      "titulo": "El S&P 500 está cerca de cerrar 2026 con su racha de ganancias más larga desde 2007",
-      "bajada": "El principal índice de Wall Street se encamina a cerrar 2026 con su cuarto año consecutivo de ganancias. La rotación sectorial y las perspectivas de utilidades empresariales serán claves para…",
-      "url": "https://www.bloomberglinea.com/mercados/el-sp-500-esta-cerca-de-cerrar-2026-con-su-racha-de-ganancias-mas-larga-desde-2007/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T18:11:36-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2442daa36a",
-      "titulo": "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos",
-      "bajada": "Zcash y Ethereum planean defensas cuánticas muy diferentes para enero. Mira qué protege cada una y qué deja fuera. El post Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia…",
-      "url": "https://es.beincrypto.com/zcash-vs-ethereum-defensas-cuanticas/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T19:03:39-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "835cc307a6",
-      "titulo": "¿Quién manda en Cuba?: los seis miembros de la cúpula de La Habana",
-      "bajada": "La compleja estructura de poder del régimen comunista ha obstaculizado las negociaciones con EEUU.",
-      "url": "http://www.df.cl/internacional/ft/los-seis-lideres-que-gobiernan-cuba",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T21:05:29-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -366,9 +336,24 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T06:30:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
+    },
+    {
+      "id": "e03ba415f5",
+      "titulo": "Justicia inhibe los bienes de Adorni y le prohíbe salir de Argentina por presunta evasión",
+      "bajada": "La medida alcanza a Bettina Angeletti, esposa del exjefe de Gabinete de Milei. El juez Javier López Biscayart pidió a la DGI calcular cuánto habrían dejado de pagar en impuestos, según TN.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T16:53:31-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000."
     },
     {
       "id": "75b9de394e",
@@ -379,9 +364,48 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T18:00:03-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Grandes clientes de la nube evalúan los chips de Google y AMD como alternativa a Nvidia. Aun así, Nvidia proyecta un alza de ingresos de 75 % el próximo ejercicio."
+    },
+    {
+      "id": "0e50b21895",
+      "titulo": "El jefe de IA de Meta dijo que la IA superará a los humanos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T18:08:42-03:00",
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "2442daa36a",
+      "titulo": "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos",
+      "bajada": "Zcash y Ethereum planean defensas cuánticas muy diferentes para enero. Mira qué protege cada una y qué deja fuera. El post Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia…",
+      "url": "https://es.beincrypto.com/zcash-vs-ethereum-defensas-cuanticas/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T19:03:39-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "835cc307a6",
+      "titulo": "¿Quién manda en Cuba?: los seis miembros de la cúpula de La Habana",
+      "bajada": "La compleja estructura de poder del régimen comunista ha obstaculizado las negociaciones con EEUU.",
+      "url": "http://www.df.cl/internacional/ft/los-seis-lideres-que-gobiernan-cuba",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T21:05:29-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Según el Financial Times, el poder en Cuba es más opaco desde que Raúl Castro dejó el Partido Comunista en 2021, lo que estanca el diálogo con EE.UU. Destaca a seis figuras clave."
     },
     {
       "id": "179df247fe",
@@ -392,7 +416,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T18:30:49-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Matthew Clark, cofundador de The Voxel Agents, se inspiró en esa escena para crear The Gardens Between (2018), juego donde se controla el tiempo y no a los personajes."
     },
@@ -405,22 +429,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T20:35:48-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Crecen los riesgos para las rutas del GNL del Golfo de México. Aún no hay cortes de suministro, pero podrían subir los fletes y los seguros marítimos."
-    },
-    {
-      "id": "6c342e9d89",
-      "titulo": "Los hermanos Russo hablan sobre la aparición de Spider-Man en 'Vengadores: Doomsday': \"Si estás atento, hay pistas\"",
-      "bajada": "La nostalgia superheroica tiene un papel importante en 'Vengadores: Doomsday' . Una de las grandes sorpresas de la película es el regreso de Tobey Maguire como Spider-Man , que protagoniza un…",
-      "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T18:30:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Los Russo dan pistas sobre si el Spider-Man de Tobey Maguire viene del universo de Raimi, citan a Alex Ross como inspiración del traje y niegan una escena postcréditos."
     },
     {
       "id": "de89e4fcb3",
@@ -431,9 +442,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:58:44-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento."
+    },
+    {
+      "id": "6c342e9d89",
+      "titulo": "Los hermanos Russo hablan sobre la aparición de Spider-Man en 'Vengadores: Doomsday': \"Si estás atento, hay pistas\"",
+      "bajada": "La nostalgia superheroica tiene un papel importante en 'Vengadores: Doomsday' . Una de las grandes sorpresas de la película es el regreso de Tobey Maguire como Spider-Man , que protagoniza un…",
+      "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T18:30:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Los Russo dan pistas sobre si el Spider-Man de Tobey Maguire viene del universo de Raimi, citan a Alex Ross como inspiración del traje y niegan una escena postcréditos."
     },
     {
       "id": "3605fbe5eb",
@@ -444,22 +468,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T17:46:45-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "RGG Studio informa que Stranger Than Heaven superó 1,5 millones de añadidos a listas de deseos, su récord, pese a las críticas a la demo. El juego sale el 15 de enero de 2027."
-    },
-    {
-      "id": "95ede6591f",
-      "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
-      "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T17:07:55-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins."
     },
     {
       "id": "2b2e26a722",
@@ -470,7 +481,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T18:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El actor estuvo más de una década sin filmar en España y trabajó en TV y producciones extranjeras. Tras volver con Stoyan, rueda para Netflix la serie Lobo, ambientada en la Galicia del siglo XIX."
     },
@@ -483,35 +494,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T18:00:48-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Jacob Tierney, creador de la serie, adelanta que la temporada 2 de 'Más que rivales' mostrará a Shane e Ilya más maduros, sin dejar el contenido erótico. Llegaría en primavera."
-    },
-    {
-      "id": "3210ebb5bb",
-      "titulo": "¿Un pie en la calle? El debate en la oposición sobre participar o no en las movilizaciones por crisis ambiental",
-      "bajada": "Presidentes de partido, senadores y jefes de bancada de los seis partidos del sector tienen opiniones distintas respecto de cuál debe ser el rol de las dirigencias y representantes de cada…",
-      "url": "https://www.latercera.com/politica/noticia/un-pie-en-la-calle-el-debate-en-la-oposicion-sobre-participar-o-no-en-las-movilizaciones-por-crisis-ambiental/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T13:30:00-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "La oposición debate si sus dirigentes deben sumarse a las marchas por la crisis ambiental contra Anglo American y el gobierno de Kast. Algunos ya participan."
-    },
-    {
-      "id": "682b39e91f",
-      "titulo": "“Nos recortaron el presupuesto”: versión de superintendente ante comisión investigadora Los Bronces contradice al gobierno",
-      "bajada": "En días previos, la ministra del Medio Ambiente, Francisca Toledo, había defendido la gestión presupuestaria de su cartera, descartando que los ajustes hubieran debilitado la capacidad de…",
-      "url": "https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T13:31:25-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "El superintendente de Medio Ambiente declaró ante la comisión investigadora que los recortes debilitaron la fiscalización, lo que contradice a la ministra Toledo."
     },
     {
       "id": "fb0ad7fa5b",
@@ -522,7 +507,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El Comité Permanente de la Asamblea Popular Nacional de China inició la primera deliberación de un borrador de ley general de IA. Aún no hay fecha de aprobación ni detalle de sanciones."
     },
@@ -535,22 +520,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T17:00:44-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El mercado cripto cerró mixto: Algorand subió 8,9%, Bitcoin cedió 1,1% e Hyperliquid cayó 5,9% tras la suspensión judicial de la aprobación de la CFTC para futuros perpetuos de acciones."
     },
     {
-      "id": "cd53bc8c2b",
-      "titulo": "Ha fallecido uno de los mangakas que inspiraron al creador de Silent Hill, y su legado va mucho más allá del terror japonés",
-      "bajada": "El terror japonés siempre ha destacado por tener la habilidad de transmitir las facetas más desagradables del ser humano, ya sea a través del manga, el cine o cualquier otro formato. En 1999, el…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/ha-fallecido-uno-mangakas-que-inspiraron-al-creador-silent-hill-su-legado-va-mucho-alla-terror-japones",
-      "fuente": "3DJuegos",
+      "id": "95ede6591f",
+      "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
+      "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T17:00:49-03:00",
-      "puntaje": 47,
+      "categoria": "cripto",
+      "publicado": "2026-12-29T17:07:55-03:00",
+      "puntaje": 45,
       "destacada": false,
-      "resumen": "Murió a los 80 años Hideshi Hino, mangaka del terror con casi seis décadas de carrera. Influyó en Junji Ito y en Keiichiro Toyama, creador del primer Silent Hill."
+      "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins."
+    },
+    {
+      "id": "924ba69217",
+      "titulo": "Por qué se está hundiendo la economía de Cuba",
+      "bajada": "Los ataques aéreos de Donald Trump contra Cuba han suscitado condenas internacionales y amenazan con agravar una crisis económica y humanitaria ya exacerbada por las sanciones de EE. UU. y la…",
+      "url": "https://www.dw.com/es/por-qué-se-está-hundiendo-la-economía-de-cuba/a-80316135?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T14:38:00-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c3a05c42a3",
@@ -561,7 +559,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Arqueólogos del CSIC hallaron en el Cerro del Sol, en Granada, restos de un posible palacio nazarí que podría corresponder a las marcas de un mapa de 1924. Falta estudiar la estructura."
     },
@@ -574,9 +572,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El exmilitar Samuel Morales afirma que el ejército marroquí cambió mucho y que la ventaja de España es hoy menor. Marruecos sube su gasto y apunta a producir 40% de su defensa en casa al 2035."
+    },
+    {
+      "id": "cd53bc8c2b",
+      "titulo": "Ha fallecido uno de los mangakas que inspiraron al creador de Silent Hill, y su legado va mucho más allá del terror japonés",
+      "bajada": "El terror japonés siempre ha destacado por tener la habilidad de transmitir las facetas más desagradables del ser humano, ya sea a través del manga, el cine o cualquier otro formato. En 1999, el…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/ha-fallecido-uno-mangakas-que-inspiraron-al-creador-silent-hill-su-legado-va-mucho-alla-terror-japones",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-29T17:00:49-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Murió a los 80 años Hideshi Hino, mangaka del terror con casi seis décadas de carrera. Influyó en Junji Ito y en Keiichiro Toyama, creador del primer Silent Hill."
     },
     {
       "id": "7e6dd2a36a",
@@ -587,22 +598,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T17:00:49-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Espinof reúne 25 planos destacados del cine de 2026, de películas como Altas capacidades, El agente secreto y La odisea, con un comentario sobre qué hace memorable a cada uno."
-    },
-    {
-      "id": "9b225c064e",
-      "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-      "bajada": "El ataque se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
-      "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T14:17:55-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "fbb02207b8",
@@ -613,9 +611,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T15:53:26-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Trezor confirmó que una filtración en su socio logístico Skladon expuso datos de unos 104.000 pedidos antiguos, la mayoría de 2021: nombres, direcciones, teléfonos y correos."
     },
     {
       "id": "32b2099b67",
@@ -626,7 +624,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T16:16:50-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Owlcat Games aplazó Warhammer 40.000: Dark Heresy para pulir mecánicas. Ahora saldrá el 25 de febrero de 2027 en PC, PS5 y Xbox Series, en un mes saturado de lanzamientos importantes."
     },
@@ -639,9 +637,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T15:11:27-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Según el pódcast Internet History, la demo del iPhone de 2007 salió bien porque el equipo siguió una ruta de tareas predefinida, con una antena móvil de AT&T y cinco barras de señal programadas."
+    },
+    {
+      "id": "bd6ec5b074",
+      "titulo": "Cicerón, sobre envejecer: \"Prefiero ser viejo menos tiempo que serlo antes de tiempo\"",
+      "bajada": "Hay quienes llegan a los 30 años con una actitud apática, cansados, mientras otros, en su tercera edad, siguen afrontando cada día con curiosidad y ganas de descubrir cosas nuevas. Una diferencia…",
+      "url": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-29T13:40:48-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1a73b69b25",
@@ -652,22 +663,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
-    },
-    {
-      "id": "555a726b70",
-      "titulo": "Madrid ya sueña con una M-55 y ha dado el primer paso para construirse la Autopista Madrileña del Suroeste",
-      "bajada": "Ante la negativa del Gobierno a cerrar la M-50 o construir una M-60 en la Comunidad de Madrid, el Gobierno de la región ha decidido que tendrá que construir por sí misma la M-55. Al menos eso es lo…",
-      "url": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-29T13:10:25-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "eb709bf498",
@@ -678,7 +676,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T12:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes."
     }
