@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-30T00:25:00-03:00",
+  "actualizado": "2026-12-30T08:21:12-03:00",
   "resumenes": {
-    "941ffe2445": {
-      "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado.",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
-      "fecha": "2026-12-29T10:22:19-03:00"
-    },
-    "eb709bf498": {
-      "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes.",
-      "url": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
-      "fecha": "2026-12-29T13:21:40-03:00"
-    },
     "46e425891e": {
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA.",
       "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
@@ -25,11 +15,6 @@
     "145607c244": {
       "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor.",
       "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
-      "fecha": "2026-12-29T15:21:25-03:00"
-    },
-    "1a73b69b25": {
-      "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas.",
-      "url": "https://www.xataka.com/energia/pakistan-esta-instalando-paneles-solares-sus-tejados-que-ha-conseguido-hundir-demanda-electrica-red-debajo-niveles-2021",
       "fecha": "2026-12-29T15:21:25-03:00"
     },
     "fb0ad7fa5b": {
@@ -52,69 +37,14 @@
       "url": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
       "fecha": "2026-12-29T17:21:40-03:00"
     },
-    "e03ba415f5": {
-      "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
-      "fecha": "2026-12-29T18:21:27-03:00"
-    },
     "de89e4fcb3": {
       "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento.",
       "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
       "fecha": "2026-12-29T18:21:27-03:00"
     },
-    "20a4a4766e": {
-      "resumen": "El mercado cripto cerró mixto: Algorand subió 8,9%, Bitcoin cedió 1,1% e Hyperliquid cayó 5,9% tras la suspensión judicial de la aprobación de la CFTC para futuros perpetuos de acciones.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-29/",
-      "fecha": "2026-12-29T18:21:27-03:00"
-    },
-    "95ede6591f": {
-      "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins.",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
-      "fecha": "2026-12-29T18:21:27-03:00"
-    },
-    "cd53bc8c2b": {
-      "resumen": "Murió a los 80 años Hideshi Hino, mangaka del terror con casi seis décadas de carrera. Influyó en Junji Ito y en Keiichiro Toyama, creador del primer Silent Hill.",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/ha-fallecido-uno-mangakas-que-inspiraron-al-creador-silent-hill-su-legado-va-mucho-alla-terror-japones",
-      "fecha": "2026-12-29T18:21:27-03:00"
-    },
-    "7e6dd2a36a": {
-      "resumen": "Espinof reúne 25 planos destacados del cine de 2026, de películas como Altas capacidades, El agente secreto y La odisea, con un comentario sobre qué hace memorable a cada uno.",
-      "url": "https://www.espinof.com/listas/mejores-planos-2026",
-      "fecha": "2026-12-29T18:21:27-03:00"
-    },
-    "3605fbe5eb": {
-      "resumen": "RGG Studio informa que Stranger Than Heaven superó 1,5 millones de añadidos a listas de deseos, su récord, pese a las críticas a la demo. El juego sale el 15 de enero de 2027.",
-      "url": "https://www.3djuegos.com/juegos/stranger-than-heaven/noticias/recibio-decenas-criticas-hace-12-dias-sus-autores-ahora-estan-descorchando-champan-stranger-than-heaven-tiene-logro-que-celebrar",
-      "fecha": "2026-12-29T19:21:10-03:00"
-    },
-    "629c0793cd": {
-      "resumen": "Jacob Tierney, creador de la serie, adelanta que la temporada 2 de 'Más que rivales' mostrará a Shane e Ilya más maduros, sin dejar el contenido erótico. Llegaría en primavera.",
-      "url": "https://www.espinof.com/series-de-ficcion/que-rivales-promete-mantener-pasion-su-temporada-2-serie-picante",
-      "fecha": "2026-12-29T19:21:10-03:00"
-    },
-    "9eac8bc478": {
-      "resumen": "El rey Felipe VI propuso a Feijóo (PP) como candidato. Su investidura sería entre el 11 y el 15 de enero, mientras el PP sigue negociando con Vox.",
-      "url": "http://www.df.cl/internacional/politica/el-rey-de-espana-nomina-a-feijoo-en-medio-de-complejas-negociaciones-con",
-      "fecha": "2026-12-29T20:21:09-03:00"
-    },
     "19530985cb": {
       "resumen": "El TDLC aprobó licitar juntos los terminales 1 y 2 de Valparaíso con un solo concesionario, con ajustes a las bases, como levantar el límite a las navieras.",
       "url": "http://www.df.cl/empresas/industria/tdlc-da-luz-verde-a-la-operacion-conjunta-de-los-dos-terminales-del-puerto",
-      "fecha": "2026-12-29T20:21:09-03:00"
-    },
-    "179df247fe": {
-      "resumen": "Matthew Clark, cofundador de The Voxel Agents, se inspiró en esa escena para crear The Gardens Between (2018), juego donde se controla el tiempo y no a los personajes.",
-      "url": "https://www.3djuegos.com/puzle/noticias/escena-minority-report-tom-cruise-dio-origen-a-uno-juegos-cozy-originales-ultimos-anos",
-      "fecha": "2026-12-29T20:21:09-03:00"
-    },
-    "6c342e9d89": {
-      "resumen": "Los Russo dan pistas sobre si el Spider-Man de Tobey Maguire viene del universo de Raimi, citan a Alex Ross como inspiración del traje y niegan una escena postcréditos.",
-      "url": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
-      "fecha": "2026-12-29T20:21:09-03:00"
-    },
-    "8ec01c0d5c": {
-      "resumen": "Crecen los riesgos para las rutas del GNL del Golfo de México. Aún no hay cortes de suministro, pero podrían subir los fletes y los seguros marítimos.",
-      "url": "http://www.df.cl/internacional/economia/el-ataque-de-trump-a-cuba-abre-un-nuevo-foco-de-riesgo-para-el-comercio",
       "fecha": "2026-12-29T20:21:09-03:00"
     },
     "165d6b6ca4": {
@@ -122,34 +52,14 @@
       "url": "https://www.bloomberglinea.com/latinoamerica/colombia/cdt-que-por-tres-anos-no-se-cobren-podrian-perderse-de-la-espriella-sanciono-polemica-ley/",
       "fecha": "2026-12-29T21:21:18-03:00"
     },
-    "47ad113247": {
-      "resumen": "Lula designó a Rossano Maranhão para dirigir Banco do Brasil en lugar de Tarciana Medeiros. Debe pasar antes la revisión de los órganos del banco; Medeiros sigue de forma interina.",
-      "url": "https://es.investing.com/news/stock-market-news/lula-nombra-a-rossano-maranhao-director-ejecutivo-de-banco-do-brasil-93CH-3975680",
-      "fecha": "2026-12-29T21:21:18-03:00"
-    },
-    "2b2e26a722": {
-      "resumen": "El actor estuvo más de una década sin filmar en España y trabajó en TV y producciones extranjeras. Tras volver con Stoyan, rueda para Netflix la serie Lobo, ambientada en la Galicia del siglo XIX.",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239304/",
-      "fecha": "2026-12-29T21:21:18-03:00"
-    },
     "ec9aaf4323": {
       "resumen": "El embajador de Cuba lamentó que la Cancillería chilena no rechazara con más firmeza el ataque de EE.UU. a La Habana, negó que Cuba tenga armamento ofensivo y pidió una salida pacífica.",
       "url": "https://www.latercera.com/politica/noticia/embajador-de-cuba-en-chile-por-declaracion-de-cancilleria-tras-ataque-de-eeuu-nos-hubiera-gustado-tambien-ver-un-rechazo/",
       "fecha": "2026-12-29T22:21:01-03:00"
     },
-    "4e369fa7fc": {
-      "resumen": "Colliers identificó 10 grandes proyectos en Santiago, con unas 4.800 viviendas, que podrían sumar 35 % a 40 % más unidades tras el fallo del TC sobre la ordenanza urbanística.",
-      "url": "http://www.df.cl/empresas/construccion/los-10-proyectos-inmobiliarios-mas-grandes-de-santiago-que-podrian",
-      "fecha": "2026-12-29T22:21:01-03:00"
-    },
     "2585e6d4d0": {
       "resumen": "La versión de Netflix de la película eliminó a dos vaqueros de espaldas, un fallo de IA generativa que sí se veía en cines. Fincher había defendido el uso de esta tecnología.",
       "url": "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
-      "fecha": "2026-12-29T22:21:01-03:00"
-    },
-    "835cc307a6": {
-      "resumen": "Según el Financial Times, el poder en Cuba es más opaco desde que Raúl Castro dejó el Partido Comunista en 2021, lo que estanca el diálogo con EE.UU. Destaca a seis figuras clave.",
-      "url": "http://www.df.cl/internacional/ft/los-seis-lideres-que-gobiernan-cuba",
       "fecha": "2026-12-29T22:21:01-03:00"
     },
     "aa3ea36bfa": {
@@ -167,11 +77,6 @@
       "url": "https://www.latercera.com/politica/noticia/las-razones-de-la-moneda-para-no-decretar-estado-de-catastrofe-por-la-emergencia-en-los-bronces/",
       "fecha": "2026-12-29T23:21:07-03:00"
     },
-    "0e50b21895": {
-      "resumen": "Alexandr Wang, jefe de IA de Meta, dijo en un retiro privado que la IA reemplazará trabajadores, según el NYT. Contradice la postura pública de Zuckerberg de que la IA debe potenciar a las personas.",
-      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
-      "fecha": "2026-12-29T23:21:07-03:00"
-    },
     "682b39e91f": {
       "resumen": "El superintendente del Medio Ambiente admitió ante la comisión investigadora que los recortes afectaron la fiscalización, contradiciendo a la ministra. La comisión visitará la minera el 14 de enero.",
       "url": "https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/",
@@ -187,65 +92,119 @@
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
       "fecha": "2026-12-30T00:25:00-03:00"
     },
-    "91dd74b38b": {
-      "resumen": "La HKMA pidió un informe a Standard Chartered por la caída de su banca en línea y móvil, que afectó a varios mercados de Asia. El banco dice que ya restableció el servicio y descarta un ciberataque.",
-      "url": "https://es.investing.com/news/stock-market-news/la-hkma-exige-un-informe-a-standard-chartered-tras-un-gran-apagon-3975751",
-      "fecha": "2026-12-30T00:25:00-03:00"
+    "95bd3f6b1f": {
+      "resumen": "Netflix estrena más de 30 títulos en enero de 2027, con la temporada 2 de «El problema de los 3 cuerpos» y el thriller «Perspectiva», con Pattinson y Washington.",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000238734/",
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "64ee885432": {
-      "resumen": "Analistas creen que el ataque de EE.UU. a Cuba también apunta al níquel y cobalto de la isla, aunque explotarlos exigiría levantar sanciones, negociar y hacer fuertes inversiones.",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
-      "fecha": "2026-12-30T00:25:00-03:00"
+    "9976a9a06c": {
+      "resumen": "Hochschild Mining pospone a la segunda mitad de 2027 la decisión final de inversión en el proyecto aurífero Monte do Carmo (Brasil), antes prevista para fines de 2026.",
+      "url": "https://es.investing.com/news/stock-market-news/hochschild-retrasa-la-decision-de-inversion-en-monte-do-carmo-a-2027-3975814",
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "f93ec7b19b": {
-      "resumen": "Desde julio de 2027 EFE Sur operará trenes dobles en la Línea 2 del Biotrén en hora punta, pasando de 750 a 1.500 pasajeros por viaje. Las obras de andenes provisorios parten en enero.",
-      "url": "http://www.df.cl/regiones/biobio/empresas/efe-sur-operara-trenes-dobles-para-servicios-del-biotren-a-partir-de-julio",
-      "fecha": "2026-12-30T00:25:00-03:00"
+    "182aa28c14": {
+      "resumen": "Las dos mayores refinerías estatales de India, IOC y BPCL, dejaron de usar la línea de dólares del banco central y ahora compran divisas en el mercado abierto, según Bloomberg.",
+      "url": "https://es.investing.com/news/stock-market-news/las-principales-refinerias-estatales-de-india-trasladan-sus-compras-de-dolares-al-mercado-abierto-3975809",
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "8df9569b1d": {
-      "resumen": "Anglo American Sur ha pagado más de US$ 8.000 millones en dividendos desde 2006. Los Bronces está detenido por la contaminación del río San Francisco, lo que podría durar unos 30 días.",
-      "url": "https://www.latercera.com/pulso/noticia/la-filial-chilena-de-anglo-american-ha-repartido-mas-de-us-8-mil-millones-en-dos-decadas/",
-      "fecha": "2026-12-30T00:25:00-03:00"
+    "dd52be2b03": {
+      "resumen": "La Habana vive con tensión ante posibles nuevos ataques de EE. UU. en fin de año, mientras ONG denuncian más represión, detenciones arbitrarias y militares en las calles.",
+      "url": "https://www.france24.com/es/video/20261230-la-habana-vive-entre-el-miedo-y-la-incertidumbre-ante-posibles-nuevos-ataques-de-ee-uu",
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "3266e88252": {
-      "resumen": "WipEout nació cuando Nick Burcombe, de Psygnosis, quiso hacer un juego de carreras futurista tras competir en Super Mario Kart. Salió en 1995 junto a la primera PlayStation.",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/uno-juegos-que-definieron-primera-playstation-nacio-su-creador-intentaba-ganar-carrera-super-mario-kart",
-      "fecha": "2026-12-30T00:25:00-03:00"
+    "e16652a6d9": {
+      "resumen": "Desde el 1 de octubre, España prohíbe circular por el centro del carril en un atasco y obliga a apartarse para dejar paso a vehículos de emergencia.",
+      "url": "https://www.xataka.com/movilidad/hacer-eso-seria-caos-gobierno-cambio-normas-prohibe-circular-centro-carril-atasco",
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "555a726b70": {
-      "resumen": "Madrid aprobó el estudio de viabilidad de una autopista de unos 41 km entre Griñón y Valdemorillo. Deberá definir si es viable técnica y económicamente y cómo manejar el impacto ambiental.",
-      "url": "https://www.xataka.com/movilidad/madrid-suena-m-55-ha-dado-primer-paso-para-construirse-autopista-madrilena-suroeste",
-      "fecha": "2026-12-30T00:25:00-03:00"
+    "9ffbc13262": {
+      "resumen": "El actor George Anthony Richardson demanda a Rockstar por usar su imagen en el personaje Boobie Ike de GTA 6. Take-Two responde que ya le pagó íntegramente.",
+      "url": "https://www.vidaextra.com/accion/actor-demanda-a-rockstar-usar-su-imagen-para-crear-personaje-gta-6-le-han-respondido",
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "ee989d1fc2": {
+      "resumen": "Bitcoin ronda los 48.337 dólares tras caer 3,03 % en 24 horas. El cierre de 2026 muestra consolidación técnica y el avance de la regulación MiCA en la UE.",
+      "url": "https://news.bit2me.com/mercado-cripto-2026-balance-anual-analisis/",
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "9a9270fb41": {
+      "resumen": "Valve publicó su ranking 'Lo mejor de 2026' en Steam: la mitad de los 12 juegos con más ingresos son gratuitos, como Counter-Strike 2 o Dota 2.",
+      "url": "https://www.3djuegos.com/pc/noticias/steam-revela-mejor-2026-mitad-12-juegos-que-dinero-han-generado-gratis",
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "9ce43d0ac0": {
+      "resumen": "Francesca Eastwood, hija de Clint, compartió en Instagram la última foto que tomó de su padre, fallecido el 22 de diciembre a los 96 años, con un mensaje de homenaje.",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239335/",
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "6313be1442": {
+      "resumen": "The Witcher 3 y Cyberpunk 2077 ya admiten mods en PS5 y Xbox, aunque con poco catálogo. El autor cree que CD Projekt debería imitar el modelo de Bethesda.",
+      "url": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim-special-edition/noticias/mis-mods-skyrim-fallout-4-fallan-que-me-gustaria-asi-cd-projekt-debe-copiar-modelo-bethesda-pensarselo-dos-veces",
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "920d37318b": {
+      "resumen": "El artículo defiende que los tutoriales enseñen sin cortar el ritmo, usando el propio juego, como Portal o Super Meat Boy, en vez de muros de texto.",
+      "url": "https://www.3djuegos.com/pc/noticias/videojuego-arte-invisible-no-tratar-al-jugador-como-idiota",
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "88adcc3ccf": {
+      "resumen": "El SEA declaró admisible el estudio ambiental del parque eólico Viento Lomas, de Arauco, en Los Ángeles: US$ 450 millones, hasta 39 aerogeneradores y 312 MW.",
+      "url": "http://www.df.cl/regiones/biobio/empresas/sea-declara-admisible-estudio-de-impacto-ambiental-de-parque-eolico-viento",
+      "fecha": "2026-12-30T08:21:12-03:00"
     }
   },
   "sin_resumen": {
-    "c5821d1bed": {
-      "intentos": 2,
-      "fecha": "2026-12-29T20:21:09-03:00"
+    "1508dddae1": {
+      "intentos": 1,
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "de0c363aca": {
-      "intentos": 2,
-      "fecha": "2026-12-29T20:21:09-03:00"
+    "97913ec1b2": {
+      "intentos": 1,
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "2442daa36a": {
+    "a9eb5c146a": {
       "intentos": 2,
-      "fecha": "2026-12-29T21:21:18-03:00"
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "13729a9cd5": {
+    "45cabd24a4": {
       "intentos": 2,
-      "fecha": "2026-12-29T22:21:01-03:00"
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "8bd52fc5f9": {
+    "1ef4ddc82a": {
       "intentos": 2,
-      "fecha": "2026-12-30T00:25:00-03:00"
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "9b225c064e": {
+    "041ef81e27": {
       "intentos": 2,
-      "fecha": "2026-12-30T00:25:00-03:00"
+      "fecha": "2026-12-30T08:21:12-03:00"
     },
-    "6cb8e30ed1": {
+    "cb7c69c3cd": {
       "intentos": 2,
-      "fecha": "2026-12-30T00:25:00-03:00"
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "128ee7b60c": {
+      "intentos": 2,
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "7b839f6707": {
+      "intentos": 2,
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "d0f036139c": {
+      "intentos": 2,
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "1f050ddf7a": {
+      "intentos": 2,
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "b89e6d2672": {
+      "intentos": 2,
+      "fecha": "2026-12-30T08:21:12-03:00"
+    },
+    "abc4a5355e": {
+      "intentos": 2,
+      "fecha": "2026-12-30T08:21:12-03:00"
     }
   }
 }
