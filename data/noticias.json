@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T23:21:33-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-30T00:21:50-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "dd52be2b03",
+      "titulo": "La Habana vive entre el miedo y la incertidumbre ante posibles nuevos ataques de EE. UU.",
+      "bajada": "La Habana vive un clima de tensión e incertidumbre ante el temor de nuevos ataques de Estados Unidos durante las celebraciones de fin de año. Mientras algunos cubanos expresan miedo por la seguridad…",
+      "url": "https://www.france24.com/es/video/20261230-la-habana-vive-entre-el-miedo-y-la-incertidumbre-ante-posibles-nuevos-ataques-de-ee-uu",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T22:22:28-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "5e82aa9fb6",
       "titulo": "A la edad de 92 años muere empresario Henry Purcell, fundador del hotel Portillo y pionero del negocio del ski",
@@ -16,7 +31,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T12:22:47-03:00",
-      "puntaje": 76,
+      "puntaje": 73,
       "destacada": true,
       "resumen": "Murió a los 92 años Henry Purcell, fundador del hotel Portillo y pionero del esquí en Chile, centro andino que lideró por más de cuatro décadas."
     },
@@ -31,39 +46,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T13:31:25-03:00",
-      "puntaje": 74,
+      "puntaje": 70,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b83a81eb61",
-      "titulo": "Las reacciones al ataque de Estados Unidos contra Cuba se multiplican por todo el mundo",
-      "bajada": "En grandes ciudades de Estados Unidos y Europa decenas de personas se reúnen en las calles para denunciar el ataque de la Administración de Donald Trump contra Cuba. El mandatario estadounidense…",
-      "url": "https://www.france24.com/es/video/20261229-las-reacciones-al-ataque-de-estados-unidos-contra-cuba-se-multiplican-por-todo-el-mundo",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T16:02:03-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8bd52fc5f9",
-      "titulo": "El ataque de EE UU a Cuba aleja el regreso de las hoteleras españolas con un impacto millonario",
-      "bajada": "Meliá, Iberostar y Barceló abandonaron la isla en verano tras la presión de Donald Trump",
-      "url": "https://elpais.com/economia/2026-12-29/el-ataque-de-ee-uu-a-cuba-aleja-el-regreso-de-las-hoteleras-espanolas-con-un-impacto-millonario.html",
-      "fuente": "El País",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T01:15:00-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "El superintendente del Medio Ambiente admitió ante la comisión investigadora que los recortes afectaron la fiscalización, contradiciendo a la ministra. La comisión visitará la minera el 14 de enero."
     },
     {
       "id": "e599f91976",
@@ -77,7 +62,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T14:30:46-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "Cuba condenó ante la ONU el ataque de precisión de EE.UU. a instalaciones militares en La Habana. Trump dice que Rubio conversa con la dirigencia cubana y que la paciencia no es ilimitada."
+    },
+    {
+      "id": "8bd52fc5f9",
+      "titulo": "El ataque de EE UU a Cuba aleja el regreso de las hoteleras españolas con un impacto millonario",
+      "bajada": "Meliá, Iberostar y Barceló abandonaron la isla en verano tras la presión de Donald Trump",
+      "url": "https://elpais.com/economia/2026-12-29/el-ataque-de-ee-uu-a-cuba-aleja-el-regreso-de-las-hoteleras-espanolas-con-un-impacto-millonario.html",
+      "fuente": "El País",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T01:15:00-03:00",
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -94,7 +94,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-29T12:16:58-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "El rey Felipe VI propuso a Feijóo (PP) como candidato. Su investidura sería entre el 11 y el 15 de enero, mientras el PP sigue negociando con Vox."
     },
@@ -110,7 +110,7 @@
       ],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T10:30:53-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "Sony amplía el uso de datos de PlayStation para entrenar IA y no ofrece cómo oponerse. El aviso llegó casi tres meses después de que los cambios entraran en vigor."
     },
@@ -125,20 +125,61 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-29T19:35:48-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "El TDLC aprobó licitar juntos los terminales 1 y 2 de Valparaíso con un solo concesionario, con ajustes a las bases, como levantar el límite a las navieras."
     },
     {
-      "id": "64ee885432",
-      "titulo": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
-      "bajada": "Cuba cuenta con importantes reservas de minerales críticos, que son codiciados en el sector tecnológico, la fabricación de acero inoxidable y la industria aeroespacial, entre otros sectores. Si bien…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
-      "fuente": "France 24",
+      "id": "efcef5b146",
+      "titulo": "EEUU tiene conversaciones extremadamente buenas con Cuba, según Trump",
+      "bajada": "El gobernante estadounidense advirtió a Cuba que Washington se reserva \"todas las opciones\" para defenderse.",
+      "url": "https://www.dw.com/es/eeuu-tiene-conversaciones-extremadamente-buenas-con-cuba-según-trump/a-80317760?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-29T16:34:19-03:00",
-      "puntaje": 63,
+      "publicado": "2026-12-29T23:09:00-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a95ac54210",
+      "titulo": "Oracle busca préstamo de 16.000 millones de dólares para chips de OpenAI",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/oracle-busca-prestamo-de-16000-millones-de-dolares-para-chips-de-openai-3975768",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T00:06:12-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "66cfe813b4",
+      "titulo": "Diseñadores de chips chinos CVA y XTX debutan con fuerza en Hong Kong",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/disenadores-de-chips-chinos-cva-y-xtx-debutan-con-fuerza-en-hong-kong-3975760",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T23:42:28-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "88adcc3ccf",
+      "titulo": "SEA declara admisible Estudio de Impacto Ambiental de parque eólico Viento Lomas de Arauco por US$ 450 millones",
+      "bajada": "La iniciativa, emplazada en Los Ángeles, contempla hasta 39 aerogeneradores, una potencia instalada de hasta 312 MW y sistemas de almacenamiento de energía en predios forestales.",
+      "url": "http://www.df.cl/regiones/biobio/empresas/sea-declara-admisible-estudio-de-impacto-ambiental-de-parque-eolico-viento",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Ex-Ante"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T13:23:18-03:00",
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
@@ -151,22 +192,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:47:55-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "Se esperan hasta 37 °C en la zona centro-sur el 30 y 31 de diciembre. Hay alertas por calor y el Gobierno pide evitar fuentes de fuego y cuidarse de los golpes de calor."
-    },
-    {
-      "id": "91dd74b38b",
-      "titulo": "La HKMA exige un informe a Standard Chartered tras un gran apagón",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/la-hkma-exige-un-informe-a-standard-chartered-tras-un-gran-apagon-3975751",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T22:57:05-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "13729a9cd5",
@@ -179,7 +207,7 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-29T13:12:49-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -192,7 +220,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:21:09-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Tras la protesta con 29 detenidos y 25 carabineros lesionados, la derecha teme un ciclo de movilizaciones como el de 2019. El Gobierno pide cautela y mantiene monitoreo."
     },
@@ -205,9 +233,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:25:19-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "El Gobierno dice que ningún estado de excepción permite intervenir una empresa privada, así que usará sus facultades ordinarias y sanciones de Sernageomin, pese a pedidos de Orrego y Mañalich."
+    },
+    {
+      "id": "91dd74b38b",
+      "titulo": "La HKMA exige un informe a Standard Chartered tras un gran apagón",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/la-hkma-exige-un-informe-a-standard-chartered-tras-un-gran-apagon-3975751",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T22:57:05-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "La HKMA pidió un informe a Standard Chartered por la caída de su banca en línea y móvil, que afectó a varios mercados de Asia. El banco dice que ya restableció el servicio y descarta un ciberataque."
     },
     {
       "id": "ec9aaf4323",
@@ -218,20 +259,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T11:05:57-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "El embajador de Cuba lamentó que la Cancillería chilena no rechazara con más firmeza el ataque de EE.UU. a La Habana, negó que Cuba tenga armamento ofensivo y pidió una salida pacífica."
     },
     {
-      "id": "6cb8e30ed1",
-      "titulo": "El oro podría recibir una ola de compras de 5 mil millones de dólares en enero. ¿Terminará esto con el desplome?",
-      "bajada": "El precio del oro subió en enero después de 5 de sus últimos 6 años de pérdidas. Vea por qué una subida de tasas de la Fed podría poner a prueba ese patrón en 2027. El post El oro podría recibir una…",
-      "url": "https://es.beincrypto.com/perspectiva-precio-del-oro-enero-2027/",
+      "id": "ac15e8f20f",
+      "titulo": "Arthur Hayes llama a Anthropic y OpenAI “malos negocios”, pero no apostará en su contra",
+      "bajada": "Arthur Hayes no va a ponerse en corto con Anthropic ni OpenAI, citando las comisiones de Goldman Sachs. Mira cuánto les ha costado la apuesta a los vendedores en corto hasta ahora. El post Arthur…",
+      "url": "https://es.beincrypto.com/arthur-hayes-apuesta-en-corto-anthropic-openai/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-29T22:28:06-03:00",
-      "puntaje": 58,
+      "publicado": "2026-12-29T22:54:41-03:00",
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
     },
@@ -247,46 +288,61 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T13:13:21-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
     },
     {
-      "id": "f93ec7b19b",
-      "titulo": "EFE Sur operará trenes dobles para servicios del Biotrén duplicando capacidad en hora punta a 1.500 pasajeros por viaje",
-      "bajada": "El anuncio hecho por el presidente de EFE Sur coincidió con el arribo a Biobío de nuevos trenes chinos que refuerzan la flota local. El ejecutivo junto al ministro De Grange ratificaron la…",
-      "url": "http://www.df.cl/regiones/biobio/empresas/efe-sur-operara-trenes-dobles-para-servicios-del-biotren-a-partir-de-julio",
-      "fuente": "Diario Financiero",
+      "id": "0e50b21895",
+      "titulo": "El jefe de IA de Meta dijo que la IA superará a los humanos",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
+      "fuente": "Investing.com",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T18:08:42-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Alexandr Wang, jefe de IA de Meta, dijo en un retiro privado que la IA reemplazará trabajadores, según el NYT. Contradice la postura pública de Zuckerberg de que la IA debe potenciar a las personas."
+    },
+    {
+      "id": "54d56e0e12",
+      "titulo": "Reavalúos 2027: SII modifica zonas homogéneas y aplica criterios de altura y de incivilidades para determinar el monto",
+      "bajada": "De acuerdo al Servicio de Impuestos Internos, como criterio general se establece que el reavalúo fiscal es un 60% del valor comercial en promedio. De esta manera, \"se evita que el avalúo fiscal…",
+      "url": "https://www.latercera.com/pulso/noticia/reavaluos-2027-sii-modifica-zonas-homogeneas-y-aplica-criterios-de-altura-y-de-incivilidades-para-determinar-el-monto/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-29T20:48:14-03:00",
-      "puntaje": 57,
+      "publicado": "2026-12-29T20:40:00-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4e369fa7fc",
-      "titulo": "Los 10 proyectos inmobiliarios más grandes de Santiago que podrían beneficiarse con los cambios del gobierno a la norma",
-      "bajada": "Colliers identificó otros 90 proyectos de reciente aprobación en la capital que también podrían aprovechar las modificaciones normativas.",
-      "url": "http://www.df.cl/empresas/construccion/los-10-proyectos-inmobiliarios-mas-grandes-de-santiago-que-podrian",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T20:59:19-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Colliers identificó 10 grandes proyectos en Santiago, con unas 4.800 viviendas, que podrían sumar 35 % a 40 % más unidades tras el fallo del TC sobre la ordenanza urbanística."
-    },
-    {
-      "id": "8df9569b1d",
-      "titulo": "La filial chilena de Anglo American ha repartido más de US$ 8 mil millones en dos décadas",
-      "bajada": "Anglo American Sur, que opera Los Bronces, El Soldado y la fundición Chagres, ha repartido entre sus accionistas millonarios dividendos desde 2006, según sus reportes a la CMF. En 2002, Anglo…",
-      "url": "https://www.latercera.com/pulso/noticia/la-filial-chilena-de-anglo-american-ha-repartido-mas-de-us-8-mil-millones-en-dos-decadas/",
+      "id": "1604f14fe3",
+      "titulo": "Sector eléctrico en picada contra el Coordinador tras medidas para fortalecer la red: acusan restricción a renovables y fuerte aumento de costos",
+      "bajada": "Las cartas de las empresas y gremios se tomaron la bandeja del Coordinador Eléctrico. Es que la industria no recibió favorablemente las medidas impulsadas por la entidad un día antes de Navidad, las…",
+      "url": "https://www.latercera.com/pulso/noticia/sector-electrico-en-picada-contra-el-coordinador-tras-medidas-para-fortalecer-la-red-acusan-restriccion-a-renovables-y-fuerte-aumento-de-costos/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-29T20:35:00-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-29T20:40:00-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6cb8e30ed1",
+      "titulo": "El oro podría recibir una ola de compras de 5 mil millones de dólares en enero. ¿Terminará esto con el desplome?",
+      "bajada": "El precio del oro subió en enero después de 5 de sus últimos 6 años de pérdidas. Vea por qué una subida de tasas de la Fed podría poner a prueba ese patrón en 2027. El post El oro podría recibir una…",
+      "url": "https://es.beincrypto.com/perspectiva-precio-del-oro-enero-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-29T22:28:06-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -299,48 +355,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T20:04:20-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "La Ley de Rescate Económico, sancionada el 24 de diciembre, traspasa al fondo de justicia los CDT, cheques y dividendos sin cobrar tras tres años. No aclara cómo recuperarlos; generó críticas."
-    },
-    {
-      "id": "2585e6d4d0",
-      "titulo": "El estreno de 'Las nuevas desventuras de Cliff Booth' en Netflix ha arreglado una de sus chapuzas de IA generativa más flagrantes",
-      "bajada": "Cuando 'Las nuevas desventuras de Cliff Booth' , el spin off de la 'Érase una vez en... Hollywood' de Quentin Tarantino, tuvo su estreno limitado en cines, no fueron pocas las voces que se alzaron…",
-      "url": "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T20:44:46-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "La versión de Netflix de la película eliminó a dos vaqueros de espaldas, un fallo de IA generativa que sí se veía en cines. Fincher había defendido el uso de esta tecnología."
-    },
-    {
-      "id": "c5821d1bed",
-      "titulo": "Barclays: “El sentimiento sobre España es constructivo”",
-      "bajada": "Emmanuel Cau, managing director y responsable de Estrategia de renta variable para Europa y Asia-Pacífico de Barclays, cuenta a EXPANSIÓN que la entidad británica es optimista con el próximo…",
-      "url": "https://www.expansion.com/inversion/2026/12/29/barclays-sentimiento-sobre-espana-constructivo.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T19:02:30-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "de0c363aca",
-      "titulo": "Pimco aconseja bonos de firmas sólidas para 2027",
-      "bajada": "La gestora ve clave elegir deuda con calidad crediticia y alerta de riesgos para emisores endeudados. Leer",
-      "url": "https://www.expansion.com/mercados/renta-fija/2026/12/29/pimco-aconseja-bonos-firmas-solidas-2027.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T19:03:20-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "La Ley de Rescate Económico, sancionada el 24 de diciembre, traspasa al fondo de justicia los CDT, cheques y dividendos sin cobrar tras tres años. No aclara cómo recuperarlos; generó críticas."
     },
     {
       "id": "47ad113247",
@@ -351,9 +368,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-29T19:16:29-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Lula designó a Rossano Maranhão para dirigir Banco do Brasil en lugar de Tarciana Medeiros. Debe pasar antes la revisión de los órganos del banco; Medeiros sigue de forma interina."
+    },
+    {
+      "id": "2585e6d4d0",
+      "titulo": "El estreno de 'Las nuevas desventuras de Cliff Booth' en Netflix ha arreglado una de sus chapuzas de IA generativa más flagrantes",
+      "bajada": "Cuando 'Las nuevas desventuras de Cliff Booth' , el spin off de la 'Érase una vez en... Hollywood' de Quentin Tarantino, tuvo su estreno limitado en cines, no fueron pocas las voces que se alzaron…",
+      "url": "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T20:44:46-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "La versión de Netflix de la película eliminó a dos vaqueros de espaldas, un fallo de IA generativa que sí se veía en cines. Fincher había defendido el uso de esta tecnología."
     },
     {
       "id": "941ffe2445",
@@ -366,7 +396,7 @@
       ],
       "categoria": "ia",
       "publicado": "2026-12-29T06:30:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
     },
@@ -381,22 +411,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-29T16:53:31-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000."
-    },
-    {
-      "id": "0e50b21895",
-      "titulo": "El jefe de IA de Meta dijo que la IA superará a los humanos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T18:08:42-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Alexandr Wang, jefe de IA de Meta, dijo en un retiro privado que la IA reemplazará trabajadores, según el NYT. Contradice la postura pública de Zuckerberg de que la IA debe potenciar a las personas."
     },
     {
       "id": "2442daa36a",
@@ -407,22 +424,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T19:03:39-03:00",
-      "puntaje": 48,
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "835cc307a6",
-      "titulo": "¿Quién manda en Cuba?: los seis miembros de la cúpula de La Habana",
-      "bajada": "La compleja estructura de poder del régimen comunista ha obstaculizado las negociaciones con EEUU.",
-      "url": "http://www.df.cl/internacional/ft/los-seis-lideres-que-gobiernan-cuba",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T21:05:29-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Según el Financial Times, el poder en Cuba es más opaco desde que Raúl Castro dejó el Partido Comunista en 2021, lo que estanca el diálogo con EE.UU. Destaca a seis figuras clave."
     },
     {
       "id": "de89e4fcb3",
@@ -433,7 +437,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-29T16:58:44-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento."
     },
@@ -446,7 +450,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T18:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Los Russo dan pistas sobre si el Spider-Man de Tobey Maguire viene del universo de Raimi, citan a Alex Ross como inspiración del traje y niegan una escena postcréditos."
     },
@@ -459,22 +463,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T18:30:49-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Matthew Clark, cofundador de The Voxel Agents, se inspiró en esa escena para crear The Gardens Between (2018), juego donde se controla el tiempo y no a los personajes."
     },
     {
-      "id": "8ec01c0d5c",
-      "titulo": "El ataque de Trump a Cuba abre un nuevo foco de riesgo para el comercio energético mundial",
-      "bajada": "S&P Global advierte de posibles alzas en los costos de transporte y seguros marítimos si escalan las tensiones en una región por la que transita el 94% de las exportaciones estadounidenses de GNL…",
-      "url": "http://www.df.cl/internacional/economia/el-ataque-de-trump-a-cuba-abre-un-nuevo-foco-de-riesgo-para-el-comercio",
+      "id": "835cc307a6",
+      "titulo": "¿Quién manda en Cuba?: los seis miembros de la cúpula de La Habana",
+      "bajada": "La compleja estructura de poder del régimen comunista ha obstaculizado las negociaciones con EEUU.",
+      "url": "http://www.df.cl/internacional/ft/los-seis-lideres-que-gobiernan-cuba",
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-29T20:35:48-03:00",
-      "puntaje": 45,
+      "publicado": "2026-12-29T21:05:29-03:00",
+      "puntaje": 43,
       "destacada": false,
-      "resumen": "Crecen los riesgos para las rutas del GNL del Golfo de México. Aún no hay cortes de suministro, pero podrían subir los fletes y los seguros marítimos."
+      "resumen": "Según el Financial Times, el poder en Cuba es más opaco desde que Raúl Castro dejó el Partido Comunista en 2021, lo que estanca el diálogo con EE.UU. Destaca a seis figuras clave."
+    },
+    {
+      "id": "fb0ad7fa5b",
+      "titulo": "China empieza a tramitar una ley general de inteligencia artificial de 6 capítulos y 81 artículos",
+      "bajada": "El borrador de la ley de IA de China llega al Parlamento con 6 capítulos y 81 artículos. El resumen oficial no aclara qué sistemas serán «IA clave». La noticia China empieza a tramitar una ley…",
+      "url": "https://wwwhatsnew.com/2026/12/29/china-empieza-tramitar-ley-general-inteligencia-artificial-6-capitulos-81-articulos/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-29T16:00:00-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": "El Comité Permanente de la Asamblea Popular Nacional de China inició la primera deliberación de un borrador de ley general de IA. Aún no hay fecha de aprobación ni detalle de sanciones."
     },
     {
       "id": "3605fbe5eb",
@@ -485,7 +502,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T17:46:45-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "RGG Studio informa que Stranger Than Heaven superó 1,5 millones de añadidos a listas de deseos, su récord, pese a las críticas a la demo. El juego sale el 15 de enero de 2027."
     },
@@ -498,7 +515,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T18:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El actor estuvo más de una década sin filmar en España y trabajó en TV y producciones extranjeras. Tras volver con Stoyan, rueda para Netflix la serie Lobo, ambientada en la Galicia del siglo XIX."
     },
@@ -511,22 +528,35 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T18:00:48-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Jacob Tierney, creador de la serie, adelanta que la temporada 2 de 'Más que rivales' mostrará a Shane e Ilya más maduros, sin dejar el contenido erótico. Llegaría en primavera."
     },
     {
-      "id": "fb0ad7fa5b",
-      "titulo": "China empieza a tramitar una ley general de inteligencia artificial de 6 capítulos y 81 artículos",
-      "bajada": "El borrador de la ley de IA de China llega al Parlamento con 6 capítulos y 81 artículos. El resumen oficial no aclara qué sistemas serán «IA clave». La noticia China empieza a tramitar una ley…",
-      "url": "https://wwwhatsnew.com/2026/12/29/china-empieza-tramitar-ley-general-inteligencia-artificial-6-capitulos-81-articulos/",
-      "fuente": "WWWhat's new",
+      "id": "8ec01c0d5c",
+      "titulo": "El ataque de Trump a Cuba abre un nuevo foco de riesgo para el comercio energético mundial",
+      "bajada": "S&P Global advierte de posibles alzas en los costos de transporte y seguros marítimos si escalan las tensiones en una región por la que transita el 94% de las exportaciones estadounidenses de GNL…",
+      "url": "http://www.df.cl/internacional/economia/el-ataque-de-trump-a-cuba-abre-un-nuevo-foco-de-riesgo-para-el-comercio",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-29T16:00:00-03:00",
-      "puntaje": 43,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T20:35:48-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": "El Comité Permanente de la Asamblea Popular Nacional de China inició la primera deliberación de un borrador de ley general de IA. Aún no hay fecha de aprobación ni detalle de sanciones."
+      "resumen": "Crecen los riesgos para las rutas del GNL del Golfo de México. Aún no hay cortes de suministro, pero podrían subir los fletes y los seguros marítimos."
+    },
+    {
+      "id": "924ba69217",
+      "titulo": "Por qué se está hundiendo la economía de Cuba",
+      "bajada": "Los ataques aéreos de Donald Trump contra Cuba han suscitado condenas internacionales y amenazan con agravar una crisis económica y humanitaria ya exacerbada por las sanciones de EE. UU. y la…",
+      "url": "https://www.dw.com/es/por-qué-se-está-hundiendo-la-economía-de-cuba/a-80316135?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-29T14:38:00-03:00",
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "20a4a4766e",
@@ -537,35 +567,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-29T17:00:44-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El mercado cripto cerró mixto: Algorand subió 8,9%, Bitcoin cedió 1,1% e Hyperliquid cayó 5,9% tras la suspensión judicial de la aprobación de la CFTC para futuros perpetuos de acciones."
-    },
-    {
-      "id": "95ede6591f",
-      "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
-      "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-america-latina-exigira-control-dinero/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-29T17:07:55-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins."
-    },
-    {
-      "id": "9b225c064e",
-      "titulo": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-      "bajada": "El ataque se produjo el 26 de diciembre y expuso las direcciones y fechas de nacimiento de los afectados, según el organismo",
-      "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-29T14:17:55-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "c3a05c42a3",
@@ -576,7 +580,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Arqueólogos del CSIC hallaron en el Cerro del Sol, en Granada, restos de un posible palacio nazarí que podría corresponder a las marcas de un mapa de 1924. Falta estudiar la estructura."
     },
@@ -589,7 +593,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T16:00:51-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El exmilitar Samuel Morales afirma que el ejército marroquí cambió mucho y que la ventaja de España es hoy menor. Marruecos sube su gasto y apunta a producir 40% de su defensa en casa al 2035."
     },
@@ -602,7 +606,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T17:00:49-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Murió a los 80 años Hideshi Hino, mangaka del terror con casi seis décadas de carrera. Influyó en Junji Ito y en Keiichiro Toyama, creador del primer Silent Hill."
     },
@@ -615,7 +619,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-29T17:00:49-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Espinof reúne 25 planos destacados del cine de 2026, de películas como Altas capacidades, El agente secreto y La odisea, con un comentario sobre qué hace memorable a cada uno."
     },
@@ -628,22 +632,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-29T16:16:50-03:00",
-      "puntaje": 41,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Owlcat Games aplazó Warhammer 40.000: Dark Heresy para pulir mecánicas. Ahora saldrá el 25 de febrero de 2027 en PC, PS5 y Xbox Series, en un mes saturado de lanzamientos importantes."
-    },
-    {
-      "id": "3266e88252",
-      "titulo": "Uno de los juegos que definieron la primera PlayStation nació mientras su creador intentaba ganar una carrera de Super Mario Kart",
-      "bajada": "En la década de los noventa, Sony tenía muchos retos que afrontar para competir contra Nintendo y SEGA. Uno de ellos fue el nacimiento de mascotas icónicas, como el caso de Spyro , pero el género de…",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/uno-juegos-que-definieron-primera-playstation-nacio-su-creador-intentaba-ganar-carrera-super-mario-kart",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-29T15:30:52-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "1a73b69b25",
@@ -654,22 +645,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T14:00:55-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El auge de los paneles solares en tejados redujo en 2025 la demanda de la red eléctrica de Pakistán a niveles de 2021, lo que agrava los problemas financieros de las eléctricas."
     },
     {
-      "id": "eb709bf498",
-      "titulo": "Hackers con herramientas de IA atacan los pagos que conectan a empresas chinas con sus bancos, según Caixin",
-      "bajada": "Caixin atribuye a hackers con IA ataques a pagos entre empresas y bancos chinos. Una firma perdió millones de yuanes; no se sabe con qué herramientas. La noticia Hackers con herramientas de IA…",
-      "url": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
-      "fuente": "WWWhat's new",
+      "id": "6972d3753c",
+      "titulo": "Steve Jobs nos engañó a todos en la presentación del iPhone: el smartphone de Apple era una catarata de errores constante",
+      "bajada": "Pocos eventos tecnológicos en la historia están a la altura de lo que sucedió en el escenario de Macworld en el 2007. Steve Jobs se subió a aquel lugar para presentar el iPhone , la revolución total…",
+      "url": "https://www.vidaextra.com/ios/steve-jobs-nos-engano-a-todos-presentacion-iphone-smartphone-apple-era-catarata-errores-constante",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-29T12:00:00-03:00",
+      "categoria": "gaming",
+      "publicado": "2026-12-29T15:11:27-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": "Según Caixin, atacantes habrían usado IA para vulnerar el software de Kingdee y Yonyou y hacer transferencias no autorizadas vía conexiones bancarias; una empresa perdió unos 10 millones de yuanes."
+      "resumen": ""
     },
     {
       "id": "555a726b70",
@@ -680,7 +671,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-29T13:10:25-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": "Madrid aprobó el estudio de viabilidad de una autopista de unos 41 km entre Griñón y Valdemorillo. Deberá definir si es viable técnica y económicamente y cómo manejar el impacto ambiental."
+    },
+    {
+      "id": "c237bc1806",
+      "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+      "bajada": "OpenAI ha añadido a Codex Cloud , su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en…",
+      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-29T09:46:56-03:00",
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     }
