@@ -1,26 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-29T21:21:41-03:00",
+  "actualizado": "2026-12-29T21:24:41-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "ebdee38975",
-      "titulo": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años",
-      "bajada": "Estados Unidos puso fin a la especulación y atacó a Cuba en la madrugada del 28 de diciembre, tras semanas de amenazas por parte de Donald Trump. Según el presidente, la isla había desarrollado un…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-as%C3%AD-fue-la-primera-ofensiva-militar-en-suelo-cubano-en-m%C3%A1s-de-60-a%C3%B1os",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español",
-        "El País América",
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-28T22:45:20-03:00",
-      "puntaje": 89,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "9eac8bc478",
       "titulo": "El rey de España nomina a Feijóo en medio de complejas negociaciones con Vox para formar gobierno",
@@ -37,6 +20,22 @@
       "puntaje": 85,
       "destacada": true,
       "resumen": "El rey Felipe VI propuso a Feijóo (PP) como candidato. Su investidura sería entre el 11 y el 15 de enero, mientras el PP sigue negociando con Vox."
+    },
+    {
+      "id": "fa612734a1",
+      "titulo": "Ataque de EE.UU. a Cuba desafía el regreso del rally de Santa Claus a Wall Street",
+      "bajada": "Las tensiones entre Washington y La Habana se suman a las restricciones a la exportación de chips a China y a las expectativas de nuevas alzas de tasas de la Fed.",
+      "url": "https://www.bloomberglinea.com/mercados/ataque-de-eeuu-a-cuba-desafia-el-regreso-del-rally-de-santa-claus-a-wall-street/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T05:08:02-03:00",
+      "puntaje": 81,
+      "destacada": true,
+      "resumen": "EE.UU. bombardeó un astillero en La Habana que, según Washington, producía drones. El S&P 500 cayó 0,16% el lunes y el rally navideño quedó en duda."
     },
     {
       "id": "5e82aa9fb6",
@@ -116,6 +115,19 @@
       "resumen": ""
     },
     {
+      "id": "b573f23347",
+      "titulo": "Zelenski advierte que Rusia prepara nuevos ataques masivos a Kiev",
+      "bajada": "El presidente ucraniano denuncia que Moscú prepara nuevos bombardeos contra infraestructuras de Kiev y reclama a Estados Unidos que acelere la entrega de misiles para reforzar sus defensas antiaéreas.",
+      "url": "https://www.dw.com/es/zelenski-advierte-que-rusia-prepara-nuevos-ataques-masivos-a-kiev/a-80314127?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T10:19:00-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "ec9aaf4323",
       "titulo": "Embajador de Cuba en Chile por declaración de Cancillería tras ataque de EE.UU.: “Nos hubiera gustado también ver un rechazo”",
       "bajada": "El representante de La Habana sí agradeció los pronunciamientos de los expresidentes Michelle Bachelet (PS) y Gabriel Boric (FA), y de otras figuras de la izquierda chilena, como la comunista…",
@@ -124,7 +136,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T11:05:57-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
@@ -137,21 +149,23 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-29T21:00:00-03:00",
-      "puntaje": 67,
+      "puntaje": 66,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "f93ec7b19b",
-      "titulo": "EFE Sur operará trenes dobles para servicios del Biotrén duplicando capacidad en hora punta a 1.500 pasajeros por viaje",
-      "bajada": "El anuncio hecho por el presidente de EFE Sur coincidió con el arribo a Biobío de nuevos trenes chinos que refuerzan la flota local. El ejecutivo junto al ministro De Grange ratificaron la…",
-      "url": "http://www.df.cl/regiones/biobio/empresas/efe-sur-operara-trenes-dobles-para-servicios-del-biotren-a-partir-de-julio",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-29T20:48:14-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "id": "2b395dd65a",
+      "titulo": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
+      "bajada": "La abrumadora mayoría de los participantes en el Consejo de Seguridad convocado de urgencia tras la operación militar de EE UU critica que vulnera la legalidad",
+      "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T16:20:19-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -181,6 +195,19 @@
       "resumen": ""
     },
     {
+      "id": "54d56e0e12",
+      "titulo": "Reavalúos 2027: SII modifica zonas homogéneas y aplica criterios de altura y de incivilidades para determinar el monto",
+      "bajada": "De acuerdo al Servicio de Impuestos Internos, como criterio general se establece que el reavalúo fiscal es un 60% del valor comercial en promedio. De esta manera, \"se evita que el avalúo fiscal…",
+      "url": "https://www.latercera.com/pulso/noticia/reavaluos-2027-sii-modifica-zonas-homogeneas-y-aplica-criterios-de-altura-y-de-incivilidades-para-determinar-el-monto/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-29T20:40:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "6e987d1186",
       "titulo": "Gobierno contuvo incidente de ciberseguridad en entornos de prueba de PISEE y ClaveÚnica",
       "bajada": "La Secretaría de Gobierno Digital informó este martes que contuvo un \" incidente de ciberseguridad \" que afectó a parte de su infraestructura tecnológica. Aunque el episodio derivó en la sustracción…",
@@ -192,21 +219,6 @@
       "puntaje": 61,
       "destacada": false,
       "resumen": "Gobierno Digital contuvo un ataque a entornos de prueba de PISEE: se sustrajo código de ClaveÚnica y FirmaGob. Dice que no hubo filtración de datos personales y renovó credenciales."
-    },
-    {
-      "id": "fa612734a1",
-      "titulo": "Ataque de EE.UU. a Cuba desafía el regreso del rally de Santa Claus a Wall Street",
-      "bajada": "Las tensiones entre Washington y La Habana se suman a las restricciones a la exportación de chips a China y a las expectativas de nuevas alzas de tasas de la Fed.",
-      "url": "https://www.bloomberglinea.com/mercados/ataque-de-eeuu-a-cuba-desafia-el-regreso-del-rally-de-santa-claus-a-wall-street/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T05:08:02-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "EE.UU. bombardeó un astillero en La Habana que, según Washington, producía drones. El S&P 500 cayó 0,16% el lunes y el rally navideño quedó en duda."
     },
     {
       "id": "46e425891e",
@@ -225,19 +237,6 @@
       "resumen": "Google reconoció que un intruso sacó desde un entorno de pruebas código de dos modelos de Gemini 4. No precisó la magnitud del robo, en medio de ataques a sistemas de IA."
     },
     {
-      "id": "430e830480",
-      "titulo": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
-      "bajada": "Los vecinos del barrio atacado en La Habana temen otro bombardeo y piden al exilio que no celebre la agresión",
-      "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-      "fuente": "El País América",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T19:25:46-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "165d6b6ca4",
       "titulo": "CDT que por tres años no se cobren podrían “perderse”, De la Espriella sancionó polémica ley",
       "bajada": "La Ley de Rescate Económico ordena trasladar a un fondo de la justicia los CDT, cheques y dividendos con más de tres años sin cobrar. La norma no aclara cómo podrían recuperarlos sus dueños.",
@@ -249,21 +248,6 @@
       "puntaje": 59,
       "destacada": false,
       "resumen": "La Ley de Rescate Económico, sancionada el 24 de diciembre, traspasa al fondo de justicia los CDT, cheques y dividendos sin cobrar tras tres años. No aclara cómo recuperarlos; generó críticas."
-    },
-    {
-      "id": "f531d98f89",
-      "titulo": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
-      "bajada": "El presidente estadounidense afirma que 1.400 prisioneros rusos y ucranianos serán intercambiados los días 30 y 31 de diciembre a través de Bielorrusia gracias a la mediación de Estados Unidos.",
-      "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-29T13:34:00-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "2585e6d4d0",
@@ -333,14 +317,14 @@
       "resumen": "La Justicia argentina ordenó inhibir los bienes de Manuel Adorni y le prohibió salir del país por presunta evasión. La fiscalía sospecha que él y su esposa no declararon más de US$523.000."
     },
     {
-      "id": "0e50b21895",
-      "titulo": "El jefe de IA de Meta dijo que la IA superará a los humanos",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/el-jefe-de-ia-de-meta-dijo-que-la-ia-superara-a-los-humanos-3975638",
-      "fuente": "Investing.com",
+      "id": "95c869aa0a",
+      "titulo": "El S&P 500 está cerca de cerrar 2026 con su racha de ganancias más larga desde 2007",
+      "bajada": "El principal índice de Wall Street se encamina a cerrar 2026 con su cuarto año consecutivo de ganancias. La rotación sectorial y las perspectivas de utilidades empresariales serán claves para…",
+      "url": "https://www.bloomberglinea.com/mercados/el-sp-500-esta-cerca-de-cerrar-2026-con-su-racha-de-ganancias-mas-larga-desde-2007/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-29T18:08:42-03:00",
+      "publicado": "2026-12-29T18:11:36-03:00",
       "puntaje": 53,
       "destacada": false,
       "resumen": ""
@@ -387,6 +371,19 @@
       "resumen": "Anthropic admitió que Claude Desktop incluyó una prueba antifraude oculta que recogía datos del equipo, no chats, en menos del 10 % de cuentas. Ya la retiró y dice que borra lo recopilado."
     },
     {
+      "id": "75b9de394e",
+      "titulo": "Nvidia enfrenta mayor competencia en chips mientras clientes evalúan Google y AMD",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/nvidia-enfrenta-mayor-competencia-en-chips-mientras-clientes-evaluan-google-y-amd-3975632",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T18:00:03-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "179df247fe",
       "titulo": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años",
       "bajada": "Minority Report surgió en 2002 de la mano de Steven Spielberg y Tom Cruise para dar lugar a una revolucionaria idea: ¿qué pasa si en un mundo futurista la ciencia es capaz de detener a los…",
@@ -413,19 +410,6 @@
       "resumen": "Crecen los riesgos para las rutas del GNL del Golfo de México. Aún no hay cortes de suministro, pero podrían subir los fletes y los seguros marítimos."
     },
     {
-      "id": "de89e4fcb3",
-      "titulo": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
-      "bajada": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los…",
-      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
-      "fuente": "Hipertextual",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-29T16:58:44-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento."
-    },
-    {
       "id": "6c342e9d89",
       "titulo": "Los hermanos Russo hablan sobre la aparición de Spider-Man en 'Vengadores: Doomsday': \"Si estás atento, hay pistas\"",
       "bajada": "La nostalgia superheroica tiene un papel importante en 'Vengadores: Doomsday' . Una de las grandes sorpresas de la película es el regreso de Tobey Maguire como Spider-Man , que protagoniza un…",
@@ -437,6 +421,19 @@
       "puntaje": 50,
       "destacada": false,
       "resumen": "Los Russo dan pistas sobre si el Spider-Man de Tobey Maguire viene del universo de Raimi, citan a Alex Ross como inspiración del traje y niegan una escena postcréditos."
+    },
+    {
+      "id": "de89e4fcb3",
+      "titulo": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
+      "bajada": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los…",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "fuente": "Hipertextual",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-29T16:58:44-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Google prepara chatear con Gemini sin conexión en Android, descargando un modelo local Gemma 4 de unos 2,6 GB. Se halló en el código de la app y aún no hay fecha de lanzamiento."
     },
     {
       "id": "3605fbe5eb",
@@ -452,32 +449,6 @@
       "resumen": "RGG Studio informa que Stranger Than Heaven superó 1,5 millones de añadidos a listas de deseos, su récord, pese a las críticas a la demo. El juego sale el 15 de enero de 2027."
     },
     {
-      "id": "629c0793cd",
-      "titulo": "La temporada 2 de 'Más que rivales' promete ser más madura, pero sin renunciar al picante: \"Los problemas que tienes entre los 18 y los 25 años se vuelven más reales cuando te haces mayor\"",
-      "bajada": "La historia de amor entre Shane e Ilya está lejos de haber terminado. Después del éxito de la primera temporada, 'Más que rivales' ('Heated Rivalry') prepara nuevos episodios en los que sus…",
-      "url": "https://www.espinof.com/series-de-ficcion/que-rivales-promete-mantener-pasion-su-temporada-2-serie-picante",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T18:00:48-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Jacob Tierney, creador de la serie, adelanta que la temporada 2 de 'Más que rivales' mostrará a Shane e Ilya más maduros, sin dejar el contenido erótico. Llegaría en primavera."
-    },
-    {
-      "id": "8293c3b606",
-      "titulo": "Orrego intensifica despliegue por crisis ambiental y refuerza emplazamiento a Kast para intervenir Los Bronces",
-      "bajada": "El gobernador de la RM encabezó este martes una nueva sesión de la mesa multidisciplinaria de expertos para abordar la emergencia ecológica. En la cita, un centenar de especialistas trabajaron en la…",
-      "url": "https://www.latercera.com/politica/noticia/orrego-intensifica-despliegue-para-capitalizar-crisis-ambiental-y-refuerza-emplazamiento-a-kast-para-intervenir-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-29T13:45:32-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Orrego reunió a cerca de 100 expertos por el vertimiento ácido de Anglo American en el Mapocho y pide al gobierno de Kast intervenir Los Bronces."
-    },
-    {
       "id": "95ede6591f",
       "titulo": "En 2027, América Latina exigirá más control sobre su dinero",
       "bajada": "En medio de la incertidumbre cambiaria, los usuarios buscarán pagos más rápidos, costos claros y mayor control de sus fondos. La nota En 2027, América Latina exigirá más control sobre su dinero se…",
@@ -491,6 +462,32 @@
       "resumen": "Ejecutivas de OKX plantean que en 2027 el financiamiento caro y un dólar fuerte llevarán a hogares y empresas de Latinoamérica a buscar formas más rápidas y claras de mover dinero, como stablecoins."
     },
     {
+      "id": "2b2e26a722",
+      "titulo": "Tristán Ulloa pasó 11 años apartado del cine y tuvo que \"tirar de ahorros\": \"pensaba que ya no se iba a dar que me ofrecieran un personaje interesante\"",
+      "bajada": "Hay que aclararlo: se apartó del cine español, pero le puedes ver en blockbusters como 'Terminator: Destino oscuro' o 'Astérix y Obélix al servicio de su majestad'. Ah, y en un buen puñado de…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239304/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T18:00:00-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "El actor estuvo más de una década sin filmar en España y trabajó en TV y producciones extranjeras. Tras volver con Stoyan, rueda para Netflix la serie Lobo, ambientada en la Galicia del siglo XIX."
+    },
+    {
+      "id": "629c0793cd",
+      "titulo": "La temporada 2 de 'Más que rivales' promete ser más madura, pero sin renunciar al picante: \"Los problemas que tienes entre los 18 y los 25 años se vuelven más reales cuando te haces mayor\"",
+      "bajada": "La historia de amor entre Shane e Ilya está lejos de haber terminado. Después del éxito de la primera temporada, 'Más que rivales' ('Heated Rivalry') prepara nuevos episodios en los que sus…",
+      "url": "https://www.espinof.com/series-de-ficcion/que-rivales-promete-mantener-pasion-su-temporada-2-serie-picante",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-29T18:00:48-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Jacob Tierney, creador de la serie, adelanta que la temporada 2 de 'Más que rivales' mostrará a Shane e Ilya más maduros, sin dejar el contenido erótico. Llegaría en primavera."
+    },
+    {
       "id": "3210ebb5bb",
       "titulo": "¿Un pie en la calle? El debate en la oposición sobre participar o no en las movilizaciones por crisis ambiental",
       "bajada": "Presidentes de partido, senadores y jefes de bancada de los seis partidos del sector tienen opiniones distintas respecto de cuál debe ser el rol de las dirigencias y representantes de cada…",
@@ -502,6 +499,19 @@
       "puntaje": 47,
       "destacada": false,
       "resumen": "La oposición debate si sus dirigentes deben sumarse a las marchas por la crisis ambiental contra Anglo American y el gobierno de Kast. Algunos ya participan."
+    },
+    {
+      "id": "682b39e91f",
+      "titulo": "“Nos recortaron el presupuesto”: versión de superintendente ante comisión investigadora Los Bronces contradice al gobierno",
+      "bajada": "En días previos, la ministra del Medio Ambiente, Francisca Toledo, había defendido la gestión presupuestaria de su cartera, descartando que los ajustes hubieran debilitado la capacidad de…",
+      "url": "https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-29T13:31:25-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "El superintendente de Medio Ambiente declaró ante la comisión investigadora que los recortes debilitaron la fiscalización, lo que contradice a la ministra Toledo."
     },
     {
       "id": "fb0ad7fa5b",
@@ -619,19 +629,6 @@
       "puntaje": 45,
       "destacada": false,
       "resumen": "Owlcat Games aplazó Warhammer 40.000: Dark Heresy para pulir mecánicas. Ahora saldrá el 25 de febrero de 2027 en PC, PS5 y Xbox Series, en un mes saturado de lanzamientos importantes."
-    },
-    {
-      "id": "05a6a2b248",
-      "titulo": "'Los Bridgerton' y la historia de amor más pausada en la temporada 5 con Francesca y Michaela protagonizando \"un anhelo intenso y desgarrador\"",
-      "bajada": "La alta sociedad londinense volverá a llenarse de secretos, miradas y rumores, pero la quinta temporada de 'Los Bridgerton' tiene preparado un cambio especialmente significativo. Netflix pondrá el…",
-      "url": "https://www.espinof.com/netflix/bridgerton-historia-amor-pausada-temporada-5-francesca-michaela-protagonizando-anhelo-intenso-desgarrador",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-29T16:30:48-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "La quinta temporada de Los Bridgerton se centra en Francesca y Michaela, la primera gran historia romántica entre mujeres de la serie. Su estreno en Netflix está previsto para el 13 de mayo de 2027."
     },
     {
       "id": "6972d3753c",
