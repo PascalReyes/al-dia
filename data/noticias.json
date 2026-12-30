@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-30T15:22:03-03:00",
+  "actualizado": "2026-12-30T15:23:23-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -89,22 +89,6 @@
       "resumen": ""
     },
     {
-      "id": "2361e0c856",
-      "titulo": "Wall Street cae y el S&P 500 forma la “cruz de la muerte” tras hackeo a Google y dudas por la IA",
-      "bajada": "El hackeo a Google, los temores de una mayor regulación de la IA y las restricciones a la venta de chips a China golpearon a las tecnológicas, mientras el ataque a Cuba elevó las preocupaciones…",
-      "url": "https://www.bloomberglinea.com/mercados/wall-street-opera-con-pocos-cambios-tras-ataque-a-cuba-y-tensiones-comerciales-con-china/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Cinco Días",
-        "Investing.com"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-29T18:02:49-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": "Wall Street cerró a la baja y el S&P 500 formó la señal bajista llamada cruz de la muerte, por el hackeo a Google, temores de regulación de la IA, límites a chips para China y el ataque a Cuba."
-    },
-    {
       "id": "e66cda1ba3",
       "titulo": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
       "bajada": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas…",
@@ -165,6 +149,21 @@
       "resumen": "El exministro Rau retomará en enero sus clases como profesor titular en el Instituto de Economía UC. Estuvo nueve meses en el cargo y fue sucedido por Diego Schalper."
     },
     {
+      "id": "2361e0c856",
+      "titulo": "Wall Street cae y el S&P 500 forma la “cruz de la muerte” tras hackeo a Google y dudas por la IA",
+      "bajada": "El hackeo a Google, los temores de una mayor regulación de la IA y las restricciones a la venta de chips a China golpearon a las tecnológicas, mientras el ataque a Cuba elevó las preocupaciones…",
+      "url": "https://www.bloomberglinea.com/mercados/wall-street-opera-con-pocos-cambios-tras-ataque-a-cuba-y-tensiones-comerciales-con-china/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "Cinco Días"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-29T18:02:49-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": "Wall Street cerró a la baja y el S&P 500 formó la señal bajista llamada cruz de la muerte, por el hackeo a Google, temores de regulación de la IA, límites a chips para China y el ataque a Cuba."
+    },
+    {
       "id": "b28bc48e01",
       "titulo": "Kering agrava su desplome en Bolsa con unos polémicos comentarios de su CEO",
       "bajada": "El sector del lujo ha sido uno de los peor parados de 2026 en Bolsa, y Kering, una de sus mayores víctimas. La jornada de hoy agrava el desplome bursátil del dueño de Gucci. Las declaraciones de su…",
@@ -177,19 +176,6 @@
       "publicado": "2026-12-30T06:30:43-03:00",
       "puntaje": 66,
       "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a232651ba2",
-      "titulo": "BTG lanza fondo para invertir en estrategia multifamily de 12ten Capital en Estados Unidos",
-      "bajada": "Ya adquirió un primer edificio en Houston, Texas. Busca levantar US$ 100 millones entre capital y deuda, y sumar hasta cuatro propiedades más.",
-      "url": "http://www.df.cl/mercados/fondos-de-inversion/btg-lanza-fondo-para-invertir-en-estrategia-multifamily-de-12ten-capital-en",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T15:18:44-03:00",
-      "puntaje": 66,
-      "destacada": false,
       "resumen": ""
     },
     {
@@ -206,6 +192,19 @@
       "puntaje": 65,
       "destacada": false,
       "resumen": "Anglo American creó un fondo de US$100 millones para afectados por los derrames de Los Bronces, como primera fase y sin plazos definidos. Aclara que no implica reconocer responsabilidad legal."
+    },
+    {
+      "id": "07c28049bd",
+      "titulo": "El dólar registra su mayor subida anual desde 2021 y por primera vez termina el año sobre los $1.000",
+      "bajada": "El dólar en la última jornada hábil del año baja luego de tres jornadas consecutivas. En la semana, el tipo de cambio sube por segunda vez consecutiva y en el mes cae luego de seis seguidos al alza.",
+      "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-30-de-diciembre-de-2026/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T15:05:26-03:00",
+      "puntaje": 65,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "569b4da7ea",
@@ -357,6 +356,19 @@
       "resumen": ""
     },
     {
+      "id": "5a58f54747",
+      "titulo": "\"Una película de las que te hace pensar después de verla\": El nuevo 'thriller' español ha dominado el top 10 de Netflix global durante semanas",
+      "bajada": "El contenido navideño está desapareciendo poco a poco de las listas de la plataforma y deja paso a los 'thrillers'. Pero este se encuentra a medio camino",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239384/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T15:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "50c21087a7",
       "titulo": "Las cifras de desempleo le dan un respiro a Chile: cuál fue la reacción del Gobierno",
       "bajada": "El mercado laboral chileno muestra señales de recuperación: la tasa de desempleo cayó a 9,7% en noviembre, impulsada por la creación de 83.000 empleos en el trimestre. Scotiabank espera que la…",
@@ -407,6 +419,19 @@
       "puntaje": 55,
       "destacada": false,
       "resumen": "Sugerencias de regalos tecnológicos de última hora para Reyes: monitores, móviles Android, tablets, auriculares y freidoras de aire, con ofertas en PcComponentes."
+    },
+    {
+      "id": "89a0148709",
+      "titulo": "'Ink', de Danny Boyle, cuando el sensacionalismo prendió la mecha: \"Este es el comienzo del 'clickbait\"",
+      "bajada": "El director cuenta cómo 'The Sun' se convirtió en \"una auténtica caja de caudales. Una máquina de imprimir dinero\". \"Quería mostrar aquello como el comienzo de un reguero de pólvora que nos ha…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237032/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T14:00:00-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Danny Boyle estrena Ink el 1 de enero de 2027, sobre el nacimiento del tabloide The Sun, al que presenta como origen del clickbait. Dice que el periodismo, pilar social, hoy se tambalea."
     },
     {
       "id": "06f7f84c20",
@@ -489,6 +514,19 @@
       "resumen": "El juego de Lilo y Stitch para Game Boy Advance (2002), de Digital Eclipse, se inspiró en Metal Slug. Disney lo halló muy violento y casi lo cancela, pero Michael Eisner terminó encantado."
     },
     {
+      "id": "027c1ffd5a",
+      "titulo": "Con 8 años, y antes de ser Harry Potter, a Daniel Radcliffe le hicieron un diagnóstico que cambio su vida: “Me iba mal en el colegio y tenía poca autoestima”",
+      "bajada": "Sus primeros pasos como actor infantil surgieron como una oportunidad inesperada",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239429/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T13:30:00-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "A los 8 años Daniel Radcliffe fue diagnosticado con dispraxia, que afectaba su coordinación y su rendimiento escolar. Empezó a actuar a los 9 y eso reforzó su confianza."
+    },
+    {
       "id": "f0f281cd38",
       "titulo": "'Vengadores: Doomsday' esconde un detalle en la armadura de Doctor Doom que la película de Marvel no explica: \"Era muy importante por la historia\"",
       "bajada": "' Vengadores: Doomsday ' ha presentado a Victor Von Doom como un villano marcado por una tragedia familiar que ayuda a explicar su transformación y su obsesión por el poder. Sin embargo, todavía…",
@@ -515,6 +553,19 @@
       "resumen": "Bitcoin cotiza bajo US$ 49.000 tras caer cerca de 44% en 2026. Se reduce la oferta de stablecoins, liquidez que podría sostener una recuperación."
     },
     {
+      "id": "d682c46b9b",
+      "titulo": "\"No hay niños malos, solo niños que no se han cruzado en mi camino\": el cine español se estrena en 2027 con una comedia familiar, 'Vaya tropa'",
+      "bajada": "La película está dirigida por todo un especialista del género, Curro Velázquez, y llega a salas el primer día del año",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239358/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T13:00:00-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "El 1 de enero de 2027 se estrena Vaya tropa, comedia familiar de Curro Velázquez con Alexandra Jiménez y Carlos Santos. Una teniente de métodos poco convencionales debe poner orden a cuatro hermanos."
+    },
+    {
       "id": "aaa95b6fba",
       "titulo": "Publicación viral afirma que Satoshi minó Bitcoin con una PlayStation 3. ¿Es cierto?",
       "bajada": "¿Satoshi minó Bitcoin con PlayStation 3? La afirmación viral cita una investigación que nunca menciona una consola. El post Publicación viral afirma que Satoshi minó Bitcoin con una PlayStation 3…",
@@ -523,19 +574,6 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-30T12:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "763d90cca4",
-      "titulo": "El actor de las películas de Harry Potter que fue despedido y acabó pasando un año en la cárcel: \"No podemos seguir tolerándolo\"",
-      "bajada": "El estreno de la serie de 'Harry Potter' ha devuelto a la primera línea el universo mágico creado por J.K. Rowling , incluyendo la anterior adaptación cinematográfica que todavía hoy cuenta con…",
-      "url": "https://www.espinof.com/actores-y-actrices/actor-peliculas-harry-potter-que-fue-despedido-acabo-pasando-ano-carcel-no-podemos-seguir-tolerandolo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T12:30:50-03:00",
       "puntaje": 50,
       "destacada": false,
       "resumen": ""
@@ -593,19 +631,6 @@
       "resumen": ""
     },
     {
-      "id": "177e4d4521",
-      "titulo": "Ralph Fiennes nos regaló una de las mejores interpretaciones de su carrera en este dramón con Juliette Binoche. Arrasó en los Óscar y está en Netflix",
-      "bajada": "' El paciente inglés ' es una de esas películas que merece la pena recuperar, especialmente si queremos recordar por qué Ralph Fiennes es uno de los actores más extraordinarios de su generación . El…",
-      "url": "https://www.espinof.com/actores-y-actrices/ralph-fiennes-nos-regalo-mejores-interpretaciones-su-carrera-este-dramon-juliette-binoche-arraso-oscar-esta-netflix",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T11:30:48-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "452e00825a",
       "titulo": "La ganadería venezolana muestra señales de recuperación, pero sigue por debajo de los niveles de hace una década",
       "bajada": "Fedenaga destaca el aumento de las inversiones en el campo y el crecimiento de los sectores bovino, ovino, caprino y porcino.",
@@ -630,34 +655,6 @@
       "puntaje": 45,
       "destacada": false,
       "resumen": "Spector dice que su apego a una idea de historia, 23 versiones y una función muy compleja frenaron System Shock 3. Los derechos cambiaron de manos y Tencent no los ha usado en seis años."
-    },
-    {
-      "id": "8f32d7ff34",
-      "titulo": "Kit Harington (40 años), actor: \"Tardé unos cinco años en superar Juego de tronos\"",
-      "bajada": "Kit Harington ha pasado buena parte de su vida adulta asociado a un único personaje: Jon Nieve, el héroe de ' Juego de tronos ' ('Game of Thrones') que lo convirtió en una estrella internacional y…",
-      "url": "https://www.espinof.com/actores-y-actrices/kit-harington-40-anos-actor-tarde-unos-cinco-anos-superar-juego-tronos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T10:46:50-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "9ce43d0ac0",
-      "titulo": "Francesca Eastwoood, hija de Clint Eastwood, comparte la última foto que tomó de su padre: \"Poseía una presencia magnética que siempre te hacía sentir que todo iba a estar bien\"",
-      "bajada": "Es hija del matrimonio del actor con la también actriz Frances Fisher",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239335/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "Espinof"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-30T04:00:53-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "c7d78b9f4b",
