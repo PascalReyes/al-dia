@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-31T11:21:43-03:00",
+  "actualizado": "2026-12-31T12:21:44-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,23 +18,120 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T03:00:00-03:00",
-      "puntaje": 97,
+      "puntaje": 94,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "2b1f559250",
-      "titulo": "Accidente de autobús en Turquía deja 23 muertos y 25 heridos",
-      "bajada": "El vehículo, que formaba parte de una caravana con destino a Georgia, perdió el control por el hielo en la vía y se precipitó por un terraplén en el este de Turquía, según autoridades.",
-      "url": "https://www.dw.com/es/accidente-de-autobús-en-turquía-deja-23-muertos-y-25-heridos/a-80324053?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "6ebc333ffe",
+      "titulo": "Pese a violar la tregua: Rusia y Ucrania intercambian 350 prisioneros",
+      "bajada": "El alto al fuego negociado por EE. UU. dio una pausa temporal a los ataques tras jornadas mortales. Mientras Moscú denuncia incumplimientos de Kiev, ambos países realizaron un canje de cientos de…",
+      "url": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [
-        "El País América"
+        "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-31T04:31:00-03:00",
-      "puntaje": 72,
+      "publicado": "2026-12-31T09:18:00-03:00",
+      "puntaje": 74,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "627c228b30",
+      "titulo": "Schalper adelanta cambios a los subsidios al empleo para que lleguen a las pymes: cuatro meses “no es suficiente”",
+      "bajada": "El ministro del Trabajo dijo que ajustará los dos instrumentos vigentes y que el Plan Más y Mejores Empleos recogerá ideas de la oposición. La última palabra, recalcó, la tiene el Presidente Kast…",
+      "url": "https://www.latercera.com/pulso/noticia/schalper-adelanta-cambios-a-los-subsidios-al-empleo-para-que-lleguen-a-las-pymes-cuatro-meses-no-es-suficiente/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T08:40:17-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "45cabd24a4",
+      "titulo": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
+      "bajada": "Europa cierra en positivo pese al leve retroceso en Wall Street, mientras el petróleo da un respiro con una caída superior al 2%",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T13:49:11-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "cdead2efee",
+      "titulo": "Stablecoin MXNB del peso mexicano creció 300% en 2026",
+      "bajada": "Las monedas digitales nacionales buscan competir con el dólar, pero todavía necesitan demostrar su utilidad. La nota Stablecoin MXNB del peso mexicano creció 300% en 2026 se publicó primero en…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/stablecoin-mxnb-peso-mexicano-crecio-300-2026/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
+      "categoria": "cripto",
+      "publicado": "2026-12-30T19:44:14-03:00",
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4652e4af80",
+      "titulo": "La FINUL pone fin a casi 50 años de presencia en el Líbano",
+      "bajada": "El mandato de la Fuerza Provisional de las Naciones Unidas (FINUL)) expira el jueves 31 de diciembre, cuando se verá obligada a suspender inmediatamente casi todas sus operaciones y comenzar su…",
+      "url": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T12:12:29-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "fa324e3902",
+      "titulo": "AmCham se lanza contra el arancel al cobre en EEUU: “Encarece el comercio y pueden afectar la inversión, el empleo y el crecimiento en ambos países\"",
+      "bajada": "De acuerdo con sus cifras, EEUU ha recibido cerca del 17% de las exportaciones chilenas de cobre y más de la mitad de los envíos de cobre refinado. A su vez, Chile es su principal proveedor externo…",
+      "url": "http://www.df.cl/economia-y-politica/comercio-exterior/amcham-se-lanza-contra-el-arancel-al-cobre-aplicado-por-trump-encarece-el",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T12:19:57-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e6ce6c38e2",
+      "titulo": "Camioneros critican alzas de peajes y tags por sobre reajuste de 4,8% del IPC y acusan “nuevo golpe” al sector",
+      "bajada": "El mayor incremento porcentual se registrará en el tramo Chillán-Collipulli de la Ruta 5 Sur, donde los camiones de más de dos ejes deberán pagar $ 11.400, un alza de 5,6% respecto de la tarifa…",
+      "url": "http://www.df.cl/regiones/camioneros-rechazan-alzas-de-peajes-y-tags-por-sobre-el-reajuste-de-4-8",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T12:20:33-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "5e60a4f277",
+      "titulo": "Imacec podría volver a caer en noviembre, tras magro desempeño de la industria y la minería",
+      "bajada": "Los expertos anticipan otro magro rendimiento para la actividad económica. Las previsiones van desde una caída de 0,2% hasta un alza de 0,7%. Entre enero y octubre, el PIB acumula un retroceso de…",
+      "url": "https://www.latercera.com/pulso/noticia/imacec-podria-volver-a-caer-en-noviembre-tras-magro-desempeno-de-la-industria-y-la-mineria/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T12:07:47-03:00",
+      "puntaje": 65,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -46,91 +143,100 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T22:29:44-03:00",
-      "puntaje": 68,
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": "Diputados oficialistas de la comisión respaldan al embajador Ergas tras críticas por sus elogios a Trump; dicen que su salida depende solo del Presidente Kast."
+    },
+    {
+      "id": "40a7c3f7d5",
+      "titulo": "Gobierno pidió a Anglo American que primeros pagos a agricultores sean en enero",
+      "bajada": "El ministro de Minería, Daniel Mas, afirmó este jueves que el Ejecutivo le pidió a la empresa Anglo American que en enero se produzcan los primeros pagos de compensaciones para agricultores…",
+      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-pidio-a-anglo-american-que-primeros-pagos-a-agricultores-sean/2026-12-31/112258.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T11:22:58-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "f91fc6cc0a",
-      "titulo": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
-      "bajada": "El ministerio de Defensa ruso confirmó que este 30 de diciembre Kiev y Moscú devolvieron 350 prisioneros de guerra cada uno, en la primera fase de un canje que se completará este jueves. Como parte…",
-      "url": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
+      "id": "629dabeade",
+      "titulo": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
+      "bajada": "Te ofrecemos una guía de un historiador del arte sobre algunas de las fotografías más llamativas del año y cómo evocan obras maestras del pasado.",
+      "url": "https://www.bbc.com/mundo/articles/cm700zjyz64wo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-30T13:30:12-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8bd8395b01",
-      "titulo": "Eberhard Paulmann deja la administración de la comercializadora de galletas Tip-Top: “Delego la gestión cotidiana del negocio”",
-      "bajada": "“Esta es una decisión que veníamos trabajando desde principios de 2026\", dice.",
-      "url": "http://www.df.cl/df-mas/coffee-break/eberhard-paulmann-deja-la-administracion-de-la-comercializadora-de-galletas",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T11:05:36-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "ca36c629fa",
-      "titulo": "El verano del gabinete: las “vacaciones” agendadas… y las que debieron quedar en suspenso",
-      "bajada": "Por lo pronto, muy pocos o casi nadie se estaría tomando descanso durante enero.",
-      "url": "http://www.df.cl/df-mas/coffee-break/el-verano-del-gabinete-las-vacaciones-agendadas-y-las-que-debieron",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T11:14:28-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "a3ea2adc7a",
-      "titulo": "La carrera por sumarse al directorio de Codelco y Enap ya suma 97 candidatos",
-      "bajada": "En total se postularon 674 candidatos para las cuatro plazas disponibles en las dos principales estatales del país. Para Codelco, la lista actual de la Alta Dirección Pública, ADP, tiene 53…",
-      "url": "https://www.latercera.com/pulso/noticia/la-atractiva-carrera-por-el-directorio-de-codelco-y-enap-lista-ya-suma-97-candidatos/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T11:15:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1378b46b32",
-      "titulo": "Las reacciones del sector minero local a aranceles de Trump: \"mala noticia\", pero su impacto concreto \"está por verse\"",
-      "bajada": "Si bien reconocen que afecta directamente a las exportaciones, el Consejo Minero advierte que \"mientras los aranceles no sean más altos para Chile que para otros países exportadores de cátodos y la…",
-      "url": "http://www.df.cl/empresas/mineria/las-reacciones-del-sector-minero-local-a-aranceles-de-trump-mala",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T11:15:15-03:00",
-      "puntaje": 65,
+      "publicado": "2026-12-31T11:38:28-03:00",
+      "puntaje": 64,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "3f961098a7",
-      "titulo": "Los hermanos Russo harán historia con Marvel y una versión exclusiva de 'Vengadores: Doomsday': \"Es nuestra forma de agradecérselo a los fans\"",
-      "bajada": "Los hermanos Russo han encontrado una forma de acercar todavía más ' Vengadores: Doomsday ' a sus fans. Por primera vez en la historia de Marvel Studios, los directores ofrecerán un comentario en…",
-      "url": "https://www.espinof.com/estrenos/hermanos-russo-haran-historia-marvel-version-exclusiva-vengadores-doomsday-nuestra-forma-agradecerselo-a-fans",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-31T06:00:52-03:00",
-      "puntaje": 64,
-      "destacada": true,
-      "resumen": "Los Russo grabaron un comentario para Vengadores: Doomsday que se oirá gratis en cines con la app TheaterEars. Es la primera vez que Marvel ofrece comentarios de directores en salas antes del estreno."
+      "id": "6fc28ed944",
+      "titulo": "El Primer Café: Contraloría y Trump, problemas para La Moneda al cerrar 2026",
+      "bajada": "",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/el-primer-cafe-contraloria-y-trump-problemas-para-la-moneda-al-cerrar/2026-12-31/105649.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T10:56:49-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b9c481443f",
+      "titulo": "Xi destaca que cumbre con Trump y Putin aportó a la estabilidad global",
+      "bajada": "En su discurso de fin de año, el mandatario chino destacó la cumbre trilateral de noviembre en Shenzhen. La cita despertó temores por la intención de las potencias de un reparto mundial en \"esferas…",
+      "url": "https://www.dw.com/es/xi-destaca-que-cumbre-con-trump-y-putin-aportó-a-la-estabilidad-global/a-80326684?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T11:32:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1d1ace614b",
+      "titulo": "¿Por qué sube la acción de Coinbase en la víspera de Año Nuevo?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-la-accion-de-coinbase-en-la-vispera-de-ano-nuevo-93CH-3976585",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T09:33:41-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f9d66ef2b2",
+      "titulo": "¿Por qué caen hoy las acciones de Anthropic?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-anthropic-93CH-3976652",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T11:42:07-03:00",
+      "puntaje": 62,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "076f5a6f7c",
+      "titulo": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
+      "bajada": "De joven era tremenda devoradora de libros y después llegó internet, el móvil, las redes sociales y sí, aunque seguía leyendo, el contenido había cambiado hacia el scroll infinito y los hilos. Hace…",
+      "url": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T12:00:48-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1e5d63c36c",
@@ -141,9 +247,9 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T10:26:35-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Macron da su último mensaje de Año Nuevo en el cargo, con balance de su gestión y temas pendientes como limitar redes sociales a menores de 15 años y el presupuesto de la UE."
     },
     {
       "id": "4b01938ea6",
@@ -154,37 +260,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T09:42:50-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "El diputado Moreira ve como un castigo a Chile el arancel de 15% al cobre refinado, pese a que Washington lo llama socio estratégico."
-    },
-    {
-      "id": "99de67217a",
-      "titulo": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T08:52:44-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5d4c3ad257",
-      "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
-      "bajada": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de…",
-      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
-      "fuente": "Xataka",
-      "otras_fuentes": [
-        "WWWhat's new"
-      ],
-      "categoria": "ia",
-      "publicado": "2026-12-30T12:13:48-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "España presenta su candidatura a una gigafactoría de IA de la UE, con Móra la Nova (Tarragona) como única sede confirmada. Prevé movilizar hasta 5.000 millones de euros; ofertas desde el 7 de enero."
     },
     {
       "id": "9a474912c2",
@@ -195,22 +273,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T10:30:49-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2a98eafe32",
-      "titulo": "Siete promesas de Bitcoin que quedaron a medio camino en 2026",
-      "bajada": "El balance de 2026 deja una lección para Bitcoin: que una herramienta funcione en pruebas dice poco sobre cómo responderá cuando falle algo. La nota Siete promesas de Bitcoin que quedaron a medio…",
-      "url": "https://www.criptonoticias.com/tecnologia/siete-promesas-bitcoin-quedaron-medio-camino-2026/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T11:00:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "El jefe de IA de Microsoft prevé avances en medicina y automatización, pero advierte de IA que se automejora y ciberataques. Propone un impuesto a los tokens y cooperar con China en seguridad."
     },
     {
       "id": "e2319c6a8f",
@@ -221,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T08:48:01-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "El ministro Schalper pidió a todos los sectores condenar la violencia vista en protestas contra Anglo American por la emergencia del Mapocho; defendió la protesta pacífica y planteó tolerancia cero."
     },
@@ -234,22 +299,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T10:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Carlos Slim encabeza el top 20 de latinoamericanos más ricos al cierre de 2026, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes."
-    },
-    {
-      "id": "7353ebb9e8",
-      "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-      "bajada": "La Bolsa encadena cuatro ejercicios al alza y se vuelve a colocar entre las mejores del mundo, pese a la pérdida de fuelle de los bancos y una volatilidad extrema",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T10:03:19-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "7e0b3f8e71",
@@ -260,7 +312,72 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T10:11:38-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "2a98eafe32",
+      "titulo": "Siete promesas de Bitcoin que quedaron a medio camino en 2026",
+      "bajada": "El balance de 2026 deja una lección para Bitcoin: que una herramienta funcione en pruebas dice poco sobre cómo responderá cuando falle algo. La nota Siete promesas de Bitcoin que quedaron a medio…",
+      "url": "https://www.criptonoticias.com/tecnologia/siete-promesas-bitcoin-quedaron-medio-camino-2026/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-31T11:00:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "Siete propuestas técnicas de Bitcoin siguen sin consolidarse a fin de 2026, como bóvedas contra robo de claves y mejoras de privacidad. OP_CAT sigue deshabilitada."
+    },
+    {
+      "id": "c9b1fea293",
+      "titulo": "Ni Frieren ni Steel Ball Run: Jujutsu Kaisen se convierte en el mejor anime del año para los japoneses",
+      "bajada": "Cuando un año acaba, todas las comunidades comienzan a elegir su top anual de series o películas. En este caso, hablaremos de anime , una industria que gana cada vez más peso en el sector del…",
+      "url": "https://www.vidaextra.com/series/frieren-steel-ball-run-jujutsu-kaisen-se-convierte-mejor-anime-ano-para-japoneses",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T11:02:46-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "En el recuento de la plataforma ABEMA, el público japonés eligió Jujutsu Kaisen como mejor anime de 2026 sobre Steel Ball Run y One Piece. Su cuarta temporada llegará en 2027."
+    },
+    {
+      "id": "92d0655fd9",
+      "titulo": "Alan Ritchson se ofrece para ser el nuevo Thor de Marvel tras 'Vengadores: Doomsday' y lanza un dardo a Chris Hemsworth: \"No fue lo suficientemente digno\"",
+      "bajada": "El Universo Cinematográfico de Marvel podría tener un aspirante inesperado para empuñar el Mjolnir. Alan Ritchson, conocido por protagonizar la serie 'Reacher' , ha comenzado a promocionarse como…",
+      "url": "https://www.espinof.com/actores-y-actrices/alan-ritchson-se-ofrece-para-ser-nuevo-thor-marvel-vengadores-doomsday-lanza-dardo-a-chris-hemsworth-no-fue-suficientemente-digno",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-31T11:30:48-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "cd4a2bd248",
+      "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
+      "bajada": "Alibaba lanza Qwen-Image-3.5 y promete más de 100 ediciones sin degradar la imagen. No ha publicado mediciones y el modelo solo funciona en su nube. La noticia Alibaba lanza Qwen-Image-3.5 y asegura…",
+      "url": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-31T10:00:00-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
+    },
+    {
+      "id": "7353ebb9e8",
+      "titulo": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+      "bajada": "La Bolsa encadena cuatro ejercicios al alza y se vuelve a colocar entre las mejores del mundo, pese a la pérdida de fuelle de los bancos y una volatilidad extrema",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T10:03:19-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -273,9 +390,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T10:39:22-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Bitcoin ronda los USD 51.000, pero cerraría 2026 con una caída cercana al 42%. Para evitar el segundo año en rojo tendría que superar los USD 87.508 de fines de 2025."
     },
     {
       "id": "6eba857e46",
@@ -286,74 +403,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T11:00:48-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c9b1fea293",
-      "titulo": "Ni Frieren ni Steel Ball Run: Jujutsu Kaisen se convierte en el mejor anime del año para los japoneses",
-      "bajada": "Cuando un año acaba, todas las comunidades comienzan a elegir su top anual de series o películas. En este caso, hablaremos de anime , una industria que gana cada vez más peso en el sector del…",
-      "url": "https://www.vidaextra.com/series/frieren-steel-ball-run-jujutsu-kaisen-se-convierte-mejor-anime-ano-para-japoneses",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T11:02:46-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c26b84a2f7",
-      "titulo": "Futuros de Canadá planos en Nochevieja, con una ganancia anual del 11,4%",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/futuros-de-canada-planos-en-nochevieja-y-cierran-con-una-ganancia-anual-del-114-3976596",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T09:58:12-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Los futuros canadienses cerraron planos en Nochevieja, con apoyo del alza del petróleo, el cobre y los metales preciosos. El TSX acumula una ganancia anual de 11,4%."
-    },
-    {
-      "id": "cd4a2bd248",
-      "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
-      "bajada": "Alibaba lanza Qwen-Image-3.5 y promete más de 100 ediciones sin degradar la imagen. No ha publicado mediciones y el modelo solo funciona en su nube. La noticia Alibaba lanza Qwen-Image-3.5 y asegura…",
-      "url": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-31T10:00:00-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
-    },
-    {
-      "id": "87417bf7db",
-      "titulo": "Cómo funciona la química que da color a los fuegos artificiales",
-      "bajada": "Los fuegos artificiales obtienen sus colores, formas y sonidos mediante reacciones cuidadosamente sincronizadas. A pesar del cariño que les tenemos, es posible que estos espectáculos no iluminen…",
-      "url": "https://www.bbc.com/mundo/articles/c6gmm8ve32r8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T08:31:17-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1dae62daed",
-      "titulo": "Las acciones de Caris Life Sciences suben tras su inclusión en el S&P SmallCap 600",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-caris-life-sciences-suben-tras-su-inclusion-en-el-sp-smallcap-600-93CH-3976558",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T08:43:45-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Caris Life Sciences subió cerca de 5,3% antes de la apertura al anunciarse su ingreso al S&P SmallCap 600 desde el 5 de enero de 2027, en reemplazo de NCR Atleos, que será adquirida por Brink's."
+      "resumen": "Kells Tate, cofundadora de Peachy Keen Games, creó el juego de cafetería con gatos Calico inspirada en Okami. Salió en diciembre de 2020 tras una campaña de financiación fallida."
     },
     {
       "id": "e6390cc1ee",
@@ -364,7 +416,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T09:14:14-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -377,7 +429,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T10:00:53-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un mecánico advierte que arrancar y partir de inmediato desgasta piezas del motor y puede salir caro. Recomienda esperar unos 30 a 40 segundos con el motor en ralentí."
     },
@@ -390,24 +442,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T10:00:53-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Lewandowski contrasta la reserva alemana con la cercanía española. Cuenta que en el Barça Gavi lo recibió con un abrazo en sus primeros días."
-    },
-    {
-      "id": "8cdef571e6",
-      "titulo": "Trump sopesa lanzar nuevos ataques contra Irán, según medios de EE.UU.",
-      "bajada": "Medios estadounidenses sobre una reunión convocada por el presidente estadounidense, para abordar el tema de Irán.",
-      "url": "https://www.dw.com/es/trump-sopesa-lanzar-nuevos-ataques-contra-irán-según-medios-de-ee-uu/a-80323561?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T00:48:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "ad2c0f8a97",
@@ -418,7 +455,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T09:06:15-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -431,9 +468,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T10:16:46-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Un modder creó Fallout 4 RT, que lleva el juego a DirectX 12 con trazado de rayos y DLSS. En una RTX 5090 casi duplicó el rendimiento, pero hay que compilarlo a mano."
     },
     {
       "id": "914823bc8a",
@@ -444,9 +481,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-31T10:30:19-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
     },
     {
       "id": "a36673ff72",
@@ -457,33 +494,20 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T09:30:47-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Existió un juego de PC de Zombie Studios, ligado a Atlantis de Disney, que se jugaba por internet y se entregaba en cajas de cereales hace 25 años."
     },
     {
-      "id": "97dadfd1c2",
-      "titulo": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
-      "bajada": "Toyota echa el cierre (temporal) a las líneas de producción en serie de una de sus fábricas más emblemáticas: la manufactura de Motomachi parará en seco en 2029 sus líneas de producción en serie…",
-      "url": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
-      "fuente": "Xataka",
+      "id": "cecb59ddcb",
+      "titulo": "España presenta su candidatura a una gigafactoría europea de IA con Móra la Nova como sede y Madrid pendiente de los socios",
+      "bajada": "España registra su oferta para una gigafactoría europea de IA: Móra la Nova es la sede propuesta y Madrid queda supeditada a los socios. La noticia España presenta su candidatura a una gigafactoría…",
+      "url": "https://wwwhatsnew.com/2026/12/31/espana-candidatura-gigafactoria-ia-mora-la-nova-eurohpc-lote-2/",
+      "fuente": "WWWhat's new",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T08:30:48-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Toyota detendrá en 2029 la producción en serie en su planta de Motomachi, abierta en 1959, para modernizarla. Las líneas volverían en 2033 y unos 1.200 trabajadores serán reubicados."
-    },
-    {
-      "id": "6cdd110261",
-      "titulo": "¿Las acciones de ciberseguridad pueden seguir subiendo en 2027 después de duplicarse en 2026?",
-      "bajada": "Un congelador de supermercado francés y el exchange de criptomonedas más grande del mundo tienen poco en común, excepto que los hackers entraron a ambos en 2026. Las acciones de empresas que luchan…",
-      "url": "https://es.beincrypto.com/acciones-ciberseguridad-etf-hack-se-duplica-2026/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T08:35:54-03:00",
-      "puntaje": 52,
+      "categoria": "ia",
+      "publicado": "2026-12-31T08:00:00-03:00",
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -496,76 +520,50 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T09:06:30-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "79a1839a18",
-      "titulo": "El reproche de la Cancillería a Ergas: parabienes del embajador a Trump irritaron a La Moneda",
-      "bajada": "Aunque el Ejecutivo buscó desmarcarse de las expresiones del diplomático y enfatizó que Chile no suscribió la declaración sobre Cuba, en privado cuestionaron que se pronunciara a título personal en…",
-      "url": "https://www.latercera.com/politica/noticia/el-reproche-de-la-cancilleria-a-ergas-parabienes-del-embajador-a-trump-irritaron-a-la-moneda/",
-      "fuente": "La Tercera",
+      "id": "5a58f54747",
+      "titulo": "\"Una película de las que te hace pensar después de verla\": El nuevo 'thriller' español ha dominado el top 10 de Netflix global durante semanas",
+      "bajada": "El contenido navideño está desapareciendo poco a poco de las listas de la plataforma y deja paso a los 'thrillers'. Pero este se encuentra a medio camino",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239384/",
+      "fuente": "SensaCine",
       "otras_fuentes": [
-        "Diario Financiero"
+        "Fotogramas"
       ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-30T13:32:57-03:00",
-      "puntaje": 51,
+      "categoria": "cine",
+      "publicado": "2026-12-30T15:00:00-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6cdd110261",
+      "titulo": "¿Las acciones de ciberseguridad pueden seguir subiendo en 2027 después de duplicarse en 2026?",
+      "bajada": "Un congelador de supermercado francés y el exchange de criptomonedas más grande del mundo tienen poco en común, excepto que los hackers entraron a ambos en 2026. Las acciones de empresas que luchan…",
+      "url": "https://es.beincrypto.com/acciones-ciberseguridad-etf-hack-se-duplica-2026/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-31T08:35:54-03:00",
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
     {
       "id": "58c37916b7",
-      "titulo": "Los \"corner boys\" de 'The Wire' se reunieron para una sesión de fotos en el Harlem. Una señora llamó a la policía",
+      "titulo": "Estos actores de 'The Wire' quisieron hacer un homenaje 20 años después. Una señora llamó a la policía",
       "bajada": "Probablemente la temporada 4 de ' The Wire ' sea a la que más cariño tengo. El drama criminal se adentraba en el sistema educativo en su exhaustiva radiografía de Baltimore con una pandilla de…",
       "url": "https://www.espinof.com/actores-y-actrices/corner-boys-the-wire-se-reunieron-para-sesion-fotos-harlem-senora-llamo-a-policia",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-31T09:00:46-03:00",
-      "puntaje": 51,
+      "publicado": "2026-12-31T09:00:00-03:00",
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Cuatro actores de la temporada 4 de The Wire posaron en Harlem por los 20 años de la serie y una vecina llamó a la policía. Los agentes los dejaron seguir en un espacio público; el video se viralizó."
-    },
-    {
-      "id": "5e790d2456",
-      "titulo": "El legado de Jonathan Heath: un Banxico más comunicativo y consistencia monetaria",
-      "bajada": "El economista concluye con 72 años su mandato como banquero central, con lo que marca un récord como el subgobernador más longevo en Banxico.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/el-legado-de-jonathan-heath-tenacidad-por-un-banxico-mas-comunicativo-y-consistencia-monetaria/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T07:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Heath termina su mandato en Banxico a los 72 años. Impulsó una comunicación más clara y se despidió con un voto disidente a favor de subir la tasa 25 puntos base, con inflación de 4,68%."
-    },
-    {
-      "id": "d00d8b5f81",
-      "titulo": "Bitget va a deslistar 4 altcoins, y una ya casi no tiene a dónde ir",
-      "bajada": "El deslistado de Bitget afecta a RealGo (RT1) 10 semanas después de su listado. Mira cómo reaccionaron los precios de ACT, TOSHI y NEX. El post Bitget va a deslistar 4 altcoins, y una ya casi no…",
-      "url": "https://es.beincrypto.com/bitget-exclusion-listado-realgo-rt1-act-toshi/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T07:59:45-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "994091670d",
-      "titulo": "Los 10 artículos exclusivos imprescindibles de 2026 de CriptoNoticias",
-      "bajada": "No todos los peligros están donde parecen. Diez investigaciones revelan qué puede poner en riesgo tus ahorros y qué hacer al respecto. La nota Los 10 artículos exclusivos imprescindibles de 2026 de…",
-      "url": "https://www.criptonoticias.com/comunidad/10-articulos-exclusivos-imprescindibles-2026-criptonoticias/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T08:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Diez reportajes exclusivos de 2026 sobre hackeos, estafas, bitcoin y amenaza cuántica. Según CertiK, los hackeos sumaron 850 incidentes y US$9.615 millones en pérdidas, 149% más que en 2025."
     },
     {
       "id": "3eecd99cb9",
@@ -576,22 +574,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T07:30:45-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Supremo respaldó a la Agencia Tributaria: pagos con tarjeta y consumo de luz y agua mostraron que una contribuyente vivió fuera de Navarra y debía tributar en territorio común."
     },
     {
-      "id": "1e2d488995",
-      "titulo": "Johnny Flynn, nuevo Lucius Malfoy en 'Harry Potter', sobre cómo heredó el papel de Jason Isaacs: \"Es muy agradable contar con su aprobación\"",
-      "bajada": "La nueva serie de ' Harry Potter ' sigue recuperando a los personajes más queridos del universo mágico, aunque esta vez con rostros diferentes. Uno de los cambios más llamativos es el de Lucius…",
-      "url": "https://www.espinof.com/actores-y-actrices/johnny-flynn-nuevo-lucius-malfoy-harry-potter-como-heredo-papel-jason-isaacs-muy-agradable-contar-su-aprobacion",
-      "fuente": "Espinof",
+      "id": "c7c2d505f7",
+      "titulo": "¿Podrán los inversores minoristas de Corea recuperar su inversión en 2027? Los objetivos de Wall Street se quedan cortos",
+      "bajada": "Corea del Sur tuvo el índice de referencia con mejor desempeño del G20 este año, pero los inversores extranjeros siguieron saliendo del mercado. Los inversores minoristas que compraron la mayoría de…",
+      "url": "https://es.beincrypto.com/kospi-g20-ganancia-2026-inversores-minoristas/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-31T08:00:52-03:00",
-      "puntaje": 49,
+      "categoria": "cripto",
+      "publicado": "2026-12-31T07:42:58-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": "Flynn interpretará a Lucius Malfoy en la serie de HBO, rol que Isaacs hizo en las ocho películas. Dice que Isaacs aprobó su llegada con amabilidad y que no imitará su versión del personaje."
+      "resumen": ""
     },
     {
       "id": "7b0b249fdf",
@@ -602,9 +600,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T07:00:52-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Desde 2027, jubilarse antes de tiempo con 42 años cotizados y adelantar dos años baja una pensión de 2.000 a 1.660 euros. El recorte se mantiene toda la vida."
+    },
+    {
+      "id": "1e2d488995",
+      "titulo": "Johnny Flynn, nuevo Lucius Malfoy en 'Harry Potter', sobre cómo heredó el papel de Jason Isaacs: \"Es muy agradable contar con su aprobación\"",
+      "bajada": "La nueva serie de ' Harry Potter ' sigue recuperando a los personajes más queridos del universo mágico, aunque esta vez con rostros diferentes. Uno de los cambios más llamativos es el de Lucius…",
+      "url": "https://www.espinof.com/actores-y-actrices/johnny-flynn-nuevo-lucius-malfoy-harry-potter-como-heredo-papel-jason-isaacs-muy-agradable-contar-su-aprobacion",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-31T08:00:52-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Flynn interpretará a Lucius Malfoy en la serie de HBO, rol que Isaacs hizo en las ocho películas. Dice que Isaacs aprobó su llegada con amabilidad y que no imitará su versión del personaje."
     },
     {
       "id": "7eab6ab623",
@@ -615,22 +626,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T05:29:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
-    },
-    {
-      "id": "5118d4e7ce",
-      "titulo": "EEUU urge a las empresas a acelerar la actualización de sus sistemas de cifrado",
-      "bajada": "La última advertencia de la Agencia de Seguridad Nacional refleja la creciente preocupación ante la posibilidad de que la IA logre vulnerar la tecnología que sustenta la seguridad de internet.",
-      "url": "http://www.df.cl/internacional/ft/eeuu-urge-a-las-empresas-a-acelerar-la-actualizacion-de-sus-sistemas-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T08:38:25-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "La NSA pidió migrar a criptografía poscuántica por el temor de que la IA pueda romper el cifrado actual. Publicó una lista de sistemas vulnerables; la mayor preocupación es la infraestructura crítica."
     },
     {
       "id": "4b53ab0893",
@@ -641,35 +639,35 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T03:49:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "La NSA y otras agencias de EE. UU. piden acelerar la migración a criptografía poscuántica y señalan algoritmos como DSA, P-256 y Ed25519 como prioritarios a reemplazar."
     },
     {
-      "id": "33f979d9a1",
-      "titulo": "Carmen Maura, sobre Pedro Almodóvar: \"No le guardo rencor, pero tengo que admitir que casi dejo la actuación para siempre por lo que viví con él\"",
-      "bajada": "Carmen Maura se ha sincerado sobre su reconciliación con Pedro Almodóvar y el empuje que la ha acompañado durante toda su carrera.",
-      "url": "https://www.fotogramas.es/noticias-cine/a65923179/carmen-maura-actriz-pedro-almodovar-peliculas-mala-relacion-rencor-actuacion-reconciliacion-festival-venecia-confesion-dejar-profesion/",
-      "fuente": "Fotogramas",
+      "id": "5118d4e7ce",
+      "titulo": "EEUU urge a las empresas a acelerar la actualización de sus sistemas de cifrado",
+      "bajada": "La última advertencia de la Agencia de Seguridad Nacional refleja la creciente preocupación ante la posibilidad de que la IA logre vulnerar la tecnología que sustenta la seguridad de internet.",
+      "url": "http://www.df.cl/internacional/ft/eeuu-urge-a-las-empresas-a-acelerar-la-actualizacion-de-sus-sistemas-de",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-31T05:53:00-03:00",
-      "puntaje": 43,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T08:38:25-03:00",
+      "puntaje": 42,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La NSA pidió migrar a criptografía poscuántica por el temor de que la IA pueda romper el cifrado actual. Publicó una lista de sistemas vulnerables; la mayor preocupación es la infraestructura crítica."
     },
     {
-      "id": "b3c90c31d3",
-      "titulo": "Bassaletti acusa aprovechamiento político por crisis del Mapocho: “En cuatro años de Boric no vimos a los medioambientalistas”",
-      "bajada": "Además, el parlamentario puso en duda que la lesión de una manifestante haya sido provocada por una esquirla de un arma de Carabineros y descartó respaldar una eventual declaración de zona de…",
-      "url": "https://www.latercera.com/politica/noticia/bassaletti-acusa-aprovechamiento-politico-por-crisis-del-mapocho-en-cuatro-anos-de-boric-no-vimos-a-los-medioambientalistas/",
-      "fuente": "La Tercera",
+      "id": "5e790d2456",
+      "titulo": "El legado de Jonathan Heath: un Banxico más comunicativo y consistencia monetaria",
+      "bajada": "El economista concluye con 72 años su mandato como banquero central, con lo que marca un récord como el subgobernador más longevo en Banxico.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/el-legado-de-jonathan-heath-tenacidad-por-un-banxico-mas-comunicativo-y-consistencia-monetaria/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-30T11:27:35-03:00",
-      "puntaje": 30,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T07:00:00-03:00",
+      "puntaje": 38,
       "destacada": false,
-      "resumen": "El diputado Bassaletti acusa aprovechamiento político de la crisis del Mapocho, dice que no hubo protestas con Boric y rechaza apoyar una zona de catástrofe."
+      "resumen": "Heath termina su mandato en Banxico a los 72 años. Impulsó una comunicación más clara y se despidió con un voto disidente a favor de subir la tasa 25 puntos base, con inflación de 4,68%."
     }
   ]
 }
