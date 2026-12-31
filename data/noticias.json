@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-30T23:21:31-03:00",
-  "minutos_lectura": 5,
+  "actualizado": "2026-12-31T00:21:15-03:00",
+  "minutos_lectura": 4,
   "fuentes_fallidas": [],
   "noticias": [
     {
@@ -17,23 +17,23 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T01:58:22-03:00",
-      "puntaje": 89,
+      "puntaje": 85,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "84400f750b",
-      "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
-      "bajada": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
-      "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "5c59c96346",
+      "titulo": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+      "bajada": "El presidente cubano dice que rendirse a la presión de Washington tras el ataque al astillero sería una “humillación” para la nación y la Revolución",
+      "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+      "fuente": "El País América",
       "otras_fuentes": [
-        "DW Español",
-        "France 24"
+        "France 24",
+        "BBC Mundo"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-30T00:14:55-03:00",
-      "puntaje": 79,
+      "publicado": "2026-12-30T12:30:36-03:00",
+      "puntaje": 75,
       "destacada": true,
       "resumen": ""
     },
@@ -49,7 +49,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-30T10:05:42-03:00",
-      "puntaje": 71,
+      "puntaje": 68,
       "destacada": true,
       "resumen": ""
     },
@@ -64,22 +64,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T13:32:57-03:00",
-      "puntaje": 70,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4760f0e192",
-      "titulo": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
-      "bajada": "Dos de cada tres votantes se opone a acciones militares de EE UU en Cuba, según una encuesta del ‘Washington Post’",
-      "url": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "Investing.com"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T06:30:00-03:00",
-      "puntaje": 68,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -94,7 +79,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-30T06:30:00-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c8df97a5bd",
+      "titulo": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
+      "bajada": "",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "Investing.com"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-30T19:19:28-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -109,22 +109,9 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-30T09:09:17-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "La desocupación del trimestre sept.-nov. bajó a 9,7%, aunque está 1,3 puntos sobre un año atrás y hay más de un millón de desocupados. El empleo creció tras cuatro meses de caídas."
-    },
-    {
-      "id": "44574197b3",
-      "titulo": "Poderosa tormenta invernal azota California con alertas de evacuación",
-      "bajada": "El Servicio Meteorológico advirtió que se prevén \"inundaciones repentinas y urbanas que representan una amenaza para la vida\" en varias zonas del estado.",
-      "url": "https://www.dw.com/es/poderosa-tormenta-invernal-azota-california-con-alertas-de-evacuación/a-80323525?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T22:28:00-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b28bc48e01",
@@ -138,7 +125,46 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-30T06:30:43-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "44574197b3",
+      "titulo": "Poderosa tormenta invernal azota California con alertas de evacuación",
+      "bajada": "El Servicio Meteorológico advirtió que se prevén \"inundaciones repentinas y urbanas que representan una amenaza para la vida\" en varias zonas del estado.",
+      "url": "https://www.dw.com/es/poderosa-tormenta-invernal-azota-california-con-alertas-de-evacuación/a-80323525?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-30T22:28:00-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e0ce4e4347",
+      "titulo": "La NSA pide abandonar la criptografía que usa Bitcoin y ya hay una alternativa",
+      "bajada": "Esta nueva advertencia estadounidense despeja algunas de las incógnitas que mantenían en vilo al mercado de bitcoin desde principios de diciembre. La nota La NSA pide abandonar la criptografía que…",
+      "url": "https://www.criptonoticias.com/tecnologia/nsa-abandonar-criptografia-bitcoin-desarrolladores-tienen-plan/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-30T23:58:06-03:00",
+      "puntaje": 60,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e1a3e61f80",
+      "titulo": "Un juez rechaza la petición de reincorporar a trabajadores de Meta en caso de discriminación por IA",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/un-juez-rechaza-la-peticion-de-reincorporar-a-trabajadores-de-meta-en-caso-de-discriminacion-por-ia-3976200",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T15:47:23-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -151,9 +177,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-30T22:45:04-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Mustafa Suleyman prevé avances médicos con IA en 2027, como proteínas y terapias génicas, y advierte del riesgo de perder el control de sistemas autónomos; pide coordinar a empresas y gobiernos."
     },
     {
       "id": "b3c90c31d3",
@@ -164,8 +190,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T11:27:35-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": "El diputado Bassaletti acusa aprovechamiento político de la crisis del Mapocho, dice que no hubo protestas con Boric y rechaza apoyar una zona de catástrofe."
     },
     {
@@ -177,7 +203,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-30T21:53:45-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
       "resumen": ""
     },
@@ -190,7 +216,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T13:11:03-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Cristián Loewe, hasta ahora en la coordinación interministerial de Interior, será el nuevo subsecretario de la Segegob. Asumirá el 4 de enero de 2027, tras el ascenso de Arenas a vocero."
     },
@@ -203,7 +229,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T20:30:49-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -216,22 +242,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-30T21:33:50-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Chile no firmó la declaración del Escudo de las Américas sobre Cuba; Cancillería dice que fue por distancia del ataque de EE.UU., el texto habla de falta de tiempo."
-    },
-    {
-      "id": "08944f8051",
-      "titulo": "Woolworths afirma que ciberataques afectaron ventas en 647 millones de dólares",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/woolworths-afirma-que-ciberataques-afectaron-ventas-en-647-millones-de-dolares-3976388",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T21:45:27-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "Los ciberataques de diciembre dejaron a Woolworths con unos US$647 millones menos en ventas, por falta de productos antes de Navidad. El caso muestra el riesgo cibernético en el retail."
     },
     {
       "id": "d8c7e453ad",
@@ -244,7 +257,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-30T11:44:19-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Anglo American creó un fondo de US$100 millones para afectados por el derrame de Los Bronces. Sería una primera fase; según el Gobierno, los pagos parten en enero con agricultores."
     },
@@ -257,7 +270,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-30T15:05:26-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El dólar cerró 2026 en $1.028, sobre los $1.000 por primera vez y con la mayor alza anual desde 2021. El mercado reabre el 4 de enero."
     },
@@ -270,46 +283,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-30T20:39:00-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El académico Emilio Castillo, del comité de expertos del gobierno, ve llamativo que Anglo American no previera las descargas ácidas al río San Francisco; prioriza evitar otras y cuidar la salud."
     },
     {
-      "id": "d840458420",
-      "titulo": "Diez valores españoles que viven su rally navideño",
-      "bajada": "La Bolsa española avanza tímidamente en diciembre, lejos del ansiado rally navideño. Sin embargo, hay valores que sí están viviendo una escalada que ha elevado sus cotizaciones entre un 11% y un…",
-      "url": "https://www.expansion.com/inversion/2026/12/31/diez-valores-espanoles-viven-rally-navideno.html",
-      "fuente": "Expansión",
+      "id": "08944f8051",
+      "titulo": "Woolworths afirma que ciberataques afectaron ventas en 647 millones de dólares",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/woolworths-afirma-que-ciberataques-afectaron-ventas-en-647-millones-de-dolares-3976388",
+      "fuente": "Investing.com",
       "otras_fuentes": [],
       "categoria": "acciones",
-      "publicado": "2026-12-30T21:10:47-03:00",
-      "puntaje": 56,
+      "publicado": "2026-12-30T21:45:27-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Los ciberataques de diciembre dejaron a Woolworths con unos US$647 millones menos en ventas, por falta de productos antes de Navidad. El caso muestra el riesgo cibernético en el retail."
     },
     {
-      "id": "a59969c158",
-      "titulo": "El mayor goleador del Ibex este 2026 tiene fuerza para subir más del 10%",
-      "bajada": "El Ibex titubea en los últimos minutos de cotización de 2026. Pero hay una compañía que sobresale sobre el resto, con un alza superior al 91% desde el inicio del ejercicio. Cuenta con el apoyo de la…",
-      "url": "https://www.expansion.com/inversion/2026/12/31/mayor-goleador-ibex-2026-fuerza-subir-10.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
+      "id": "45cabd24a4",
+      "titulo": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
+      "bajada": "Europa cierra en positivo pese al leve retroceso en Wall Street, mientras el petróleo da un respiro con una caída superior al 2%",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
       "categoria": "acciones",
-      "publicado": "2026-12-30T21:12:07-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "957274aa22",
-      "titulo": "CAF aprueba financiación de hasta 2.400 millones para Venezuela",
-      "bajada": "El país había anunciado previamente que había saldado su deuda con el banco de desarrollo gracias a un préstamo de Qatar y que estaba lista para recibir de nuevo financiamiento.",
-      "url": "https://www.dw.com/es/caf-aprueba-financiación-de-hasta-2-400-millones-para-venezuela/a-80323497?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T19:28:00-03:00",
-      "puntaje": 52,
+      "publicado": "2026-12-30T13:49:11-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -322,7 +324,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T20:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Un modelo de IA de la U. de Ginebra detectó el 90 % de los cánceres colorrectales a partir de bacterias en heces. Sería solo cribado: falta un ensayo clínico y no reemplaza la colonoscopia."
     },
@@ -338,7 +340,20 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-30T07:50:24-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "957274aa22",
+      "titulo": "CAF aprueba financiación de hasta 2.400 millones para Venezuela",
+      "bajada": "El país había anunciado previamente que había saldado su deuda con el banco de desarrollo gracias a un préstamo de Qatar y que estaba lista para recibir de nuevo financiamiento.",
+      "url": "https://www.dw.com/es/caf-aprueba-financiación-de-hasta-2-400-millones-para-venezuela/a-80323497?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T19:28:00-03:00",
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -351,35 +366,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-30T20:10:25-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Más de 130 funcionarios argentinos terminaron un curso de dos meses del PNUD sobre blockchain en la administración pública, la primera graduación mundial del programa."
-    },
-    {
-      "id": "27641fd1cf",
-      "titulo": "Tras 18 años de MCU, Marvel Studios está desarrollando el 'Canon Map': una herramienta que debería haber estado ahí desde el primer momento",
-      "bajada": "Uno podría llegar a pensar que, después de casi veinte años de Universo Cinematográfico de Marvel —recordemos que 'Iron Man' se estrenó en un ya lejanísimo 2008—, Kevin Feige y su equipo de Marvel…",
-      "url": "https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T20:28:39-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Kevin Feige dice que Marvel desarrolla el Canon Map, una herramienta para que guionistas consulten la continuidad del MCU. Se espera un reinicio tras Secret Wars."
-    },
-    {
-      "id": "cdead2efee",
-      "titulo": "Stablecoin MXNB del peso mexicano creció 300% en 2026",
-      "bajada": "Las monedas digitales nacionales buscan competir con el dólar, pero todavía necesitan demostrar su utilidad. La nota Stablecoin MXNB del peso mexicano creció 300% en 2026 se publicó primero en…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/stablecoin-mxnb-peso-mexicano-crecio-300-2026/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T19:44:14-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "La stablecoin MXNB, ligada al peso mexicano, pasó de 24 a 96 millones de pesos en 2026. Base concentra el 63% y las wallets activas subieron a 2.761 en noviembre."
     },
     {
       "id": "9a9270fb41",
@@ -392,9 +381,35 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-30T04:16:53-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Valve publicó su recopilatorio de lo mejor de 2026 en Steam. Seis de los 12 juegos con más ingresos son gratuitos, como Counter-Strike 2, Dota 2, PUBG, Apex Legends, Marvel Rivals y Warframe."
+    },
+    {
+      "id": "cdead2efee",
+      "titulo": "Stablecoin MXNB del peso mexicano creció 300% en 2026",
+      "bajada": "Las monedas digitales nacionales buscan competir con el dólar, pero todavía necesitan demostrar su utilidad. La nota Stablecoin MXNB del peso mexicano creció 300% en 2026 se publicó primero en…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/stablecoin-mxnb-peso-mexicano-crecio-300-2026/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-30T19:44:14-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "La stablecoin MXNB, ligada al peso mexicano, pasó de 24 a 96 millones de pesos en 2026. Base concentra el 63% y las wallets activas subieron a 2.761 en noviembre."
+    },
+    {
+      "id": "27641fd1cf",
+      "titulo": "Tras 18 años de MCU, Marvel Studios está desarrollando el 'Canon Map': una herramienta que debería haber estado ahí desde el primer momento",
+      "bajada": "Uno podría llegar a pensar que, después de casi veinte años de Universo Cinematográfico de Marvel —recordemos que 'Iron Man' se estrenó en un ya lejanísimo 2008—, Kevin Feige y su equipo de Marvel…",
+      "url": "https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T20:28:39-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Kevin Feige dice que Marvel desarrolla el Canon Map, una herramienta para que guionistas consulten la continuidad del MCU. Se espera un reinicio tras Secret Wars."
     },
     {
       "id": "eba23a07af",
@@ -405,22 +420,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T19:43:00-03:00",
-      "puntaje": 48,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Joyce Carol Oates criticó el físico de Seth Rogen tras ver La invitación. Su madre, Sandy Rogen, salió a defenderlo en redes y Oates respondió con ironía."
-    },
-    {
-      "id": "d1c8e0bcd7",
-      "titulo": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
-      "bajada": "El precio de ZEC se acerca a $1,000 mientras los holders de Zcash rechazan la solicitud de $950,000 de un desarrollador principal. Mira lo que esto significa para el suministro. El post Los holders…",
-      "url": "https://es.beincrypto.com/precio-zec-titulares-zcash-desarrollador-principal/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T18:30:50-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "569b4da7ea",
@@ -433,9 +435,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-30T13:54:07-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Sony confirmó los juegos de enero 2027 en PS Plus: Ghost of Yotei Legends, Kena, Tails of Iron 2 y Party Animals. Estarán disponibles desde el 5 de enero hasta el 1 de febrero."
+    },
+    {
+      "id": "d1c8e0bcd7",
+      "titulo": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
+      "bajada": "El precio de ZEC se acerca a $1,000 mientras los holders de Zcash rechazan la solicitud de $950,000 de un desarrollador principal. Mira lo que esto significa para el suministro. El post Los holders…",
+      "url": "https://es.beincrypto.com/precio-zec-titulares-zcash-desarrollador-principal/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-30T18:30:50-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "a39507944a",
@@ -446,48 +461,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-30T15:33:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "e87bda4cb3",
-      "titulo": "Resumen cripto del 30 de diciembre: jornada en verde, Starknet +22 %",
-      "bajada": "🆕 Jornada en verde: 9 de las 10 mayores criptomonedas suben en las últimas 24 horas. Starknet lidera las subidas (+21,56%) y Bitcoin gana un 1,49% hasta 45.648 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-30/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T17:00:19-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Nueve de las diez mayores criptos subieron. Starknet lideró con +21,56% tras anunciar un plan para salir de Ethereum; Bittensor cayó 11,84% por un exploit."
-    },
-    {
-      "id": "29c7fbbd9b",
-      "titulo": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
-      "bajada": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad , envejecimiento ni ningún otro de los indicadores que suelen usarse para…",
-      "url": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-30T16:00:47-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Corea del Sur cerrará 2026 sin adopciones internacionales aprobadas, salvo una excepción, por primera vez en siete décadas. El Gobierno busca eliminarlas antes de 2029 tras años de irregularidades."
-    },
-    {
-      "id": "53e40f34c3",
-      "titulo": "Si te gustó STALKER 2, prepárate. El shooter postapocalíptico sorprende con un nuevo tráiler y demuestra que todavía tiene historia que contar",
-      "bajada": "GSC Game World no ha dicho su última palabra con S.T.A.L.K.E.R. 2: Heart of Chornobyl . El equipo ucraniano ha sorprendido a todos los jugadores en el día de hoy publicando un particular ' teaser '…",
-      "url": "https://www.3djuegos.com/juegos/stalker-2-heart-of-chernobyl/noticias/te-gusto-stalker-2-preparate-shooter-postapocaliptico-sorprende-nuevo-trailer-demuestra-que-todavia-tiene-historia-que-contar",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-30T17:00:49-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "GSC Game World publicó un teaser que confirma un nuevo DLC de S.T.A.L.K.E.R. 2 para 2027, sin fecha precisa. El video muestra soldados junto a una hoguera en Pripyat y una alusión a Monolith."
     },
     {
       "id": "15fb0fe627",
@@ -498,7 +474,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-30T14:09:42-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -511,7 +487,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-30T14:13:38-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El Gobierno de Milei convoca a sumar 2.500 MW de potencia eléctrica con contratos en dólares a 10-15 años, que podrían superar los US$5.000 millones y atraer capital privado."
     },
@@ -524,7 +500,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T15:30:54-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "ENGIE ganó un contrato de más de 88 millones de euros para suministrar 950 GWh en tres años a TMB, Metro Bilbao y los tranvías de Zaragoza, Murcia y Parla. Barcelona concentra el 73% del consumo."
     },
@@ -537,7 +513,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T15:30:54-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "La frase de Schopenhauer, publicada en 1851 en Parerga y paralipómena, plantea que con los años la experiencia permite entender mejor el sentido de las decisiones y errores de la juventud."
     },
@@ -550,9 +526,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T15:40:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Asus detectó una falla grave en los drivers del touchpad de 239 portátiles antiguos y no la corregirá. Ofrece una utilidad que borra los archivos afectados, aunque puede dejar inútil el touchpad."
+    },
+    {
+      "id": "29c7fbbd9b",
+      "titulo": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
+      "bajada": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad , envejecimiento ni ningún otro de los indicadores que suelen usarse para…",
+      "url": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-30T16:00:47-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Corea del Sur cerrará 2026 sin adopciones internacionales aprobadas, salvo una excepción, por primera vez en siete décadas. El Gobierno busca eliminarlas antes de 2029 tras años de irregularidades."
+    },
+    {
+      "id": "53e40f34c3",
+      "titulo": "Si te gustó STALKER 2, prepárate. El shooter postapocalíptico sorprende con un nuevo tráiler y demuestra que todavía tiene historia que contar",
+      "bajada": "GSC Game World no ha dicho su última palabra con S.T.A.L.K.E.R. 2: Heart of Chornobyl . El equipo ucraniano ha sorprendido a todos los jugadores en el día de hoy publicando un particular ' teaser '…",
+      "url": "https://www.3djuegos.com/juegos/stalker-2-heart-of-chernobyl/noticias/te-gusto-stalker-2-preparate-shooter-postapocaliptico-sorprende-nuevo-trailer-demuestra-que-todavia-tiene-historia-que-contar",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-30T17:00:49-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "GSC Game World publicó un teaser que confirma un nuevo DLC de S.T.A.L.K.E.R. 2 para 2027, sin fecha precisa. El video muestra soldados junto a una hoguera en Pripyat y una alusión a Monolith."
     },
     {
       "id": "0d7bd5a2b8",
@@ -566,22 +568,22 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-30T06:30:47-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Alexandr Wang, jefe de IA de Meta, habría dicho en privado que los humanos somos tontos y que la IA nos superará. Tras filtrarse, se disculpó; Zuckerberg sostiene una postura distinta."
     },
     {
-      "id": "a41faaa5fe",
-      "titulo": "Un pueblo de menos de 300 habitantes puede ingresar dos millones de euros gracias a un parque solar, pero hay letra pequeña",
-      "bajada": "Las energías renovables no solo generan electricidad, sino que también pueden convertirse en una importante fuente de ingresos para los municipios donde se encuentran. Es lo que trata de demostrar…",
-      "url": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena",
+      "id": "5cb8c75aa5",
+      "titulo": "El vino vive una crisis existencial y eso ha llevado a las bodegas a probar soluciones antes inimaginables: latas y ‘sin’",
+      "bajada": "Quizás lo hayas notado en Nochebuena o quizás lo notes mañana, durante la cena de Nochevieja. En las mesas de España hay cada vez menos botellas de vino. A medida que la sociedad cambia su relación…",
+      "url": "https://www.xataka.com/magnet/consumo-vino-espana-se-ha-desplomado-a-niveles-pandemia-eso-obliga-a-bodegas-reinventarse-morir",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-30T14:30:49-03:00",
-      "puntaje": 40,
+      "publicado": "2026-12-30T14:00:00-03:00",
+      "puntaje": 38,
       "destacada": false,
-      "resumen": "Un simulador catalán estima que un parque solar de 20 MW podría dejar a Saldes, con menos de 300 vecinos, entre 800.000 y 2 millones de euros en impuestos durante su vida útil."
+      "resumen": ""
     },
     {
       "id": "398fd9bf7b",
@@ -592,7 +594,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T15:30:00-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Smartest Country, juego de navegador de cultura general donde países compiten en un ránking, superó los 14 millones de partidas desde su estreno el 18 de diciembre. Es solo entretención."
     },
@@ -605,7 +607,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T16:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El gigante de hierro (1999), de Brad Bird, sale de HBO Max el 17 de enero. La cinta sobre un niño que se hace amigo de un robot gigante hoy es mucho más valorada que en su estreno."
     },
@@ -618,7 +620,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T16:00:47-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "En la nueva película de Cliff Booth, Robbie aparece en un aviso de cigarrillos de 1977, prohibido desde 1971. Tarantino ignoró la advertencia de Fincher."
     },
@@ -631,7 +633,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T12:13:48-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "España presenta su candidatura a una gigafactoría de IA de la UE, con Móra la Nova (Tarragona) como única sede confirmada. Prevé movilizar hasta 5.000 millones de euros; ofertas desde el 7 de enero."
     },
@@ -644,7 +646,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T15:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "El thriller español de Oriol Paulo lleva semanas liderando el top de cine no angloparlante de Netflix. Parte con una confesión de asesinato en Nochebuena."
     },
@@ -657,7 +659,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T08:07:25-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "Wang, jefe de IA de Meta, dijo ante fundadores de startups que la IA superará a los humanos creando empresas, según una grabación del NYT. Pidió disculpas por el tono y alegó descontexto."
     },
