@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-31T15:36:25-03:00",
+  "actualizado": "2026-12-31T16:21:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -22,6 +22,36 @@
       "publicado": "2026-12-31T07:39:25-03:00",
       "puntaje": 95,
       "destacada": true,
+      "resumen": "Trump firmó un arancel de 15% al cobre refinado desde el 1 de enero de 2027, que subirá a 30% en 2028. Afecta a Chile, mayor productor mundial, y el precio del metal subió."
+    },
+    {
+      "id": "8fddb55809",
+      "titulo": "Diputados oficialistas de comisión de RR.EE. respaldan a embajador Ergas y arremeten contra Boric y el PC por cuestionamientos",
+      "bajada": "La controversia se originó luego de que el diplomático, quien representó al Presidente José Antonio Kast en la actividad, agradeciera la invitación del mandatario estadounidense, Donald Trump, y…",
+      "url": "https://www.latercera.com/politica/noticia/diputados-oficialistas-de-comision-de-rree-respaldan-a-embajador-ergas-y-arremeten-contra-boric-y-el-pc-por-cuestionamientos/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-30T22:29:44-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "Diputados oficialistas de la comisión respaldan al embajador Ergas tras críticas por sus elogios a Trump; dicen que su salida depende solo del Presidente Kast."
+    },
+    {
+      "id": "627c228b30",
+      "titulo": "Schalper adelanta cambios a los subsidios al empleo para que lleguen a las pymes: cuatro meses “no es suficiente”",
+      "bajada": "El ministro del Trabajo dijo que ajustará los dos instrumentos vigentes y que el Plan Más y Mejores Empleos recogerá ideas de la oposición. La última palabra, recalcó, la tiene el Presidente Kast…",
+      "url": "https://www.latercera.com/pulso/noticia/schalper-adelanta-cambios-a-los-subsidios-al-empleo-para-que-lleguen-a-las-pymes-cuatro-meses-no-es-suficiente/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T08:40:17-03:00",
+      "puntaje": 73,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -36,24 +66,93 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-30T18:02:49-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "El S&P 500 cayó cerca de 0,8% tras actas de la Fed que mostraron respaldo a nuevas alzas de tasas y dudas sobre la IA que golpearon a Nvidia, Meta y Alphabet."
     },
     {
-      "id": "8fddb55809",
-      "titulo": "Diputados oficialistas de comisión de RR.EE. respaldan a embajador Ergas y arremeten contra Boric y el PC por cuestionamientos",
-      "bajada": "La controversia se originó luego de que el diplomático, quien representó al Presidente José Antonio Kast en la actividad, agradeciera la invitación del mandatario estadounidense, Donald Trump, y…",
-      "url": "https://www.latercera.com/politica/noticia/diputados-oficialistas-de-comision-de-rree-respaldan-a-embajador-ergas-y-arremeten-contra-boric-y-el-pc-por-cuestionamientos/",
-      "fuente": "La Tercera",
+      "id": "8dd0828c55",
+      "titulo": "La agresión de Trump contra Cuba",
+      "bajada": "Nadie en Estados Unidos, salvo algún lunático o empleado de Trump sin siquiera dos dedos de frente, puede creer sinceramente que Cuba sea hoy una amenaza para la seguridad nacional",
+      "url": "https://elpais.com/america-colombia/2026-12-31/la-agresion-de-trump-contra-cuba.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T06:30:00-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1af59e8b1f",
+      "titulo": "Una década turbulenta y un mundo cada vez más dividido empañan el legado de Guterres en la ONU",
+      "bajada": "Luego de dos términos al frente de Naciones Unidas, el secretario general António Guterres deja su cargo este jueves con un legado mixto. El dirigente portugués ha sido un firme defensor del…",
+      "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261230-una-d%C3%A9cada-turbulenta-y-un-mundo-cada-vez-m%C3%A1s-dividido-empa%C3%B1an-el-legado-de-guterres-en-la-onu",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-30T16:48:27-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "c33650d8d8",
+      "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
+      "bajada": "Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
+      "url": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
+      "fuente": "El País",
       "otras_fuentes": [
         "Diario Financiero"
       ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-30T22:29:44-03:00",
-      "puntaje": 71,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T01:30:01-03:00",
+      "puntaje": 70,
       "destacada": true,
-      "resumen": "Diputados oficialistas de la comisión respaldan al embajador Ergas tras críticas por sus elogios a Trump; dicen que su salida depende solo del Presidente Kast."
+      "resumen": ""
+    },
+    {
+      "id": "63eebe7845",
+      "titulo": "Elecciones de la UDI: Cómo Alessandri y Longueira buscan desarmar impugnación de su lista por Caso Soquimich",
+      "bajada": "A dos semanas de la elecciones en la UDI, la lista única que integra Longueira responderá a la impugnación a su candidatura, presentada por Constanza… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/politica/udi-argumentos-longueira-impugnacion/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T14:47:00-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "36dc69cef3",
+      "titulo": "Kast designa a exdiputado Miguel Mellado como embajador en Portugal y nombra nuevos representantes en Haití y Turquía",
+      "bajada": "La Cancillería informó que Juan Pedro Sepúlveda y Miguel Miranda asumirán las representaciones diplomáticas en Puerto Príncipe y Ankara, respectivamente. Los tres ya recibieron sus beneplácitos.",
+      "url": "https://www.latercera.com/politica/noticia/kast-designa-a-exdiputado-miguel-mellado-como-embajador-en-portugal-y-nombra-nuevos-representantes-en-haiti-y-turquia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T15:48:15-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1e5d63c36c",
+      "titulo": "En directo: Emmanuel Macron pronuncia su último discurso de Año Nuevo como presidente de Francia",
+      "bajada": "A pocos meses de las elecciones presidenciales en Francia, Emmanuel Macron dirige este jueves 31 de diciembre su último mensaje de Año Nuevo a los franceses, tras casi una década en el poder. Se…",
+      "url": "https://www.france24.com/es/francia/20261231-en-directo-emmanuel-macron-se-prepara-para-su-%C3%BAltimo-discurso-de-a%C3%B1o-nuevo-como-presidente-de-francia",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T10:26:35-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "5e60a4f277",
@@ -66,21 +165,34 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T12:07:47-03:00",
-      "puntaje": 68,
-      "destacada": true,
+      "puntaje": 65,
+      "destacada": false,
       "resumen": "Minería y manufactura cayeron en noviembre, por lo que economistas no esperan un repunte del Imacec, con proyecciones entre -0,3% y +0,7%. Hasta octubre, la actividad acumulaba una caída de 0,6%."
     },
     {
-      "id": "681e822116",
-      "titulo": "Caso de estudiante herida: FA-PC vuelve a acusar sin fundamento a Carabineros",
-      "bajada": "La difusión de registros audiovisuales que muestran a María Fernanda León en medio de la instalación de una barricada y una posterior explosión en el… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/politica/fa-pc-acusar-fundamento-carabineros/",
-      "fuente": "Ex-Ante",
+      "id": "853fa8e017",
+      "titulo": "Inflación, PIB y desempleo: las perspectivas de la economía colombiana para el inicio de 2027",
+      "bajada": "Las proyecciones económicas apuntan a una aceleración de la inflación, un menor ritmo de crecimiento y un deterioro de las condiciones del mercado laboral.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-pib-y-desempleo-las-perspectivas-de-la-economia-colombiana-para-el-inicio-de-2027/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T14:09:20-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T16:00:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a90be2542c",
+      "titulo": "¿Por qué caen hoy las acciones de Bloom Energy?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-bloom-energy-93CH-3976665",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T11:56:26-03:00",
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -92,8 +204,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T14:59:52-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -105,24 +217,35 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T15:12:05-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "The Fresh Market negocia con un nuevo operador un acuerdo por unos US$ 25 millones, pero la no renovación de la licencia de alcohol en Framingham podría complicarlo. Cencosud dice que no hay riesgo."
+    },
+    {
+      "id": "fef130a642",
+      "titulo": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+      "bajada": "España está que da gloria en cuanto a renovables. Cada vez hay más parques solares, somos una potencia eólica por capacidad instalada, ya producimos más de la mitad de nuestra energía de forma…",
+      "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T16:00:49-03:00",
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "6ebc333ffe",
-      "titulo": "Pese a violar la tregua: Rusia y Ucrania intercambian 350 prisioneros",
-      "bajada": "El alto al fuego negociado por EE. UU. dio una pausa temporal a los ataques tras jornadas mortales. Mientras Moscú denuncia incumplimientos de Kiev, ambos países realizaron un canje de cientos de…",
-      "url": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T09:18:00-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
+      "id": "ae14acc389",
+      "titulo": "Anglo American se arma para enfrentar la crisis y salvar su operación y reputación en Chile",
+      "bajada": "En medio de la contención del derrame, la minera pasó a defender su permanencia en Chile. Lo hace con un rearme en su equipo legal, un primer cheque de US$ 100 millones y nuevos nombramientos, a…",
+      "url": "http://www.df.cl/senal-df/el-deal/anglo-american-se-arma-para-enfrentar-la-crisis-y-salvar-su-operacion-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T14:40:31-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Tras el derrame en Los Bronces, Anglo American anunció un fondo inicial de US$ 100 millones, nombró a un responsable de la respuesta ambiental y reforzó su defensa legal ante el CDE."
     },
     {
       "id": "26c1533683",
@@ -133,8 +256,21 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T15:22:28-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": "Wall Street cae por cuarta jornada seguida, el rendimiento del bono a 10 años sube a 5,2% y el Brent avanza 6%, por reportes de que EE.UU. evalúa retomar operaciones militares contra Irán."
+    },
+    {
+      "id": "4faca134bc",
+      "titulo": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
+      "bajada": "Sin duda, Shigeru Miyamoto es uno de los creativos más importantes e influyentes de toda la industria de los videojuegos. Las franquicias que ideó, así como la filosofía que transmitió a los…",
+      "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T16:16:46-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -148,8 +284,8 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-31T10:30:19-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
     },
     {
@@ -161,20 +297,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T14:25:00-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "ae14acc389",
-      "titulo": "Anglo American se arma para enfrentar la crisis y salvar su operación y reputación en Chile",
-      "bajada": "En medio de la contención del derrame, la minera pasó a defender su permanencia en Chile. Lo hace con un rearme en su equipo legal, un primer cheque de US$ 100 millones y nuevos nombramientos, a…",
-      "url": "http://www.df.cl/senal-df/el-deal/anglo-american-se-arma-para-enfrentar-la-crisis-y-salvar-su-operacion-y",
-      "fuente": "Diario Financiero",
+      "id": "e0b1ff1cfd",
+      "titulo": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
+      "bajada": "Europa ha cerrado 2026 con el precio de la electricidad en su nivel más elevado desde la crisis de 2022, según Bloomberg . Los culpables, viejos conocidos: el aumento del coste del gas, unas…",
+      "url": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T14:40:31-03:00",
-      "puntaje": 62,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T15:30:50-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -187,85 +323,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T13:33:43-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "Repaso de las declaraciones de ministros, parlamentarios y analistas en el programa de 2026: gobierno de Kast, megarreforma, expansión de la IA y ofensiva de EE.UU. sobre Irán, Venezuela y Cuba."
     },
     {
-      "id": "ab679b8f90",
-      "titulo": "Especial | Economía local: Quiroz y el equipo ministerial que tendrá la misión de sacar a Chile de la recesión en 2027",
-      "bajada": "Recuperar el crecimiento, generar empleo, destrabar inversiones y mantener la disciplina fiscal serán las grandes pruebas del segundo año de gobierno de José Antonio Kast, en un escenario de menor…",
-      "url": "http://www.df.cl/senal-df/senales-financieras/economia-local",
-      "fuente": "Diario Financiero",
+      "id": "5f6aaed3cf",
+      "titulo": "Denzel Washington sobre su derrota en los Premios Óscar contra Al Pacino: \"No quería ganar aquella vez. Me habría sentido mal\"",
+      "bajada": "Hay derrotas que duelen más a quienes las contemplan desde fuera que a sus propios protagonistas. Denzel Washington lo sabe bien. Aunque muchos consideran que su interpretación de ' Malcolm X' en la…",
+      "url": "https://www.espinof.com/actores-y-actrices/que-denzel-washington-no-queria-oscar-malcolm-x-me-habria-sentido-mal",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T14:10:19-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "4b4fd9a20f",
-      "titulo": "Brasil: la generación Z que impulsó la remontada electoral de Lula da Silva",
-      "bajada": "Luiz Inácio Lula da Silva encontró en la juventud brasileña un aliado clave para su reelección. Desde las redes sociales hasta las calles, cientos de miles de jóvenes se movilizaron para impulsar su…",
-      "url": "https://www.france24.com/es/video/20261231-brasil-la-generaci%C3%B3n-z-que-impuls%C3%B3-la-remontada-electoral-de-lula-da-silva",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T13:40:46-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": "Jóvenes de la generación Z se movilizaron en redes y calles por la reelección de Lula. A días de su investidura, dicen que vigilarán de cerca su gestión."
-    },
-    {
-      "id": "440b51d9ac",
-      "titulo": "Evacuada la catedral de Estrasburgo por una falsa alarma yihadista",
-      "bajada": "Sendos detenidos por gritar \"Alá es grande\" en la catedral estrasburguesa y en otra iglesia de la ciudad francesa que alberga una de las sedes del Parlamento Europeo.",
-      "url": "https://www.dw.com/es/evacuada-la-catedral-de-estrasburgo-por-una-falsa-alarma-yihadista/a-80327486?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T13:58:00-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7474511ec1",
-      "titulo": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
-      "bajada": "Ser el mejor trabajador de la oficina no siempre tiene recompensa. A menudo ocurre lo contrario: cuanto más eficiente y dispuesto estás a ayudar, más responsabilidades te caen encima , sin que una…",
-      "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T15:00:53-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "432cb750ed",
-      "titulo": "Lola Herrera, 91 años, sobre la jubilación: “Uno, cuando se jubila, necesita tener algo que no sea ir a Benidorm a bailar”",
-      "bajada": "Lola Herrera lleva gran parte de sus 91 años dedicados al mundo del arte, específicamente al teatro. En una entrevista concedida a la periodista Olga Viza durante las Charlas Generación+ de…",
-      "url": "https://www.genbeta.com/celebrities/lola-herrera-91-anos-jubilacion-uno-cuando-se-jubila-necesita-tener-algo-que-no-sea-ir-a-benidorm-a-bailar",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T15:00:53-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7afd3ddbd8",
-      "titulo": "Este anime a lo DanDaDan celebra su regreso en Nochevieja rescatando un videojuego de 8 bits que tiene una década de historia",
-      "bajada": "El universo de Monogatari quiere celebrar Nochevieja por todo lo alto y lo hace con un nuevo episodio anime cuya historia nació hace 10 años en un particular videojuego. El el universo creado por el…",
-      "url": "https://www.3djuegos.com/manga-anime/noticias/este-anime-a-dandadan-celebra-su-regreso-nochevieja-rescatando-videojuego-8-bits-que-tiene-decada-historia",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T15:30:51-03:00",
-      "puntaje": 60,
+      "categoria": "cine",
+      "publicado": "2026-12-31T16:00:49-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -278,9 +349,48 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T13:03:59-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El presidente del PNL, Johannes Kaiser, pidió a Kast sacar al superintendente del Medio Ambiente, Emanuel Ibarra, por sus vínculos con Anglo American, en medio del derrame de Los Bronces."
+    },
+    {
+      "id": "7474511ec1",
+      "titulo": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
+      "bajada": "Ser el mejor trabajador de la oficina no siempre tiene recompensa. A menudo ocurre lo contrario: cuanto más eficiente y dispuesto estás a ayudar, más responsabilidades te caen encima , sin que una…",
+      "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T15:00:53-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Relaciona una parábola de Zhuangzi con el castigo al alto rendimiento: quienes más ayudan reciben más tareas sin compensación. Cita estudios que muestran que los jefes recargan a los más motivados."
+    },
+    {
+      "id": "432cb750ed",
+      "titulo": "Lola Herrera, 91 años, sobre la jubilación: “Uno, cuando se jubila, necesita tener algo que no sea ir a Benidorm a bailar”",
+      "bajada": "Lola Herrera lleva gran parte de sus 91 años dedicados al mundo del arte, específicamente al teatro. En una entrevista concedida a la periodista Olga Viza durante las Charlas Generación+ de…",
+      "url": "https://www.genbeta.com/celebrities/lola-herrera-91-anos-jubilacion-uno-cuando-se-jubila-necesita-tener-algo-que-no-sea-ir-a-benidorm-a-bailar",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T15:00:53-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La actriz Lola Herrera, de 91 años, dijo en una charla con Olga Viza que al jubilarse hay que buscar aficiones que de verdad interesen y no conformarse con actividades de entretención genéricas."
+    },
+    {
+      "id": "7afd3ddbd8",
+      "titulo": "Este anime a lo DanDaDan celebra su regreso en Nochevieja rescatando un videojuego de 8 bits que tiene una década de historia",
+      "bajada": "El universo de Monogatari quiere celebrar Nochevieja por todo lo alto y lo hace con un nuevo episodio anime cuya historia nació hace 10 años en un particular videojuego. El el universo creado por el…",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/este-anime-a-dandadan-celebra-su-regreso-nochevieja-rescatando-videojuego-8-bits-que-tiene-decada-historia",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T15:30:51-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El anime Wazamonogatari: Karen Ogre, de Monogatari, se estrena en Nochevieja y rescata un videojuego promocional de 2016, que vuelve a estar disponible gratis, con posibles fallos de compatibilidad."
     },
     {
       "id": "d5daaa7fce",
@@ -291,7 +401,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T14:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Especialistas repasan ocho lecciones del año: el oro cayó más de 30% desde su máximo de enero, la Fed subió tasas en septiembre y Nvidia acumula una baja de 25%."
     },
@@ -304,9 +414,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T14:30:52-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Las centrales eléctricas virtuales coordinan miles de paneles solares, baterías y autos eléctricos para operar como una sola planta. En EE.UU. ya existen proyectos, como el de Sunrun en California."
     },
     {
       "id": "ac803bc34f",
@@ -317,22 +427,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-31T15:00:53-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b6e56167d8",
-      "titulo": "Estos son los hitos espaciales que marcarán 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho más",
-      "bajada": "Si 2026 ha sido un año lleno de hitos espaciales, 2027 no se quedará atrás. Durante el próximo año tendremos desde un nuevo eclipse solar visible desde España hasta multitud de misiones que podrían…",
-      "url": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T14:00:54-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "2027 traerá la misión Artemis III, el telescopio Roman, el lanzamiento de PLATO, Chang'e-7, pruebas de Starship y un eclipse solar total el 2 de agosto."
+      "resumen": "Joseph Culp, el Doctor Muerte de la película de 1994 de Los 4 Fantásticos que nunca se estrenó, pide su lanzamiento y reunió casi 9.000 firmas en Change.org tras su cameo en Vengadores: Doomsday."
     },
     {
       "id": "50358a7163",
@@ -343,9 +440,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T13:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Según Reuters, al menos 14 exfuncionarios, donantes o aliados de Trump buscan negocios petroleros en Venezuela, varios fuera de licitaciones. Los ingresos del crudo se manejan con poca transparencia."
+    },
+    {
+      "id": "e67b4ee457",
+      "titulo": "¿Por qué cae hoy la acción de IonQ?",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ionq-93CH-3976666",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T11:58:50-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "IonQ baja cerca de 3,4% por toma de utilidades tras subir 15% en dos sesiones, pese a su ingreso al S&P MidCap 400 el 4 de enero. Pesan su alta valoración y la falta de proyecciones para 2027."
     },
     {
       "id": "aa17f816c2",
@@ -356,7 +466,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T14:00:10-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
@@ -369,100 +479,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T14:00:54-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Un exdesarrollador de Rockstar contó que el equipo original trabajó en un GTA cancelado ambientado en Miami, con vista isométrica, que se detuvo al cerrar el estudio de Dundee."
-    },
-    {
-      "id": "0bdb2bd8a7",
-      "titulo": "¿Por qué caen hoy las acciones de GE Aerospace?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-ge-aerospace-93CH-3976658",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T11:46:35-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "GE Aerospace cae cerca de 2,4% en un mercado débil tras las actas de la Fed, que no descartan alzas de tasas en 2027. Un contrato militar de US$169,9 millones no compensó la presión."
-    },
-    {
-      "id": "e67b4ee457",
-      "titulo": "¿Por qué cae hoy la acción de IonQ?",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-ionq-93CH-3976666",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T11:58:50-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "IonQ baja cerca de 3,4% por toma de utilidades tras subir 15% en dos sesiones, pese a su ingreso al S&P MidCap 400 el 4 de enero. Pesan su alta valoración y la falta de proyecciones para 2027."
-    },
-    {
-      "id": "22ad1bd1ff",
-      "titulo": "Robert Eggers confiesa que un clásico de Disney le inspiró con su versión de 'Nosferatu'. \"A mi hijo le encanta y la he visto muchísimas veces\"",
-      "bajada": "Cualquier persona que tenga un mínimo de contacto con el cine de Robert Eggers podría pensar al aplicar un mínimo de lógica que su obra está en las antípodas de la filmografía de la factoría Disney…",
-      "url": "https://www.espinof.com/directores-y-guionistas/robert-eggers-confiesa-que-clasico-disney-le-inspiro-su-version-nosferatu-a-mi-hijo-le-encanta-he-visto-muchisimas-veces",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-31T14:00:54-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Eggers dijo que copió de Vaiana la mezcla de sonido, con música suave que sube en las escenas dramáticas, y que su hijo le hizo ver esa película muchas veces."
-    },
-    {
-      "id": "d6da006a72",
-      "titulo": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
-      "bajada": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés…",
-      "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T13:00:49-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Un estudio de TESELA halla que Galicia y Asturias reúnen los 45 nudos eléctricos aptos para centros de datos, mientras Madrid y Aragón casi no tienen capacidad libre."
-    },
-    {
-      "id": "f8e60ca39b",
-      "titulo": "La acción que nadie esperaba acaba de protagonizar el mayor rally de Wall Street en 2026",
-      "bajada": "Las acciones de Moderna subieron un 781% en 2026, el mejor desempeño en el S&P 500. Mira lo que hicieron los ganadores anteriores al año siguiente. El post La acción que nadie esperaba acaba de…",
-      "url": "https://es.beincrypto.com/moderna-accion-mejor-ganador-sp-500/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T13:10:27-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "2974171277",
-      "titulo": "El director de Kingdom Come ha creado un mundo abierto descomunal en solo tres semanas al que califica un \"AI Slop\", pero está entusiasmado",
-      "bajada": "Daniel Vávra parece haber encontrado una nueva forma de pasar el tiempo después de haber ejercido de director en la saga Kingdom Come: Deliverance . El creativo checo se ha puesto manos a la obra…",
-      "url": "https://www.vidaextra.com/rpg/director-kingdom-come-ha-creado-mundo-abierto-descomunal-solo-tres-semanas-al-que-califica-ai-slop-esta-entusiasmado",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T13:27:12-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Daniel Vávra creó en tres semanas, solo y con Claude y Unreal Engine 5, un prototipo de mundo abierto de 64 km² en Inglaterra. Admite que no es una obra terminada."
-    },
-    {
-      "id": "2c86218459",
-      "titulo": "Si juegas en PC, ya puedes descargar gratis y quedarte para siempre el nuevo regalo de Epic Games. Sólo tienes unas horas para hacerte con Payday 3",
-      "bajada": "Ya está aquí el último juego gratis de 2026 . Epic Games, que ha estado repartiendo títulos a los usuarios de PC con su popular iniciativa navideña, ha actualizado su tienda digital para ofrecer un…",
-      "url": "https://www.3djuegos.com/juegos/payday-3/noticias/juegas-pc-puedes-descargar-gratis-quedarte-para-siempre-nuevo-regalo-epic-games-solo-tienes-unas-horas-para-hacerte-payday-3",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T13:30:50-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Epic Games Store regala Payday 3 en PC hasta el 1 de enero de 2027 a las 17:00 (hora de España). Después vuelve a costar 28,49 euros."
     },
     {
       "id": "3f961098a7",
@@ -475,7 +494,46 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-31T06:00:52-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Los hermanos Russo grabaron un comentario para Vengadores: Doomsday que se oirá en salas con la app TheaterEars. Es la primera vez que Marvel ofrece comentarios de directores en cines."
+    },
+    {
+      "id": "2974171277",
+      "titulo": "El director de Kingdom Come ha creado un mundo abierto descomunal en solo tres semanas al que califica un \"AI Slop\", pero está entusiasmado",
+      "bajada": "Daniel Vávra parece haber encontrado una nueva forma de pasar el tiempo después de haber ejercido de director en la saga Kingdom Come: Deliverance . El creativo checo se ha puesto manos a la obra…",
+      "url": "https://www.vidaextra.com/rpg/director-kingdom-come-ha-creado-mundo-abierto-descomunal-solo-tres-semanas-al-que-califica-ai-slop-esta-entusiasmado",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T13:27:12-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Daniel Vávra creó en tres semanas, solo y con Claude y Unreal Engine 5, un prototipo de mundo abierto de 64 km² en Inglaterra. Admite que no es una obra terminada."
+    },
+    {
+      "id": "22ad1bd1ff",
+      "titulo": "Robert Eggers confiesa que un clásico de Disney le inspiró con su versión de 'Nosferatu'. \"A mi hijo le encanta y la he visto muchísimas veces\"",
+      "bajada": "Cualquier persona que tenga un mínimo de contacto con el cine de Robert Eggers podría pensar al aplicar un mínimo de lógica que su obra está en las antípodas de la filmografía de la factoría Disney…",
+      "url": "https://www.espinof.com/directores-y-guionistas/robert-eggers-confiesa-que-clasico-disney-le-inspiro-su-version-nosferatu-a-mi-hijo-le-encanta-he-visto-muchisimas-veces",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-31T14:00:54-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Eggers dijo que copió de Vaiana la mezcla de sonido, con música suave que sube en las escenas dramáticas, y que su hijo le hizo ver esa película muchas veces."
+    },
+    {
+      "id": "f8e60ca39b",
+      "titulo": "La acción que nadie esperaba acaba de protagonizar el mayor rally de Wall Street en 2026",
+      "bajada": "Las acciones de Moderna subieron un 781% en 2026, el mejor desempeño en el S&P 500. Mira lo que hicieron los ganadores anteriores al año siguiente. El post La acción que nadie esperaba acaba de…",
+      "url": "https://es.beincrypto.com/moderna-accion-mejor-ganador-sp-500/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-31T13:10:27-03:00",
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -488,20 +546,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T12:04:01-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8ea4b04f71",
-      "titulo": "El detalle de 'Obsession' en el que no me había fijado y que hace que la película sea aún más terrorífica",
-      "bajada": "Con 'Obsession' en la carrera de los Óscar e Inde Navarrete convertida en una estrella, es el momento de preguntarnos los detalles de la película. Como, por ejemplo, ¿cómo se hizo esta Polaroid?…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239568/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-31T12:30:00-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -514,9 +559,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T10:30:49-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El jefe de IA de Microsoft prevé avances en medicina y automatización, pero advierte de IA que se automejora y ciberataques. Propone un impuesto a los tokens y cooperar con China en seguridad."
+    },
+    {
+      "id": "e6390cc1ee",
+      "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+      "bajada": "El combustible se encarece un 0,09% tras doce semanas de descensos, mientras que el diésel vuelve a bajar un 0,64% y acumula ocho caídas consecutivas",
+      "url": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T09:14:14-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "cd4a2bd248",
@@ -527,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T10:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
     },
@@ -540,7 +598,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T11:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Siete propuestas técnicas de Bitcoin siguen sin consolidarse a fin de 2026, como bóvedas contra robo de claves y mejoras de privacidad. OP_CAT sigue deshabilitada."
     },
@@ -553,20 +611,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T09:06:15-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e6390cc1ee",
-      "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-      "bajada": "El combustible se encarece un 0,09% tras doce semanas de descensos, mientras que el diésel vuelve a bajar un 0,64% y acumula ocho caídas consecutivas",
-      "url": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T09:14:14-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -579,22 +624,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T10:39:22-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Bitcoin ronda los USD 51.000, pero cerraría 2026 con una caída cercana al 42%. Para evitar el segundo año en rojo tendría que superar los USD 87.508 de fines de 2025."
-    },
-    {
-      "id": "40a7c3f7d5",
-      "titulo": "Gobierno pidió a Anglo American que primeros pagos a agricultores sean en enero",
-      "bajada": "El ministro de Minería, Daniel Mas, afirmó este jueves que el Ejecutivo le pidió a la empresa Anglo American que en enero se produzcan los primeros pagos de compensaciones para agricultores…",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-pidio-a-anglo-american-que-primeros-pagos-a-agricultores-sean/2026-12-31/112258.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T11:22:58-03:00",
       "puntaje": 44,
       "destacada": false,
-      "resumen": "El Gobierno pidió que los primeros pagos a agricultores afectados por los derrames de Los Bronces sean en enero. La minera ofreció un fondo de US$100 millones, que ella y los afectados diseñarán."
+      "resumen": "Bitcoin ronda los USD 51.000, pero cerraría 2026 con una caída cercana al 42%. Para evitar el segundo año en rojo tendría que superar los USD 87.508 de fines de 2025."
     },
     {
       "id": "cecb59ddcb",
@@ -605,7 +637,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T08:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "España presentó ante EuroHPC su candidatura a una gigafactoría de IA, con Móra la Nova como sede propuesta y Madrid sujeta a los socios. La UE solo prevé adjudicar tres proyectos de ese tamaño."
     },
@@ -618,7 +650,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T08:35:54-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -631,22 +663,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T05:29:00-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
-    },
-    {
-      "id": "209d658610",
-      "titulo": "¿Quiénes son los latinoamericanos más ricos al cierre de 2026? De Carlos Slim a Marcos Galperin, el top 20",
-      "bajada": "El empresario mexicano acumula un patrimonio de US$121.100 millones, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes en el listado.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/quienes-son-los-latinoamericanos-mas-millonarios-al-finalizar-2026-de-slim-a-galperin-el-top-20/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T10:00:00-03:00",
       "puntaje": 38,
       "destacada": false,
-      "resumen": "Carlos Slim encabeza el top 20 de latinoamericanos más ricos al cierre de 2026, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes."
+      "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
     },
     {
       "id": "4b53ab0893",
@@ -660,19 +679,6 @@
       "puntaje": 37,
       "destacada": false,
       "resumen": "La NSA y otras agencias de EE. UU. piden acelerar la migración a criptografía poscuántica y señalan algoritmos como DSA, P-256 y Ed25519 como prioritarios a reemplazar."
-    },
-    {
-      "id": "5118d4e7ce",
-      "titulo": "EEUU urge a las empresas a acelerar la actualización de sus sistemas de cifrado",
-      "bajada": "La última advertencia de la Agencia de Seguridad Nacional refleja la creciente preocupación ante la posibilidad de que la IA logre vulnerar la tecnología que sustenta la seguridad de internet.",
-      "url": "http://www.df.cl/internacional/ft/eeuu-urge-a-las-empresas-a-acelerar-la-actualizacion-de-sus-sistemas-de",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T08:38:25-03:00",
-      "puntaje": 35,
-      "destacada": false,
-      "resumen": "La NSA pidió migrar a criptografía poscuántica por el temor de que la IA pueda romper el cifrado actual. Publicó una lista de sistemas vulnerables; la mayor preocupación es la infraestructura crítica."
     }
   ]
 }
