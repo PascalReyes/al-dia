@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-30T20:21:57-03:00",
+  "actualizado": "2026-12-30T21:21:40-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -18,7 +18,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-30T01:58:22-03:00",
-      "puntaje": 94,
+      "puntaje": 90,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "84400f750b",
+      "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+      "bajada": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
+      "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "DW Español",
+        "France 24",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-30T00:14:55-03:00",
+      "puntaje": 83,
       "destacada": true,
       "resumen": ""
     },
@@ -34,37 +51,65 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-30T10:05:42-03:00",
-      "puntaje": 80,
+      "puntaje": 77,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "d8c7e453ad",
-      "titulo": "Anglo American anuncia fondo de US$100 millones para los afectados por el derrame de Los Bronces",
-      "bajada": "El fondo de la minera apunta a quienes se han visto directamente afectados por los vertidos, incluidos agricultores, empresas y particulares.",
-      "url": "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/",
+      "id": "6187d8df0e",
+      "titulo": "Kast designó a Cristián Loewe como su tercer subsecretario general de Gobierno",
+      "bajada": "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la…",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-designo-a-cristian-loewe-como-su-tercer-subsecretario-general-de/2026-12-30/130329.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-30T13:03:29-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": "Loewe, abogado que dirigía la División de Coordinación Interministerial de Interior, asumirá el 4 de enero. Reemplaza a Gonzalo Arenas, quien pasó a ser ministro Segegob el 9 de diciembre."
+    },
+    {
+      "id": "c8df97a5bd",
+      "titulo": "¿Podrá EE. UU. imponer un tutelaje en Cuba como hizo en Venezuela?",
+      "bajada": "Estados Unidos comenzó el 2026 con un ataque contra Venezuela y lo terminó con una agresión a Cuba, después de que la Administración Trump insistiera en la necesidad de una transición política en…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-podr%C3%A1-ee-uu-imponer-un-tutelaje-en-cuba-como-hizo-en-venezuela",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-29T22:41:22-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6a022bd6a5",
+      "titulo": "Desempleo baja del 10% en trimestre septiembre-noviembre, pero desocupados se mantienen sobre el millón",
+      "bajada": "De acuerdo al INE, si bien los desocupados bajaron se mantienen sobre el millón de personas. Asimismo, después de cuatro meses el empleo volvió a crecer: en un año se crearon 32.472 puestos de…",
+      "url": "https://www.latercera.com/pulso/noticia/desempleo-baja-del-10-en-trimestre-septiembre-noviembre-pero-desocupados-se-mantienen-sobre-el-millon/",
       "fuente": "La Tercera",
       "otras_fuentes": [
         "Diario Financiero"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-30T11:44:19-03:00",
-      "puntaje": 71,
+      "publicado": "2026-12-30T09:09:17-03:00",
+      "puntaje": 72,
       "destacada": true,
-      "resumen": "Anglo American creó un fondo de US$100 millones para afectados por el derrame de Los Bronces. Sería una primera fase; según el Gobierno, los pagos parten en enero con agricultores."
+      "resumen": "La desocupación del trimestre sept.-nov. bajó a 9,7%, aunque está 1,3 puntos sobre un año atrás y hay más de un millón de desocupados. El empleo creció tras cuatro meses de caídas."
     },
     {
-      "id": "84400f750b",
-      "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
-      "bajada": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
-      "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T00:14:55-03:00",
-      "puntaje": 70,
+      "id": "b3c90c31d3",
+      "titulo": "Bassaletti acusa aprovechamiento político por crisis del Mapocho: “En cuatro años de Boric no vimos a los medioambientalistas”",
+      "bajada": "Además, el parlamentario puso en duda que la lesión de una manifestante haya sido provocada por una esquirla de un arma de Carabineros y descartó respaldar una eventual declaración de zona de…",
+      "url": "https://www.latercera.com/politica/noticia/bassaletti-acusa-aprovechamiento-politico-por-crisis-del-mapocho-en-cuatro-anos-de-boric-no-vimos-a-los-medioambientalistas/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-30T11:27:35-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -80,8 +125,194 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-30T06:30:43-03:00",
-      "puntaje": 69,
+      "puntaje": 66,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6d30ea2a7e",
+      "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
+      "bajada": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
+      "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-30T21:12:17-03:00",
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "07c28049bd",
+      "titulo": "El dólar registra su mayor subida anual desde 2021 y por primera vez termina el año sobre los $1.000",
+      "bajada": "El dólar en la última jornada hábil del año anotó cuatro jornadas consecutivas al alza. En la semana, el tipo de cambio subió por segunda vez consecutiva y en el mes bajó luego de seis seguidos con…",
+      "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-30-de-diciembre-de-2026/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T15:05:26-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "418730deb8",
+      "titulo": "Integrante del comité de expertos por Los Bronces: “Ha llamado la atención que una empresa de esta envergadura se haya visto tan limitada”",
+      "bajada": "\"Los expertos convocados son muy competentes\", dice Emilio Castillo, académico de la Universidad de Chile que integra el comité de expertos que está apoyando la crisis de Los Bronces. \"La prioridad…",
+      "url": "https://www.latercera.com/pulso/noticia/integrante-del-comite-de-expertos-por-los-bronces-ha-llamado-la-atencion-que-una-empresa-de-esta-envergadura-se-haya-visto-tan-limitada/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T20:39:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7c4f880dad",
+      "titulo": "Supermercados refuerzan controles de inocuidad por contingencia en río Mapocho y buscan abastecimiento en otras regiones",
+      "bajada": "Ante la contaminación del río Mapocho, las principales cadenas de supermercados reforzaron sus controles de inocuidad, muestreos y trazabilidad de agua para hortalizas sensibles como lechugas y…",
+      "url": "https://www.latercera.com/pulso/noticia/supermercados-refuerzan-controles-de-inocuidad-por-contingencia-en-rio-mapocho-y-buscan-abastecimiento-en-otras-regiones/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T20:40:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "f13448e72d",
+      "titulo": "Cochilco: Producción de cobre muestra tercer alza mensual consecutiva en noviembre",
+      "bajada": "El ministro de Minería, Daniel Mas, sostuvo que \"el balance acumulado refleja los desafíos productivos que han enfrentado grandes faenas durante el año, el desempeño de algunas operaciones como Los…",
+      "url": "https://www.latercera.com/pulso/noticia/cochilco-produccion-de-cobre-muestra-tercer-alza-mensual-consecutiva-en-noviembre/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-30T20:40:00-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "acb2552887",
+      "titulo": "La Casa Blanca contradice al Gobierno chileno sobre las razones para no firmar la declaración del Escudo de las Américas sobre Cuba",
+      "bajada": "Mientras el Ejecutivo defendió la necesidad de marcar distancia de la ofensiva militar, Washington atribuyó la ausencia de la firma chilena a restricciones de tiempo.",
+      "url": "http://www.df.cl/internacional/ft/trump-se-reune-con-aliados-del-escudo-de-las-americas-y-asegura-que-eeuu",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T21:05:35-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d840458420",
+      "titulo": "Diez valores españoles que viven su rally navideño",
+      "bajada": "La Bolsa española avanza tímidamente en diciembre, lejos del ansiado rally navideño. Sin embargo, hay valores que sí están viviendo una escalada que ha elevado sus cotizaciones entre un 11% y un…",
+      "url": "https://www.expansion.com/inversion/2026/12/31/diez-valores-espanoles-viven-rally-navideno.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T21:10:47-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "a59969c158",
+      "titulo": "El mayor goleador del Ibex este 2026 tiene fuerza para subir más del 10%",
+      "bajada": "El Ibex titubea en los últimos minutos de cotización de 2026. Pero hay una compañía que sobresale sobre el resto, con un alza superior al 91% desde el inicio del ejercicio. Cuenta con el apoyo de la…",
+      "url": "https://www.expansion.com/inversion/2026/12/31/mayor-goleador-ibex-2026-fuerza-subir-10.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T21:12:07-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "17c73f7790",
+      "titulo": "[Confidencial] El despliegue de Juan Luis Castro para sobrevivir en el Senado y enfrentar a Letelier",
+      "bajada": "Golpeado por el caso Firmas y distanciado de Paulina Vodanovic, Castro ha bajado el perfil público y se volcó al trabajo político interno en el… Lee la nota completa en Ex-Ante | Las noticias que…",
+      "url": "https://www.ex-ante.cl/politica/lucha-castro-supervivencia-caso-firmas/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-30T19:25:49-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1508dddae1",
+      "titulo": "Tierras raras, la 'cara B' de la geopolítica en Wall Street",
+      "bajada": "Las tierras raras de Wall Street se activan cada vez que aumenta la tensión comercial o geopolítica entre Estados Unidos y China. Leer",
+      "url": "https://www.expansion.com/mercados/2026/12/30/tierras-raras-cara-b-geopolitica-wall-street.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T04:18:58-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "45cabd24a4",
+      "titulo": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
+      "bajada": "Europa cierra en positivo pese al leve retroceso en Wall Street, mientras el petróleo da un respiro con una caída superior al 2%",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "Bloomberg Línea"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T13:49:11-03:00",
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e88ad79b9f",
+      "titulo": "Un modelo de IA detectó en muestras de heces el 90 % de los cánceres colorrectales en un estudio de 2025",
+      "bajada": "Un modelo de la Universidad de Ginebra detectó con IA el 90 % de los cánceres colorrectales en heces. Es un estudio de 2025 y no jubila la colonoscopia. La noticia Un modelo de IA detectó en…",
+      "url": "https://wwwhatsnew.com/2026/12/31/modelo-ia-heces-cancer-colorrectal-estudio-2025-universidad-ginebra/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-30T20:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Un modelo de IA de la U. de Ginebra detectó el 90 % de los cánceres colorrectales a partir de bacterias en heces. Sería solo cribado: falta un ensayo clínico y no reemplaza la colonoscopia."
+    },
+    {
+      "id": "957274aa22",
+      "titulo": "CAF aprueba financiación de hasta 2.400 millones para Venezuela",
+      "bajada": "El país había anunciado previamente que había saldado su deuda con el banco de desarrollo gracias a un préstamo de Qatar y que estaba lista para recibir de nuevo financiamiento.",
+      "url": "https://www.dw.com/es/caf-aprueba-financiación-de-hasta-2-400-millones-para-venezuela/a-80323497?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T19:28:00-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "cd2ae245ef",
+      "titulo": "La ONU capacitó a 130 funcionarios argentinos sobre redes distribuidas",
+      "bajada": "Pagos digitales, identidad y transparencia están entre las áreas en las que los gobiernos podrían explorar nuevas soluciones tecnológicas. La nota La ONU capacitó a 130 funcionarios argentinos sobre…",
+      "url": "https://www.criptonoticias.com/comunidad/onu-capacito-130-funcionarios-argentinos-sobre-redes-distribuidas-blockchain/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-30T20:10:25-03:00",
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -96,190 +327,35 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-30T07:50:24-03:00",
-      "puntaje": 69,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "c4448cd5f6",
-      "titulo": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
-      "bajada": "El Consejo de Seguridad de la ONU se reunió de emergencia tras los ataques de Estados Unidos contra instalaciones en La Habana. Washington acusó a Cuba de almacenar drones con apoyo de Irán…",
-      "url": "https://www.france24.com/es/video/20261230-las-conclusiones-de-la-reuni%C3%B3n-de-emergencia-de-la-onu-tras-ataque-estadounidense-contra-cuba",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T11:49:03-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "17c73f7790",
-      "titulo": "[Confidencial] El despliegue de Juan Luis Castro para sobrevivir en el Senado y enfrentar a Letelier",
-      "bajada": "Golpeado por el caso Firmas y distanciado de Paulina Vodanovic, Castro ha bajado el perfil público y se volcó al trabajo político interno en el… Lee la nota completa en Ex-Ante | Las noticias que…",
-      "url": "https://www.ex-ante.cl/politica/lucha-castro-supervivencia-caso-firmas/",
-      "fuente": "Ex-Ante",
+      "id": "27641fd1cf",
+      "titulo": "Tras 18 años de MCU, Marvel Studios está desarrollando el 'Canon Map': una herramienta que debería haber estado ahí desde el primer momento",
+      "bajada": "Uno podría llegar a pensar que, después de casi veinte años de Universo Cinematográfico de Marvel —recordemos que 'Iron Man' se estrenó en un ya lejanísimo 2008—, Kevin Feige y su equipo de Marvel…",
+      "url": "https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-30T19:25:49-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "categoria": "cine",
+      "publicado": "2026-12-30T20:28:39-03:00",
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "1508dddae1",
-      "titulo": "Tierras raras, la 'cara B' de la geopolítica en Wall Street",
-      "bajada": "Las tierras raras de Wall Street se activan cada vez que aumenta la tensión comercial o geopolítica entre Estados Unidos y China. Leer",
-      "url": "https://www.expansion.com/mercados/2026/12/30/tierras-raras-cara-b-geopolitica-wall-street.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T04:18:58-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "45cabd24a4",
-      "titulo": "El Ibex salva los 19.500 puntos en la penúltima sesión del año a la espera de las actas de la Fed",
-      "bajada": "Europa cierra en positivo pese al leve retroceso en Wall Street, mientras el petróleo da un respiro con una caída superior al 2%",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Bloomberg Línea"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T13:49:11-03:00",
-      "puntaje": 63,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "06072bf53f",
-      "titulo": "Incidente que afectó a plataformas públicas releva el rol de la ciberseguridad y la protección de datos en el Estado",
-      "bajada": "Gobierno Digital enfatizó que no hubo filtración de datos de personas y que continuarán con las pruebas de la plataforma de interoperabilidad según lo previsto.",
-      "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
-      "fuente": "Diario Financiero",
+      "id": "cdead2efee",
+      "titulo": "Stablecoin MXNB del peso mexicano creció 300% en 2026",
+      "bajada": "Las monedas digitales nacionales buscan competir con el dólar, pero todavía necesitan demostrar su utilidad. La nota Stablecoin MXNB del peso mexicano creció 300% en 2026 se publicó primero en…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/stablecoin-mxnb-peso-mexicano-crecio-300-2026/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T19:45:57-03:00",
-      "puntaje": 63,
+      "categoria": "cripto",
+      "publicado": "2026-12-30T19:44:14-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "6a022bd6a5",
-      "titulo": "Desempleo baja del 10% en trimestre septiembre-noviembre, pero desocupados se mantienen sobre el millón",
-      "bajada": "De acuerdo al INE, si bien los desocupados bajaron se mantienen sobre el millón de personas. Asimismo, después de cuatro meses el empleo volvió a crecer: en un año se crearon 32.472 puestos de…",
-      "url": "https://www.latercera.com/pulso/noticia/desempleo-baja-del-10-en-trimestre-septiembre-noviembre-pero-desocupados-se-mantienen-sobre-el-millon/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T09:09:17-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "fc543df5ec",
-      "titulo": "Gobierno de Trump vuele a aprobar la minera de Luksic en Minnesota",
-      "bajada": "En 2019, en la primera administración de Donald Trump, Twin Metals Minnesota LLC -propiedad de Antofagasta Minerals- fue autorizada para iniciar un proyecto de cobre, níquel y cobalto junto a…",
-      "url": "https://www.cooperativa.cl/noticias/economia/sectores-productivos/mineria/gobierno-de-trump-vuele-a-aprobar-la-minera-de-luksic-en-minnesota/2026-12-30/191647.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T19:16:47-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e88ad79b9f",
-      "titulo": "Un modelo de IA detectó en muestras de heces el 90 % de los cánceres colorrectales en un estudio de 2025",
-      "bajada": "Un modelo de la Universidad de Ginebra detectó con IA el 90 % de los cánceres colorrectales en heces. Es un estudio de 2025 y no jubila la colonoscopia. La noticia Un modelo de IA detectó en…",
-      "url": "https://wwwhatsnew.com/2026/12/31/modelo-ia-heces-cancer-colorrectal-estudio-2025-universidad-ginebra/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-30T20:00:00-03:00",
-      "puntaje": 62,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b01a01bf58",
-      "titulo": "Ministro Schalper destaca desempleo bajo el 10%: “Tenemos una buena noticia”",
-      "bajada": "El ministro del Trabajo, Diego Schalper, estimó que las medidas del Ejecutivo estarían dando furtos y resaltó el nuevo plan que está elaborando el gobierno para reducir la desocupación.",
-      "url": "https://www.latercera.com/pulso/noticia/ministro-schalper-por-caida-de-la-tasa-de-desempleo-del-10-tenemos-una-buena-noticia/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-30T09:38:31-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "957274aa22",
-      "titulo": "CAF aprueba financiación de hasta 2.400 millones para Venezuela",
-      "bajada": "El país había anunciado previamente que había saldado su deuda con el banco de desarrollo gracias a un préstamo de Qatar y que estaba lista para recibir de nuevo financiamiento.",
-      "url": "https://www.dw.com/es/caf-aprueba-financiación-de-hasta-2-400-millones-para-venezuela/a-80323497?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T19:28:00-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7bc1abb922",
-      "titulo": "EEUU acapara el 71% de las salidas a Bolsa mundiales",
-      "bajada": "Solo dos OPV en Estados Unidos multiplican por 11 la cuantía europea total. Anthropic y SpaceX disparan el volumen global, pero no logran que la recaudación de 2026 supere la de 2021. Leer",
-      "url": "https://www.expansion.com/empresas/banca/2026/12/30/eeuu-acapara-71-salidas-bolsa-mundiales.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T19:45:36-03:00",
-      "puntaje": 61,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e66cda1ba3",
-      "titulo": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
-      "bajada": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas…",
-      "url": "https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "Espinof"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-30T08:23:58-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a1b243ef5a",
-      "titulo": "Las acciones de Cogent Biosciences caen tras retraso de la FDA en bezuclastinib",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-cogent-biosciences-caen-tras-retraso-de-la-fda-en-bezuclastinib-3976234",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T17:58:36-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "La FDA postergó tres meses, hasta el 30 de marzo de 2027, la decisión sobre bezuclastinib por un programa de riesgos (REMS), no por los datos. La acción cayó cerca de 1,8%."
     },
     {
       "id": "eba23a07af",
@@ -290,37 +366,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-30T19:43:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6187d8df0e",
-      "titulo": "Kast designó a Cristián Loewe como su tercer subsecretario general de Gobierno",
-      "bajada": "El Presidente José Antonio Kast designó este miércoles a Cristián Loewe Valdés como nuevo subsecretario general de Gobierno . El nombramiento fue informado por la Dirección de Prensa de la…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-designo-a-cristian-loewe-como-su-tercer-subsecretario-general-de/2026-12-30/130329.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-30T13:03:29-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Loewe, abogado que dirigía la División de Coordinación Interministerial de Interior, asumirá el 4 de enero. Reemplaza a Gonzalo Arenas, quien pasó a ser ministro Segegob el 9 de diciembre."
-    },
-    {
-      "id": "d1c8e0bcd7",
-      "titulo": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
-      "bajada": "El precio de ZEC se acerca a $1,000 mientras los holders de Zcash rechazan la solicitud de $950,000 de un desarrollador principal. Mira lo que esto significa para el suministro. El post Los holders…",
-      "url": "https://es.beincrypto.com/precio-zec-titulares-zcash-desarrollador-principal/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T18:30:50-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Joyce Carol Oates criticó el físico de Seth Rogen tras ver La invitación. Su madre, Sandy Rogen, salió a defenderlo en redes y Oates respondió con ironía."
     },
     {
       "id": "9a9270fb41",
@@ -333,7 +381,7 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-30T04:16:53-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Valve publicó su recopilatorio de lo mejor de 2026 en Steam. Seis de los 12 juegos con más ingresos son gratuitos, como Counter-Strike 2, Dota 2, PUBG, Apex Legends, Marvel Rivals y Warframe."
     },
@@ -346,35 +394,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T16:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "La Cámara trasladó, por 67 votos a 59, el proyecto de salida voluntaria de migrantes a la Comisión de Seguridad que preside Araya. La oposición lo criticó y se presentó una moción de censura."
     },
     {
-      "id": "8e80137dd0",
-      "titulo": "Cierre de año republicano: militantes comparten asado con llamado a la lealtad con el gobierno",
-      "bajada": "Dirigentes de la colectividad sostuvieron un encuentro de camaradería antes de comenzar 2027. El evento se dio tras semanas turbulentas en la interna, marcadas por la desazón tras el último cambio…",
-      "url": "https://www.latercera.com/politica/noticia/cierre-de-ano-republicano-militantes-comparten-asado-con-llamado-a-la-lealtad-con-el-gobierno/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-30T16:00:00-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Dirigentes republicanos se juntaron en un asado en Vitacura y pidieron respaldar al gobierno de Kast, pese al malestar por el último cambio de gabinete. Aspiran a más cupos en un próximo ajuste."
-    },
-    {
-      "id": "222d9157de",
-      "titulo": "Binance cierra mañana las cuentas de sus clientes en España",
-      "bajada": "El cierre no implica perder los fondos, pero recuperarlos después podría exigir verificaciones adicionales y generar costes para los usuarios. La nota Binance cierra mañana las cuentas de sus…",
-      "url": "https://www.criptonoticias.com/regulacion/binance-cierra-manana-cuentas-clientes-espana/",
-      "fuente": "CriptoNoticias",
+      "id": "d1c8e0bcd7",
+      "titulo": "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
+      "bajada": "El precio de ZEC se acerca a $1,000 mientras los holders de Zcash rechazan la solicitud de $950,000 de un desarrollador principal. Mira lo que esto significa para el suministro. El post Los holders…",
+      "url": "https://es.beincrypto.com/precio-zec-titulares-zcash-desarrollador-principal/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2026-12-30T09:19:57-03:00",
-      "puntaje": 50,
+      "publicado": "2026-12-30T18:30:50-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "Binance cerrará el 31 de diciembre las cuentas de su filial en España por no obtener la licencia MiCA de la UE. Los clientes deben mover sus fondos a otro exchange o a una wallet propia."
+      "resumen": ""
     },
     {
       "id": "569b4da7ea",
@@ -387,22 +422,9 @@
       ],
       "categoria": "gaming",
       "publicado": "2026-12-30T13:54:07-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Sony confirmó los juegos de enero 2027 en PS Plus: Ghost of Yotei Legends, Kena, Tails of Iron 2 y Party Animals. Estarán disponibles desde el 5 de enero hasta el 1 de febrero."
-    },
-    {
-      "id": "e87bda4cb3",
-      "titulo": "Resumen cripto del 30 de diciembre: jornada en verde, Starknet +22 %",
-      "bajada": "🆕 Jornada en verde: 9 de las 10 mayores criptomonedas suben en las últimas 24 horas. Starknet lidera las subidas (+21,56%) y Bitcoin gana un 1,49% hasta 45.648 €.",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-30/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T17:00:19-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Nueve de las diez mayores criptomonedas subieron en 24 horas; Starknet lideró con +21,6%. Bittensor cayó 11,8% tras un exploit de unos US$39 millones que frenó su red."
     },
     {
       "id": "053a80c968",
@@ -413,7 +435,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-30T17:02:52-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Sberbank lanzó en Ethereum RUBS, un token ligado 1:1 al rublo. Puede llevarse a wallets externas, pero el emisor conserva la facultad de congelar saldos y bloquear direcciones."
     },
@@ -426,9 +448,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T13:32:47-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El superintendente del Medio Ambiente admitió que los recortes afectaron la fiscalización de Los Bronces. Ministros del gobierno lo descartaron y apuntaron la responsabilidad a la minera."
     },
     {
       "id": "a39507944a",
@@ -439,7 +461,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-30T15:33:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -452,22 +474,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T17:00:49-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "GSC Game World publicó un teaser que confirma un nuevo DLC de S.T.A.L.K.E.R. 2 para 2027, sin fecha precisa. El video muestra soldados junto a una hoguera en Pripyat y una alusión a Monolith."
-    },
-    {
-      "id": "1a314b2124",
-      "titulo": "Daniel Lansberg-Rodríguez, experto en riesgo político: “Si sacan a Díaz-Canel y meten a quien sea, será suficiente para que Trump y su máquina de narrativas declaren una victoria”",
-      "bajada": "El socio director de Aurora Macro Strategies, con sede en Boston, advierte que la mitología del castrismo se fortalece con la crisis y que Trump, ante la pérdida del Congreso, busca construir su…",
-      "url": "http://www.df.cl/internacional/politica/daniel-lansberg-rodriguez-expert-en-riesgo-politico-si-sacan-a",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T18:56:52-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "El experto de Aurora Macro Strategies plantea que cambiar a Díaz-Canel bastaría para que Trump declare una victoria, pues el mandatario tiene poco poder personal en una Cuba con apagones y escasez."
     },
     {
       "id": "29c7fbbd9b",
@@ -478,9 +487,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T16:00:47-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Corea del Sur cerrará 2026 sin adopciones internacionales aprobadas, salvo una excepción, por primera vez en siete décadas. El Gobierno busca eliminarlas antes de 2029 tras años de irregularidades."
+    },
+    {
+      "id": "1a314b2124",
+      "titulo": "Daniel Lansberg-Rodríguez, experto en riesgo político: “Si sacan a Díaz-Canel y meten a quien sea, será suficiente para que Trump y su máquina de narrativas declaren una victoria”",
+      "bajada": "El socio director de Aurora Macro Strategies, con sede en Boston, advierte que la mitología del castrismo se fortalece con la crisis y que Trump, ante la pérdida del Congreso, busca construir su…",
+      "url": "http://www.df.cl/internacional/politica/daniel-lansberg-rodriguez-expert-en-riesgo-politico-si-sacan-a",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T18:56:52-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "El experto de Aurora Macro Strategies plantea que cambiar a Díaz-Canel bastaría para que Trump declare una victoria, pues el mandatario tiene poco poder personal en una Cuba con apagones y escasez."
+    },
+    {
+      "id": "9fc1175550",
+      "titulo": "Milei abre un negocio eléctrico con contratos en dólares que podrían superar los US$5.000 millones",
+      "bajada": "El Gobierno lanzó una convocatoria nacional e internacional para incorporar 2.500 MW de potencia al sistema eléctrico argentino. Las empresas tendrán contratos de hasta 15 años y podrán utilizar sus…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-abre-un-negocio-electrico-con-contratos-en-dolares-que-podrian-superar-los-us5000-millones/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-30T14:13:38-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "Argentina convocó a sumar 2.500 MW al sistema eléctrico con contratos en dólares de hasta 15 años, por unos US$5.378 millones como máximo. Las ofertas se reciben hasta el 8 de abril de 2027."
     },
     {
       "id": "cf54403071",
@@ -491,7 +526,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T15:30:54-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "ENGIE ganó un contrato de más de 88 millones de euros para suministrar 950 GWh en tres años a TMB, Metro Bilbao y los tranvías de Zaragoza, Murcia y Parla. Barcelona concentra el 73% del consumo."
     },
@@ -504,7 +539,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T15:30:54-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La frase de Schopenhauer, publicada en 1851 en Parerga y paralipómena, plantea que con los años la experiencia permite entender mejor el sentido de las decisiones y errores de la juventud."
     },
@@ -517,61 +552,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T15:40:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Asus detectó una falla grave en los drivers del touchpad de 239 portátiles antiguos y no la corregirá. Ofrece una utilidad que borra los archivos afectados, aunque puede dejar inútil el touchpad."
     },
     {
-      "id": "2585e6d4d0",
-      "titulo": "El estreno de 'Las nuevas desventuras de Cliff Booth' en Netflix ha arreglado una de sus chapuzas de IA generativa más flagrantes",
-      "bajada": "Cuando 'Las nuevas desventuras de Cliff Booth' , el spin off de la 'Érase una vez en... Hollywood' de Quentin Tarantino, tuvo su estreno limitado en cines, no fueron pocas las voces que se alzaron…",
-      "url": "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
+      "id": "751214d37c",
+      "titulo": "El error histórico del cameo de Margot Robbie en 'Las nuevas desventuras de Cliff Booth' que Quentin Tarantino no quiso corregir",
+      "bajada": "La aparición de Margot Robbie como Sharon Tate en 'Las nuevas desventuras de Cliff Booth' incluye un anacronismo muy concreto : un anuncio televisivo de cigarrillos en 1977. David Fincher detectó el…",
+      "url": "https://www.espinof.com/actores-y-actrices/error-historico-cameo-margot-robbie-nuevas-desventuras-cliff-booth-que-tarantino-no-quiso-corregir-no-me-importa",
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-29T20:44:46-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "En la versión de Netflix de la película de Cliff Booth se corrigió la escena de la carreta con IA generativa, quitando a dos vaqueros mal ubicados. Fincher admitió usar IA para corregir errores."
-    },
-    {
-      "id": "15fb0fe627",
-      "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-      "bajada": "Hacienda estrena una estadística que permite conocer por primera vez de forma homogénea cuántas personas trabajan en las Administraciones y empresas públicas",
-      "url": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T14:09:42-03:00",
-      "puntaje": 46,
+      "publicado": "2026-12-30T16:00:47-03:00",
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "9fc1175550",
-      "titulo": "Milei abre un negocio eléctrico con contratos en dólares que podrían superar los US$5.000 millones",
-      "bajada": "El Gobierno lanzó una convocatoria nacional e internacional para incorporar 2.500 MW de potencia al sistema eléctrico argentino. Las empresas tendrán contratos de hasta 15 años y podrán utilizar sus…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-abre-un-negocio-electrico-con-contratos-en-dolares-que-podrian-superar-los-us5000-millones/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-30T14:13:38-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c3e1e6e5d9",
-      "titulo": "Está a punto de desaparecer de HBO Max una de las mejores películas de aventura y ciencia ficción que existen",
-      "bajada": "Una preciosa historia dirigida por Brad Bird que nos enamoró en 1999 y que merece la pena verla cada año",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239401/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T16:00:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "El gigante de hierro (1999), de Brad Bird, sale de HBO Max el 17 de enero. La cinta sobre un niño que se hace amigo de un robot gigante hoy es mucho más valorada que en su estreno."
     },
     {
       "id": "a41faaa5fe",
@@ -582,7 +578,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-30T14:30:49-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Un simulador catalán estima que un parque solar de 20 MW podría dejar a Saldes, con menos de 300 vecinos, entre 800.000 y 2 millones de euros en impuestos durante su vida útil."
     },
@@ -595,7 +591,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T15:30:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Smartest Country, juego de navegador de cultura general donde países compiten en un ránking, superó los 14 millones de partidas desde su estreno el 18 de diciembre. Es solo entretención."
     },
@@ -608,22 +604,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-30T15:30:54-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "SEGA lanzó Segagaga en Japón el 29 de marzo de 2001, días antes del fin de Dreamcast. Es un RPG satírico donde se debe salvar a la compañía de una parodia de Sony."
-    },
-    {
-      "id": "5a58f54747",
-      "titulo": "\"Una película de las que te hace pensar después de verla\": El nuevo 'thriller' español ha dominado el top 10 de Netflix global durante semanas",
-      "bajada": "El contenido navideño está desapareciendo poco a poco de las listas de la plataforma y deja paso a los 'thrillers'. Pero este se encuentra a medio camino",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239384/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-30T15:00:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "El thriller español de Oriol Paulo lleva semanas liderando el top de cine no angloparlante de Netflix. Parte con una confesión de asesinato en Nochebuena."
     },
     {
       "id": "5d4c3ad257",
@@ -634,22 +617,35 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T12:13:48-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "España presenta su candidatura a una gigafactoría de IA de la UE, con Móra la Nova (Tarragona) como única sede confirmada. Prevé movilizar hasta 5.000 millones de euros; ofertas desde el 7 de enero."
     },
     {
-      "id": "89a0148709",
-      "titulo": "'Ink', de Danny Boyle, cuando el sensacionalismo prendió la mecha: \"Este es el comienzo del 'clickbait\"",
-      "bajada": "El director cuenta cómo 'The Sun' se convirtió en \"una auténtica caja de caudales. Una máquina de imprimir dinero\". \"Quería mostrar aquello como el comienzo de un reguero de pólvora que nos ha…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237032/",
+      "id": "f0f281cd38",
+      "titulo": "'Vengadores: Doomsday' esconde un detalle en la armadura de Doctor Doom que la película de Marvel no explica: \"Era muy importante por la historia\"",
+      "bajada": "' Vengadores: Doomsday ' ha presentado a Victor Von Doom como un villano marcado por una tragedia familiar que ayuda a explicar su transformación y su obsesión por el poder. Sin embargo, todavía…",
+      "url": "https://www.espinof.com/estrenos/vengadores-doomsday-esconde-detalle-armadura-doctor-doom-que-pelicula-marvel-no-explica-era-muy-importante-historia",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-30T13:30:52-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "d682c46b9b",
+      "titulo": "\"No hay niños malos, solo niños que no se han cruzado en mi camino\": el cine español se estrena en 2027 con una comedia familiar, 'Vaya tropa'",
+      "bajada": "La película está dirigida por todo un especialista del género, Curro Velázquez, y llega a salas el primer día del año",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239358/",
       "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-30T14:00:00-03:00",
-      "puntaje": 42,
+      "publicado": "2026-12-30T13:00:00-03:00",
+      "puntaje": 38,
       "destacada": false,
-      "resumen": "Danny Boyle estrena Ink el 1 de enero de 2027, sobre el nacimiento del tabloide The Sun, al que presenta como origen del clickbait. Dice que el periodismo, pilar social, hoy se tambalea."
+      "resumen": ""
     },
     {
       "id": "f32f50b091",
@@ -660,7 +656,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T08:07:25-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Wang, jefe de IA de Meta, dijo ante fundadores de startups que la IA superará a los humanos creando empresas, según una grabación del NYT. Pidió disculpas por el tono y alegó descontexto."
     },
@@ -673,7 +669,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T06:00:00-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "Detuvieron en Barcelona a un joven chino de 21 años por el ciberataque a la DGT, que habría usado una IA ofensiva. Las matriculaciones siguen solo parcialmente reactivadas."
     },
@@ -686,7 +682,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-30T08:00:00-03:00",
-      "puntaje": 27,
+      "puntaje": 26,
       "destacada": false,
       "resumen": "El comité de Energía y Comercio de la Cámara de EE. UU. citó para el 9 de febrero de 2027 a los líderes de Anthropic, Google, Meta, OpenAI y SpaceX para hablar de IA, con miras a legislar."
     }
