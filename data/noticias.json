@@ -1,27 +1,44 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-31T14:22:04-03:00",
+  "actualizado": "2026-12-31T15:21:37-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "8f5d1b227a",
-      "titulo": "¿Ha vuelto el comercio de aranceles sobre el cobre? Hay un factor que lo impide",
-      "bajada": "Al cobre le quedaba un día de trading para evitar su primer año de pérdidas desde 2022. Entonces, el presidente Donald Trump firmó un arancel del 15% sobre el cobre refinado importado, y los futuros…",
-      "url": "https://es.beincrypto.com/precio-del-cobre-arancel-cobre-rafinado-trump/",
-      "fuente": "BeInCrypto",
+      "id": "e6dd14ff83",
+      "titulo": "Trump firma arancel de 15% al cobre refinado, una medida sensible para Chile, y el precio se dispara",
+      "bajada": "La tasa regirá desde el 1 de enero de 2027 y subirá a 30% en 2028, según la Casa Blanca. Chile es el mayor productor mundial del metal rojo, que es también su principal producto de exportación…",
+      "url": "https://www.latercera.com/pulso/noticia/trump-firma-arancel-de-15-al-cobre-refinado-una-medida-sensible-para-chile/",
+      "fuente": "La Tercera",
       "otras_fuentes": [
+        "El País",
         "Cooperativa",
         "DW Español",
         "Diario Financiero",
-        "La Tercera",
+        "BeInCrypto",
         "Ex-Ante"
       ],
       "categoria": "economia_chile",
-      "publicado": "2026-12-31T03:00:00-03:00",
-      "puntaje": 94,
+      "publicado": "2026-12-31T07:39:25-03:00",
+      "puntaje": 95,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "616194d73b",
+      "titulo": "La Fed y las dudas sobre la IA golpean a Wall Street y el S&P 500 cae en la penúltima sesión de 2026",
+      "bajada": "Las actas de la Fed revelaron que casi todos sus funcionarios prevén nuevas alzas de tasas, mientras las dudas sobre la inteligencia artificial profundizaron las pérdidas de las tecnológicas.",
+      "url": "https://www.bloomberglinea.com/mercados/sp-500-intenta-recuperarse-tras-dos-dias-de-caidas-a-la-espera-de-las-actas-de-la-fed/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [
+        "Cinco Días",
+        "BeInCrypto"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-30T18:02:49-03:00",
+      "puntaje": 76,
+      "destacada": true,
+      "resumen": "El S&P 500 cayó cerca de 0,8% tras actas de la Fed que mostraron respaldo a nuevas alzas de tasas y dudas sobre la IA que golpearon a Nvidia, Meta y Alphabet."
     },
     {
       "id": "8fddb55809",
@@ -34,7 +51,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-30T22:29:44-03:00",
-      "puntaje": 75,
+      "puntaje": 72,
       "destacada": true,
       "resumen": "Diputados oficialistas de la comisión respaldan al embajador Ergas tras críticas por sus elogios a Trump; dicen que su salida depende solo del Presidente Kast."
     },
@@ -49,22 +66,46 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T12:07:47-03:00",
-      "puntaje": 72,
+      "puntaje": 69,
       "destacada": true,
       "resumen": "Minería y manufactura cayeron en noviembre, por lo que economistas no esperan un repunte del Imacec, con proyecciones entre -0,3% y +0,7%. Hasta octubre, la actividad acumulaba una caída de 0,6%."
     },
     {
-      "id": "2f6dd594ea",
-      "titulo": "Superintendente del Medio Ambiente fue lobbista de Collahuasi, minera en la que Anglo American tiene el 44% de la propiedad",
-      "bajada": "Emanuel Ibarra encabeza la investigación por los derrames de Los Bronces. Pero, antes de liderar la Superintendencia de Medio Ambiente hizo lobby para Collahuasi, minera… Lee la nota completa en…",
-      "url": "https://www.ex-ante.cl/negocios/superintendente-los-bronces-anglo/",
+      "id": "681e822116",
+      "titulo": "Caso de estudiante herida: FA-PC vuelve a acusar sin fundamento a Carabineros",
+      "bajada": "La difusión de registros audiovisuales que muestran a María Fernanda León en medio de la instalación de una barricada y una posterior explosión en el… Lee la nota completa en Ex-Ante | Las noticias…",
+      "url": "https://www.ex-ante.cl/politica/fa-pc-acusar-fundamento-carabineros/",
       "fuente": "Ex-Ante",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T14:09:20-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0e995836a2",
+      "titulo": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
+      "bajada": "Un revolucionario sistema de filtración permite que el agua de la cocina y los baños pueda ser reutilizada sin riesgo sanitario para la irrigación de plantas y cultivos.",
+      "url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T14:59:52-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "21ecff643d",
+      "titulo": "El millonario deal que negocia The Fresh Market, la cadena de Cencosud en EEUU",
+      "bajada": "En diciembre de 2024, TFM abrió una tienda en Boston que dejó en noviembre del año siguiente. Hoy busca un nuevo operador para ese local.",
+      "url": "http://www.df.cl/df-mas/coffee-break/la-licencia-de-alcohol-que-complica-un-deal-de-the-fresh-market-por-us-25",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-30T21:53:45-03:00",
-      "puntaje": 69,
+      "publicado": "2026-12-31T15:12:05-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -79,36 +120,62 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T09:18:00-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1378b46b32",
-      "titulo": "Las reacciones del sector minero local a aranceles de Trump: \"mala noticia\", pero su impacto concreto \"está por verse\"",
-      "bajada": "Si bien reconocen que afecta directamente a las exportaciones, el Consejo Minero advierte que \"mientras los aranceles no sean más altos para Chile que para otros países exportadores de cátodos y la…",
-      "url": "http://www.df.cl/empresas/mineria/las-reacciones-del-sector-minero-local-a-aranceles-de-trump-mala",
-      "fuente": "Diario Financiero",
+      "id": "914823bc8a",
+      "titulo": "El año de 'La bola negra': Las 10 películas españolas más taquilleras de 2026",
+      "bajada": "El cine español tiene motivos de sobra para celebrar el cierre de 2026. La industria ha firmado uno de sus mejores años comerciales de la última década , con unas cifras que hacía tiempo que no se…",
+      "url": "https://www.espinof.com/cine-espanol/ano-bola-negra-10-peliculas-espanolas-taquilleras-2026",
+      "fuente": "Espinof",
       "otras_fuentes": [
-        "La Tercera"
+        "SensaCine"
       ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T11:25:06-03:00",
-      "puntaje": 67,
+      "categoria": "cine",
+      "publicado": "2026-12-31T10:30:19-03:00",
+      "puntaje": 63,
       "destacada": true,
-      "resumen": "EE.UU. aplicará un arancel de 15% al cobre refinado desde enero de 2027 y 30% en 2028. El Consejo Minero dice que el impacto está por verse; Chile aporta 46% de esas importaciones."
+      "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
     },
     {
-      "id": "681e822116",
-      "titulo": "Caso de estudiante herida: FA-PC vuelve a acusar sin fundamento a Carabineros",
-      "bajada": "La difusión de registros audiovisuales que muestran a María Fernanda León en medio de la instalación de una barricada y una posterior explosión en el… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/politica/fa-pc-acusar-fundamento-carabineros/",
-      "fuente": "Ex-Ante",
+      "id": "a621a0f1b2",
+      "titulo": "\"Alemania se mantiene unida\", dice Merz en su discurso de Año Nuevo",
+      "bajada": "El canciller alemán dijo que el país debería sentirse orgulloso de cómo la gente se ayuda mutuamente y afronta las crisis con valentía. E hizo un llamamiento a todos para combatir las \"fuerzas…",
+      "url": "https://www.dw.com/es/alemania-se-mantiene-unida-dice-merz-en-su-discurso-de-año-nuevo/a-80327174?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T14:09:20-03:00",
-      "puntaje": 67,
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T14:25:00-03:00",
+      "puntaje": 63,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ae14acc389",
+      "titulo": "Anglo American se arma para enfrentar la crisis y salvar su operación y reputación en Chile",
+      "bajada": "En medio de la contención del derrame, la minera pasó a defender su permanencia en Chile. Lo hace con un rearme en su equipo legal, un primer cheque de US$ 100 millones y nuevos nombramientos, a…",
+      "url": "http://www.df.cl/senal-df/el-deal/anglo-american-se-arma-para-enfrentar-la-crisis-y-salvar-su-operacion-y",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T14:40:31-03:00",
+      "puntaje": 63,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "26c1533683",
+      "titulo": "Wall Street se tiñe de rojo y las tasas en dólares suben con fuerza mientras el petróleo despega por tensiones con Irán",
+      "bajada": "Según el New York Times, Trump está considerando retomar las operaciones militares a gran escala contra Irán. \"No nos amenacen. Estamos listos para la guerra\", respondió el principal diplomático…",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-vmgwn",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T15:20:23-03:00",
+      "puntaje": 63,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -119,10 +186,10 @@
       "fuente": "Diario Financiero",
       "otras_fuentes": [],
       "categoria": "economia_chile",
-      "publicado": "2026-12-31T14:21:13-03:00",
-      "puntaje": 66,
+      "publicado": "2026-12-31T14:22:42-03:00",
+      "puntaje": 62,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En 2027 el superintendente de Pensiones y la presidenta de la CMF deben bajar a normas la reforma de pensiones (fondos generacionales, licitación de afiliados) y la de mercado de capitales."
     },
     {
       "id": "46b46cc00e",
@@ -133,9 +200,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T13:33:43-03:00",
-      "puntaje": 65,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": "Repaso de las declaraciones de ministros, parlamentarios y analistas en el programa de 2026: gobierno de Kast, megarreforma, expansión de la IA y ofensiva de EE.UU. sobre Irán, Venezuela y Cuba."
     },
     {
       "id": "440b51d9ac",
@@ -146,21 +213,47 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T13:58:00-03:00",
-      "puntaje": 65,
-      "destacada": true,
+      "puntaje": 61,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "4b4fd9a20f",
-      "titulo": "Brasil: la generación Z que impulsó la remontada electoral de Lula da Silva",
-      "bajada": "Luiz Inácio Lula da Silva encontró en la juventud brasileña un aliado clave para su reelección. Desde las redes sociales hasta las calles, cientos de miles de jóvenes se movilizaron para impulsar su…",
-      "url": "https://www.france24.com/es/video/20261231-brasil-la-generaci%C3%B3n-z-que-impuls%C3%B3-la-remontada-electoral-de-lula-da-silva",
-      "fuente": "France 24",
+      "id": "7474511ec1",
+      "titulo": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
+      "bajada": "Ser el mejor trabajador de la oficina no siempre tiene recompensa. A menudo ocurre lo contrario: cuanto más eficiente y dispuesto estás a ayudar, más responsabilidades te caen encima , sin que una…",
+      "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T13:40:46-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T15:00:53-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "432cb750ed",
+      "titulo": "Lola Herrera, 91 años, sobre la jubilación: “Uno, cuando se jubila, necesita tener algo que no sea ir a Benidorm a bailar”",
+      "bajada": "Lola Herrera lleva gran parte de sus 91 años dedicados al mundo del arte, específicamente al teatro. En una entrevista concedida a la periodista Olga Viza durante las Charlas Generación+ de…",
+      "url": "https://www.genbeta.com/celebrities/lola-herrera-91-anos-jubilacion-uno-cuando-se-jubila-necesita-tener-algo-que-no-sea-ir-a-benidorm-a-bailar",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T15:00:53-03:00",
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fb4f994a4a",
+      "titulo": "“No hay garantías de imparcialidad”: PNL cuestiona al superintendente del Medio Ambiente e insta a Kast a sacarlo del cargo",
+      "bajada": "El líder del Partido Nacional Libertario cuestionó los vínculos que tendría Emanuel Ibarra con la multinacional Anglo American, todo esto en medio de la emergencia ambiental desatada por la mina Los…",
+      "url": "https://www.latercera.com/politica/noticia/no-hay-garantias-de-imparcialidad-pnl-cuestiona-al-superintendente-del-medio-ambiente-e-insta-a-kast-a-sacarlo-del-cargo/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T13:03:59-03:00",
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -172,35 +265,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T13:26:17-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "5615e127b6",
-      "titulo": "La zar antidrogas de Estados Unidos amenaza con atacar a los cárteles mexicanos “por tierra, mar y aire”",
-      "bajada": "Las declaraciones de la funcionaria ocurren tras una confrontación verbal debida a la operación militar relámpago sobre Cuba entre los presidentes de Estados Unidos y México",
-      "url": "https://elpais.com/mexico/2026-12-31/la-zar-antidrogas-de-estados-unidos-amenaza-con-atacar-a-los-carteles-mexicanos-por-tierra-mar-y-aire.html",
-      "fuente": "El País América",
+      "id": "393305f739",
+      "titulo": "Las ciudades pueden tener miles de pequeñas centrales eléctricas repartidas sin construir una sola nueva",
+      "bajada": "Hasta ahora, en lo que a generar energía se refiere, las grandes centrales se llevan el grueso de la producción. Pero quizá el futuro de la energía urbana pase por una alternativa distribuida y sin…",
+      "url": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T13:26:59-03:00",
-      "puntaje": 63,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "616194d73b",
-      "titulo": "La Fed y las dudas sobre la IA golpean a Wall Street y el S&P 500 cae en la penúltima sesión de 2026",
-      "bajada": "Las actas de la Fed revelaron que casi todos sus funcionarios prevén nuevas alzas de tasas, mientras las dudas sobre la inteligencia artificial profundizaron las pérdidas de las tecnológicas.",
-      "url": "https://www.bloomberglinea.com/mercados/sp-500-intenta-recuperarse-tras-dos-dias-de-caidas-a-la-espera-de-las-actas-de-la-fed/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [
-        "Cinco Días"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-30T18:02:49-03:00",
-      "puntaje": 62,
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T14:30:52-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -213,24 +291,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T14:00:00-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Especialistas repasan ocho lecciones del año: el oro cayó más de 30% desde su máximo de enero, la Fed subió tasas en septiembre y Nvidia acumula una baja de 25%."
     },
     {
-      "id": "cdead2efee",
-      "titulo": "Stablecoin MXNB del peso mexicano creció 300% en 2026",
-      "bajada": "Las monedas digitales nacionales buscan competir con el dólar, pero todavía necesitan demostrar su utilidad. La nota Stablecoin MXNB del peso mexicano creció 300% en 2026 se publicó primero en…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/stablecoin-mxnb-peso-mexicano-crecio-300-2026/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [
-        "Bloomberg Línea"
-      ],
-      "categoria": "cripto",
-      "publicado": "2026-12-30T19:44:14-03:00",
-      "puntaje": 61,
+      "id": "ac803bc34f",
+      "titulo": "El Doctor Muerte de 1994, que hace un cameo en 'Vengadores: Doomsday', quiere que Marvel rescate la película maldita de 'Los 4 Fantásticos'",
+      "bajada": "Joseph Culp quiere saldar una cuenta pendiente con la historia cinematográfica de Marvel . El actor que interpretó a Victor Von Doom en la película de 'Los 4 Fantásticos' rodada en 1994, pero nunca…",
+      "url": "https://www.espinof.com/actores-y-actrices/doctor-muerte-1994-que-hace-cameo-vengadores-doomsday-quiere-que-marvel-rescate-pelicula-maldita-4-fantasticos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2026-12-31T15:00:53-03:00",
+      "puntaje": 58,
       "destacada": false,
-      "resumen": "La oferta de la stablecoin MXNB, emitida por Juno (Bitso), pasó de unos 24 a 96 millones de pesos mexicanos entre enero y diciembre. Gran parte de su actividad se concentra en la red Base."
+      "resumen": ""
     },
     {
       "id": "b6e56167d8",
@@ -241,22 +317,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T14:00:54-03:00",
-      "puntaje": 61,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ae2564f8d8",
-      "titulo": "Bitcoin cierra el año sobre los US$ 51.000 ante señales de consenso sobre su seguridad",
-      "bajada": "La criptomoneda subió hasta 5,8% tras conocerse que los desarrolladores de Waystone mantendrán el estándar de firma actual, aunque acumula una caída cercana a 42% en 2026.",
-      "url": "http://www.df.cl/mercados/bolsa-monedas/bitcoin-cierra-el-ano-sobre-los-us-51-000-ante-senales-de-consenso-sobre",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T13:20:37-03:00",
-      "puntaje": 60,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "2027 traerá la misión Artemis III, el telescopio Roman, el lanzamiento de PLATO, Chang'e-7, pruebas de Starship y un eclipse solar total el 2 de agosto."
     },
     {
       "id": "50358a7163",
@@ -267,35 +330,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T13:00:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "Según Reuters, al menos 14 exfuncionarios, donantes o aliados de Trump buscan negocios petroleros en Venezuela, varios fuera de licitaciones. Los ingresos del crudo se manejan con poca transparencia."
-    },
-    {
-      "id": "aa17f816c2",
-      "titulo": "Eurogamer: Lo mejor de 2026",
-      "bajada": "Como ya es tradición vamos a terminar el año echando la vista atrás para escoger lo que más nos ha gustado de 2026, otros memorables doce meses en los que hemos jugado a montones de fantásticos…",
-      "url": "https://www.eurogamer.es/eurogamer-lo-mejor-de-2026",
-      "fuente": "Eurogamer",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T14:00:10-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "691ddf216c",
-      "titulo": "Hay un GTA 'perdido' del que no sabíamos nada. Es la prueba de que Rockstar quería llevar la saga a Miami mucho antes de Vice City",
-      "bajada": "Rockstar estuvo trabajando para llevar la ciudad de Miami a Grand Theft Auto mucho antes de que los jugadores controlaran a Tommy Vercetti en Vice City . La filial de Take-Two se ha convertido en…",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-2/noticias/hay-gta-perdido-que-no-sabiamos-nada-prueba-que-rockstar-queria-llevar-saga-a-miami-mucho-antes-vice-city",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T14:00:54-03:00",
-      "puntaje": 59,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "0bdb2bd8a7",
@@ -306,7 +343,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T11:46:35-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "GE Aerospace cae cerca de 2,4% en un mercado débil tras las actas de la Fed, que no descartan alzas de tasas en 2027. Un contrato militar de US$169,9 millones no compensó la presión."
     },
@@ -319,9 +356,35 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T11:58:50-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "IonQ baja cerca de 3,4% por toma de utilidades tras subir 15% en dos sesiones, pese a su ingreso al S&P MidCap 400 el 4 de enero. Pesan su alta valoración y la falta de proyecciones para 2027."
+    },
+    {
+      "id": "aa17f816c2",
+      "titulo": "Eurogamer: Lo mejor de 2026",
+      "bajada": "Como ya es tradición vamos a terminar el año echando la vista atrás para escoger lo que más nos ha gustado de 2026, otros memorables doce meses en los que hemos jugado a montones de fantásticos…",
+      "url": "https://www.eurogamer.es/eurogamer-lo-mejor-de-2026",
+      "fuente": "Eurogamer",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T14:00:10-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "691ddf216c",
+      "titulo": "Hay un GTA 'perdido' del que no sabíamos nada. Es la prueba de que Rockstar quería llevar la saga a Miami mucho antes de Vice City",
+      "bajada": "Rockstar estuvo trabajando para llevar la ciudad de Miami a Grand Theft Auto mucho antes de que los jugadores controlaran a Tommy Vercetti en Vice City . La filial de Take-Two se ha convertido en…",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-2/noticias/hay-gta-perdido-que-no-sabiamos-nada-prueba-que-rockstar-queria-llevar-saga-a-miami-mucho-antes-vice-city",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T14:00:54-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Un exdesarrollador de Rockstar contó que el equipo original trabajó en un GTA cancelado ambientado en Miami, con vista isométrica, que se detuvo al cerrar el estudio de Dundee."
     },
     {
       "id": "22ad1bd1ff",
@@ -332,9 +395,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-31T14:00:54-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Eggers dijo que copió de Vaiana la mezcla de sonido, con música suave que sube en las escenas dramáticas, y que su hijo le hizo ver esa película muchas veces."
     },
     {
       "id": "d6da006a72",
@@ -345,35 +408,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T13:00:49-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un estudio de TESELA halla que Galicia y Asturias reúnen los 45 nudos eléctricos aptos para centros de datos, mientras Madrid y Aragón casi no tienen capacidad libre."
-    },
-    {
-      "id": "dcf8e3ca38",
-      "titulo": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
-      "bajada": "Un banquero norteamericano y apasionado por las matemáticas lleva desde hace más de tres décadas esperando que alguien logre demostrar el denominado problema de Beal . Y quien pueda conseguirlo…",
-      "url": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T13:00:49-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "OpenAI afirma que un modelo suyo resolvió la conjetura de Beal, con premio de un millón de dólares. Su prueba en Lean pasó verificaciones informáticas, pero falta la revisión científica completa."
-    },
-    {
-      "id": "f8e60ca39b",
-      "titulo": "La acción que nadie esperaba acaba de protagonizar el mayor rally de Wall Street en 2026",
-      "bajada": "Las acciones de Moderna subieron un 781% en 2026, el mejor desempeño en el S&P 500. Mira lo que hicieron los ganadores anteriores al año siguiente. El post La acción que nadie esperaba acaba de…",
-      "url": "https://es.beincrypto.com/moderna-accion-mejor-ganador-sp-500/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T13:10:27-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "2974171277",
@@ -384,9 +421,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T13:27:12-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Daniel Vávra creó en tres semanas, solo y con Claude y Unreal Engine 5, un prototipo de mundo abierto de 64 km² en Inglaterra. Admite que no es una obra terminada."
     },
     {
       "id": "2c86218459",
@@ -397,22 +434,37 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T13:30:50-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": "Epic Games Store regala Payday 3 en PC hasta el 1 de enero de 2027 a las 17:00 (hora de España). Después vuelve a costar 28,49 euros."
+    },
+    {
+      "id": "3f961098a7",
+      "titulo": "Los hermanos Russo harán historia con Marvel y una versión exclusiva de 'Vengadores: Doomsday': \"Es nuestra forma de agradecérselo a los fans\"",
+      "bajada": "Los hermanos Russo han encontrado una forma de acercar todavía más ' Vengadores: Doomsday ' a sus fans. Por primera vez en la historia de Marvel Studios, los directores ofrecerán un comentario en…",
+      "url": "https://www.espinof.com/estrenos/hermanos-russo-haran-historia-marvel-version-exclusiva-vengadores-doomsday-nuestra-forma-agradecerselo-a-fans",
+      "fuente": "Espinof",
+      "otras_fuentes": [
+        "SensaCine"
+      ],
+      "categoria": "cine",
+      "publicado": "2026-12-31T06:00:52-03:00",
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "076f5a6f7c",
-      "titulo": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
-      "bajada": "De joven era tremenda devoradora de libros y después llegó internet, el móvil, las redes sociales y sí, aunque seguía leyendo, el contenido había cambiado hacia el scroll infinito y los hilos. Hace…",
-      "url": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
-      "fuente": "Xataka",
+      "id": "f8e60ca39b",
+      "titulo": "La acción que nadie esperaba acaba de protagonizar el mayor rally de Wall Street en 2026",
+      "bajada": "Las acciones de Moderna subieron un 781% en 2026, el mejor desempeño en el S&P 500. Mira lo que hicieron los ganadores anteriores al año siguiente. El post La acción que nadie esperaba acaba de…",
+      "url": "https://es.beincrypto.com/moderna-accion-mejor-ganador-sp-500/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T12:00:48-03:00",
-      "puntaje": 54,
+      "categoria": "cripto",
+      "publicado": "2026-12-31T13:10:27-03:00",
+      "puntaje": 53,
       "destacada": false,
-      "resumen": "Lector de tinta electrónica de 4,3 pulgadas que se fija al móvil con un aro magnético. Cuesta unos 59 euros y no tiene luz ni pantalla táctil; se recomienda como complemento, no como reemplazo."
+      "resumen": ""
     },
     {
       "id": "6a59008651",
@@ -423,7 +475,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T12:30:05-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "En 1980 el CEO de Apple, Michael Scott, ordenó reemplazar las máquinas de escribir por procesadores de texto en el Apple II, para probar internamente el equipo antes de venderlo a clientes."
     },
@@ -436,22 +488,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T12:04:01-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "3ad390672c",
-      "titulo": "Woody Allen opina que es \"estúpido\" que la gente diga que se casó con su hija, aunque sí se califica como una persona \"podrida\"",
-      "bajada": "En 1992, Mira Farrow rompió su longeva relación de doce años con Woody Allen después de que descubriese que el cineasta, que por aquél entonces tenía 56 años, estaba teniendo un affair con su hija…",
-      "url": "https://www.espinof.com/actores-y-actrices/woody-allen-cree-que-estupido-que-gente-diga-que-se-caso-su-hija-no-duda-calificarse-como-persona-podrida",
-      "fuente": "Espinof",
+      "id": "8ea4b04f71",
+      "titulo": "El detalle de 'Obsession' en el que no me había fijado y que hace que la película sea aún más terrorífica",
+      "bajada": "Con 'Obsession' en la carrera de los Óscar e Inde Navarrete convertida en una estrella, es el momento de preguntarnos los detalles de la película. Como, por ejemplo, ¿cómo se hizo esta Polaroid?…",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239568/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-31T12:30:48-03:00",
-      "puntaje": 53,
+      "publicado": "2026-12-31T12:30:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Woody Allen dice que es 'estúpido' afirmar que se casó con su hija, aunque se define como alguien 'podrido'. Se casó en 1997 con Soon-Yi Previn, hija adoptiva de Mia Farrow."
+      "resumen": ""
     },
     {
       "id": "9a474912c2",
@@ -462,48 +514,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T10:30:49-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El jefe de IA de Microsoft prevé avances en medicina y automatización, pero advierte de IA que se automejora y ciberataques. Propone un impuesto a los tokens y cooperar con China en seguridad."
-    },
-    {
-      "id": "cd4a2bd248",
-      "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
-      "bajada": "Alibaba lanza Qwen-Image-3.5 y promete más de 100 ediciones sin degradar la imagen. No ha publicado mediciones y el modelo solo funciona en su nube. La noticia Alibaba lanza Qwen-Image-3.5 y asegura…",
-      "url": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-31T10:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
-    },
-    {
-      "id": "2a98eafe32",
-      "titulo": "Siete promesas de Bitcoin que quedaron a medio camino en 2026",
-      "bajada": "El balance de 2026 deja una lección para Bitcoin: que una herramienta funcione en pruebas dice poco sobre cómo responderá cuando falle algo. La nota Siete promesas de Bitcoin que quedaron a medio…",
-      "url": "https://www.criptonoticias.com/tecnologia/siete-promesas-bitcoin-quedaron-medio-camino-2026/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T11:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Siete propuestas técnicas de Bitcoin siguen sin consolidarse a fin de 2026, como bóvedas contra robo de claves y mejoras de privacidad. OP_CAT sigue deshabilitada."
-    },
-    {
-      "id": "92d0655fd9",
-      "titulo": "Alan Ritchson se ofrece para ser el nuevo Thor de Marvel tras 'Vengadores: Doomsday' y lanza un dardo a Chris Hemsworth: \"No fue lo suficientemente digno\"",
-      "bajada": "El Universo Cinematográfico de Marvel podría tener un aspirante inesperado para empuñar el Mjolnir. Alan Ritchson, conocido por protagonizar la serie 'Reacher' , ha comenzado a promocionarse como…",
-      "url": "https://www.espinof.com/actores-y-actrices/alan-ritchson-se-ofrece-para-ser-nuevo-thor-marvel-vengadores-doomsday-lanza-dardo-a-chris-hemsworth-no-fue-suficientemente-digno",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-31T11:30:48-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El actor de Reacher se postuló en Instagram para ser el próximo Thor, con imágenes hechas con IA y bromas sobre Hemsworth. Marvel no ha confirmado nada; en Doomsday, Doctor Doom mata a Thor."
     },
     {
       "id": "e6390cc1ee",
@@ -514,9 +527,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T09:14:14-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "cd4a2bd248",
+      "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
+      "bajada": "Alibaba lanza Qwen-Image-3.5 y promete más de 100 ediciones sin degradar la imagen. No ha publicado mediciones y el modelo solo funciona en su nube. La noticia Alibaba lanza Qwen-Image-3.5 y asegura…",
+      "url": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-31T10:00:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
     },
     {
       "id": "93e001e295",
@@ -527,9 +553,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T10:39:22-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Bitcoin ronda los USD 51.000, pero cerraría 2026 con una caída cercana al 42%. Para evitar el segundo año en rojo tendría que superar los USD 87.508 de fines de 2025."
+    },
+    {
+      "id": "2a98eafe32",
+      "titulo": "Siete promesas de Bitcoin que quedaron a medio camino en 2026",
+      "bajada": "El balance de 2026 deja una lección para Bitcoin: que una herramienta funcione en pruebas dice poco sobre cómo responderá cuando falle algo. La nota Siete promesas de Bitcoin que quedaron a medio…",
+      "url": "https://www.criptonoticias.com/tecnologia/siete-promesas-bitcoin-quedaron-medio-camino-2026/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-31T11:00:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Siete propuestas técnicas de Bitcoin siguen sin consolidarse a fin de 2026, como bóvedas contra robo de claves y mejoras de privacidad. OP_CAT sigue deshabilitada."
     },
     {
       "id": "ad2c0f8a97",
@@ -540,22 +579,9 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T09:06:15-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "f969ddfd97",
-      "titulo": "Robert Lewandowski compara España con Alemania: “Cuando fui a Alemania, la gente es más cerrada porque se centra en el trabajo y en lo que tiene en casa. En Barcelona, Gavi vino a abrazarme los primeros días”",
-      "bajada": "Robert Lewandowski ya tenía 12 años de experiencia en la Bundesliga cuando fichó por el FC Barcelona. Conoció los vestuarios tanto del Borussia Dortmund como del Bayern de Múnich y fue sorprendido…",
-      "url": "https://www.genbeta.com/celebrities/robert-lewandowski-compara-espana-alemania-cuando-fui-a-alemania-gente-cerrada-porque-se-centra-trabajo-que-tiene-casa-barcelona-gavi-vino-a-abrazarme-primeros-dias",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T10:00:53-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Lewandowski contrasta la reserva alemana con la cercanía española. Cuenta que en el Barça Gavi lo recibió con un abrazo en sus primeros días."
     },
     {
       "id": "40a7c3f7d5",
@@ -566,50 +592,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T11:22:58-03:00",
-      "puntaje": 48,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El Gobierno pidió que los primeros pagos a agricultores afectados por los derrames de Los Bronces sean en enero. La minera ofreció un fondo de US$100 millones, que ella y los afectados diseñarán."
-    },
-    {
-      "id": "914823bc8a",
-      "titulo": "El año de 'La bola negra': Las 10 películas españolas más taquilleras de 2026",
-      "bajada": "El cine español tiene motivos de sobra para celebrar el cierre de 2026. La industria ha firmado uno de sus mejores años comerciales de la última década , con unas cifras que hacía tiempo que no se…",
-      "url": "https://www.espinof.com/cine-espanol/ano-bola-negra-10-peliculas-espanolas-taquilleras-2026",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2026-12-31T10:30:19-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
-    },
-    {
-      "id": "6fc28ed944",
-      "titulo": "El Primer Café: Contraloría y Trump, problemas para La Moneda al cerrar 2026",
-      "bajada": "",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/el-primer-cafe-contraloria-y-trump-problemas-para-la-moneda-al-cerrar/2026-12-31/105649.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T10:56:49-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Contraloría abrió un sumario por el cóctel en La Moneda en el cambio de mando. El embajador en EE.UU. defendió sus elogios a Trump y la Casa Blanca anunció nuevos aranceles al cobre."
-    },
-    {
-      "id": "5a58f54747",
-      "titulo": "\"Una película de las que te hace pensar después de verla\": El nuevo 'thriller' español ha dominado el top 10 de Netflix global durante semanas",
-      "bajada": "El contenido navideño está desapareciendo poco a poco de las listas de la plataforma y deja paso a los 'thrillers'. Pero este se encuentra a medio camino",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239384/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [
-        "Fotogramas"
-      ],
-      "categoria": "cine",
-      "publicado": "2026-12-30T15:00:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "cecb59ddcb",
@@ -620,9 +605,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T08:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "España presentó ante EuroHPC su candidatura a una gigafactoría de IA, con Móra la Nova como sede propuesta y Madrid sujeta a los socios. La UE solo prevé adjudicar tres proyectos de ese tamaño."
+    },
+    {
+      "id": "6cdd110261",
+      "titulo": "¿Las acciones de ciberseguridad pueden seguir subiendo en 2027 después de duplicarse en 2026?",
+      "bajada": "Un congelador de supermercado francés y el exchange de criptomonedas más grande del mundo tienen poco en común, excepto que los hackers entraron a ambos en 2026. Las acciones de empresas que luchan…",
+      "url": "https://es.beincrypto.com/acciones-ciberseguridad-etf-hack-se-duplica-2026/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-31T08:35:54-03:00",
+      "puntaje": 42,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7eab6ab623",
@@ -633,22 +631,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T05:29:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
-    },
-    {
-      "id": "209d658610",
-      "titulo": "¿Quiénes son los latinoamericanos más ricos al cierre de 2026? De Carlos Slim a Marcos Galperin, el top 20",
-      "bajada": "El empresario mexicano acumula un patrimonio de US$121.100 millones, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes en el listado.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/quienes-son-los-latinoamericanos-mas-millonarios-al-finalizar-2026-de-slim-a-galperin-el-top-20/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T10:00:00-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Carlos Slim encabeza el top 20 de latinoamericanos más ricos al cierre de 2026, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes."
+      "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
     },
     {
       "id": "4b53ab0893",
@@ -659,9 +644,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T03:49:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "La NSA y otras agencias de EE. UU. piden acelerar la migración a criptografía poscuántica y señalan algoritmos como DSA, P-256 y Ed25519 como prioritarios a reemplazar."
+    },
+    {
+      "id": "209d658610",
+      "titulo": "¿Quiénes son los latinoamericanos más ricos al cierre de 2026? De Carlos Slim a Marcos Galperin, el top 20",
+      "bajada": "El empresario mexicano acumula un patrimonio de US$121.100 millones, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes en el listado.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/quienes-son-los-latinoamericanos-mas-millonarios-al-finalizar-2026-de-slim-a-galperin-el-top-20/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T10:00:00-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": "Carlos Slim encabeza el top 20 de latinoamericanos más ricos al cierre de 2026, seguido por Germán Larrea e Iris Fontbona. Brasil es el país con más representantes."
     },
     {
       "id": "5118d4e7ce",
@@ -672,7 +670,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T08:38:25-03:00",
-      "puntaje": 37,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "La NSA pidió migrar a criptografía poscuántica por el temor de que la IA pueda romper el cifrado actual. Publicó una lista de sistemas vulnerables; la mayor preocupación es la infraestructura crítica."
     }
