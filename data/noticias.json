@@ -1,37 +1,21 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T18:21:33-03:00",
+  "actualizado": "2027-01-01T19:21:29-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
     {
-      "id": "6056f508ff",
-      "titulo": "Varios ataques de Israel matan al menos a 20 gazatíes, entre ellos siete miembros de una misma familia",
-      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
-      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "DW Español",
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "0f09aabf68",
-      "titulo": "Suiza recuerda a las víctimas del bar incendiado hace un año en la estación de esquí de Crans-Montana",
-      "bajada": "En el siniestro fallecieron 41 personas, la mitad menores, y sufrieron heridas 115. El presidente del país alpino enfatiza en una ceremonia de homenaje que las víctimas tienen “derecho a la justicia”",
-      "url": "https://elpais.com/internacional/2027-01-01/suiza-recuerda-a-las-victimas-del-bar-incendiado-hace-un-ano-en-la-estacion-de-esqui-de-crans-montana.html",
-      "fuente": "El País América",
+      "id": "8d16d5fcce",
+      "titulo": "Ucrania acusa a Rusia de violar el alto al fuego más de 5.700 veces",
+      "bajada": "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las…",
+      "url": "https://www.dw.com/es/ucrania-acusa-a-rusia-de-violar-el-alto-al-fuego-más-de-5-700-veces/a-80330777?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [
         "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2027-01-01T10:57:07-03:00",
-      "puntaje": 73,
+      "publicado": "2027-01-01T08:09:00-03:00",
+      "puntaje": 72,
       "destacada": true,
       "resumen": ""
     },
@@ -51,6 +35,37 @@
       "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
     },
     {
+      "id": "6056f508ff",
+      "titulo": "Varios ataques de Israel matan al menos a 20 gazatíes, entre ellos siete miembros de una misma familia",
+      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
+      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T09:26:48-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0f09aabf68",
+      "titulo": "Suiza recuerda a las víctimas del bar incendiado hace un año en la estación de esquí de Crans-Montana",
+      "bajada": "En el siniestro fallecieron 41 personas, la mitad menores, y sufrieron heridas 115. El presidente del país alpino enfatiza en una ceremonia de homenaje que las víctimas tienen “derecho a la justicia”",
+      "url": "https://elpais.com/internacional/2027-01-01/suiza-recuerda-a-las-victimas-del-bar-incendiado-hace-un-ano-en-la-estacion-de-esqui-de-crans-montana.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T10:57:07-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
       "id": "abc8590937",
       "titulo": "Asciende a 72 el número de muertos por avalanchas en Cachemira india",
       "bajada": "La peor tormenta invernal en más de medio siglo en la región mantiene aisladas a comunidades remotas y bajo casi cuatro metros de nieve. El ejército desplegó tropas y apoyo aéreo en la zona.",
@@ -61,7 +76,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T16:31:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "1300122112",
+      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
+      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T10:17:34-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -76,9 +104,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T11:49:15-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
+    },
+    {
+      "id": "501a92b585",
+      "titulo": "Jeannette Jara apunta al “bencinazo” de Kast por alza del desempleo: “Generó una agudización tremenda”",
+      "bajada": "La exministra del Trabajo del gobierno de Gabriel Boric abordó \"el desafío\" que deberá enfrentar el actual líder de la cartera, Diego Schalper. \"Como parlamentario, era una persona muy buena para…",
+      "url": "https://www.latercera.com/politica/noticia/jeannette-jara-apunta-al-bencinazo-de-kast-por-alza-del-desempleo-genero-una-agudizacion-tremenda/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2027-01-01T18:25:32-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "1f1d253bf3",
@@ -89,23 +130,21 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T17:59:12-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": true,
-      "resumen": ""
+      "resumen": "La diputada del PNL sigue en la UCI del Instituto Nacional del Tórax por una neumonía desde el 23 de diciembre; su equipo informa una evolución favorable, aunque el cuadro sigue siendo crítico."
     },
     {
-      "id": "aad18719ea",
-      "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
-      "bajada": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
-      "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T14:32:52-03:00",
-      "puntaje": 66,
-      "destacada": false,
+      "id": "81f73bbae2",
+      "titulo": "Milei asegura que será reelegido en octubre sin \"plan platita\"",
+      "bajada": "El mandatario argentino descartó medidas para estimular el consumo antes de los comicios y apostó a la baja de la inflación para recuperar los salarios, pese a que la economía del país entró en…",
+      "url": "https://www.dw.com/es/milei-asegura-que-será-reelegido-en-octubre-sin-plan-platita/a-80333179?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T18:57:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -117,22 +156,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
       "destacada": true,
       "resumen": "En el Caldillo de Congrio del PC, su presidente Lautaro Carmona criticó el primer año de Kast, citó desempleo cercano al 10% y recesión, y pidió unidad a la oposición."
-    },
-    {
-      "id": "911ddaedaa",
-      "titulo": "El mayor fracaso de James Cameron es un precedente directo de 'Avatar' y él mismo reconoce que 'Titanic' sería peor sin esta espectacular película de ciencia ficción",
-      "bajada": "A sus 72 años, la filmografía de James Cameron está repleta de grandes éxitos de taquilla, pero en su filmografía como director también hay una película que fracasó en cines (como productor tiene…",
-      "url": "https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T18:00:51-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "7ef0830d9c",
@@ -145,9 +171,22 @@
       ],
       "categoria": "acciones",
       "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 57,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "911ddaedaa",
+      "titulo": "El mayor fracaso de James Cameron es un precedente directo de 'Avatar' y él mismo reconoce que 'Titanic' sería peor sin esta espectacular película de ciencia ficción",
+      "bajada": "A sus 72 años, la filmografía de James Cameron está repleta de grandes éxitos de taquilla, pero en su filmografía como director también hay una película que fracasó en cines (como productor tiene…",
+      "url": "https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T18:00:51-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "'Abyss' (1989) fue la única película de Cameron con pérdidas en cines. Según el texto, sentó bases de 'Avatar' y le enseñó a conectar con el público, lección que también habría servido a 'Titanic'."
     },
     {
       "id": "6012db57d4",
@@ -158,22 +197,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T17:00:47-03:00",
-      "puntaje": 57,
-      "destacada": true,
-      "resumen": "Vincent Connare creó Comic Sans en 1994 en Microsoft, inspirado en un cómic de Microsoft Bob. Hoy sigue diseñando tipografías y dice no arrepentirse de su obra más criticada."
-    },
-    {
-      "id": "1300122112",
-      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
-      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T10:17:34-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Vincent Connare creó Comic Sans en 1994 en Microsoft, inspirado en un cómic de Microsoft Bob. Hoy sigue diseñando tipografías y dice no arrepentirse de su obra más criticada."
     },
     {
       "id": "f56cf42683",
@@ -184,7 +210,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T17:00:14-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "Ocho de las diez mayores criptomonedas subieron el 1 de enero. Near Protocol lideró con +7,4 %, Ethereum avanzó 1,4 % y Bitcoin cedió 0,4 %, hasta unos 46.571 €."
     },
@@ -197,48 +223,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T14:08:08-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El ministro de Minería respaldó al superintendente del Medio Ambiente tras la petición de Kaiser de removerlo por un supuesto lobby a favor de Collahuasi. El Gobierno mantiene su confianza en él."
-    },
-    {
-      "id": "7d0c15491a",
-      "titulo": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
-      "bajada": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por…",
-      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "La reguladora alemana estima que el país necesitará hasta 25,3 GW de nuevas centrales antes de 2035 para reemplazar el carbón; la primera subasta adjudicó 5,1 GW de gas."
-    },
-    {
-      "id": "b3a3bb4a3a",
-      "titulo": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
-      "bajada": "La advertencia de iPhone de Binance cubre d0wnp0ur, un ataque en Safari que apunta a las sesiones de inicio de sesión. Ve quién está expuesto y la solución. El post Binance emite advertencia de…",
-      "url": "https://es.beincrypto.com/advertencia-binance-iphone-safari/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T16:19:22-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0f7e5fdffb",
-      "titulo": "Los 11 animes más esperados de 2027",
-      "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
-      "url": "https://www.vidaextra.com/series/11-animes-esperados-2027",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T16:30:51-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
     },
     {
       "id": "aa7f6cad63",
@@ -249,7 +236,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T13:42:47-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
     },
@@ -262,9 +249,48 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
+    },
+    {
+      "id": "7d0c15491a",
+      "titulo": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "bajada": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por…",
+      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T16:00:48-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "La reguladora alemana estima que el país necesitará hasta 25,3 GW de nuevas centrales antes de 2035 para reemplazar el carbón; la primera subasta adjudicó 5,1 GW de gas."
+    },
+    {
+      "id": "b3a3bb4a3a",
+      "titulo": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
+      "bajada": "La advertencia de iPhone de Binance cubre d0wnp0ur, un ataque en Safari que apunta a las sesiones de inicio de sesión. Ve quién está expuesto y la solución. El post Binance emite advertencia de…",
+      "url": "https://es.beincrypto.com/advertencia-binance-iphone-safari/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T16:19:22-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0f7e5fdffb",
+      "titulo": "Los 11 animes más esperados de 2027",
+      "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
+      "url": "https://www.vidaextra.com/series/11-animes-esperados-2027",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T16:30:51-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
     },
     {
       "id": "5c7fddbb4f",
@@ -275,74 +301,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T16:08:51-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "524b6e4164",
-      "titulo": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T14:54:10-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
-    },
-    {
-      "id": "6b6f478f99",
-      "titulo": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
-      "bajada": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se…",
-      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T15:30:49-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Arqueólogos hallaron en Israel una moneda de bronce con un elefante y el nombre de Antíoco IV, acuñada poco antes de la revuelta de los macabeos contra el dominio seléucida."
-    },
-    {
-      "id": "2911d01c3f",
-      "titulo": "Por qué el desbloqueo de 752 millones de dólares en XRP por parte de Ripple tardó casi 12 horas",
-      "bajada": "El desbloqueo de la escrow de XRP de Ripple permaneció sin ser reclamado durante casi 12 horas. Los registros de la blockchain muestran que externos liberaron los 1 mil millones de tokens. El post…",
-      "url": "https://es.beincrypto.com/retraso-desbloqueo-escrow-xrp-externos-ripple/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T15:47:23-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e0b0274142",
-      "titulo": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
-      "bajada": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en…",
-      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T15:00:49-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
-    },
-    {
-      "id": "3a9121b0ff",
-      "titulo": "'Sekiro', 'One Piece', el yuri verde, un último adiós al Harry Potter cachas y más. Los estrenos de anime más esperados de este invierno de 2027",
-      "bajada": "Vamos a ir cogiendo aire, que este enero no solo empieza un nuevo año: también arranca una nueva temporada de anime. El trimestre de i nvierno de 202 7 da el pistoletazo de salida a un aluvión de…",
-      "url": "https://www.espinof.com/listas/sekiro-one-piece-yuri-verde-ultimo-adios-al-harry-potter-cachas-mucho-series-anime-invierno-2027-que-no-querremos-perdernos",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Espinof repasa los estrenos de anime del invierno 2027: destacan Sekiro: No Defeat (6 de enero, Crunchyroll) y el remake de One Piece (4 de febrero, Netflix)."
     },
     {
       "id": "e813417aaf",
@@ -355,9 +316,61 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "524b6e4164",
+      "titulo": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T14:54:10-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
+    },
+    {
+      "id": "6b6f478f99",
+      "titulo": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
+      "bajada": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se…",
+      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T15:30:49-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Arqueólogos hallaron en Israel una moneda de bronce con un elefante y el nombre de Antíoco IV, acuñada poco antes de la revuelta de los macabeos contra el dominio seléucida."
+    },
+    {
+      "id": "2911d01c3f",
+      "titulo": "Por qué el desbloqueo de 752 millones de dólares en XRP por parte de Ripple tardó casi 12 horas",
+      "bajada": "El desbloqueo de la escrow de XRP de Ripple permaneció sin ser reclamado durante casi 12 horas. Los registros de la blockchain muestran que externos liberaron los 1 mil millones de tokens. El post…",
+      "url": "https://es.beincrypto.com/retraso-desbloqueo-escrow-xrp-externos-ripple/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T15:47:23-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "3a9121b0ff",
+      "titulo": "'Sekiro', 'One Piece', el yuri verde, un último adiós al Harry Potter cachas y más. Los estrenos de anime más esperados de este invierno de 2027",
+      "bajada": "Vamos a ir cogiendo aire, que este enero no solo empieza un nuevo año: también arranca una nueva temporada de anime. El trimestre de i nvierno de 202 7 da el pistoletazo de salida a un aluvión de…",
+      "url": "https://www.espinof.com/listas/sekiro-one-piece-yuri-verde-ultimo-adios-al-harry-potter-cachas-mucho-series-anime-invierno-2027-que-no-querremos-perdernos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T16:00:48-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "Espinof repasa los estrenos de anime del invierno 2027: destacan Sekiro: No Defeat (6 de enero, Crunchyroll) y el remake de One Piece (4 de febrero, Netflix)."
     },
     {
       "id": "3a2f66b2aa",
@@ -368,9 +381,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
+    },
+    {
+      "id": "e0b0274142",
+      "titulo": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
+      "bajada": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en…",
+      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T15:00:49-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
     },
     {
       "id": "27e618fb5d",
@@ -381,7 +407,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
     },
@@ -394,7 +420,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T15:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Entre las más esperadas de 2027 están Narnia de Greta Gerwig, The Legend of Zelda, Star Wars: Starfighter, Shrek 5, Man of Tomorrow, Frozen 3 y Avengers: Secret Wars."
     },
@@ -407,22 +433,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 47,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Chris Avellone, diseñador de KOTOR II, recuerda que Obsidian lo hizo con plazos muy ajustados de LucasArts, que lo quería para Navidad, y le pareció deprimente que se celebrara como buen trabajo."
-    },
-    {
-      "id": "9051e0df2f",
-      "titulo": "Quiebra de solar española Enerside llega a Chile: pide frenar a plataforma de crowdfunding que busca rematar su parque en La Araucanía",
-      "bajada": "La firma de Barcelona pidió el concurso en septiembre, con deudas por unos 60 millones de euros (US$ 64 millones), y la justicia española ya abrió su liquidación. En Chile intenta suspender el…",
-      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/quiebra-de-solar-espanola-enerside-llega-a-chile-pide-frenar-a-plataforma",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T15:50:26-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Enerside, desarrolladora solar española con deudas cercanas a 60 millones de euros, pide frenar en Chile el remate de su parque en La Araucanía, exigido por la plataforma Enerfip."
     },
     {
       "id": "bac5f0a3ec",
@@ -433,9 +446,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
+    },
+    {
+      "id": "9051e0df2f",
+      "titulo": "Quiebra de solar española Enerside llega a Chile: pide frenar a plataforma de crowdfunding que busca rematar su parque en La Araucanía",
+      "bajada": "La firma de Barcelona pidió el concurso en septiembre, con deudas por unos 60 millones de euros (US$ 64 millones), y la justicia española ya abrió su liquidación. En Chile intenta suspender el…",
+      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/quiebra-de-solar-espanola-enerside-llega-a-chile-pide-frenar-a-plataforma",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T15:50:26-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "Enerside, desarrolladora solar española con deudas cercanas a 60 millones de euros, pide frenar en Chile el remate de su parque en La Araucanía, exigido por la plataforma Enerfip."
     },
     {
       "id": "96389245ff",
@@ -446,7 +472,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
     },
@@ -459,9 +485,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T12:50:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Latinoamérica movió unos USD 594.000 millones on-chain entre julio de 2025 y junio de 2026 (+9,8 %), según Chainalysis. En 2027 la adopción crecería de forma discreta, vía servicios financieros."
     },
     {
       "id": "a355122844",
@@ -472,7 +498,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T13:30:53-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
@@ -485,9 +511,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
+    },
+    {
+      "id": "24f3202754",
+      "titulo": "Meses después de arrasar en cines, se estrena en streaming una de las mejores y más sensacionales películas de terror del año",
+      "bajada": "El género de terror suele ser el que más sorpresas propicia en taquilla gracias a un público ferviente y también al hecho de que muchas películas no son caras. No obstante, este año se ha vivido…",
+      "url": "https://www.espinof.com/en-digital/meses-despues-arrasar-cines-se-estrena-streaming-mejores-sensacionales-peliculas-terror-ano",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T06:00:00-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "0c68063070",
@@ -498,22 +537,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
-    },
-    {
-      "id": "dfad86ff68",
-      "titulo": "Un año después se estrena en Netflix la versión definitiva de una de sus mejores películas de terror y ciencia ficción",
-      "bajada": "Encontrar el ritmo perfecto es un arte delicado a la hora de hacer películas, de ahí que encontremos siempre leyendas de montajes de más de tres horas porque son anteriores de hacer el apropiado…",
-      "url": "https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Netflix estrena The Reborn Cut, versión extendida de Frankenstein de Del Toro con unos ocho minutos extra. Según la crítica, los cambios son menos profundos de lo que parecen."
     },
     {
       "id": "6e7bbcfdda",
@@ -524,7 +550,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
@@ -537,7 +563,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -550,7 +576,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -563,7 +589,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -576,7 +602,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
@@ -620,32 +646,6 @@
       "resumen": ""
     },
     {
-      "id": "eeecde272b",
-      "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
-      "bajada": "Todos los Santos y el Día de la Constitución caerán en lunes, mientras que el Primero de Mayo y Navidad se celebrarán en sábado",
-      "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 34,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "5bf1bbd1c8",
-      "titulo": "Kast destaca avances en seguridad y fija el crecimiento y el empleo como prioridades para 2027",
-      "bajada": "En su primer mensaje de Año Nuevo desde que asumió el gobierno, el Mandatario anunció que el Ejecutivo destinará más de US$ 500 millones para incentivar la contratación, con especial énfasis en…",
-      "url": "https://www.latercera.com/politica/noticia/kast-destaca-avances-en-seguridad-y-fija-el-crecimiento-y-el-empleo-como-prioridades-para-2027/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-01T00:34:24-03:00",
-      "puntaje": 27,
-      "destacada": false,
-      "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
-    },
-    {
       "id": "d892c50d13",
       "titulo": "Cinco tecnológicas invertirían en 2027 más que el resto del S&P 500 junto: 1,2 billones de dólares, según las previsiones de los analistas",
       "bajada": "Los analistas prevén que Amazon, Alphabet, Meta, Microsoft y Oracle inviertan 1,2 billones de dólares en 2027, más que el resto del S&P 500. La noticia Cinco tecnológicas invertirían en 2027 más que…",
@@ -654,7 +654,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 27,
+      "puntaje": 26,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
     }
