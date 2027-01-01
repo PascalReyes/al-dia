@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T16:21:18-03:00",
+  "actualizado": "2027-01-01T17:21:18-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,9 +16,54 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 79,
+      "puntaje": 76,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "abc8590937",
+      "titulo": "Asciende a 72 el número de muertos por avalanchas en Cachemira india",
+      "bajada": "La peor tormenta invernal en más de medio siglo en la región mantiene aisladas a comunidades remotas y bajo casi cuatro metros de nieve. El ejército desplegó tropas y apoyo aéreo en la zona.",
+      "url": "https://www.dw.com/es/asciende-a-72-el-número-de-muertos-por-avalanchas-en-cachemira-india/a-80332888?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T16:31:00-03:00",
+      "puntaje": 74,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4a9c09f14d",
+      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
+      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que denominó un grupo armado de origen…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T15:40:27-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
+    },
+    {
+      "id": "6f26a5d1eb",
+      "titulo": "Tarifas eléctricas bajarán 4,6% en promedio desde enero, pero dos regiones registrarán alzas",
+      "bajada": "La disminución promedio nacional pasará de 4,4% a 4,6% tras la incorporación de los costos de transmisión al cálculo tarifario. Los Ríos y Los Lagos, en tanto, registrarán incrementos de 8% y 6,8%…",
+      "url": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T11:49:15-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
     },
     {
       "id": "aad18719ea",
@@ -31,53 +76,36 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T14:32:52-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4a9c09f14d",
-      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
-      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que definió como un grupo armado de…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T15:40:27-03:00",
-      "puntaje": 73,
-      "destacada": true,
-      "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
-    },
-    {
-      "id": "927870e4b9",
-      "titulo": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
-      "bajada": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
-      "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T20:32:27-03:00",
       "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "b90880b90b",
-      "titulo": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
-      "bajada": "La entonces vicepresidenta de Venezuela sopesaba dimitir antes. La ofensiva estadounidense del día 3 frenó los planes del autócrata",
-      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
-      "fuente": "El País América",
+      "id": "68dccbe621",
+      "titulo": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
+      "bajada": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68.",
+      "url": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [
-        "France 24"
+        "El País América"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-31T17:42:03-03:00",
-      "puntaje": 66,
+      "publicado": "2027-01-01T09:31:12-03:00",
+      "puntaje": 65,
       "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6012db57d4",
+      "titulo": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+      "bajada": "Corría el año 1994. Vincent Connare , que había estudiado Bellas Artes en Nueva York, traía al mundo Comic Sans, una tipografía con más de 30 años de historia y que a día de hoy llega preinstalada…",
+      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T17:00:47-03:00",
+      "puntaje": 61,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -89,7 +117,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T10:17:34-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -104,20 +132,20 @@
       ],
       "categoria": "acciones",
       "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "7d0c15491a",
-      "titulo": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
-      "bajada": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por…",
-      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
-      "fuente": "Xataka",
+      "id": "f56cf42683",
+      "titulo": "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
+      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,42%) y Bitcoin cede un 0,44% hasta 46.5…",
+      "url": "https://news.bit2me.com/resumen-mercado-2027-01-01/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 61,
+      "categoria": "cripto",
+      "publicado": "2027-01-01T17:00:14-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -130,35 +158,100 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T14:08:08-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "El ministro de Minería respaldó al superintendente del Medio Ambiente tras la petición de Kaiser de removerlo por un supuesto lobby a favor de Collahuasi. El Gobierno mantiene su confianza en él."
     },
     {
+      "id": "7d0c15491a",
+      "titulo": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "bajada": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por…",
+      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T16:00:48-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "La reguladora alemana estima que el país necesitará hasta 25,3 GW de nuevas centrales antes de 2035 para reemplazar el carbón; la primera subasta adjudicó 5,1 GW de gas."
+    },
+    {
+      "id": "5c7fddbb4f",
+      "titulo": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
+      "bajada": "Las acciones de Tesla cayeron un 13% en 2026 mientras las ventas de autos crecieron. Mira por qué, qué muestra la historia y el número que marca un récord. El post Las acciones de Tesla tuvieron su…",
+      "url": "https://es.beincrypto.com/por-que-las-acciones-de-tesla-cayeron-a-pesar-de-grandes-ventas/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T16:08:51-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b3a3bb4a3a",
+      "titulo": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
+      "bajada": "La advertencia de iPhone de Binance cubre d0wnp0ur, un ataque en Safari que apunta a las sesiones de inicio de sesión. Ve quién está expuesto y la solución. El post Binance emite advertencia de…",
+      "url": "https://es.beincrypto.com/advertencia-binance-iphone-safari/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T16:19:22-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0f7e5fdffb",
+      "titulo": "Los 11 animes más esperados de 2027",
+      "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
+      "url": "https://www.vidaextra.com/series/11-animes-esperados-2027",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T16:30:51-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "aa7f6cad63",
-      "titulo": "Presidente del PC acusa a Kast de ser “obsecuente” con EEUU tras ataque a Cuba y exige renuncia de embajador Ergas",
+      "titulo": "Presidente del PC acusa a Kast de ser “obsecuente” con EE.UU. tras ataque a Cuba y exige renuncia de embajador Ergas",
       "bajada": "“Es gravísima la actitud del embajador de Chile, que de forma indigna adula la política de Trump (...) Una señal mínima, si la determinación de política exterior la da él como jefe de Estado, es que…",
       "url": "https://www.latercera.com/politica/noticia/carmona-pc-acusa-a-kast-de-ser-obsecuente-con-eeuu-tras-ataque-a-cuba-y-exige-renuncia-de-embajador-en-washington/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T13:42:47-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
     },
     {
       "id": "43805ec93e",
-      "titulo": "Mas adelanta posibles negociaciones con EEUU por arancel de 15% al cobre refinado y hace “un llamado a la calma”",
+      "titulo": "Mas adelanta posibles negociaciones con EE.UU. por arancel de 15% al cobre refinado y hace “un llamado a la calma”",
       "bajada": "“Chile es un socio comercial muy relevante para Estados Unidos y en particular exportamos bastante cobre a Estados Unidos. Por lo tanto tiene una relevancia mayor y Cancillería está trabajando en…",
       "url": "https://www.latercera.com/pulso/noticia/mas-adelanta-posibles-negociaciones-con-estados-unidos-por-arancel-de-15-al-cobre-refinado-y-hace-llamado-a-la-calma/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
+    },
+    {
+      "id": "524b6e4164",
+      "titulo": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T14:54:10-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
     },
     {
       "id": "6b6f478f99",
@@ -169,7 +262,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:30:49-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Arqueólogos hallaron en Israel una moneda de bronce con un elefante y el nombre de Antíoco IV, acuñada poco antes de la revuelta de los macabeos contra el dominio seléucida."
     },
@@ -182,22 +275,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T15:47:23-03:00",
-      "puntaje": 59,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "524b6e4164",
-      "titulo": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T14:54:10-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
     },
     {
       "id": "3a9121b0ff",
@@ -208,22 +288,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e0b0274142",
-      "titulo": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
-      "bajada": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en…",
-      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T15:00:49-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
+      "resumen": "Espinof repasa los estrenos de anime del invierno 2027: destacan Sekiro: No Defeat (6 de enero, Crunchyroll) y el remake de One Piece (4 de febrero, Netflix)."
     },
     {
       "id": "2b7b3749c6",
@@ -234,35 +301,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "En el Caldillo de Congrio del PC, su presidente Lautaro Carmona criticó el primer año de Kast, citó desempleo cercano al 10% y recesión, y pidió unidad a la oposición."
     },
     {
-      "id": "3a2f66b2aa",
-      "titulo": "Gobierno eleva a 30 las medidas exigidas a Anglo American y advierte que el ritmo de vaciado del tranque Pérez Caldera es insuficiente",
-      "bajada": "Tras una nueva visita a Los Bronces, el ministro de Minería, Daniel Mas, informó que 18 de las obras ya están ejecutadas. En paralelo, el SBAP advirtió que la contaminación podría manifestarse meses…",
-      "url": "http://www.df.cl/empresas/actualidad/gobierno-eleva-a-30-las-medidas-exigidas-a-anglo-american-y-advierte-que-el",
-      "fuente": "Diario Financiero",
+      "id": "e0b0274142",
+      "titulo": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
+      "bajada": "Decir \"no\" a un niño pequeño suele activar dos miedos opuestos en cualquier padre o madre. Por un lado está el temor a resultar demasiado autoritario y por otro, el vértigo de desatar una rabieta en…",
+      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 55,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T15:00:49-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
-    },
-    {
-      "id": "500518f6b8",
-      "titulo": "Estas son las películas más esperadas del 2027: llevamos esperando alguna de ellas casi 40 años",
-      "bajada": "El año que viene esperamos, entre otros títulos, adaptaciones de clásicos literarios y de videojuegos, nueva entrega de Star Wars y la quinta parte de Shrek",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237097/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T15:00:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Entre las más esperadas de 2027 están Narnia de Greta Gerwig, The Legend of Zelda, Star Wars: Starfighter, Shrek 5, Man of Tomorrow, Frozen 3 y Avengers: Secret Wars."
+      "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
     },
     {
       "id": "e813417aaf",
@@ -275,9 +329,22 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "3a2f66b2aa",
+      "titulo": "Gobierno eleva a 30 las medidas exigidas a Anglo American y advierte que el ritmo de vaciado del tranque Pérez Caldera es insuficiente",
+      "bajada": "Tras una nueva visita a Los Bronces, el ministro de Minería, Daniel Mas, informó que 18 de las obras ya están ejecutadas. En paralelo, el SBAP advirtió que la contaminación podría manifestarse meses…",
+      "url": "http://www.df.cl/empresas/actualidad/gobierno-eleva-a-30-las-medidas-exigidas-a-anglo-american-y-advierte-que-el",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T05:07:53-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
     },
     {
       "id": "27e618fb5d",
@@ -288,9 +355,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
+    },
+    {
+      "id": "500518f6b8",
+      "titulo": "Estas son las películas más esperadas del 2027: llevamos esperando alguna de ellas casi 40 años",
+      "bajada": "El año que viene esperamos, entre otros títulos, adaptaciones de clásicos literarios y de videojuegos, nueva entrega de Star Wars y la quinta parte de Shrek",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237097/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T15:00:00-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Entre las más esperadas de 2027 están Narnia de Greta Gerwig, The Legend of Zelda, Star Wars: Starfighter, Shrek 5, Man of Tomorrow, Frozen 3 y Avengers: Secret Wars."
     },
     {
       "id": "9051e0df2f",
@@ -301,9 +381,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T15:50:26-03:00",
-      "puntaje": 54,
+      "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Enerside, desarrolladora solar española con deudas cercanas a 60 millones de euros, pide frenar en Chile el remate de su parque en La Araucanía, exigido por la plataforma Enerfip."
     },
     {
       "id": "a95b922a1a",
@@ -314,48 +394,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Chris Avellone, diseñador de KOTOR II, recuerda que Obsidian lo hizo con plazos muy ajustados de LucasArts, que lo quería para Navidad, y le pareció deprimente que se celebrara como buen trabajo."
-    },
-    {
-      "id": "6f26a5d1eb",
-      "titulo": "Tarifas eléctricas bajarán 4,6% en promedio desde enero, pero dos regiones registrarán alzas",
-      "bajada": "La disminución promedio nacional pasará de 4,4% a 4,6% tras la incorporación de los costos de transmisión al cálculo tarifario. Los Ríos y Los Lagos, en tanto, registrarán incrementos de 8% y 6,8%…",
-      "url": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T11:49:15-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
-    },
-    {
-      "id": "bfce436fae",
-      "titulo": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
-      "bajada": "La ingeniería eólica china lleva años compitiendo por tener los aerogeneradores más grandes y potentes del planeta. Y lo está consiguiendo. Tanto es así que algunos de sus parques eólicos más vastos…",
-      "url": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T13:02:47-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Los parques eólicos chinos instalan turbinas de 20 MW y palas de 128 m. Estudios detectan leves cambios de temperatura y lluvia locales; faltan datos sobre fauna."
-    },
-    {
-      "id": "a355122844",
-      "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
-      "bajada": "Aunque actualmente está de capa caída, lo cierto es que la saga Driver vivió una era de esplendor a finales de los 90 y principios de los 2000. Los títulos de acción y conducción desarrollados por…",
-      "url": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T13:30:53-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
     {
       "id": "bac5f0a3ec",
@@ -366,35 +407,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
-    },
-    {
-      "id": "96389245ff",
-      "titulo": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
-      "bajada": "Un escritor australiano premiado niega haber usado IA. Varias revistas han retirado sus textos o emitido comunicados; no hay prueba concluyente. La noticia Un escritor australiano premiado niega…",
-      "url": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
-    },
-    {
-      "id": "b55b78f523",
-      "titulo": "En 2027 Bitcoin entra en nuestra vida por una puerta distinta",
-      "bajada": "La adopción de criptomonedas crece de forma casi intangible: stablecoins en remesas y comercio, bancos ofreciendo custodia y regulación en marcha. La nota En 2027 Bitcoin entra en nuestra vida por…",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-bitcoin-entra-nuestra-vida-puerta-distinta/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T12:50:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "Latinoamérica movió unos USD 593.800 millones on-chain en un año, según Chainalysis. Las stablecoins impulsan remesas y pagos; en 2027 la adopción crecería vía servicios cotidianos."
     },
     {
       "id": "43c38823aa",
@@ -405,9 +420,35 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T13:03:26-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "a355122844",
+      "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
+      "bajada": "Aunque actualmente está de capa caída, lo cierto es que la saga Driver vivió una era de esplendor a finales de los 90 y principios de los 2000. Los títulos de acción y conducción desarrollados por…",
+      "url": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T13:30:53-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
+    },
+    {
+      "id": "96389245ff",
+      "titulo": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
+      "bajada": "Un escritor australiano premiado niega haber usado IA. Varias revistas han retirado sus textos o emitido comunicados; no hay prueba concluyente. La noticia Un escritor australiano premiado niega…",
+      "url": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2027-01-01T12:00:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
     },
     {
       "id": "3c59f5a6df",
@@ -418,7 +459,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
     },
@@ -430,8 +471,8 @@
       "fuente": "Espinof",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2027-01-01T12:00:55-03:00",
-      "puntaje": 46,
+      "publicado": "2027-01-01T12:00:00-03:00",
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Netflix estrena The Reborn Cut, versión extendida de Frankenstein de Del Toro con unos ocho minutos extra. Según la crítica, los cambios son menos profundos de lo que parecen."
     },
@@ -444,7 +485,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
@@ -457,7 +498,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
@@ -470,7 +511,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -483,7 +524,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -496,46 +537,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "62ab1c64e4",
-      "titulo": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
-      "bajada": "Binance Wallet y Relay no están de acuerdo sobre la revocación de aprobaciones tras un supuesto hack de $10.9M en Relay. Esto es lo que muestra el rastro. El post Binance Wallet y Relay discrepan…",
-      "url": "https://es.beincrypto.com/hackeo-relevo-monedero-binance-revocar-aprobaciones/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T09:23:16-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7411a18eed",
-      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
-      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
-      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
-    },
-    {
-      "id": "35e3daac9f",
-      "titulo": "¿Cuándo se recuperará Bitcoin? Dos informes señalan el mismo mes",
-      "bajada": "Bitcoin (BTC) entra en 2027 con dos firmas de investigación señalando el mismo signo esperanzador. Los datos on-chain lo colocan de nuevo en la zona donde los pasados mercados bajistas tocaron…",
-      "url": "https://es.beincrypto.com/zona-de-suelo-de-bitcoin-recuperacion-meses-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -548,22 +550,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
     {
-      "id": "bf91c66680",
-      "titulo": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
-      "bajada": "Se acaba de producir el reseteo anual. 2027 arranca y trae consigo una ingente cantidad de lanzamientos que prometen tenernos enganchados durante muchísimas horas. Puede que no volvamos a vivir la…",
-      "url": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
-      "fuente": "Vida Extra",
+      "id": "7411a18eed",
+      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
+      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
+      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T08:32:49-03:00",
+      "categoria": "cine",
+      "publicado": "2027-01-01T10:00:53-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
+      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
     },
     {
       "id": "5bf1bbd1c8",
@@ -574,7 +576,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T00:34:24-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
     },
@@ -600,7 +602,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:30:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -613,20 +615,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
     {
       "id": "400a368439",
-      "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-      "bajada": "CC OO llama a parar a unos 27.000 trabajadores de las plataformas y denuncia que la precariedad persiste pese a la regularización del sector",
+      "titulo": "CC OO habla de “amplio seguimiento” en la huelga de repartidores a domicilio en Año Nuevo",
+      "bajada": "El sindicato no actualizará hasta el sábado los datos del paro, al que estaban llamados 27.000 trabajadores de las plataformas por la precariedad del sector",
       "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
       "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -639,7 +641,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
@@ -652,7 +654,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 29,
+      "puntaje": 28,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
     }
