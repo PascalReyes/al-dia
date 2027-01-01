@@ -1,9 +1,98 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T12:21:48-03:00",
+  "actualizado": "2027-01-01T13:21:27-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "6056f508ff",
+      "titulo": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
+      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
+      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T09:26:48-03:00",
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0b9161793d",
+      "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+      "bajada": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
+      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "El País América",
+        "France 24"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T05:23:53-03:00",
+      "puntaje": 77,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "9d68c017c0",
+      "titulo": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
+      "bajada": "Ucrania y Rusia cerraron 2026 con un intercambio de 700 prisioneros de guerra, mientras entraba en vigor un alto el fuego de 48 horas por Año Nuevo. Sin embargo, ambas partes ya se acusan de violar…",
+      "url": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T18:06:29-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "927870e4b9",
+      "titulo": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+      "bajada": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
+      "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "France 24",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T20:32:27-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "2b7b3749c6",
+      "titulo": "“Un año perdido”: Carmona (PC) carga contra gobierno de Kast y llama a la unidad opositora",
+      "bajada": "En el marco de un balance político del 2026, el presidente del PC indicó que \"la ciudadanía ha abandonado a este gobierno y su proyecto para el país\". Por ello, llamó a la unidad de las fuerzas…",
+      "url": "https://www.latercera.com/politica/noticia/un-ano-perdido-carmona-pc-carga-contra-gobierno-de-kast-y-llama-a-la-unidad-opositora/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2027-01-01T12:48:46-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3a2f66b2aa",
+      "titulo": "Gobierno eleva a 30 las medidas exigidas a Anglo American y advierte que el ritmo de vaciado del tranque Pérez Caldera es insuficiente",
+      "bajada": "Tras una nueva visita a Los Bronces, el ministro de Minería, Daniel Mas, informó que 18 de las obras ya están ejecutadas. En paralelo, el SBAP advirtió que la contaminación podría manifestarse meses…",
+      "url": "http://www.df.cl/empresas/actualidad/gobierno-eleva-a-30-las-medidas-exigidas-a-anglo-american-y-advierte-que-el",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T05:07:53-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "d647268212",
       "titulo": "El precio del petróleo repunta más de un 7% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
@@ -15,35 +104,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T18:01:56-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "6056f508ff",
-      "titulo": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
-      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
-      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 67,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "6f26a5d1eb",
-      "titulo": "Tarifas eléctricas bajarán 4,6% en promedio desde enero, pero dos regiones registrarán alzas",
-      "bajada": "La disminución promedio nacional pasará de 4,4% a 4,6% tras la incorporación de los costos de transmisión al cálculo tarifario. Los Ríos y Los Lagos, en tanto, registrarán incrementos de 8% y 6,8%…",
-      "url": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T11:49:15-03:00",
       "puntaje": 64,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7ef0830d9c",
+      "titulo": "Muere Julio Segura, expresidente de la CNMV, a los 83 años",
+      "bajada": "El economista dirigió el supervisor de los mercados entre 2007 y 2012 y fue consejero del Banco de España durante 16 años",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-01/muere-julio-segura-expresidente-de-la-cnmv-a-los-83-anos.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T12:55:30-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "bfce436fae",
+      "titulo": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+      "bajada": "La ingeniería eólica china lleva años compitiendo por tener los aerogeneradores más grandes y potentes del planeta. Y lo está consiguiendo. Tanto es así que algunos de sus parques eólicos más vastos…",
+      "url": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T13:02:47-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -58,51 +145,59 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 63,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "2fb48d681c",
-      "titulo": "La nueva estrategia de Alemania: \"América Latina es la gran ausente\"",
-      "bajada": "Alemania presenta una nueva estrategia para América Latina y el Caribe, centrada en seguridad, comercio y prosperidad. Expertos critican que priorice los intereses alemanes sobre los de la región.",
-      "url": "https://www.dw.com/es/la-nueva-estrategia-de-alemania-américa-latina-es-la-gran-ausente/a-80331768?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
+      "id": "6f26a5d1eb",
+      "titulo": "Tarifas eléctricas bajarán 4,6% en promedio desde enero, pero dos regiones registrarán alzas",
+      "bajada": "La disminución promedio nacional pasará de 4,4% a 4,6% tras la incorporación de los costos de transmisión al cálculo tarifario. Los Ríos y Los Lagos, en tanto, registrarán incrementos de 8% y 6,8%…",
+      "url": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T11:31:00-03:00",
-      "puntaje": 63,
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T11:49:15-03:00",
+      "puntaje": 60,
       "destacada": true,
+      "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
+    },
+    {
+      "id": "48cd889185",
+      "titulo": "Soy usuario de iPhone y, tras dos meses con el iPhone Duo, tengo claro que me compraría el Samsung Galaxy Z Fold 8",
+      "bajada": "Llevo prácticamente dos meses con dos móviles muy especiales en el bolsillo: el Samsung Galaxy Z Fold 8 y el iPhone Duo . En este tiempo no he tenido que analizar más que otro móvil y por eso mi SIM…",
+      "url": "https://www.xataka.com/analisis/soy-usuario-iphone-dos-meses-iphone-duo-tengo-claro-que-me-compraria-samsung-galaxy-z-fold-8",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T12:30:48-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "94d796cb49",
-      "titulo": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
-      "bajada": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
-      "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América",
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T18:27:31-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "id": "4cf7795533",
+      "titulo": "Richard Gere: “En España hay un respeto por las personas que no veo en Estados Unidos”",
+      "bajada": "Richard Gere y su esposa Alejandra Silva decidieron instalarse en Madrid. Lo hicieron en noviembre del 2024. El actor había estado viajando por muchos países del mundo, pero esta fue su primera…",
+      "url": "https://www.genbeta.com/celebrities/richard-gere-espana-hay-respeto-personas-que-no-veo-estados-unidos",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T12:30:48-03:00",
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "0b9161793d",
-      "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
-      "bajada": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
-      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T05:23:53-03:00",
-      "puntaje": 62,
+      "id": "b55b78f523",
+      "titulo": "En 2027 Bitcoin entra en nuestra vida por una puerta distinta",
+      "bajada": "La adopción de criptomonedas crece de forma casi intangible: stablecoins en remesas y comercio, bancos ofreciendo custodia y regulación en marcha. La nota En 2027 Bitcoin entra en nuestra vida por…",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/2027-bitcoin-entra-nuestra-vida-puerta-distinta/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T12:50:00-03:00",
+      "puntaje": 59,
       "destacada": false,
       "resumen": ""
     },
@@ -115,9 +210,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
     },
     {
       "id": "6050a02fc3",
@@ -128,24 +223,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T12:00:55-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b503263ab6",
-      "titulo": "Las mejores y peores inversiones de 2026",
-      "bajada": "Los mercados despiden un 2026 positivo para la Bolsa, a pesar de todas las turbulencias desatadas por las subidas de tipos, la geopolítica y la volatilidad extrema en las inversiones ligadas a la…",
-      "url": "https://www.expansion.com/mercados/2026/12/31/mejores-peores-inversiones-2026.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T12:45:35-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Desde el 17 de octubre las grandes empresas de sectores esenciales deben llamar con prefijo 400, pero ONG y firmas pequeñas están exentas; además, un 400 no garantiza que la llamada sea legítima."
     },
     {
       "id": "1300122112",
@@ -156,8 +236,8 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T10:17:34-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -169,7 +249,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
     },
@@ -182,9 +262,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T12:00:55-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Netflix estrena The Reborn Cut, versión extendida de Frankenstein de Del Toro con unos ocho minutos extra. Según la crítica, los cambios son menos profundos de lo que parecen."
     },
     {
       "id": "784cc5c4a5",
@@ -195,7 +275,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "En China, la app WangBu permite alquilar por horas mascotas ajenas, desde perros hasta capibaras, para pasearlas o cuidarlas a quienes no tienen tiempo o espacio."
     },
@@ -208,7 +288,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
@@ -221,35 +301,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
     {
-      "id": "e523c66b23",
-      "titulo": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
-      "bajada": "Parece que la IA puede ser nuestro psicólogo , darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay…",
-      "url": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
-      "fuente": "Xataka",
+      "id": "8577647c08",
+      "titulo": "Las mejores y peores inversiones de 2026",
+      "bajada": "Los mercados despiden un 2026 positivo para la Bolsa, a pesar de todas las turbulencias desatadas por las subidas de tipos, la geopolítica y la volatilidad extrema en las inversiones ligadas a la…",
+      "url": "http://www.df.cl/senal-df/senales-financieras/las-mejores-y-peores-inversiones-de-2026",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T10:00:52-03:00",
-      "puntaje": 54,
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T08:10:32-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "Adultos criados con Tamagotchi y Furby ya tienen poder de compra y la industria del juguete les vende reediciones. Según Circana, 31% de las ventas de juguetes en Europa son de adultos."
-    },
-    {
-      "id": "ef63a2fbeb",
-      "titulo": "Una copa romana apareció en Soria. Los arqueólogos creen que era un souvenir del muro de Adriano",
-      "bajada": "Se ha encontrado en el municipio soriano de Berlanga de Duero una copa que los arqueólogos han analizado y han detectado en su decoración algunos elementos conocidos que hacen suponer que puede…",
-      "url": "https://www.genbeta.com/ciencia-1/copa-romana-aparecio-soria-arqueologos-creen-que-era-souvenir-muro-adriano",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Hallan en Berlanga de Duero (Soria) una copa británica del siglo II, con nombres de fuertes del muro de Adriano. Se cree que la trajo como recuerdo un militar celtíbero."
+      "resumen": ""
     },
     {
       "id": "93b32928df",
@@ -260,22 +327,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T11:49:59-03:00",
-      "puntaje": 54,
+      "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El 2027 será decisivo para líderes como Altman, Amodei, Huang y Musk, y ejecutivos chilenos de BCI, CMPC, Codelco y ENAP, que enfrentan exigencias de resultados y reorganizaciones."
     },
     {
-      "id": "0fe488c21c",
-      "titulo": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
-      "bajada": "En casa convivimos con dispositivos que generan calor como consecuencia de su funcionamiento y con otros cuya razón de ser es precisamente producirlo. Un ordenador pertenece al primer grupo…",
-      "url": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
-      "fuente": "Xataka",
+      "id": "7411a18eed",
+      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
+      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
+      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T09:00:51-03:00",
-      "puntaje": 51,
+      "categoria": "cine",
+      "publicado": "2027-01-01T10:00:53-03:00",
+      "puntaje": 49,
       "destacada": false,
-      "resumen": "Superheat presentó un calentador de agua con dos RTX 4090 que usa su calor y alquila cómputo para IA. Cuesta unos US$15.000; las reservas abren el 6 de enero con depósito de US$4.000."
+      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
     },
     {
       "id": "62ab1c64e4",
@@ -286,7 +353,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T09:23:16-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
@@ -299,38 +366,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
-    },
-    {
-      "id": "7411a18eed",
-      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
-      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
-      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
-    },
-    {
-      "id": "bccb41d7e7",
-      "titulo": "“La prioridad está en impulsar una negociación directa con EEUU”: Subrei compromete pragmatismo para velar por la competitividad de envíos de cobre",
-      "bajada": "Tras el anuncio del gobierno de Trump de un arancel de 15% al cobre refinado desde el 1 de enero, Paula Estévez dijo que Chile es un proveedor estratégico para la industria estadounidense y esa…",
-      "url": "http://www.df.cl/economia-y-politica/comercio-exterior/gobierno-de-chile-analizara-el-alcance-del-arancel-del-15-al-cobre",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "La Tercera"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T14:46:08-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "69bd3284c7",
@@ -341,7 +379,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -354,7 +392,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -367,7 +405,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -380,7 +418,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -393,7 +431,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T09:01:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
     },
@@ -406,22 +444,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T08:32:49-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
-    },
-    {
-      "id": "ac4ee915ca",
-      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
-      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:39:00-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "c499fd7dc7",
@@ -432,7 +457,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T07:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "La asesora Agustina Savoia (Cocos Capital) prevé que el riesgo país de Argentina supere los 1.000 puntos en la campaña de 2027. Recomienda bonos cortos, acciones energéticas y dolarizar gradualmente."
+    },
+    {
+      "id": "ac4ee915ca",
+      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
+      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
+      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
+      "fuente": "Fotogramas",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T08:39:00-03:00",
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -445,7 +483,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T07:36:58-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -458,7 +496,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T08:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El terapeuta Jonathan Decker afirma que Bear, protagonista de Obsession, no es un buen chico: trata el afecto como deuda y finge respetar la autonomía de Nikki. Está en SkyShowtime."
     },
@@ -471,7 +509,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T08:00:49-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Paul Newman detestaba 'El cáliz de plata' (1954), su debut en cine, y pagó anuncios para pedir disculpas. La curiosidad del público, sin embargo, disparó su audiencia en televisión."
     },
@@ -484,7 +522,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
     },
@@ -497,37 +535,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T07:16:46-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "La Tumba de los Horrores, módulo de Gary Gygax de 1975, se creó para castigar a jugadores presumidos de D&D y es famoso por su dificultad. Se publicó oficialmente en 1978."
-    },
-    {
-      "id": "e13b08edb7",
-      "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
-      "bajada": "\"Estas medidas buscan resguardar la independencia, transparencia y objetividad en la toma de decisiones gremiales frente a la emergencia ambiental\", dijo la Sonami para explicar su decisión.",
-      "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T18:05:43-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Sonami suspendió temporalmente la participación de Anglo American Sur en el gremio por la crisis ambiental de los derrames de Los Bronces, que afecta al río Mapocho."
-    },
-    {
-      "id": "02ad8c1721",
-      "titulo": "El economista de Apollo advierte que 3 obstáculos podrían frenar el auge del gasto en IA en 2027",
-      "bajada": "El gasto en IA siguió subiendo en 2026 aunque las tasas de interés aumentaron. El economista jefe de Apollo, Torsten Slok, ahora ve tres factores en contra que podrían empezar a frenarlo en 2027…",
-      "url": "https://es.beincrypto.com/gastos-ia-2027-vientos-en-contra-apollo-slok/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T06:22:16-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "73c1abbae6",
@@ -538,7 +548,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T07:00:51-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Cal Hampton, amigo de Jason en GTA 6, es interpretado por Bobby Moynihan. En 2010 protagonizó un sketch viral de SNL sobre el meme de Scary Maze."
     },
@@ -551,9 +561,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T00:34:24-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
+    },
+    {
+      "id": "b5989745c8",
+      "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
+      "bajada": "Aunque las tarjetas superan al efectivo en las tiendas, el riesgo de apagones o ciberataques refuerza al dinero de toda la vida",
+      "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T01:30:00-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "fbc266d6a2",
@@ -564,7 +587,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -577,7 +600,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -590,20 +613,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b5989745c8",
-      "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
-      "bajada": "Aunque las tarjetas superan al efectivo en las tiendas, el riesgo de apagones o ciberataques refuerza al dinero de toda la vida",
-      "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:30:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -616,9 +626,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T18:38:45-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La lista de Alessandri y Longueira pidió al Tribunal Supremo de la UDI rechazar el recurso de Hube y Sanhueza, y cita un fallo del TC y un certificado del Servel que respaldarían su habilitación."
     },
     {
       "id": "21ccc58e85",
@@ -629,22 +639,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T18:54:08-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "46b46cc00e",
-      "titulo": "Recuento del 2026 a través de los protagonistas en ‘Desde la Redacción’ de La Tercera",
-      "bajada": "Ministros, parlamentarios, presidentes de partido, exautoridades y analistas, entre otros, fueron entrevistados durante estos 12 meses en el programa de streaming. A continuación, un resumen de las…",
-      "url": "https://www.latercera.com/politica/noticia/recuento-del-2026-a-traves-de-los-protagonistas-en-desde-la-redaccion-de-la-tercera/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T13:33:43-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": "La Tercera repasa 2026 con ministros, parlamentarios y analistas: inicio del gobierno de Kast, la megarreforma y la ofensiva de EE.UU. Celis prevé resolver en marzo las compensaciones del PPD."
+      "resumen": "Lebuy, delegado de Melipilla, asumirá de forma interina en Chacabuco tras la renuncia de Saavedra, aceptada por Kast. Suman 66 cambios de autoridades desde el 11 de marzo."
     },
     {
       "id": "36dc69cef3",
