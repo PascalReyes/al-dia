@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T15:49:40-03:00",
+  "actualizado": "2027-01-01T16:21:18-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,9 +16,39 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 81,
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "aad18719ea",
+      "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "bajada": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
+      "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T14:32:52-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4a9c09f14d",
+      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
+      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que definió como un grupo armado de…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T15:40:27-03:00",
+      "puntaje": 73,
+      "destacada": true,
+      "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
     },
     {
       "id": "927870e4b9",
@@ -31,7 +61,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T20:32:27-03:00",
-      "puntaje": 70,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -46,21 +76,8 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T17:42:03-03:00",
-      "puntaje": 68,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "4a9c09f14d",
-      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
-      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que definió como un grupo armado de…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T15:40:27-03:00",
       "puntaje": 66,
-      "destacada": true,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -72,7 +89,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T10:17:34-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -87,21 +104,21 @@
       ],
       "categoria": "acciones",
       "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 64,
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "65ea7c01c3",
-      "titulo": "La tormenta Éric deja a 400.000 hogares sin electricidad en Francia y provoca alteraciones en el transporte",
-      "bajada": "Mientras la tormenta Éric atraviesa Francia este viernes, las autoridades llaman a la prudencia en este primer día de 2027. Se esperan ráfagas de viento de hasta 140 km/h y precipitaciones…",
-      "url": "https://www.france24.com/es/francia/20270101-la-tormenta-%C3%A9ric-deja-a-400-000-hogares-sin-electricidad-en-francia-y-provoca-alteraciones-en-el-transporte",
-      "fuente": "France 24",
+      "id": "7d0c15491a",
+      "titulo": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "bajada": "Alemania lleva mucho tiempo tratando de transformar su sistema energético. Su primera gran apuesta fue el cierre de sus centrales nucleares , que culminó en 2023. También, su apuesta sin ambages por…",
+      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T15:07:23-03:00",
-      "puntaje": 64,
-      "destacada": false,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T16:00:48-03:00",
+      "puntaje": 61,
+      "destacada": true,
       "resumen": ""
     },
     {
@@ -113,35 +130,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T14:08:08-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "El ministro de Minería respaldó al superintendente del Medio Ambiente tras la petición de Kaiser de removerlo por un supuesto lobby a favor de Collahuasi. El Gobierno mantiene su confianza en él."
-    },
-    {
-      "id": "43805ec93e",
-      "titulo": "Mas adelanta posibles negociaciones con EEUU por arancel de 15% al cobre refinado y hace “un llamado a la calma”",
-      "bajada": "“Chile es un socio comercial muy relevante para Estados Unidos y en particular exportamos bastante cobre a Estados Unidos. Por lo tanto tiene una relevancia mayor y Cancillería está trabajando en…",
-      "url": "https://www.latercera.com/pulso/noticia/mas-adelanta-posibles-negociaciones-con-estados-unidos-por-arancel-de-15-al-cobre-refinado-y-hace-llamado-a-la-calma/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "6b6f478f99",
-      "titulo": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
-      "bajada": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se…",
-      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T15:30:49-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "aa7f6cad63",
@@ -152,9 +143,48 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T13:42:47-03:00",
-      "puntaje": 60,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
+    },
+    {
+      "id": "43805ec93e",
+      "titulo": "Mas adelanta posibles negociaciones con EEUU por arancel de 15% al cobre refinado y hace “un llamado a la calma”",
+      "bajada": "“Chile es un socio comercial muy relevante para Estados Unidos y en particular exportamos bastante cobre a Estados Unidos. Por lo tanto tiene una relevancia mayor y Cancillería está trabajando en…",
+      "url": "https://www.latercera.com/pulso/noticia/mas-adelanta-posibles-negociaciones-con-estados-unidos-por-arancel-de-15-al-cobre-refinado-y-hace-llamado-a-la-calma/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T14:33:48-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
+    },
+    {
+      "id": "6b6f478f99",
+      "titulo": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
+      "bajada": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se…",
+      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T15:30:49-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": "Arqueólogos hallaron en Israel una moneda de bronce con un elefante y el nombre de Antíoco IV, acuñada poco antes de la revuelta de los macabeos contra el dominio seléucida."
+    },
+    {
+      "id": "2911d01c3f",
+      "titulo": "Por qué el desbloqueo de 752 millones de dólares en XRP por parte de Ripple tardó casi 12 horas",
+      "bajada": "El desbloqueo de la escrow de XRP de Ripple permaneció sin ser reclamado durante casi 12 horas. Los registros de la blockchain muestran que externos liberaron los 1 mil millones de tokens. El post…",
+      "url": "https://es.beincrypto.com/retraso-desbloqueo-escrow-xrp-externos-ripple/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T15:47:23-03:00",
+      "puntaje": 59,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "524b6e4164",
@@ -165,7 +195,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T14:54:10-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
+    },
+    {
+      "id": "3a9121b0ff",
+      "titulo": "'Sekiro', 'One Piece', el yuri verde, un último adiós al Harry Potter cachas y más. Los estrenos de anime más esperados de este invierno de 2027",
+      "bajada": "Vamos a ir cogiendo aire, que este enero no solo empieza un nuevo año: también arranca una nueva temporada de anime. El trimestre de i nvierno de 202 7 da el pistoletazo de salida a un aluvión de…",
+      "url": "https://www.espinof.com/listas/sekiro-one-piece-yuri-verde-ultimo-adios-al-harry-potter-cachas-mucho-series-anime-invierno-2027-que-no-querremos-perdernos",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T16:00:48-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -178,9 +221,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:00:49-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
     },
     {
       "id": "2b7b3749c6",
@@ -191,7 +234,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "En el Caldillo de Congrio del PC, su presidente Lautaro Carmona criticó el primer año de Kast, citó desempleo cercano al 10% y recesión, y pidió unidad a la oposición."
     },
@@ -204,7 +247,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
     },
@@ -217,9 +260,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T15:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Entre las más esperadas de 2027 están Narnia de Greta Gerwig, The Legend of Zelda, Star Wars: Starfighter, Shrek 5, Man of Tomorrow, Frozen 3 y Avengers: Secret Wars."
     },
     {
       "id": "e813417aaf",
@@ -232,7 +275,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -245,9 +288,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
+    },
+    {
+      "id": "9051e0df2f",
+      "titulo": "Quiebra de solar española Enerside llega a Chile: pide frenar a plataforma de crowdfunding que busca rematar su parque en La Araucanía",
+      "bajada": "La firma de Barcelona pidió el concurso en septiembre, con deudas por unos 60 millones de euros (US$ 64 millones), y la justicia española ya abrió su liquidación. En Chile intenta suspender el…",
+      "url": "http://www.df.cl/senal-df/datos-de-sobremesa/quiebra-de-solar-espanola-enerside-llega-a-chile-pide-frenar-a-plataforma",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T15:50:26-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "a95b922a1a",
@@ -258,7 +314,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Chris Avellone, diseñador de KOTOR II, recuerda que Obsidian lo hizo con plazos muy ajustados de LucasArts, que lo quería para Navidad, y le pareció deprimente que se celebrara como buen trabajo."
     },
@@ -271,22 +327,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T11:49:15-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
-    },
-    {
-      "id": "bac5f0a3ec",
-      "titulo": "15 años antes de 'Vengadores: Doomsday', Marvel se doblegó ante China con un montaje extendido de 'Iron Man 3' para promocionar una marca de leche",
-      "bajada": "Hubo un tiempo en el que Hollywood veía en China como el gran futuro para que las recaudaciones de sus películas siguieran creciendo. Eso ha cambiado durante los últimos años, pues todavía hay…",
-      "url": "https://www.espinof.com/divulgacion/15-anos-antes-vengadores-doomsday-marvel-se-doblego-china-montaje-extendido-iron-man-3-para-promocionar-marca-leche",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
     },
     {
       "id": "bfce436fae",
@@ -297,22 +340,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T13:02:47-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Los parques eólicos chinos instalan turbinas de 20 MW y palas de 128 m. Estudios detectan leves cambios de temperatura y lluvia locales; faltan datos sobre fauna."
-    },
-    {
-      "id": "43c38823aa",
-      "titulo": "Por qué los estadounidenses se perdieron el rally del mercado de acciones europeo en 2026",
-      "bajada": "Las ganancias bursátiles de Europa superaron a Wall Street en 2026, pero un dólar más fuerte dejó a los estadounidenses con menos del 1% antes de dividendos. El post Por qué los estadounidenses se…",
-      "url": "https://es.beincrypto.com/inversores-estadounidenses-se-pierden-rally-bursatil-europeo/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T13:03:26-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "a355122844",
@@ -323,9 +353,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T13:30:53-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
+    },
+    {
+      "id": "bac5f0a3ec",
+      "titulo": "15 años antes de 'Vengadores: Doomsday', Marvel se doblegó ante China con un montaje extendido de 'Iron Man 3' para promocionar una marca de leche",
+      "bajada": "Hubo un tiempo en el que Hollywood veía en China como el gran futuro para que las recaudaciones de sus películas siguieran creciendo. Eso ha cambiado durante los últimos años, pues todavía hay…",
+      "url": "https://www.espinof.com/divulgacion/15-anos-antes-vengadores-doomsday-marvel-se-doblego-china-montaje-extendido-iron-man-3-para-promocionar-marca-leche",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T14:00:47-03:00",
+      "puntaje": 51,
+      "destacada": false,
+      "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
     },
     {
       "id": "96389245ff",
@@ -336,22 +379,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
-    },
-    {
-      "id": "48cd889185",
-      "titulo": "Soy usuario de iPhone y, tras dos meses con el iPhone Duo, tengo claro que me compraría el Samsung Galaxy Z Fold 8",
-      "bajada": "Llevo prácticamente dos meses con dos móviles muy especiales en el bolsillo: el Samsung Galaxy Z Fold 8 y el iPhone Duo . En este tiempo no he tenido que analizar más que otro móvil y por eso mi SIM…",
-      "url": "https://www.xataka.com/analisis/soy-usuario-iphone-dos-meses-iphone-duo-tengo-claro-que-me-compraria-samsung-galaxy-z-fold-8",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T12:30:48-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Tras dos meses usando ambos, el autor elegiría el Galaxy Z Fold 8 por su menor peso (201 g vs 254 g) y apps mejor adaptadas. Las cámaras están parejas y el iPhone gana en video."
     },
     {
       "id": "b55b78f523",
@@ -362,9 +392,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T12:50:00-03:00",
-      "puntaje": 51,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Latinoamérica movió unos USD 593.800 millones on-chain en un año, según Chainalysis. Las stablecoins impulsan remesas y pagos; en 2027 la adopción crecería vía servicios cotidianos."
+    },
+    {
+      "id": "43c38823aa",
+      "titulo": "Por qué los estadounidenses se perdieron el rally del mercado de acciones europeo en 2026",
+      "bajada": "Las ganancias bursátiles de Europa superaron a Wall Street en 2026, pero un dólar más fuerte dejó a los estadounidenses con menos del 1% antes de dividendos. El post Por qué los estadounidenses se…",
+      "url": "https://es.beincrypto.com/inversores-estadounidenses-se-pierden-rally-bursatil-europeo/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T13:03:26-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "3c59f5a6df",
@@ -375,7 +418,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
     },
@@ -388,7 +431,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T12:00:55-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Netflix estrena The Reborn Cut, versión extendida de Frankenstein de Del Toro con unos ocho minutos extra. Según la crítica, los cambios son menos profundos de lo que parecen."
     },
@@ -401,7 +444,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
@@ -414,22 +457,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
-    },
-    {
-      "id": "8577647c08",
-      "titulo": "Las mejores y peores inversiones de 2026",
-      "bajada": "Los mercados despiden un 2026 positivo para la Bolsa, a pesar de todas las turbulencias desatadas por las subidas de tipos, la geopolítica y la volatilidad extrema en las inversiones ligadas a la…",
-      "url": "http://www.df.cl/senal-df/senales-financieras/las-mejores-y-peores-inversiones-de-2026",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T08:10:32-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Las bolsas mundiales cerraron 2026 con alza cercana a 6%. Bulgaria subió 95% e Indonesia cayó 40%. Oro, plata y criptomonedas retrocedieron; bitcoin perdió 42%."
     },
     {
       "id": "69bd3284c7",
@@ -440,7 +470,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -453,7 +483,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -466,7 +496,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -479,7 +509,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T09:23:16-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -492,7 +522,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
     },
@@ -505,22 +535,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "20f564825e",
-      "titulo": "Bitcoin se sirve en copas: la apuesta de un emprendedor argentino",
-      "bajada": "En 2012, Leandro Furundarena prefirió comprar el FIFA antes que bitcoin. Hoy busca convencer a otros de las bondades del dinero digital. La nota Bitcoin se sirve en copas: la apuesta de un…",
-      "url": "https://www.criptonoticias.com/entrevistas/bitcoin-sirve-copas-emprendedor-argentino/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T09:01:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
     },
     {
       "id": "1ba3d8a718",
@@ -531,7 +548,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
@@ -544,35 +561,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T08:32:49-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
-    },
-    {
-      "id": "d892c50d13",
-      "titulo": "Cinco tecnológicas invertirían en 2027 más que el resto del S&P 500 junto: 1,2 billones de dólares, según las previsiones de los analistas",
-      "bajada": "Los analistas prevén que Amazon, Alphabet, Meta, Microsoft y Oracle inviertan 1,2 billones de dólares en 2027, más que el resto del S&P 500. La noticia Cinco tecnológicas invertirían en 2027 más que…",
-      "url": "https://wwwhatsnew.com/2027/01/01/prevision-cinco-tecnologicas-gasto-capital-2027-1-2-billones-sp-500/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
-    },
-    {
-      "id": "ac4ee915ca",
-      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
-      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:39:00-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "5bf1bbd1c8",
@@ -651,6 +642,19 @@
       "puntaje": 36,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "d892c50d13",
+      "titulo": "Cinco tecnológicas invertirían en 2027 más que el resto del S&P 500 junto: 1,2 billones de dólares, según las previsiones de los analistas",
+      "bajada": "Los analistas prevén que Amazon, Alphabet, Meta, Microsoft y Oracle inviertan 1,2 billones de dólares en 2027, más que el resto del S&P 500. La noticia Cinco tecnológicas invertirían en 2027 más que…",
+      "url": "https://wwwhatsnew.com/2027/01/01/prevision-cinco-tecnologicas-gasto-capital-2027-1-2-billones-sp-500/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2027-01-01T06:00:00-03:00",
+      "puntaje": 29,
+      "destacada": false,
+      "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
     }
   ]
 }
