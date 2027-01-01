@@ -1,24 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T11:21:26-03:00",
+  "actualizado": "2027-01-01T12:21:48-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "6056f508ff",
-      "titulo": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
-      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
-      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 71,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "d647268212",
       "titulo": "El precio del petróleo repunta más de un 7% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
@@ -30,7 +15,35 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T18:01:56-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6056f508ff",
+      "titulo": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
+      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
+      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T09:26:48-03:00",
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6f26a5d1eb",
+      "titulo": "Tarifas eléctricas bajarán 4,6% en promedio desde enero, pero dos regiones registrarán alzas",
+      "bajada": "La disminución promedio nacional pasará de 4,4% a 4,6% tras la incorporación de los costos de transmisión al cálculo tarifario. Los Ríos y Los Lagos, en tanto, registrarán incrementos de 8% y 6,8%…",
+      "url": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T11:49:15-03:00",
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -45,24 +58,38 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 67,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "3196b543a2",
-      "titulo": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo",
-      "bajada": "Con la tregua de dos días en marcha, Rusia denuncia más de 400 violaciones del alto el fuego acordado con motivo del cambio de año. Se trata del segundo de tres acuerdos de cese del fuego…",
-      "url": "https://www.france24.com/es/video/20261231-rusia-denuncia-m%C3%A1s-de-400-violaciones-de-la-tregua-de-a%C3%B1o-nuevo",
-      "fuente": "France 24",
+      "id": "2fb48d681c",
+      "titulo": "La nueva estrategia de Alemania: \"América Latina es la gran ausente\"",
+      "bajada": "Alemania presenta una nueva estrategia para América Latina y el Caribe, centrada en seguridad, comercio y prosperidad. Expertos critican que priorice los intereses alemanes sobre los de la región.",
+      "url": "https://www.dw.com/es/la-nueva-estrategia-de-alemania-américa-latina-es-la-gran-ausente/a-80331768?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T11:31:00-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "94d796cb49",
+      "titulo": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+      "bajada": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
+      "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
       "otras_fuentes": [
+        "El País América",
         "DW Español"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-31T12:17:50-03:00",
-      "puntaje": 64,
+      "publicado": "2026-12-31T18:27:31-03:00",
+      "puntaje": 62,
       "destacada": true,
-      "resumen": "Rusia acusa más de 400 violaciones de la tregua de Año Nuevo, el segundo de tres ceses del fuego impulsados por EE.UU., mientras continúan los canjes de prisioneros entre ambos bandos."
+      "resumen": ""
     },
     {
       "id": "0b9161793d",
@@ -75,33 +102,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T05:23:53-03:00",
-      "puntaje": 64,
-      "destacada": true,
+      "puntaje": 62,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "1300122112",
-      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
-      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
-      "fuente": "Ex-Ante",
+      "id": "96389245ff",
+      "titulo": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
+      "bajada": "Un escritor australiano premiado niega haber usado IA. Varias revistas han retirado sus textos o emitido comunicados; no hay prueba concluyente. La noticia Un escritor australiano premiado niega…",
+      "url": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+      "fuente": "WWWhat's new",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T10:17:34-03:00",
+      "categoria": "ia",
+      "publicado": "2027-01-01T12:00:00-03:00",
       "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "3c59f5a6df",
-      "titulo": "Las empresas de América Latina que hay que seguir en 2027 y las razones para tenerlas en el radar",
-      "bajada": "La expansión de la inteligencia artificial, los proyectos energéticos y los cambios en los hábitos de consumo abren oportunidades para compañías latinoamericanas de cara al próximo año.",
-      "url": "https://www.bloomberglinea.com/mercados/las-empresas-de-america-latina-que-hay-que-seguir-en-2027-y-las-razones-para-tenerlas-en-el-radar/",
-      "fuente": "Bloomberg Línea",
+      "id": "6050a02fc3",
+      "titulo": "La explicación por la que sigues recibiendo llamadas comerciales sin el prefijo 400",
+      "bajada": "Desde el pasado 17 de octubre en España existe la obligación de identificar con el prefijo 400 las llamadas comerciales. Es algo que se ha repetido por activa y por pasiva, pero pocas veces se habla…",
+      "url": "https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 62,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T12:00:55-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -116,8 +143,47 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-31T12:45:35-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1300122112",
+      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
+      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T10:17:34-03:00",
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3c59f5a6df",
+      "titulo": "Las empresas de América Latina que hay que seguir en 2027 y las razones para tenerlas en el radar",
+      "bajada": "La expansión de la inteligencia artificial, los proyectos energéticos y los cambios en los hábitos de consumo abren oportunidades para compañías latinoamericanas de cara al próximo año.",
+      "url": "https://www.bloomberglinea.com/mercados/las-empresas-de-america-latina-que-hay-que-seguir-en-2027-y-las-razones-para-tenerlas-en-el-radar/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T11:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
+    },
+    {
+      "id": "dfad86ff68",
+      "titulo": "Un año después se estrena en Netflix la versión definitiva de una de sus mejores películas de terror y ciencia ficción",
+      "bajada": "Encontrar el ritmo perfecto es un arte delicado a la hora de hacer películas, de ahí que encontremos siempre leyendas de montajes de más de tres horas porque son anteriores de hacer el apropiado…",
+      "url": "https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T12:00:55-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -129,35 +195,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "cbd85273dd",
-      "titulo": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-      "bajada": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
-      "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
-      "fuente": "El País América",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T09:41:23-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6e7bbcfdda",
-      "titulo": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
-      "bajada": "Han pasado más de 27 años desde que System Shock 2 dejó a los jugadores impresionados con su final. Tras desarrollar una historia de ciencia ficción a lo largo de dos videojuegos, la saga iniciada…",
-      "url": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "resumen": "En China, la app WangBu permite alquilar por horas mascotas ajenas, desde perros hasta capibaras, para pasearlas o cuidarlas a quienes no tienen tiempo o espacio."
     },
     {
       "id": "0c68063070",
@@ -168,9 +208,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
+    },
+    {
+      "id": "6e7bbcfdda",
+      "titulo": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
+      "bajada": "Han pasado más de 27 años desde que System Shock 2 dejó a los jugadores impresionados con su final. Tras desarrollar una historia de ciencia ficción a lo largo de dos videojuegos, la saga iniciada…",
+      "url": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T11:00:55-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
     {
       "id": "e523c66b23",
@@ -181,7 +234,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T10:00:52-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Adultos criados con Tamagotchi y Furby ya tienen poder de compra y la industria del juguete les vende reediciones. Según Circana, 31% de las ventas de juguetes en Europa son de adultos."
     },
@@ -194,22 +247,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Hallan en Berlanga de Duero (Soria) una copa británica del siglo II, con nombres de fuertes del muro de Adriano. Se cree que la trajo como recuerdo un militar celtíbero."
     },
     {
-      "id": "7411a18eed",
-      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
-      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
-      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
-      "fuente": "Espinof",
+      "id": "93b32928df",
+      "titulo": "De Silicon Valley a Sanhattan: los líderes empresariales que tendrán un año decisivo en 2027",
+      "bajada": "Los principales ejecutivos de las tecnológicas globales y de los grandes grupos empresariales chilenos enfrentarán en 2027 un año marcado por decisiones estratégicas, inversiones y reorganizaciones…",
+      "url": "http://www.df.cl/senal-df/senales-financieras/de-silicon-valley-a-sanhattan-los-lideres-empresariales-que-tendran-un-ano",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 55,
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T11:49:59-03:00",
+      "puntaje": 54,
       "destacada": false,
-      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
+      "resumen": ""
     },
     {
       "id": "0fe488c21c",
@@ -220,7 +273,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T09:00:51-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Superheat presentó un calentador de agua con dos RTX 4090 que usa su calor y alquila cómputo para IA. Cuesta unos US$15.000; las reservas abren el 6 de enero con depósito de US$4.000."
     },
@@ -233,7 +286,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T09:23:16-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -246,22 +299,38 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
     {
-      "id": "20f564825e",
-      "titulo": "Bitcoin se sirve en copas: la apuesta de un emprendedor argentino",
-      "bajada": "En 2012, Leandro Furundarena prefirió comprar el FIFA antes que bitcoin. Hoy busca convencer a otros de las bondades del dinero digital. La nota Bitcoin se sirve en copas: la apuesta de un…",
-      "url": "https://www.criptonoticias.com/entrevistas/bitcoin-sirve-copas-emprendedor-argentino/",
-      "fuente": "CriptoNoticias",
+      "id": "7411a18eed",
+      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
+      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
+      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T09:01:00-03:00",
-      "puntaje": 53,
+      "categoria": "cine",
+      "publicado": "2027-01-01T10:00:53-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
+      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
+    },
+    {
+      "id": "bccb41d7e7",
+      "titulo": "“La prioridad está en impulsar una negociación directa con EEUU”: Subrei compromete pragmatismo para velar por la competitividad de envíos de cobre",
+      "bajada": "Tras el anuncio del gobierno de Trump de un arancel de 15% al cobre refinado desde el 1 de enero, Paula Estévez dijo que Chile es un proveedor estratégico para la industria estadounidense y esa…",
+      "url": "http://www.df.cl/economia-y-politica/comercio-exterior/gobierno-de-chile-analizara-el-alcance-del-arancel-del-15-al-cobre",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "Ex-Ante",
+        "La Tercera"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T14:46:08-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "69bd3284c7",
@@ -272,7 +341,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -285,7 +354,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -298,7 +367,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
@@ -311,25 +380,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "8f0ebafe6e",
-      "titulo": "El Gobierno de Kast por los aranceles de Trump al cobre: “No contribuye al desarrollo del comercio internacional”",
-      "bajada": "La Cancillería chilena manifiesta su preocupación por la medida anunciada por Estados Unidos sobre la principal exportación del país. El ministro de Minería recuerda el tratado de libre comercio…",
-      "url": "https://elpais.com/chile/2026-12-31/el-gobierno-de-kast-por-los-aranceles-de-trump-al-cobre-no-contribuye-al-desarrollo-del-comercio-internacional.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "La Tercera",
-        "Ex-Ante"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T12:03:41-03:00",
-      "puntaje": 51,
+      "id": "20f564825e",
+      "titulo": "Bitcoin se sirve en copas: la apuesta de un emprendedor argentino",
+      "bajada": "En 2012, Leandro Furundarena prefirió comprar el FIFA antes que bitcoin. Hoy busca convencer a otros de las bondades del dinero digital. La nota Bitcoin se sirve en copas: la apuesta de un…",
+      "url": "https://www.criptonoticias.com/entrevistas/bitcoin-sirve-copas-emprendedor-argentino/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T09:01:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
     },
     {
       "id": "bf91c66680",
@@ -340,25 +406,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T08:32:49-03:00",
-      "puntaje": 51,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
-    },
-    {
-      "id": "3f5a87d5a9",
-      "titulo": "Precio récord y la menor producción en 23 años: la paradoja del cobre que cierra 2026 con el sobresalto de los aranceles de Trump",
-      "bajada": "El metal promedió US$ 6,07 la libra, un máximo nominal, y fue el gran alivio de una economía en contracción. Pero Chile cerraría el año con cerca de 4,9 millones de toneladas, medio millón menos que…",
-      "url": "https://www.latercera.com/pulso/noticia/precio-record-y-la-menor-produccion-en-23-anos-la-paradoja-del-cobre-que-cierra-2026-con-el-sobresalto-de-los-aranceles-de-trump/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [
-        "Bloomberg Línea",
-        "Diario Financiero"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T12:08:03-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "ac4ee915ca",
@@ -369,22 +419,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T08:39:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "6ddb93f70f",
-      "titulo": "Unai Simón: “Solo tengo un coche, es un Renault Vel Satis, llevo ocho años con él, y si sigo con él ocho más, mejor. Con que arranque y me lleve a entrenar a Lezama, suficiente”",
-      "bajada": "Desde hace 8 años, Unai Simón conduce su Renault Vel Satis . En una entrevista que concedió durante el mes de septiembre, el portero del Athletic Club comentaba que no posee ningún otro coche y que…",
-      "url": "https://www.genbeta.com/celebrities/unai-simon-solo-tengo-coche-renault-vel-satis-llevo-ocho-anos-sigo-ocho-mejor-que-arranque-me-lleve-a-entrenar-a-lezama-suficiente",
-      "fuente": "Genbeta",
+      "id": "c499fd7dc7",
+      "titulo": "Cómo se podría mover el riesgo país en 2027 y los activos que recomienda Savoia de Cocos Capital",
+      "bajada": "La asesora financiera dijo en La Estrategia del Día Argentina que el indicador podría volver a saltar en plena campaña, y detalló su cartera de bonos, acciones y deuda corporativa para un año…",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/como-se-podria-mover-el-riesgo-pais-en-2027-y-los-activos-que-recomienda-savoia-de-cocos-capital/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T07:30:49-03:00",
-      "puntaje": 49,
+      "categoria": "acciones",
+      "publicado": "2027-01-01T07:00:00-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": "El portero del Athletic lleva ocho años con su Renault Vel Satis y no piensa cambiarlo mientras siga funcionando. En octubre recibió el Trofeo Yashin."
+      "resumen": ""
     },
     {
       "id": "6417c4e92c",
@@ -395,22 +445,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T07:36:58-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "19be9f8f45",
-      "titulo": "\"La peor película producida en los años 50\": Paul Newman odiaba tanto esta película que pagó un anuncio para pedir perdón al público. Fue un enorme éxito",
-      "bajada": "Nadie duda del enorme talento interpretativo que tenía Paul Newman , pero eso no significa que todas las actuaciones que hizo a lo largo de su legendaria carrera fuesen buenas. De hecho, él mismo…",
-      "url": "https://www.espinof.com/actores-y-actrices/peor-pelicula-producida-durante-anos-50-paul-newman-odiaba-esta-pelicula-que-pago-anuncio-para-pedir-perdon-al-publico-fue-enorme-exito-audiencia",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:00:49-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Paul Newman detestaba 'El cáliz de plata' (1954), su debut en cine, y pagó anuncios para pedir disculpas. La curiosidad del público, sin embargo, disparó su audiencia en televisión."
     },
     {
       "id": "f727626ff6",
@@ -421,9 +458,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T08:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El terapeuta Jonathan Decker afirma que Bear, protagonista de Obsession, no es un buen chico: trata el afecto como deuda y finge respetar la autonomía de Nikki. Está en SkyShowtime."
+    },
+    {
+      "id": "19be9f8f45",
+      "titulo": "\"La peor película producida en los años 50\": Paul Newman odiaba tanto esta película que pagó un anuncio para pedir perdón al público. Fue un enorme éxito",
+      "bajada": "Nadie duda del enorme talento interpretativo que tenía Paul Newman , pero eso no significa que todas las actuaciones que hizo a lo largo de su legendaria carrera fuesen buenas. De hecho, él mismo…",
+      "url": "https://www.espinof.com/actores-y-actrices/peor-pelicula-producida-durante-anos-50-paul-newman-odiaba-esta-pelicula-que-pago-anuncio-para-pedir-perdon-al-publico-fue-enorme-exito-audiencia",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T08:00:49-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Paul Newman detestaba 'El cáliz de plata' (1954), su debut en cine, y pagó anuncios para pedir disculpas. La curiosidad del público, sin embargo, disparó su audiencia en televisión."
     },
     {
       "id": "d892c50d13",
@@ -434,22 +484,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
-    },
-    {
-      "id": "73c1abbae6",
-      "titulo": "Es el mejor amigo de Jason en GTA 6, pero también protagonizó uno de los mejores memes de la historia",
-      "bajada": "Desde el primer momento en el que jugamos a GTA 6 tenemos claro que Cal Hampton es el mejor amigo de Jason. Rockstar Games creó un personaje carismático y del que es muy fácil encariñarse, pero…",
-      "url": "https://www.vidaextra.com/accion/mejor-amigo-jason-gta-6-tambien-protagonizo-uno-mejores-memes-historia",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T07:00:51-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Cal Hampton, amigo de Jason en GTA 6, es interpretado por Bobby Moynihan. En 2010 protagonizó un sketch viral de SNL sobre el meme de Scary Maze."
     },
     {
       "id": "649c73089d",
@@ -460,52 +497,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T07:16:46-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "La Tumba de los Horrores, módulo de Gary Gygax de 1975, se creó para castigar a jugadores presumidos de D&D y es famoso por su dificultad. Se publicó oficialmente en 1978."
-    },
-    {
-      "id": "63eebe7845",
-      "titulo": "Elecciones de la UDI: Cómo Alessandri y Longueira buscan desarmar impugnación de su lista por Caso Soquimich",
-      "bajada": "A dos semanas de la elecciones en la UDI, la lista única que integra Longueira responderá a la impugnación a su candidatura, presentada por Constanza… Lee la nota completa en Ex-Ante | Las noticias…",
-      "url": "https://www.ex-ante.cl/politica/udi-argumentos-longueira-impugnacion/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T14:47:00-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a57b242966",
-      "titulo": "Renunció delegado presidencial tras ser acusado de participar en cobro de coimas",
-      "bajada": "En el último día de este 226, el Ministerio del Interior comunicó la renuncia del delegado presidencial en la Provincia de Chacabuco, Cristóbal Saavedra Alarcón. \"Este jueves 31 de diciembre, el…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/renuncio-delegado-presidencial-tras-ser-acusado-de-participar-en-cobro/2026-12-31/172137.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T17:21:37-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": "Cristóbal Saavedra dejó la delegación presidencial de Chacabuco tras ser vinculado por una emprendedora a una presunta red que cobraba coimas por patentes de alcohol en Ñuñoa."
-    },
-    {
-      "id": "02ad8c1721",
-      "titulo": "El economista de Apollo advierte que 3 obstáculos podrían frenar el auge del gasto en IA en 2027",
-      "bajada": "El gasto en IA siguió subiendo en 2026 aunque las tasas de interés aumentaron. El economista jefe de Apollo, Torsten Slok, ahora ve tres factores en contra que podrían empezar a frenarlo en 2027…",
-      "url": "https://es.beincrypto.com/gastos-ia-2027-vientos-en-contra-apollo-slok/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T06:22:16-03:00",
-      "puntaje": 46,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "e13b08edb7",
@@ -523,32 +517,30 @@
       "resumen": "Sonami suspendió temporalmente la participación de Anglo American Sur en el gremio por la crisis ambiental de los derrames de Los Bronces, que afecta al río Mapocho."
     },
     {
-      "id": "24f3202754",
-      "titulo": "Meses después de arrasar en cines, se estrena en streaming una de las mejores y más sensacionales películas de terror del año",
-      "bajada": "El género de terror suele ser el que más sorpresas propicia en taquilla gracias a un público ferviente y también al hecho de que muchas películas no son caras. No obstante, este año se ha vivido…",
-      "url": "https://www.espinof.com/en-digital/meses-despues-arrasar-cines-se-estrena-streaming-mejores-sensacionales-peliculas-terror-ano",
-      "fuente": "Espinof",
+      "id": "02ad8c1721",
+      "titulo": "El economista de Apollo advierte que 3 obstáculos podrían frenar el auge del gasto en IA en 2027",
+      "bajada": "El gasto en IA siguió subiendo en 2026 aunque las tasas de interés aumentaron. El economista jefe de Apollo, Torsten Slok, ahora ve tres factores en contra que podrían empezar a frenarlo en 2027…",
+      "url": "https://es.beincrypto.com/gastos-ia-2027-vientos-en-contra-apollo-slok/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T06:00:00-03:00",
+      "categoria": "cripto",
+      "publicado": "2027-01-01T06:22:16-03:00",
       "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "422302e1e3",
-      "titulo": "Schalper adelanta inversión de US$ 150 millones en obras públicas para impulsar el empleo y anuncia reforma a la capacitación",
-      "bajada": "Tras una reunión con el Presidente José Antonio Kast, el ministro del Trabajo señaló que la apuesta es movilizar unos 25 mil empleos. El mandatario será el encargado de dar a conocer el plan…",
-      "url": "http://www.df.cl/economia-y-politica/laboral-personas/schalper-adelanta-inversion-de-us-150-millones-en-obras-publicas-para",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T12:53:17-03:00",
-      "puntaje": 43,
+      "id": "73c1abbae6",
+      "titulo": "Es el mejor amigo de Jason en GTA 6, pero también protagonizó uno de los mejores memes de la historia",
+      "bajada": "Desde el primer momento en el que jugamos a GTA 6 tenemos claro que Cal Hampton es el mejor amigo de Jason. Rockstar Games creó un personaje carismático y del que es muy fácil encariñarse, pero…",
+      "url": "https://www.vidaextra.com/accion/mejor-amigo-jason-gta-6-tambien-protagonizo-uno-mejores-memes-historia",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T07:00:51-03:00",
+      "puntaje": 44,
       "destacada": false,
-      "resumen": "Schalper anunció que US$150 millones del Fondo de Inversión Laboral financiarán 100 obras públicas, sobre todo en O'Higgins y el Maule, para 25 mil empleos. Kast dará el plan completo en enero."
+      "resumen": "Cal Hampton, amigo de Jason en GTA 6, es interpretado por Bobby Moynihan. En 2010 protagonizó un sketch viral de SNL sobre el meme de Scary Maze."
     },
     {
       "id": "5bf1bbd1c8",
@@ -559,7 +551,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T00:34:24-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
     },
@@ -572,7 +564,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -585,7 +577,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -598,7 +590,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -611,35 +603,35 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:30:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "b9308d7a9b",
-      "titulo": "Marine Le Pen candidata presidencial de Agrupación Nacional",
-      "bajada": "Si llega al Elíseo, la derecha radical gobernaría Francia por primera vez desde la Segunda Guerra Mundial, con una agenda que tensionaría a la UE y la OTAN.",
-      "url": "http://www.df.cl/senal-df/politica/marine-le-pen-candidata-presidencial-de-agrupacion-nacional",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T05:51:35-03:00",
-      "puntaje": 39,
-      "destacada": false,
-      "resumen": "Le Pen lidera los sondeos para 2027 con cerca de 33% en primera vuelta. Su agenda incluye recortar el aporte a la UE y la ayuda a Ucrania, lo que tensionaría a la UE y la OTAN."
-    },
-    {
-      "id": "36dc69cef3",
-      "titulo": "Kast designa a exdiputado Miguel Mellado como embajador en Portugal y nombra nuevos representantes en Haití y Turquía",
-      "bajada": "La Cancillería informó que Juan Pedro Sepúlveda y Miguel Miranda asumirán las representaciones diplomáticas en Puerto Príncipe y Ankara, respectivamente. Los tres ya recibieron sus beneplácitos.",
-      "url": "https://www.latercera.com/politica/noticia/kast-designa-a-exdiputado-miguel-mellado-como-embajador-en-portugal-y-nombra-nuevos-representantes-en-haiti-y-turquia/",
+      "id": "fd134c2775",
+      "titulo": "Alessandri y Longueira responden a impugnación de su lista en la UDI y piden rechazar recurso de Hube y Sanhueza",
+      "bajada": "En un escrito de 16 páginas presentado ante el Tribunal Supremo del gremialismo, los integrantes de la nómina cuestionaron los fundamentos jurídicos de la ofensiva y acompañaron un certificado de…",
+      "url": "https://www.latercera.com/politica/noticia/alessandri-y-longueira-responden-a-impugnacion-de-su-lista-en-la-udi-y-piden-rechazar-recurso-de-hube-y-sanhueza/",
       "fuente": "La Tercera",
       "otras_fuentes": [],
       "categoria": "politica_chile",
-      "publicado": "2026-12-31T15:48:15-03:00",
-      "puntaje": 37,
+      "publicado": "2026-12-31T18:38:45-03:00",
+      "puntaje": 38,
       "destacada": false,
-      "resumen": "Kast designó a Miguel Mellado en Portugal, Juan Pedro Sepúlveda en Haití y Miguel Miranda en Turquía. Los tres ya cuentan con el beneplácito de los países de destino."
+      "resumen": ""
+    },
+    {
+      "id": "21ccc58e85",
+      "titulo": "Gobierno confirma renuncia de delegado presidencial de Chacabuco, Cristóbal Saavedra",
+      "bajada": "En poco más de nueve meses de administración, el Ejecutivo ha registrado cambios que involucran a cinco ministros, diez subsecretarios, 47 seremis y cuatro delegados presidenciales.",
+      "url": "https://www.latercera.com/politica/noticia/gobierno-confirma-renuncia-de-delegado-presidencial-de-chacabuco-cristobal-saavedra/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T18:54:08-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "46b46cc00e",
@@ -653,6 +645,19 @@
       "puntaje": 36,
       "destacada": false,
       "resumen": "La Tercera repasa 2026 con ministros, parlamentarios y analistas: inicio del gobierno de Kast, la megarreforma y la ofensiva de EE.UU. Celis prevé resolver en marzo las compensaciones del PPD."
+    },
+    {
+      "id": "36dc69cef3",
+      "titulo": "Kast designa a exdiputado Miguel Mellado como embajador en Portugal y nombra nuevos representantes en Haití y Turquía",
+      "bajada": "La Cancillería informó que Juan Pedro Sepúlveda y Miguel Miranda asumirán las representaciones diplomáticas en Puerto Príncipe y Ankara, respectivamente. Los tres ya recibieron sus beneplácitos.",
+      "url": "https://www.latercera.com/politica/noticia/kast-designa-a-exdiputado-miguel-mellado-como-embajador-en-portugal-y-nombra-nuevos-representantes-en-haiti-y-turquia/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T15:48:15-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": "Kast designó a Miguel Mellado en Portugal, Juan Pedro Sepúlveda en Haití y Miguel Miranda en Turquía. Los tres ya cuentan con el beneplácito de los países de destino."
     }
   ]
 }
