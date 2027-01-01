@@ -1,9 +1,24 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T09:21:34-03:00",
+  "actualizado": "2027-01-01T10:22:00-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "e813417aaf",
+      "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+      "bajada": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
+      "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T20:45:00-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "3196b543a2",
       "titulo": "Rusia denuncia más de 400 violaciones de la tregua de Año Nuevo",
@@ -15,7 +30,20 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T12:17:50-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
+      "destacada": true,
+      "resumen": "Rusia acusa más de 400 violaciones de la tregua de Año Nuevo, el segundo de tres ceses del fuego impulsados por EE.UU., mientras continúan los canjes de prisioneros entre ambos bandos."
+    },
+    {
+      "id": "1300122112",
+      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
+      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T10:17:34-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -30,20 +58,59 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-31T12:45:35-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1300122112",
-      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
-      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
-      "fuente": "Ex-Ante",
+      "id": "cbd85273dd",
+      "titulo": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+      "bajada": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
+      "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+      "fuente": "El País América",
       "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T09:14:34-03:00",
-      "puntaje": 65,
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T09:41:23-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "0c68063070",
+      "titulo": "Un robot humanoide aprende solo a encestar una bola en un vaso en menos de 24 horas, según la startup Vesoma",
+      "bajada": "La startup Vesoma afirma que un humanoide aprendió solo, en menos de 24 horas, a encestar una bola en un vaso: 100 aciertos de 100 intentos. La noticia Un robot humanoide aprende solo a encestar una…",
+      "url": "https://wwwhatsnew.com/2027/01/01/vesoma-robot-humanoide-aprende-solo-encestar-bola-vaso-24-horas/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2027-01-01T10:00:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e523c66b23",
+      "titulo": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
+      "bajada": "Parece que la IA puede ser nuestro psicólogo , darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay…",
+      "url": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T10:00:52-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ef63a2fbeb",
+      "titulo": "Una copa romana apareció en Soria. Los arqueólogos creen que era un souvenir del muro de Adriano",
+      "bajada": "Se ha encontrado en el municipio soriano de Berlanga de Duero una copa que los arqueólogos han analizado y han detectado en su decoración algunos elementos conocidos que hacen suponer que puede…",
+      "url": "https://www.genbeta.com/ciencia-1/copa-romana-aparecio-soria-arqueologos-creen-que-era-souvenir-muro-adriano",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T10:00:53-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -56,7 +123,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T08:38:14-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
@@ -71,22 +138,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-31T18:01:56-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "0b9161793d",
-      "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
-      "bajada": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
-      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T05:23:53-03:00",
-      "puntaje": 62,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -101,8 +153,49 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T18:27:31-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "0b9161793d",
+      "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+      "bajada": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
+      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T05:23:53-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "62ab1c64e4",
+      "titulo": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
+      "bajada": "Binance Wallet y Relay no están de acuerdo sobre la revocación de aprobaciones tras un supuesto hack de $10.9M en Relay. Esto es lo que muestra el rastro. El post Binance Wallet y Relay discrepan…",
+      "url": "https://es.beincrypto.com/hackeo-relevo-monedero-binance-revocar-aprobaciones/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T09:23:16-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7411a18eed",
+      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
+      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
+      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T10:00:53-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -114,34 +207,21 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T09:00:51-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Superheat presentó un calentador de agua con dos RTX 4090 que usa su calor y alquila cómputo para IA. Cuesta unos US$15.000; las reservas abren el 6 de enero con depósito de US$4.000."
     },
     {
-      "id": "20f564825e",
-      "titulo": "Bitcoin se sirve en copas: la apuesta de un emprendedor argentino",
-      "bajada": "En 2012, Leandro Furundarena prefirió comprar el FIFA antes que bitcoin. Hoy busca convencer a otros de las bondades del dinero digital. La nota Bitcoin se sirve en copas: la apuesta de un…",
-      "url": "https://www.criptonoticias.com/entrevistas/bitcoin-sirve-copas-emprendedor-argentino/",
-      "fuente": "CriptoNoticias",
+      "id": "1ba3d8a718",
+      "titulo": "Los padres de Baldur's Gate 3 prefieren quedarse atrás antes que depender de Epic Games. La resistencia a Unreal Engine 5 tiene mucho que decir",
+      "bajada": "Si bien Unreal Engine lleva con nosotros casi 30 años, la dependencia de la industria de la quinta versión del motor gráfico de Epic Games es tremendamente preocupante. Esta, anunciada en 2020, ha…",
+      "url": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T09:01:00-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "7d53fab30f",
-      "titulo": "2027 arranca con los bancos en soportes",
-      "bajada": "Los movimientos en los mercados son sectoriales, para lo bueno y para lo malo, suben y bajan a la vez. Leer",
-      "url": "https://www.expansion.com/mercados/2027/01/01/2027-arranca-bancos-soportes.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "categoria": "gaming",
+      "publicado": "2027-01-01T09:30:48-03:00",
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -153,9 +233,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "20f564825e",
+      "titulo": "Bitcoin se sirve en copas: la apuesta de un emprendedor argentino",
+      "bajada": "En 2012, Leandro Furundarena prefirió comprar el FIFA antes que bitcoin. Hoy busca convencer a otros de las bondades del dinero digital. La nota Bitcoin se sirve en copas: la apuesta de un…",
+      "url": "https://www.criptonoticias.com/entrevistas/bitcoin-sirve-copas-emprendedor-argentino/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T09:01:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
     },
     {
       "id": "69bd3284c7",
@@ -166,7 +259,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -179,20 +272,20 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
     {
-      "id": "cbd85273dd",
-      "titulo": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-      "bajada": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
-      "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
-      "fuente": "El País América",
+      "id": "7d53fab30f",
+      "titulo": "2027 arranca con los bancos en soportes",
+      "bajada": "Los movimientos en los mercados son sectoriales, para lo bueno y para lo malo, suben y bajan a la vez. Leer",
+      "url": "https://www.expansion.com/mercados/2027/01/01/2027-arranca-bancos-soportes.html",
+      "fuente": "Expansión",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T06:30:00-03:00",
-      "puntaje": 57,
+      "categoria": "acciones",
+      "publicado": "2027-01-01T08:03:01-03:00",
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
     },
@@ -205,9 +298,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T08:32:49-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
     },
     {
       "id": "ac4ee915ca",
@@ -218,7 +311,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T08:39:00-03:00",
-      "puntaje": 57,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -231,7 +324,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T07:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Savoia (Cocos Capital) prevé que el riesgo país supere los 1.000 puntos en la campaña de 2027 sin sostenerse. Recomienda AO27, CER cortos, energía local y dolarizar de a poco desde el 2T."
     },
@@ -244,7 +337,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T07:30:49-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El portero del Athletic lleva ocho años con su Renault Vel Satis y no piensa cambiarlo mientras siga funcionando. En octubre recibió el Trofeo Yashin."
     },
@@ -257,35 +350,25 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T07:36:58-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "f727626ff6",
-      "titulo": "Jonathan Decker, terapeuta, zanja el debate de 'Obsession': \"Los chicos buenos no son buenos hombres, y hay una gran diferencia\"",
-      "bajada": "La película fenómeno del año ha dado lugar a un amplio debate acerca de las relaciones. Spoiler: no hay tanto debate. Acaba de llegar a 'streaming'",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239029/",
-      "fuente": "SensaCine",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:00:00-03:00",
-      "puntaje": 55,
+      "id": "8f0ebafe6e",
+      "titulo": "El Gobierno de Kast por los aranceles de Trump al cobre: “No contribuye al desarrollo del comercio internacional”",
+      "bajada": "La Cancillería chilena manifiesta su preocupación por la medida anunciada por Estados Unidos sobre la principal exportación del país. El ministro de Minería recuerda el tratado de libre comercio…",
+      "url": "https://elpais.com/chile/2026-12-31/el-gobierno-de-kast-por-los-aranceles-de-trump-al-cobre-no-contribuye-al-desarrollo-del-comercio-internacional.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "La Tercera",
+        "Ex-Ante"
+      ],
+      "categoria": "economia_chile",
+      "publicado": "2026-12-31T12:03:41-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "19be9f8f45",
-      "titulo": "\"La peor película producida en los años 50\": Paul Newman odiaba tanto esta película que pagó un anuncio para pedir perdón al público. Fue un enorme éxito",
-      "bajada": "Nadie duda del enorme talento interpretativo que tenía Paul Newman , pero eso no significa que todas las actuaciones que hizo a lo largo de su legendaria carrera fuesen buenas. De hecho, él mismo…",
-      "url": "https://www.espinof.com/actores-y-actrices/peor-pelicula-producida-durante-anos-50-paul-newman-odiaba-esta-pelicula-que-pago-anuncio-para-pedir-perdon-al-publico-fue-enorme-exito-audiencia",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:00:49-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Paul Newman detestaba 'El cáliz de plata' (1954), su debut en cine, y pagó anuncios para pedir disculpas. La curiosidad del público, sin embargo, disparó su audiencia en televisión."
     },
     {
       "id": "319d0c7e37",
@@ -296,38 +379,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T07:00:51-03:00",
-      "puntaje": 54,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un vallisoletano de 74 años reúne más de 4.000 llaveros, muchos rescatados de la basura. Su favorito es un simple aro metálico que usa a diario."
     },
     {
-      "id": "649c73089d",
-      "titulo": "Hay una campaña de Dungeons & Dragons que nació para fastidiar a los jugadores más presumidos. Hoy, es uno de los desafíos más icónicos del RPG",
-      "bajada": "Para muchos, Dungeons & Dragons es una puerta de entrada para vivir peripecias fantásticas. ¿Mantícoras que caen ante la espada de un guerrero? Lo tienes. ¿Intrigas en palacios corruptos? Hay a…",
-      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/hay-campana-dungeons-dragons-que-nacio-para-fastidiar-a-jugadores-presumidos-hoy-uno-desafios-iconicos-rpg",
-      "fuente": "3DJuegos",
+      "id": "f727626ff6",
+      "titulo": "Jonathan Decker, terapeuta, zanja el debate de 'Obsession': \"Los chicos buenos no son buenos hombres, y hay una gran diferencia\"",
+      "bajada": "La película fenómeno del año ha dado lugar a un amplio debate acerca de las relaciones. Spoiler: no hay tanto debate. Acaba de llegar a 'streaming'",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239029/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T07:16:46-03:00",
-      "puntaje": 53,
+      "categoria": "cine",
+      "publicado": "2027-01-01T08:00:00-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "La Tumba de los Horrores, módulo de Gary Gygax de 1975, se creó para castigar a jugadores presumidos de D&D y es famoso por su dificultad. Se publicó oficialmente en 1978."
+      "resumen": "El terapeuta Jonathan Decker afirma que Bear, protagonista de Obsession, no es un buen chico: trata el afecto como deuda y finge respetar la autonomía de Nikki. Está en SkyShowtime."
     },
     {
-      "id": "b82f8b3f0a",
-      "titulo": "Arancel de EE.UU. al cobre: Chile anunció gestiones para \"resguardar intereses\" de exportadores",
-      "bajada": "El Gobierno de José Antonio Kast , a través del Ministerio de Relaciones Exteriores, reaccionó este jueves a la decisión de Estados Unidos de aplicar sobretasas arancelarias a las importaciones de…",
-      "url": "https://www.cooperativa.cl/noticias/economia/impuestos/arancel-de-ee-uu-al-cobre-chile-anuncio-gestiones-para-resguardar/2026-12-31/095818.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "Ex-Ante",
-        "La Tercera"
-      ],
-      "categoria": "economia_chile",
-      "publicado": "2026-12-31T09:58:18-03:00",
-      "puntaje": 52,
+      "id": "19be9f8f45",
+      "titulo": "\"La peor película producida en los años 50\": Paul Newman odiaba tanto esta película que pagó un anuncio para pedir perdón al público. Fue un enorme éxito",
+      "bajada": "Nadie duda del enorme talento interpretativo que tenía Paul Newman , pero eso no significa que todas las actuaciones que hizo a lo largo de su legendaria carrera fuesen buenas. De hecho, él mismo…",
+      "url": "https://www.espinof.com/actores-y-actrices/peor-pelicula-producida-durante-anos-50-paul-newman-odiaba-esta-pelicula-que-pago-anuncio-para-pedir-perdon-al-publico-fue-enorme-exito-audiencia",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T08:00:49-03:00",
+      "puntaje": 51,
       "destacada": false,
-      "resumen": "EE.UU. aplicará aranceles globales al cobre refinado por seguridad nacional. Chile planteará sus preocupaciones por vía bilateral y el ministro Mas pidió calma."
+      "resumen": "Paul Newman detestaba 'El cáliz de plata' (1954), su debut en cine, y pagó anuncios para pedir disculpas. La curiosidad del público, sin embargo, disparó su audiencia en televisión."
     },
     {
       "id": "914823bc8a",
@@ -340,22 +420,9 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-31T10:30:19-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
-    },
-    {
-      "id": "3a2f66b2aa",
-      "titulo": "Gobierno eleva a 30 las medidas exigidas a Anglo American y advierte que el ritmo de vaciado del tranque Pérez Caldera es insuficiente",
-      "bajada": "Tras una nueva visita a Los Bronces, el ministro de Minería, Daniel Mas, informó que 18 de las obras ya están ejecutadas. En paralelo, el SBAP advirtió que la contaminación podría manifestarse meses…",
-      "url": "http://www.df.cl/empresas/actualidad/gobierno-eleva-a-30-las-medidas-exigidas-a-anglo-american-y-advierte-que-el",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El Gobierno elevó a 30 las medidas exigidas a Anglo American por derrames en Los Bronces. El bombeo en el tranque es de 30 L/s, insuficiente frente a la meta de 100 L/s."
     },
     {
       "id": "d892c50d13",
@@ -366,9 +433,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
+    },
+    {
+      "id": "649c73089d",
+      "titulo": "Hay una campaña de Dungeons & Dragons que nació para fastidiar a los jugadores más presumidos. Hoy, es uno de los desafíos más icónicos del RPG",
+      "bajada": "Para muchos, Dungeons & Dragons es una puerta de entrada para vivir peripecias fantásticas. ¿Mantícoras que caen ante la espada de un guerrero? Lo tienes. ¿Intrigas en palacios corruptos? Hay a…",
+      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/hay-campana-dungeons-dragons-que-nacio-para-fastidiar-a-jugadores-presumidos-hoy-uno-desafios-iconicos-rpg",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T07:16:46-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "La Tumba de los Horrores, módulo de Gary Gygax de 1975, se creó para castigar a jugadores presumidos de D&D y es famoso por su dificultad. Se publicó oficialmente en 1978."
     },
     {
       "id": "73c1abbae6",
@@ -379,22 +459,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T07:00:51-03:00",
-      "puntaje": 52,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Cal Hampton, amigo de Jason en GTA 6, es interpretado por Bobby Moynihan. En 2010 protagonizó un sketch viral de SNL sobre el meme de Scary Maze."
-    },
-    {
-      "id": "b313d00043",
-      "titulo": "Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
-      "bajada": "Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos , el catálogo de Android Auto sigue bajo un estricto control. Fuera de las apps…",
-      "url": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T06:00:47-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Herramienta gratuita y open source que convierte APK o XAPK en apps para Android Auto usando una función de Android 15. Exige borrar la app original y repetir el proceso en cada actualización."
     },
     {
       "id": "02ad8c1721",
@@ -405,76 +472,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T06:22:16-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "8c57a92e16",
-      "titulo": "El primer juego con Unreal Engine 6 se ha adelantado un año a la propia Epic Games. Lo de este shooter realista no es magia, es un truco inesperado",
-      "bajada": "Aunque solo han pasado seis meses desde que Epic Games presentó oficialmente Unreal Engine 6 y todavía queda un año para que su versión de acceso anticipado llegue al mercado, ya tenemos al que…",
-      "url": "https://www.3djuegos.com/pc/noticias/primer-juego-unreal-engine-6-se-ha-adelantado-ano-a-propia-epic-games-este-shooter-realista-no-magia-truco-inesperado",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T05:46:46-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": "Glory to the Heroes, shooter sobre la invasión rusa a Ucrania, usa Unreal Engine 6 aunque el motor aún no existe oficialmente, gracias a una versión modificada de su estudio."
-    },
-    {
-      "id": "0f17739592",
-      "titulo": "Johnny Depp puso en riesgo su vida con 'Eduardo Manostijeras': \"Nunca había contado esta historia\"",
-      "bajada": "El famoso intérprete de Jack Sparrow habló de su colaboración con el cineasta Tim Burton y comentó cómo se preparó para el papel en 'Eduardo Manostijeras'.",
-      "url": "https://www.fotogramas.es/noticias-cine/a74708071/johnny-depp-actor-eduardo-manostijeras-pelicula-personaje-preparacion/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T06:10:00-03:00",
-      "puntaje": 49,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "a57b242966",
-      "titulo": "Renunció delegado presidencial tras ser acusado de participar en cobro de coimas",
-      "bajada": "En el último día de este 226, el Ministerio del Interior comunicó la renuncia del delegado presidencial en la Provincia de Chacabuco, Cristóbal Saavedra Alarcón. \"Este jueves 31 de diciembre, el…",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/renuncio-delegado-presidencial-tras-ser-acusado-de-participar-en-cobro/2026-12-31/172137.html",
-      "fuente": "Cooperativa",
-      "otras_fuentes": [
-        "La Tercera"
-      ],
-      "categoria": "politica_chile",
-      "publicado": "2026-12-31T17:21:37-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Cristóbal Saavedra dejó la delegación presidencial de Chacabuco tras ser vinculado por una emprendedora a una presunta red que cobraba coimas por patentes de alcohol en Ñuñoa."
-    },
-    {
-      "id": "06b7cc8ec2",
-      "titulo": "Bitcoin y Ethereum en enero de 2027: 4 fechas clave a seguir",
-      "bajada": "Los holders de Bitcoin (BTC) y Ethereum (ETH) vienen de un año difícil, y enero no les da mucho tiempo para recuperarse. Cuatro fechas este mes podrían marcar el ritmo para ambas criptomonedas…",
-      "url": "https://es.beincrypto.com/enero-2027-fechas-bitcoin-ethereum/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T02:57:55-03:00",
       "puntaje": 48,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "393b819a21",
-      "titulo": "Hacienda confirma que ingresar dinero en la cuenta de ahorro de un niño es una donación que hay que declarar por cada aportación",
-      "bajada": "Abrir una cuenta de ahorro a nombre de un hijo e ir ingresándole dinero para cuando sea mayor tiene una implicación fiscal que puede pasar desapercibida . La Dirección General de Tributos ha…",
-      "url": "https://www.genbeta.com/espana/hacienda-confirma-que-ingresar-dinero-cuenta-ahorro-nino-donacion-que-hay-que-declarar-cada-aportacion",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T05:00:49-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": "Una consulta vinculante de Tributos en España aclara que cada aporte a la cuenta de ahorro de un menor es una donación; abrir la cuenta no tributa. El plazo general es de 30 días hábiles."
     },
     {
       "id": "63eebe7845",
@@ -492,6 +492,34 @@
       "resumen": ""
     },
     {
+      "id": "a57b242966",
+      "titulo": "Renunció delegado presidencial tras ser acusado de participar en cobro de coimas",
+      "bajada": "En el último día de este 226, el Ministerio del Interior comunicó la renuncia del delegado presidencial en la Provincia de Chacabuco, Cristóbal Saavedra Alarcón. \"Este jueves 31 de diciembre, el…",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/renuncio-delegado-presidencial-tras-ser-acusado-de-participar-en-cobro/2026-12-31/172137.html",
+      "fuente": "Cooperativa",
+      "otras_fuentes": [
+        "La Tercera"
+      ],
+      "categoria": "politica_chile",
+      "publicado": "2026-12-31T17:21:37-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "Cristóbal Saavedra dejó la delegación presidencial de Chacabuco tras ser vinculado por una emprendedora a una presunta red que cobraba coimas por patentes de alcohol en Ñuñoa."
+    },
+    {
+      "id": "8c57a92e16",
+      "titulo": "El primer juego con Unreal Engine 6 se ha adelantado un año a la propia Epic Games. Lo de este shooter realista no es magia, es un truco inesperado",
+      "bajada": "Aunque solo han pasado seis meses desde que Epic Games presentó oficialmente Unreal Engine 6 y todavía queda un año para que su versión de acceso anticipado llegue al mercado, ya tenemos al que…",
+      "url": "https://www.3djuegos.com/pc/noticias/primer-juego-unreal-engine-6-se-ha-adelantado-ano-a-propia-epic-games-este-shooter-realista-no-magia-truco-inesperado",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T05:46:46-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "Glory to the Heroes, shooter sobre la invasión rusa a Ucrania, usa Unreal Engine 6 aunque el motor aún no existe oficialmente, gracias a una versión modificada de su estudio."
+    },
+    {
       "id": "e13b08edb7",
       "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
       "bajada": "\"Estas medidas buscan resguardar la independencia, transparencia y objetividad en la toma de decisiones gremiales frente a la emergencia ambiental\", dijo la Sonami para explicar su decisión.",
@@ -502,7 +530,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T18:05:43-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Sonami suspendió temporalmente la participación de Anglo American Sur en el gremio por la crisis ambiental de los derrames de Los Bronces, que afecta al río Mapocho."
     },
@@ -515,7 +543,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T00:34:24-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
     },
@@ -530,7 +558,20 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T12:53:17-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Schalper anunció que US$150 millones del Fondo de Inversión Laboral financiarán 100 obras públicas, sobre todo en O'Higgins y el Maule, para 25 mil empleos. Kast dará el plan completo en enero."
+    },
+    {
+      "id": "b5989745c8",
+      "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
+      "bajada": "Aunque las tarjetas superan al efectivo en las tiendas, el riesgo de apagones o ciberataques refuerza al dinero de toda la vida",
+      "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T01:30:00-03:00",
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -543,7 +584,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -556,7 +597,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -569,46 +610,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "b5989745c8",
-      "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
-      "bajada": "Aunque las tarjetas superan al efectivo en las tiendas, el riesgo de apagones o ciberataques refuerza al dinero de toda la vida",
-      "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
-      "fuente": "El País",
+      "id": "b9308d7a9b",
+      "titulo": "Marine Le Pen candidata presidencial de Agrupación Nacional",
+      "bajada": "Si llega al Elíseo, la derecha radical gobernaría Francia por primera vez desde la Segunda Guerra Mundial, con una agenda que tensionaría a la UE y la OTAN.",
+      "url": "http://www.df.cl/senal-df/politica/marine-le-pen-candidata-presidencial-de-agrupacion-nacional",
+      "fuente": "Diario Financiero",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:30:00-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "76fa5e606f",
-      "titulo": "Antes de crear Resident Evil, Shinji Mikami diseñó un videojuego de Disney que ya jugaba con los puzles y el inventario limitado",
-      "bajada": "Cuando hablamos de Shinki Mikami , es natural pensar en Resident Evil , Dino Crisis o The Evil Within pero lo que menos gente sabe es que, tres años antes, el creativo estuvo involucrado en uno de…",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-crear-resident-evil-shinji-mikami-diseno-videojuego-disney-que-jugaba-puzles-inventario-limitado",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T03:30:52-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Mikami y Satoshi Murata diseñaron Goof Troop para Super Nintendo, con puzles, inventario limitado y soluciones sin violencia, ideas que luego reaparecerían en Resident Evil."
-    },
-    {
-      "id": "fe75ba5d0e",
-      "titulo": "La IA ampliará la automatización, pero las fábricas sin humanos aún están lejos: Siemens",
-      "bajada": "Rainer Brehm, presidente global de Automatización de Siemens, explica cómo la IA podría acercar la producción a los mercados de consumo y qué obstáculos persisten para lograr fábricas totalmente…",
-      "url": "https://www.bloomberglinea.com/negocios/la-ia-ampliara-la-automatizacion-pero-las-fabricas-sin-humanos-aun-estan-lejos-siemens/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T00:00:00-03:00",
-      "puntaje": 41,
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T05:51:35-03:00",
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -621,7 +636,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T15:48:15-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Kast designó a Miguel Mellado en Portugal, Juan Pedro Sepúlveda en Haití y Miguel Miranda en Turquía. Los tres ya cuentan con el beneplácito de los países de destino."
     },
@@ -634,9 +649,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T13:33:43-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La Tercera repasa 2026 con ministros, parlamentarios y analistas: inicio del gobierno de Kast, la megarreforma y la ofensiva de EE.UU. Celis prevé resolver en marzo las compensaciones del PPD."
     },
     {
       "id": "9a474912c2",
@@ -650,19 +665,6 @@
       "puntaje": 31,
       "destacada": false,
       "resumen": "El jefe de IA de Microsoft prevé avances en medicina y automatización, pero advierte de IA que se automejora y ciberataques. Propone un impuesto a los tokens y cooperar con China en seguridad."
-    },
-    {
-      "id": "cd4a2bd248",
-      "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
-      "bajada": "Alibaba lanza Qwen-Image-3.5 y promete más de 100 ediciones sin degradar la imagen. No ha publicado mediciones y el modelo solo funciona en su nube. La noticia Alibaba lanza Qwen-Image-3.5 y asegura…",
-      "url": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-31T10:00:00-03:00",
-      "puntaje": 21,
-      "destacada": false,
-      "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
     }
   ]
 }
