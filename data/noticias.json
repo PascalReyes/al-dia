@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2026-12-31T23:21:16-03:00",
+  "actualizado": "2027-01-01T00:21:16-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -21,7 +21,7 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T07:39:25-03:00",
-      "puntaje": 83,
+      "puntaje": 80,
       "destacada": true,
       "resumen": "Trump firmó un arancel de 15% al cobre refinado desde el 1 de enero de 2027, que subirá a 30% en 2028. Afecta a Chile, mayor productor mundial, y el precio del metal subió."
     },
@@ -37,19 +37,32 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T14:32:30-03:00",
-      "puntaje": 66,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "El índice de criptomonedas de Bloomberg cayó cerca de 50% en 2026. El bitcoin pasó de US$ 87.647 a menos de US$ 50.000 por aversión al riesgo, alzas de tasas y salidas de ETF."
     },
     {
-      "id": "beaf199e77",
-      "titulo": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
-      "bajada": "La Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en Estados Unidos.",
-      "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "a58465a3f0",
+      "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+      "bajada": "Se deja atrás un 2026 marcado por los conflictos armados, los desastres naturales y el repunte de la Inteligencia Artificial.",
+      "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [],
       "categoria": "politica_mundo",
-      "publicado": "2026-12-31T22:22:00-03:00",
+      "publicado": "2026-12-31T23:49:00-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "fe75ba5d0e",
+      "titulo": "La IA ampliará la automatización, pero las fábricas sin humanos aún están lejos: Siemens",
+      "bajada": "Rainer Brehm, presidente global de Automatización de Siemens, explica cómo la IA podría acercar la producción a los mercados de consumo y qué obstáculos persisten para lograr fábricas totalmente…",
+      "url": "https://www.bloomberglinea.com/negocios/la-ia-ampliara-la-automatizacion-pero-las-fabricas-sin-humanos-aun-estan-lejos-siemens/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T00:00:00-03:00",
       "puntaje": 63,
       "destacada": true,
       "resumen": ""
@@ -65,7 +78,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T17:21:37-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "Cristóbal Saavedra dejó la delegación presidencial de Chacabuco tras ser vinculado por una emprendedora a una presunta red que cobraba coimas por patentes de alcohol en Ñuñoa."
     },
@@ -80,7 +93,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T14:47:00-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -95,9 +108,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T18:05:43-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "Sonami suspendió temporalmente la participación de Anglo American Sur en el gremio por la crisis ambiental de los derrames de Los Bronces, que afecta al río Mapocho."
+    },
+    {
+      "id": "beaf199e77",
+      "titulo": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
+      "bajada": "La Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en Estados Unidos.",
+      "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T22:22:00-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "0528983f1b",
@@ -110,9 +136,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T12:19:58-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "Guterres termina su mandato como secretario general de la ONU tras defender el multilateralismo en medio de guerras y crisis. Sin sucesor claro, el organismo entra en un periodo de incertidumbre."
+    },
+    {
+      "id": "9096459ed0",
+      "titulo": "Las pérdidas de la política, la cultura y el arte en 2026",
+      "bajada": "El mundo de la moda, la música, el cine, la política y los medios de comunicación despidió en 2026 a figuras que dejaron huella en sus respectivos ámbitos y marcaron a distintas generaciones…",
+      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-las-p%C3%A9rdidas-de-la-pol%C3%ADtica-la-cultura-y-el-arte-en-2026",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T20:43:46-03:00",
+      "puntaje": 55,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "1151d6a704",
@@ -123,8 +162,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T20:58:39-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": "Trump dice que Israel le informó de un supuesto plan de drones desde Cuba contra Mar-a-Lago. La Habana refuerza su despliegue y Díaz-Canel ofrece diálogo sin precondiciones a EE. UU."
     },
     {
@@ -136,22 +175,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T21:08:51-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": "Kast pidió al sector privado invertir y contratar en 2027, año que llamó del crecimiento y el empleo. El gobierno destinará más de US$ 500 millones a apoyar la contratación de jóvenes y mujeres."
-    },
-    {
-      "id": "bfcb4da3d2",
-      "titulo": "El nuevo experimento financiero de MicroStrategy pone en riesgo las acciones de MSTR",
-      "bajada": "MicroStrategy comienza a pagar dividendos diarios en STRF, STRK y STRD en 2027. Las nuevas ventas de acciones de MSTR están financiando recompras de STRC. El post El nuevo experimento financiero de…",
-      "url": "https://es.beincrypto.com/microstrategy-dividendos-diarios-2027-accion-mstr/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T22:25:52-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": ""
     },
     {
       "id": "4db9a5bd0c",
@@ -164,46 +190,20 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-31T18:11:41-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El S&P 500 cayó 0,9% en la última rueda y cerró 2026 con alza cercana al 6%, su peor año desde 2022, por el arancel al cobre y el alza del petróleo."
     },
     {
-      "id": "927870e4b9",
-      "titulo": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
-      "bajada": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
-      "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "bfcb4da3d2",
+      "titulo": "El nuevo experimento financiero de MicroStrategy pone en riesgo las acciones de MSTR",
+      "bajada": "MicroStrategy comienza a pagar dividendos diarios en STRF, STRK y STRD en 2027. Las nuevas ventas de acciones de MSTR están financiando recompras de STRC. El post El nuevo experimento financiero de…",
+      "url": "https://es.beincrypto.com/microstrategy-dividendos-diarios-2027-accion-mstr/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T20:32:27-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "3a9b79873e",
-      "titulo": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU.",
-      "bajada": "La comunidad cubana en Miami mantiene la mirada puesta en el futuro de Cuba, entre la esperanza de un cambio político y las diferencias sobre cómo alcanzarlo. Mientras algunos exiliados defienden…",
-      "url": "https://www.france24.com/es/video/20261231-exiliados-cubanos-en-miami-manifiestan-incertidumbre-tras-ataques-de-ee-uu",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T20:41:47-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Los exiliados cubanos en Miami están divididos: unos apoyan una intervención militar y otros prefieren el diálogo. Según encuestas, el 78 % cree poco probable volver a la isla."
-    },
-    {
-      "id": "e813417aaf",
-      "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
-      "bajada": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
-      "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 55,
+      "categoria": "cripto",
+      "publicado": "2026-12-31T22:25:52-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -218,9 +218,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T08:40:17-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El ministro del Trabajo alista ajustes a los dos subsidios al empleo para extender su plazo y llegar a más pymes, con desempleo en 9,7%. El nuevo plazo no está definido y lo decidirá el Presidente."
+    },
+    {
+      "id": "e813417aaf",
+      "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+      "bajada": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
+      "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T20:45:00-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "c33650d8d8",
@@ -233,7 +246,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T01:30:01-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -248,22 +261,9 @@
       ],
       "categoria": "cripto",
       "publicado": "2026-12-31T14:24:21-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c782a3abdf",
-      "titulo": "Rendimientos canadienses se disparan en medio de venta masiva de bonos; el de 2 años sube más de 70 pb en 2026",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/rendimientos-canadienses-se-disparan-en-medio-de-venta-masiva-de-bonos-el-de-2-anos-sube-mas-de-70-pb-en-2026-3976850",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T19:29:33-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "El bono canadiense a 2 años subió al 3,332 % y acumula más de 70 puntos básicos de alza en 2026, arrastrado por la venta de bonos en EE. UU. y actas de la Fed que anticipan alzas de tasas."
+      "resumen": ""
     },
     {
       "id": "b8c8ef0d90",
@@ -274,7 +274,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T19:12:03-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El índice dólar subió 9,3% en 2026. Ocho de 12 monedas de la región cayeron, entre ellas el peso chileno (-11,97%), mientras el colón costarricense (+10,99%) y el peso colombiano (+8,89%) ganaron."
     },
@@ -287,9 +287,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T19:14:54-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El oro cayó 17,17% en 2026 por el alza de tasas en EE.UU. y un dólar más fuerte, aunque los bancos centrales siguieron comprando. En enero había superado los US$ 5.500 la onza."
+    },
+    {
+      "id": "c782a3abdf",
+      "titulo": "Rendimientos canadienses se disparan en medio de venta masiva de bonos; el de 2 años sube más de 70 pb en 2026",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/rendimientos-canadienses-se-disparan-en-medio-de-venta-masiva-de-bonos-el-de-2-anos-sube-mas-de-70-pb-en-2026-3976850",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T19:29:33-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "El bono canadiense a 2 años subió al 3,332 % y acumula más de 70 puntos básicos de alza en 2026, arrastrado por la venta de bonos en EE. UU. y actas de la Fed que anticipan alzas de tasas."
     },
     {
       "id": "c1d91325a6",
@@ -300,7 +313,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T19:44:51-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -313,7 +326,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T20:00:00-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": ""
     },
@@ -326,7 +339,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T15:48:15-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Kast designó a Miguel Mellado en Portugal, Juan Pedro Sepúlveda en Haití y Miguel Miranda en Turquía. Los tres ya cuentan con el beneplácito de los países de destino."
     },
@@ -339,7 +352,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2026-12-31T18:16:08-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Tesla mostró al Optimus Gen 3 jugando fútbol y moviendo objetos, pero no hay datos de productividad ni venta aún; las entregas a empresas se esperan hacia fines de 2027."
     },
@@ -354,9 +367,9 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T11:17:31-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El Gobierno se desmarcó de los elogios del embajador a Trump, que dijo que fueron personales. Ergas los hizo en la cena del Escudo de las Américas."
     },
     {
       "id": "cfe0c5d1fc",
@@ -367,7 +380,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-31T19:00:48-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Feige explicó que Steve Rogers debía aparecer solo al final de Doomsday y pesar más en Secret Wars. El guion cambió: Loki lo visita tras su baile con Peggy, lo que detona la trama."
     },
@@ -382,7 +395,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-31T10:30:19-03:00",
-      "puntaje": 45,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
     },
@@ -395,7 +408,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T13:03:59-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Johannes Kaiser pidió a Kast sacar al superintendente Ibarra por sus vínculos con Anglo American, tras los derrames de residuos de Los Bronces."
+    },
+    {
+      "id": "4ac63a7f02",
+      "titulo": "Las acciones de Anthropic pierden 144 mil millones de dólares en medio del escándalo de privacidad de Claude",
+      "bajada": "Las acciones de Anthropic cayeron un 7% después de una promesa de seguridad del CEO y una afirmación sobre la privacidad de Claude. Mira lo que dijo cada comunicado. El post Las acciones de…",
+      "url": "https://es.beincrypto.com/acciones-antropic-alegaciones-privacidad-claude-analisis/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2026-12-31T16:42:31-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -408,22 +434,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2026-12-31T16:45:43-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "CriptoNoticias publicó su ranking de las 30 figuras más influyentes de las criptomonedas en 2026, encabezado por Dario Amodei de Anthropic. Destaca el peso de la IA y las stablecoins."
-    },
-    {
-      "id": "fef1994a94",
-      "titulo": "Resumen cripto del 31 de diciembre: jornada en verde, Hyperliquid +10 %",
-      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Hyperliquid lidera las subidas (+10,00%) y Bitcoin gana un 2,48% hasta 46.78…",
-      "url": "https://news.bit2me.com/resumen-mercado-2026-12-31/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2026-12-31T17:00:16-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Ocho de las diez mayores criptomonedas subieron en 24 horas, con 2,66% de alza promedio. Bitcoin ganó 2,48% y Ethereum 2,38%, mientras Hyperliquid lideró con 10%."
     },
     {
       "id": "a3a88336e8",
@@ -434,48 +447,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-31T17:30:49-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Tom Hanks dice que su película favorita de todos los tiempos es 2001: una odisea del espacio, de Kubrick, sobre todo por el realismo de su gravedad cero."
-    },
-    {
-      "id": "fef130a642",
-      "titulo": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
-      "bajada": "España está que da gloria en cuanto a renovables. Cada vez hay más parques solares, somos una potencia eólica por capacidad instalada, ya producimos más de la mitad de nuestra energía de forma…",
-      "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2026-12-31T16:00:49-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Un estudio de TESELA simula que, con el ritmo actual de renovables, España podría no cubrir la demanda invernal en 37 de 47 años. Propone combinar baterías con bombeo y centrales gestionables."
-    },
-    {
-      "id": "6745210417",
-      "titulo": "¡VidaExtra os desea feliz año nuevo!",
-      "bajada": "Se acerca el momento de tener que despedirnos del 2026 y de dar la bienvenida a un nuevo año. Como manda la tradición, hemos vuelto a sacar nuestras clásicas copas para brindar junto a vosotros por…",
-      "url": "https://www.vidaextra.com/vidaextra/vidaextra-os-desea-feliz-ano-nuevo-15",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T17:00:47-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "VidaExtra saluda el Año Nuevo, agradece el apoyo de sus lectores durante 2026 y recuerda su ranking con los mejores juegos del año."
-    },
-    {
-      "id": "445744ef74",
-      "titulo": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
-      "bajada": "Con motivo de los recientes The Game Awards , desde 3DJuegos tuvimos la oportunidad de entrevistar a Yasumi Matsuno , una de los grandes nombres de los RPG, con motivo de su próximo proyecto, Lost…",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/durante-cuatro-meses-uno-grandes-creativos-final-fantasy-atendio-llamadas-jugadores-enfadados-aquello-marcaria-sus-siguientes-videojuegos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T17:00:48-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": "Yasumi Matsuno atendió por cuatro meses los reclamos de jugadores tras Ogre Battle. Esas críticas influyeron en juegos posteriores como Tactics Ogre, Final Fantasy Tactics y Vagrant Story."
     },
     {
       "id": "3f961098a7",
@@ -488,7 +462,7 @@
       ],
       "categoria": "cine",
       "publicado": "2026-12-31T06:00:52-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Los Russo grabarán un comentario en off para 'Vengadores: Doomsday', que podrá oírse gratis desde el viernes en la app TheaterEars, sincronizado con la película. Aún no se sabe si llegará a España."
     },
@@ -501,35 +475,48 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T15:30:50-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Europa cierra 2026 con la electricidad más cara desde la crisis de 2022, por el mayor costo del gas y olas de calor que redujeron la generación hidroeléctrica y nuclear, según Bloomberg."
     },
     {
-      "id": "4faca134bc",
-      "titulo": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
-      "bajada": "Sin duda, Shigeru Miyamoto es uno de los creativos más importantes e influyentes de toda la industria de los videojuegos. Las franquicias que ideó, así como la filosofía que transmitió a los…",
-      "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2026-12-31T16:16:46-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "El exjefe de estudios de PlayStation elogió a Miyamoto en una entrevista, destacando su disciplina para crear juegos y dosificar el ritmo de juego, y lo llamó inspiración para toda la industria."
-    },
-    {
-      "id": "393305f739",
-      "titulo": "Las ciudades pueden tener miles de pequeñas centrales eléctricas repartidas sin construir una sola nueva",
-      "bajada": "Hasta ahora, en lo que a generar energía se refiere, las grandes centrales se llevan el grueso de la producción. Pero quizá el futuro de la energía urbana pase por una alternativa distribuida y sin…",
-      "url": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
+      "id": "fef130a642",
+      "titulo": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+      "bajada": "España está que da gloria en cuanto a renovables. Cada vez hay más parques solares, somos una potencia eólica por capacidad instalada, ya producimos más de la mitad de nuestra energía de forma…",
+      "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2026-12-31T14:30:52-03:00",
+      "publicado": "2026-12-31T16:00:49-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "Las centrales eléctricas virtuales coordinan miles de paneles solares, baterías y autos eléctricos para operar como una sola planta. En EE.UU. ya existen proyectos, como el de Sunrun en California."
+      "resumen": "Un estudio de TESELA simula que, con el ritmo actual de renovables, España podría no cubrir la demanda invernal en 37 de 47 años. Propone combinar baterías con bombeo y centrales gestionables."
+    },
+    {
+      "id": "6745210417",
+      "titulo": "¡VidaExtra os desea feliz año nuevo!",
+      "bajada": "Se acerca el momento de tener que despedirnos del 2026 y de dar la bienvenida a un nuevo año. Como manda la tradición, hemos vuelto a sacar nuestras clásicas copas para brindar junto a vosotros por…",
+      "url": "https://www.vidaextra.com/vidaextra/vidaextra-os-desea-feliz-ano-nuevo-15",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T17:00:47-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "VidaExtra saluda el Año Nuevo, agradece el apoyo de sus lectores durante 2026 y recuerda su ranking con los mejores juegos del año."
+    },
+    {
+      "id": "445744ef74",
+      "titulo": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
+      "bajada": "Con motivo de los recientes The Game Awards , desde 3DJuegos tuvimos la oportunidad de entrevistar a Yasumi Matsuno , una de los grandes nombres de los RPG, con motivo de su próximo proyecto, Lost…",
+      "url": "https://www.3djuegos.com/retro-gaming/noticias/durante-cuatro-meses-uno-grandes-creativos-final-fantasy-atendio-llamadas-jugadores-enfadados-aquello-marcaria-sus-siguientes-videojuegos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T17:00:48-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "Yasumi Matsuno atendió por cuatro meses los reclamos de jugadores tras Ogre Battle. Esas críticas influyeron en juegos posteriores como Tactics Ogre, Final Fantasy Tactics y Vagrant Story."
     },
     {
       "id": "7474511ec1",
@@ -540,7 +527,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T15:00:53-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Relaciona una parábola de Zhuangzi con el castigo al alto rendimiento: quienes más ayudan reciben más tareas sin compensación. Cita estudios que muestran que los jefes recargan a los más motivados."
     },
@@ -553,9 +540,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2026-12-31T15:00:53-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "La actriz Lola Herrera, de 91 años, dijo en una charla con Olga Viza que al jubilarse hay que buscar aficiones que de verdad interesen y no conformarse con actividades de entretención genéricas."
+    },
+    {
+      "id": "4faca134bc",
+      "titulo": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
+      "bajada": "Sin duda, Shigeru Miyamoto es uno de los creativos más importantes e influyentes de toda la industria de los videojuegos. Las franquicias que ideó, así como la filosofía que transmitió a los…",
+      "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2026-12-31T16:16:46-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "El exjefe de estudios de PlayStation elogió a Miyamoto en una entrevista, destacando su disciplina para crear juegos y dosificar el ritmo de juego, y lo llamó inspiración para toda la industria."
+    },
+    {
+      "id": "b6e56167d8",
+      "titulo": "Estos son los hitos espaciales que marcarán 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho más",
+      "bajada": "Si 2026 ha sido un año lleno de hitos espaciales, 2027 no se quedará atrás. Durante el próximo año tendremos desde un nuevo eclipse solar visible desde España hasta multitud de misiones que podrían…",
+      "url": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2026-12-31T14:00:54-03:00",
+      "puntaje": 38,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "7afd3ddbd8",
@@ -566,7 +579,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2026-12-31T15:30:51-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "El anime Wazamonogatari: Karen Ogre, de Monogatari, se estrena en Nochevieja y rescata un videojuego promocional de 2016, que vuelve a estar disponible gratis, con posibles fallos de compatibilidad."
     },
@@ -579,35 +592,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2026-12-31T16:00:49-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Denzel Washington perdió el Óscar de 1993 ante Al Pacino y dijo en 2013 que no quería ganar esa vez, pues creía que su colega merecía el premio y se habría sentido mal."
-    },
-    {
-      "id": "ad2c0f8a97",
-      "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-      "bajada": "La prohibición, que podrá prorrogarse indefinidamente, eleva la tensión comercial con Pekín y busca proteger a los fabricantes estadounidenses",
-      "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T09:06:15-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e6390cc1ee",
-      "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-      "bajada": "El combustible se encarece un 0,09% tras doce semanas de descensos, mientras que el diésel vuelve a bajar un 0,64% y acumula ocho caídas consecutivas",
-      "url": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T09:14:14-03:00",
-      "puntaje": 36,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "9a474912c2",
@@ -623,30 +610,30 @@
       "resumen": "El jefe de IA de Microsoft prevé avances en medicina y automatización, pero advierte de IA que se automejora y ciberataques. Propone un impuesto a los tokens y cooperar con China en seguridad."
     },
     {
-      "id": "5e790d2456",
-      "titulo": "El legado de Jonathan Heath: un Banxico más comunicativo y consistencia monetaria",
-      "bajada": "El economista concluye con 72 años su mandato como banquero central, con lo que marca un récord como el subgobernador más longevo en Banxico.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/mexico/el-legado-de-jonathan-heath-tenacidad-por-un-banxico-mas-comunicativo-y-consistencia-monetaria/",
-      "fuente": "Bloomberg Línea",
+      "id": "ad2c0f8a97",
+      "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+      "bajada": "La prohibición, que podrá prorrogarse indefinidamente, eleva la tensión comercial con Pekín y busca proteger a los fabricantes estadounidenses",
+      "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+      "fuente": "El País",
       "otras_fuentes": [],
       "categoria": "economia_mundo",
-      "publicado": "2026-12-31T07:00:00-03:00",
+      "publicado": "2026-12-31T09:06:15-03:00",
       "puntaje": 35,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "7eab6ab623",
-      "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
-      "bajada": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times . Esta práctica de usar a Claude como profesor se prolongó durante más de…",
-      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
-      "fuente": "Xataka",
+      "id": "e6390cc1ee",
+      "titulo": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+      "bajada": "El combustible se encarece un 0,09% tras doce semanas de descensos, mientras que el diésel vuelve a bajar un 0,64% y acumula ocho caídas consecutivas",
+      "url": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-31T05:29:00-03:00",
-      "puntaje": 33,
+      "categoria": "economia_mundo",
+      "publicado": "2026-12-31T09:14:14-03:00",
+      "puntaje": 35,
       "destacada": false,
-      "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
+      "resumen": ""
     },
     {
       "id": "4b53ab0893",
@@ -662,6 +649,19 @@
       "resumen": "La NSA y otras agencias de EE. UU. piden acelerar la migración a criptografía poscuántica y señalan algoritmos como DSA, P-256 y Ed25519 como prioritarios a reemplazar."
     },
     {
+      "id": "7eab6ab623",
+      "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+      "bajada": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times . Esta práctica de usar a Claude como profesor se prolongó durante más de…",
+      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2026-12-31T05:29:00-03:00",
+      "puntaje": 32,
+      "destacada": false,
+      "resumen": "Según el New York Times, SpaceX usó modelos de Claude por más de un año para entrenar a Grok. Musk dice que fueron ejemplos mínimos y que él cortó el acceso tras una disputa."
+    },
+    {
       "id": "cd4a2bd248",
       "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
       "bajada": "Alibaba lanza Qwen-Image-3.5 y promete más de 100 ediciones sin degradar la imagen. No ha publicado mediciones y el modelo solo funciona en su nube. La noticia Alibaba lanza Qwen-Image-3.5 y asegura…",
@@ -670,7 +670,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2026-12-31T10:00:00-03:00",
-      "puntaje": 26,
+      "puntaje": 25,
       "destacada": false,
       "resumen": "Alibaba dice que su modelo permite editar una imagen más de 100 veces sin degradarla, pero no publicó mediciones y solo funciona en su nube."
     },
