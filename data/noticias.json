@@ -1,9 +1,39 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T10:22:00-03:00",
+  "actualizado": "2027-01-01T11:21:26-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "6056f508ff",
+      "titulo": "Varios ataques de Israel matan al menos a 18 gazatíes, entre ellos siete miembros de una misma familia",
+      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
+      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+      "fuente": "El País América",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T09:26:48-03:00",
+      "puntaje": 71,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "d647268212",
+      "titulo": "El precio del petróleo repunta más de un 7% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
+      "bajada": "El Ibex recorta el 0,24% en la última sesión del año, lastrado por las actas de la Fed",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [
+        "DW Español"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2026-12-31T18:01:56-03:00",
+      "puntaje": 70,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "e813417aaf",
       "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
@@ -15,7 +45,7 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 70,
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -30,9 +60,24 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T12:17:50-03:00",
-      "puntaje": 67,
+      "puntaje": 64,
       "destacada": true,
       "resumen": "Rusia acusa más de 400 violaciones de la tregua de Año Nuevo, el segundo de tres ceses del fuego impulsados por EE.UU., mientras continúan los canjes de prisioneros entre ambos bandos."
+    },
+    {
+      "id": "0b9161793d",
+      "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+      "bajada": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
+      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T05:23:53-03:00",
+      "puntaje": 64,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "1300122112",
@@ -43,7 +88,20 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T10:17:34-03:00",
-      "puntaje": 65,
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "3c59f5a6df",
+      "titulo": "Las empresas de América Latina que hay que seguir en 2027 y las razones para tenerlas en el radar",
+      "bajada": "La expansión de la inteligencia artificial, los proyectos energéticos y los cambios en los hábitos de consumo abren oportunidades para compañías latinoamericanas de cara al próximo año.",
+      "url": "https://www.bloomberglinea.com/mercados/las-empresas-de-america-latina-que-hay-que-seguir-en-2027-y-las-razones-para-tenerlas-en-el-radar/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T11:00:00-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
@@ -58,7 +116,20 @@
       ],
       "categoria": "acciones",
       "publicado": "2026-12-31T12:45:35-03:00",
-      "puntaje": 64,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "784cc5c4a5",
+      "titulo": "Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro",
+      "bajada": "Seguro que estás familiarizado con la figura del paseador de perros . Es toda una profesión y en España existen incluso plataformas que conectan a estos trabajadores con los dueños de las mascotas…",
+      "url": "https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T11:00:55-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -71,7 +142,20 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T09:41:23-03:00",
-      "puntaje": 64,
+      "puntaje": 60,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "6e7bbcfdda",
+      "titulo": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
+      "bajada": "Han pasado más de 27 años desde que System Shock 2 dejó a los jugadores impresionados con su final. Tras desarrollar una historia de ciencia ficción a lo largo de dos videojuegos, la saga iniciada…",
+      "url": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T11:00:55-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -84,9 +168,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
     {
       "id": "e523c66b23",
@@ -97,9 +181,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T10:00:52-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Adultos criados con Tamagotchi y Furby ya tienen poder de compra y la industria del juguete les vende reediciones. Según Circana, 31% de las ventas de juguetes en Europa son de adultos."
     },
     {
       "id": "ef63a2fbeb",
@@ -110,80 +194,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8f87246690",
-      "titulo": "Cómo la arquitectura moldea a Oslo como capital mundial de la paz",
-      "bajada": "Al cumplirse el 125º aniversario del Premio Nobel de la Paz, la capital noruega ofrece a los visitantes una lección sobre la confianza, el diálogo y la convivencia con el desacuerdo.",
-      "url": "https://www.bbc.com/mundo/articles/cm0rrzrkznyeo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T08:38:14-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "d647268212",
-      "titulo": "El precio del petróleo repunta más de un 7% ante el temor de nuevos ataques de Estados Unidos sobre Irán",
-      "bajada": "El Ibex recorta el 0,24% en la última sesión del año, lastrado por las actas de la Fed",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "acciones",
-      "publicado": "2026-12-31T18:01:56-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "94d796cb49",
-      "titulo": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
-      "bajada": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
-      "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T18:27:31-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "0b9161793d",
-      "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
-      "bajada": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
-      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [
-        "El País América"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T05:23:53-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "62ab1c64e4",
-      "titulo": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
-      "bajada": "Binance Wallet y Relay no están de acuerdo sobre la revocación de aprobaciones tras un supuesto hack de $10.9M en Relay. Esto es lo que muestra el rastro. El post Binance Wallet y Relay discrepan…",
-      "url": "https://es.beincrypto.com/hackeo-relevo-monedero-binance-revocar-aprobaciones/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T09:23:16-03:00",
-      "puntaje": 58,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Hallan en Berlanga de Duero (Soria) una copa británica del siglo II, con nombres de fuertes del muro de Adriano. Se cree que la trajo como recuerdo un militar celtíbero."
     },
     {
       "id": "7411a18eed",
@@ -194,9 +207,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
     },
     {
       "id": "0fe488c21c",
@@ -207,9 +220,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T09:00:51-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Superheat presentó un calentador de agua con dos RTX 4090 que usa su calor y alquila cómputo para IA. Cuesta unos US$15.000; las reservas abren el 6 de enero con depósito de US$4.000."
+    },
+    {
+      "id": "62ab1c64e4",
+      "titulo": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
+      "bajada": "Binance Wallet y Relay no están de acuerdo sobre la revocación de aprobaciones tras un supuesto hack de $10.9M en Relay. Esto es lo que muestra el rastro. El post Binance Wallet y Relay discrepan…",
+      "url": "https://es.beincrypto.com/hackeo-relevo-monedero-binance-revocar-aprobaciones/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T09:23:16-03:00",
+      "puntaje": 54,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "1ba3d8a718",
@@ -220,22 +246,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "35e3daac9f",
-      "titulo": "¿Cuándo se recuperará Bitcoin? Dos informes señalan el mismo mes",
-      "bajada": "Bitcoin (BTC) entra en 2027 con dos firmas de investigación señalando el mismo signo esperanzador. Los datos on-chain lo colocan de nuevo en la zona donde los pasados mercados bajistas tocaron…",
-      "url": "https://es.beincrypto.com/zona-de-suelo-de-bitcoin-recuperacion-meses-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
     {
       "id": "20f564825e",
@@ -246,7 +259,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T09:01:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
     },
@@ -259,7 +272,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -272,7 +285,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -285,71 +298,19 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "bf91c66680",
-      "titulo": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
-      "bajada": "Se acaba de producir el reseteo anual. 2027 arranca y trae consigo una ingente cantidad de lanzamientos que prometen tenernos enganchados durante muchísimas horas. Puede que no volvamos a vivir la…",
-      "url": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T08:32:49-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
-    },
-    {
-      "id": "ac4ee915ca",
-      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
-      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:39:00-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "c499fd7dc7",
-      "titulo": "Cómo se podría mover el riesgo país en 2027 y los activos que recomienda Savoia de Cocos Capital",
-      "bajada": "La asesora financiera dijo en La Estrategia del Día Argentina que el indicador podría volver a saltar en plena campaña, y detalló su cartera de bonos, acciones y deuda corporativa para un año…",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/como-se-podria-mover-el-riesgo-pais-en-2027-y-los-activos-que-recomienda-savoia-de-cocos-capital/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T07:00:00-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "Savoia (Cocos Capital) prevé que el riesgo país supere los 1.000 puntos en la campaña de 2027 sin sostenerse. Recomienda AO27, CER cortos, energía local y dolarizar de a poco desde el 2T."
-    },
-    {
-      "id": "6ddb93f70f",
-      "titulo": "Unai Simón: “Solo tengo un coche, es un Renault Vel Satis, llevo ocho años con él, y si sigo con él ocho más, mejor. Con que arranque y me lleve a entrenar a Lezama, suficiente”",
-      "bajada": "Desde hace 8 años, Unai Simón conduce su Renault Vel Satis . En una entrevista que concedió durante el mes de septiembre, el portero del Athletic Club comentaba que no posee ningún otro coche y que…",
-      "url": "https://www.genbeta.com/celebrities/unai-simon-solo-tengo-coche-renault-vel-satis-llevo-ocho-anos-sigo-ocho-mejor-que-arranque-me-lleve-a-entrenar-a-lezama-suficiente",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T07:30:49-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El portero del Athletic lleva ocho años con su Renault Vel Satis y no piensa cambiarlo mientras siga funcionando. En octubre recibió el Trofeo Yashin."
-    },
-    {
-      "id": "6417c4e92c",
-      "titulo": "¿Se quedarán los compradores de oro tokenizado en 2027? La próxima pista viene de Tether",
-      "bajada": "El oro tokenizado atrajo a más compradores en 2026, aunque el metal tuvo un año para olvidar. El oro cayó alrededor de un 17%, su peor pérdida anual desde 2013. Estos compradores no encontraron…",
-      "url": "https://es.beincrypto.com/caida-precio-demanda-oro-tokenizado-2026/",
+      "id": "35e3daac9f",
+      "titulo": "¿Cuándo se recuperará Bitcoin? Dos informes señalan el mismo mes",
+      "bajada": "Bitcoin (BTC) entra en 2027 con dos firmas de investigación señalando el mismo signo esperanzador. Los datos on-chain lo colocan de nuevo en la zona donde los pasados mercados bajistas tocaron…",
+      "url": "https://es.beincrypto.com/zona-de-suelo-de-bitcoin-recuperacion-meses-2027/",
       "fuente": "BeInCrypto",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2027-01-01T07:36:58-03:00",
+      "publicado": "2027-01-01T08:50:24-03:00",
       "puntaje": 52,
       "destacada": false,
       "resumen": ""
@@ -371,30 +332,72 @@
       "resumen": ""
     },
     {
-      "id": "319d0c7e37",
-      "titulo": "Lo llaman el rey de los llaveros, es de Valladolid y con 74 años tiene más de 4.000 ejemplares, muchos rescatados de las calles y la basura",
-      "bajada": "Casi todos tenemos un llavero por casa, regalado, comprado o incluso heredado. Vicente Coloma tiene más de 4.000 . Si estrenara uno al día, tardaría casi 11 años en llegar al último. Sin embargo, su…",
-      "url": "https://www.xataka.com/magnet/llaman-rey-llaveros-valladolid-74-anos-tiene-4-000-ejemplares-muchos-rescatados-calles-basura",
-      "fuente": "Xataka",
+      "id": "bf91c66680",
+      "titulo": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
+      "bajada": "Se acaba de producir el reseteo anual. 2027 arranca y trae consigo una ingente cantidad de lanzamientos que prometen tenernos enganchados durante muchísimas horas. Puede que no volvamos a vivir la…",
+      "url": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T07:00:51-03:00",
+      "categoria": "gaming",
+      "publicado": "2027-01-01T08:32:49-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "Un vallisoletano de 74 años reúne más de 4.000 llaveros, muchos rescatados de la basura. Su favorito es un simple aro metálico que usa a diario."
+      "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
     },
     {
-      "id": "f727626ff6",
-      "titulo": "Jonathan Decker, terapeuta, zanja el debate de 'Obsession': \"Los chicos buenos no son buenos hombres, y hay una gran diferencia\"",
-      "bajada": "La película fenómeno del año ha dado lugar a un amplio debate acerca de las relaciones. Spoiler: no hay tanto debate. Acaba de llegar a 'streaming'",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239029/",
-      "fuente": "SensaCine",
+      "id": "3f5a87d5a9",
+      "titulo": "Precio récord y la menor producción en 23 años: la paradoja del cobre que cierra 2026 con el sobresalto de los aranceles de Trump",
+      "bajada": "El metal promedió US$ 6,07 la libra, un máximo nominal, y fue el gran alivio de una economía en contracción. Pero Chile cerraría el año con cerca de 4,9 millones de toneladas, medio millón menos que…",
+      "url": "https://www.latercera.com/pulso/noticia/precio-record-y-la-menor-produccion-en-23-anos-la-paradoja-del-cobre-que-cierra-2026-con-el-sobresalto-de-los-aranceles-de-trump/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [
+        "Bloomberg Línea",
+        "Diario Financiero"
+      ],
+      "categoria": "acciones",
+      "publicado": "2026-12-31T12:08:03-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "ac4ee915ca",
+      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
+      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
+      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
+      "fuente": "Fotogramas",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2027-01-01T08:00:00-03:00",
-      "puntaje": 51,
+      "publicado": "2027-01-01T08:39:00-03:00",
+      "puntaje": 50,
       "destacada": false,
-      "resumen": "El terapeuta Jonathan Decker afirma que Bear, protagonista de Obsession, no es un buen chico: trata el afecto como deuda y finge respetar la autonomía de Nikki. Está en SkyShowtime."
+      "resumen": ""
+    },
+    {
+      "id": "6ddb93f70f",
+      "titulo": "Unai Simón: “Solo tengo un coche, es un Renault Vel Satis, llevo ocho años con él, y si sigo con él ocho más, mejor. Con que arranque y me lleve a entrenar a Lezama, suficiente”",
+      "bajada": "Desde hace 8 años, Unai Simón conduce su Renault Vel Satis . En una entrevista que concedió durante el mes de septiembre, el portero del Athletic Club comentaba que no posee ningún otro coche y que…",
+      "url": "https://www.genbeta.com/celebrities/unai-simon-solo-tengo-coche-renault-vel-satis-llevo-ocho-anos-sigo-ocho-mejor-que-arranque-me-lleve-a-entrenar-a-lezama-suficiente",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T07:30:49-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": "El portero del Athletic lleva ocho años con su Renault Vel Satis y no piensa cambiarlo mientras siga funcionando. En octubre recibió el Trofeo Yashin."
+    },
+    {
+      "id": "6417c4e92c",
+      "titulo": "¿Se quedarán los compradores de oro tokenizado en 2027? La próxima pista viene de Tether",
+      "bajada": "El oro tokenizado atrajo a más compradores en 2026, aunque el metal tuvo un año para olvidar. El oro cayó alrededor de un 17%, su peor pérdida anual desde 2013. Estos compradores no encontraron…",
+      "url": "https://es.beincrypto.com/caida-precio-demanda-oro-tokenizado-2026/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T07:36:58-03:00",
+      "puntaje": 49,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "19be9f8f45",
@@ -405,24 +408,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T08:00:49-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Paul Newman detestaba 'El cáliz de plata' (1954), su debut en cine, y pagó anuncios para pedir disculpas. La curiosidad del público, sin embargo, disparó su audiencia en televisión."
     },
     {
-      "id": "914823bc8a",
-      "titulo": "El año de 'La bola negra': Las 10 películas españolas más taquilleras de 2026",
-      "bajada": "El cine español tiene motivos de sobra para celebrar el cierre de 2026. La industria ha firmado uno de sus mejores años comerciales de la última década , con unas cifras que hacía tiempo que no se…",
-      "url": "https://www.espinof.com/cine-espanol/ano-bola-negra-10-peliculas-espanolas-taquilleras-2026",
-      "fuente": "Espinof",
-      "otras_fuentes": [
-        "SensaCine"
-      ],
+      "id": "f727626ff6",
+      "titulo": "Jonathan Decker, terapeuta, zanja el debate de 'Obsession': \"Los chicos buenos no son buenos hombres, y hay una gran diferencia\"",
+      "bajada": "La película fenómeno del año ha dado lugar a un amplio debate acerca de las relaciones. Spoiler: no hay tanto debate. Acaba de llegar a 'streaming'",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239029/",
+      "fuente": "SensaCine",
+      "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2026-12-31T10:30:19-03:00",
-      "puntaje": 50,
+      "publicado": "2027-01-01T08:00:00-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "El cine español recaudó unos 135,5 millones de euros en 2026, con más de 20 millones de espectadores. 'La bola negra' lidera con 42,4 millones, seguida de 'Torrente, presidente'."
+      "resumen": "El terapeuta Jonathan Decker afirma que Bear, protagonista de Obsession, no es un buen chico: trata el afecto como deuda y finge respetar la autonomía de Nikki. Está en SkyShowtime."
     },
     {
       "id": "d892c50d13",
@@ -433,22 +434,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
-    },
-    {
-      "id": "649c73089d",
-      "titulo": "Hay una campaña de Dungeons & Dragons que nació para fastidiar a los jugadores más presumidos. Hoy, es uno de los desafíos más icónicos del RPG",
-      "bajada": "Para muchos, Dungeons & Dragons es una puerta de entrada para vivir peripecias fantásticas. ¿Mantícoras que caen ante la espada de un guerrero? Lo tienes. ¿Intrigas en palacios corruptos? Hay a…",
-      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/hay-campana-dungeons-dragons-que-nacio-para-fastidiar-a-jugadores-presumidos-hoy-uno-desafios-iconicos-rpg",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T07:16:46-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "La Tumba de los Horrores, módulo de Gary Gygax de 1975, se creó para castigar a jugadores presumidos de D&D y es famoso por su dificultad. Se publicó oficialmente en 1978."
     },
     {
       "id": "73c1abbae6",
@@ -459,22 +447,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T07:00:51-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Cal Hampton, amigo de Jason en GTA 6, es interpretado por Bobby Moynihan. En 2010 protagonizó un sketch viral de SNL sobre el meme de Scary Maze."
     },
     {
-      "id": "02ad8c1721",
-      "titulo": "El economista de Apollo advierte que 3 obstáculos podrían frenar el auge del gasto en IA en 2027",
-      "bajada": "El gasto en IA siguió subiendo en 2026 aunque las tasas de interés aumentaron. El economista jefe de Apollo, Torsten Slok, ahora ve tres factores en contra que podrían empezar a frenarlo en 2027…",
-      "url": "https://es.beincrypto.com/gastos-ia-2027-vientos-en-contra-apollo-slok/",
-      "fuente": "BeInCrypto",
+      "id": "649c73089d",
+      "titulo": "Hay una campaña de Dungeons & Dragons que nació para fastidiar a los jugadores más presumidos. Hoy, es uno de los desafíos más icónicos del RPG",
+      "bajada": "Para muchos, Dungeons & Dragons es una puerta de entrada para vivir peripecias fantásticas. ¿Mantícoras que caen ante la espada de un guerrero? Lo tienes. ¿Intrigas en palacios corruptos? Hay a…",
+      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/hay-campana-dungeons-dragons-que-nacio-para-fastidiar-a-jugadores-presumidos-hoy-uno-desafios-iconicos-rpg",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T06:22:16-03:00",
-      "puntaje": 48,
+      "categoria": "gaming",
+      "publicado": "2027-01-01T07:16:46-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "La Tumba de los Horrores, módulo de Gary Gygax de 1975, se creó para castigar a jugadores presumidos de D&D y es famoso por su dificultad. Se publicó oficialmente en 1978."
     },
     {
       "id": "63eebe7845",
@@ -487,7 +475,7 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T14:47:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -502,22 +490,22 @@
       ],
       "categoria": "politica_chile",
       "publicado": "2026-12-31T17:21:37-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Cristóbal Saavedra dejó la delegación presidencial de Chacabuco tras ser vinculado por una emprendedora a una presunta red que cobraba coimas por patentes de alcohol en Ñuñoa."
     },
     {
-      "id": "8c57a92e16",
-      "titulo": "El primer juego con Unreal Engine 6 se ha adelantado un año a la propia Epic Games. Lo de este shooter realista no es magia, es un truco inesperado",
-      "bajada": "Aunque solo han pasado seis meses desde que Epic Games presentó oficialmente Unreal Engine 6 y todavía queda un año para que su versión de acceso anticipado llegue al mercado, ya tenemos al que…",
-      "url": "https://www.3djuegos.com/pc/noticias/primer-juego-unreal-engine-6-se-ha-adelantado-ano-a-propia-epic-games-este-shooter-realista-no-magia-truco-inesperado",
-      "fuente": "3DJuegos",
+      "id": "02ad8c1721",
+      "titulo": "El economista de Apollo advierte que 3 obstáculos podrían frenar el auge del gasto en IA en 2027",
+      "bajada": "El gasto en IA siguió subiendo en 2026 aunque las tasas de interés aumentaron. El economista jefe de Apollo, Torsten Slok, ahora ve tres factores en contra que podrían empezar a frenarlo en 2027…",
+      "url": "https://es.beincrypto.com/gastos-ia-2027-vientos-en-contra-apollo-slok/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T05:46:46-03:00",
+      "categoria": "cripto",
+      "publicado": "2027-01-01T06:22:16-03:00",
       "puntaje": 46,
       "destacada": false,
-      "resumen": "Glory to the Heroes, shooter sobre la invasión rusa a Ucrania, usa Unreal Engine 6 aunque el motor aún no existe oficialmente, gracias a una versión modificada de su estudio."
+      "resumen": ""
     },
     {
       "id": "e13b08edb7",
@@ -530,22 +518,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2026-12-31T18:05:43-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Sonami suspendió temporalmente la participación de Anglo American Sur en el gremio por la crisis ambiental de los derrames de Los Bronces, que afecta al río Mapocho."
     },
     {
-      "id": "5bf1bbd1c8",
-      "titulo": "Kast destaca avances en seguridad y fija el crecimiento y el empleo como prioridades para 2027",
-      "bajada": "En su primer mensaje de Año Nuevo desde que asumió el gobierno, el Mandatario anunció que el Ejecutivo destinará más de US$ 500 millones para incentivar la contratación, con especial énfasis en…",
-      "url": "https://www.latercera.com/politica/noticia/kast-destaca-avances-en-seguridad-y-fija-el-crecimiento-y-el-empleo-como-prioridades-para-2027/",
-      "fuente": "La Tercera",
+      "id": "24f3202754",
+      "titulo": "Meses después de arrasar en cines, se estrena en streaming una de las mejores y más sensacionales películas de terror del año",
+      "bajada": "El género de terror suele ser el que más sorpresas propicia en taquilla gracias a un público ferviente y también al hecho de que muchas películas no son caras. No obstante, este año se ha vivido…",
+      "url": "https://www.espinof.com/en-digital/meses-despues-arrasar-cines-se-estrena-streaming-mejores-sensacionales-peliculas-terror-ano",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-01T00:34:24-03:00",
+      "categoria": "cine",
+      "publicado": "2027-01-01T06:00:00-03:00",
       "puntaje": 44,
       "destacada": false,
-      "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
+      "resumen": ""
     },
     {
       "id": "422302e1e3",
@@ -563,17 +551,17 @@
       "resumen": "Schalper anunció que US$150 millones del Fondo de Inversión Laboral financiarán 100 obras públicas, sobre todo en O'Higgins y el Maule, para 25 mil empleos. Kast dará el plan completo en enero."
     },
     {
-      "id": "b5989745c8",
-      "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
-      "bajada": "Aunque las tarjetas superan al efectivo en las tiendas, el riesgo de apagones o ciberataques refuerza al dinero de toda la vida",
-      "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
-      "fuente": "El País",
+      "id": "5bf1bbd1c8",
+      "titulo": "Kast destaca avances en seguridad y fija el crecimiento y el empleo como prioridades para 2027",
+      "bajada": "En su primer mensaje de Año Nuevo desde que asumió el gobierno, el Mandatario anunció que el Ejecutivo destinará más de US$ 500 millones para incentivar la contratación, con especial énfasis en…",
+      "url": "https://www.latercera.com/politica/noticia/kast-destaca-avances-en-seguridad-y-fija-el-crecimiento-y-el-empleo-como-prioridades-para-2027/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:30:00-03:00",
-      "puntaje": 42,
+      "categoria": "politica_chile",
+      "publicado": "2027-01-01T00:34:24-03:00",
+      "puntaje": 43,
       "destacada": false,
-      "resumen": ""
+      "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
     },
     {
       "id": "fbc266d6a2",
@@ -584,7 +572,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -597,7 +585,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -610,7 +598,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "b5989745c8",
+      "titulo": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
+      "bajada": "Aunque las tarjetas superan al efectivo en las tiendas, el riesgo de apagones o ciberataques refuerza al dinero de toda la vida",
+      "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T01:30:00-03:00",
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -623,9 +624,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T05:51:35-03:00",
-      "puntaje": 42,
+      "puntaje": 39,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Le Pen lidera los sondeos para 2027 con cerca de 33% en primera vuelta. Su agenda incluye recortar el aporte a la UE y la ayuda a Ucrania, lo que tensionaría a la UE y la OTAN."
     },
     {
       "id": "36dc69cef3",
@@ -652,19 +653,6 @@
       "puntaje": 36,
       "destacada": false,
       "resumen": "La Tercera repasa 2026 con ministros, parlamentarios y analistas: inicio del gobierno de Kast, la megarreforma y la ofensiva de EE.UU. Celis prevé resolver en marzo las compensaciones del PPD."
-    },
-    {
-      "id": "9a474912c2",
-      "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
-      "bajada": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus…",
-      "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2026-12-31T10:30:49-03:00",
-      "puntaje": 31,
-      "destacada": false,
-      "resumen": "El jefe de IA de Microsoft prevé avances en medicina y automatización, pero advierte de IA que se automejora y ciberataques. Propone un impuesto a los tokens y cooperar con China en seguridad."
     }
   ]
 }
