@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T15:22:03-03:00",
+  "actualizado": "2027-01-01T15:49:40-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -16,7 +16,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 75,
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
@@ -31,7 +31,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T20:32:27-03:00",
-      "puntaje": 72,
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -46,7 +46,33 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T17:42:03-03:00",
-      "puntaje": 69,
+      "puntaje": 68,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4a9c09f14d",
+      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
+      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que definió como un grupo armado de…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T15:40:27-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1300122112",
+      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
+      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T10:17:34-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -61,7 +87,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 66,
+      "puntaje": 64,
       "destacada": true,
       "resumen": ""
     },
@@ -74,24 +100,9 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T15:07:23-03:00",
-      "puntaje": 66,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "9d68c017c0",
-      "titulo": "Ucrania y Rusia intercambian 700 prisioneros en medio de una frágil tregua de Año Nuevo",
-      "bajada": "Ucrania y Rusia cerraron 2026 con un intercambio de 700 prisioneros de guerra, mientras entraba en vigor un alto el fuego de 48 horas por Año Nuevo. Sin embargo, ambas partes ya se acusan de violar…",
-      "url": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "DW Español"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2026-12-31T18:06:29-03:00",
-      "puntaje": 63,
+      "puntaje": 64,
       "destacada": false,
-      "resumen": "Ucrania y Rusia canjearon 700 prisioneros durante una tregua de 48 horas por Año Nuevo. Ambos bandos se acusan de violarla con nuevos ataques; no está claro si se sostendrá."
+      "resumen": ""
     },
     {
       "id": "cfa6e67c06",
@@ -102,7 +113,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T14:08:08-03:00",
-      "puntaje": 63,
+      "puntaje": 62,
       "destacada": true,
       "resumen": "El ministro de Minería respaldó al superintendente del Medio Ambiente tras la petición de Kaiser de removerlo por un supuesto lobby a favor de Collahuasi. El Gobierno mantiene su confianza en él."
     },
@@ -115,7 +126,20 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 63,
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "6b6f478f99",
+      "titulo": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
+      "bajada": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se…",
+      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T15:30:49-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -128,7 +152,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T13:42:47-03:00",
-      "puntaje": 62,
+      "puntaje": 60,
       "destacada": true,
       "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
     },
@@ -141,8 +165,8 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T14:54:10-03:00",
-      "puntaje": 62,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -154,8 +178,8 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:00:49-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 59,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -167,7 +191,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 59,
+      "puntaje": 58,
       "destacada": false,
       "resumen": "En el Caldillo de Congrio del PC, su presidente Lautaro Carmona criticó el primer año de Kast, citó desempleo cercano al 10% y recesión, y pidió unidad a la oposición."
     },
@@ -180,22 +204,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 58,
+      "puntaje": 57,
       "destacada": false,
       "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
     },
     {
-      "id": "27e618fb5d",
-      "titulo": "Los ingleses llevan 600 años utilizando un sendero. La primera regla es saber cuándo salir corriendo: equivocarse de hora puede salir muy caro",
-      "bajada": "Cuando pensamos en un camino peligroso, imaginamos un desfiladero o un puente colgante en mal estado, no una llanura junto al mar. Pero eso es lo que encontramos en The Broomway, un sendero de casi…",
-      "url": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
-      "fuente": "Xataka",
+      "id": "500518f6b8",
+      "titulo": "Estas son las películas más esperadas del 2027: llevamos esperando alguna de ellas casi 40 años",
+      "bajada": "El año que viene esperamos, entre otros títulos, adaptaciones de clásicos literarios y de videojuegos, nueva entrega de Star Wars y la quinta parte de Shrek",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000237097/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T14:00:47-03:00",
+      "categoria": "cine",
+      "publicado": "2027-01-01T15:00:00-03:00",
       "puntaje": 57,
       "destacada": false,
-      "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
+      "resumen": ""
     },
     {
       "id": "e813417aaf",
@@ -208,9 +232,22 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 56,
+      "puntaje": 55,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "27e618fb5d",
+      "titulo": "Los ingleses llevan 600 años utilizando un sendero. La primera regla es saber cuándo salir corriendo: equivocarse de hora puede salir muy caro",
+      "bajada": "Cuando pensamos en un camino peligroso, imaginamos un desfiladero o un puente colgante en mal estado, no una llanura junto al mar. Pero eso es lo que encontramos en The Broomway, un sendero de casi…",
+      "url": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T14:00:47-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
     },
     {
       "id": "a95b922a1a",
@@ -221,22 +258,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 55,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Chris Avellone, diseñador de KOTOR II, recuerda que Obsidian lo hizo con plazos muy ajustados de LucasArts, que lo quería para Navidad, y le pareció deprimente que se celebrara como buen trabajo."
-    },
-    {
-      "id": "bac5f0a3ec",
-      "titulo": "15 años antes de 'Vengadores: Doomsday', Marvel se doblegó ante China con un montaje extendido de 'Iron Man 3' para promocionar una marca de leche",
-      "bajada": "Hubo un tiempo en el que Hollywood veía en China como el gran futuro para que las recaudaciones de sus películas siguieran creciendo. Eso ha cambiado durante los últimos años, pues todavía hay…",
-      "url": "https://www.espinof.com/divulgacion/15-anos-antes-vengadores-doomsday-marvel-se-doblego-china-montaje-extendido-iron-man-3-para-promocionar-marca-leche",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
     },
     {
       "id": "6f26a5d1eb",
@@ -247,9 +271,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T11:49:15-03:00",
-      "puntaje": 54,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
+    },
+    {
+      "id": "bac5f0a3ec",
+      "titulo": "15 años antes de 'Vengadores: Doomsday', Marvel se doblegó ante China con un montaje extendido de 'Iron Man 3' para promocionar una marca de leche",
+      "bajada": "Hubo un tiempo en el que Hollywood veía en China como el gran futuro para que las recaudaciones de sus películas siguieran creciendo. Eso ha cambiado durante los últimos años, pues todavía hay…",
+      "url": "https://www.espinof.com/divulgacion/15-anos-antes-vengadores-doomsday-marvel-se-doblego-china-montaje-extendido-iron-man-3-para-promocionar-marca-leche",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T14:00:47-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
     },
     {
       "id": "bfce436fae",
@@ -260,22 +297,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T13:02:47-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Los parques eólicos chinos instalan turbinas de 20 MW y palas de 128 m. Estudios detectan leves cambios de temperatura y lluvia locales; faltan datos sobre fauna."
-    },
-    {
-      "id": "a355122844",
-      "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
-      "bajada": "Aunque actualmente está de capa caída, lo cierto es que la saga Driver vivió una era de esplendor a finales de los 90 y principios de los 2000. Los títulos de acción y conducción desarrollados por…",
-      "url": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T13:30:53-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
     {
       "id": "43c38823aa",
@@ -286,9 +310,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T13:03:26-03:00",
-      "puntaje": 53,
+      "puntaje": 52,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "a355122844",
+      "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
+      "bajada": "Aunque actualmente está de capa caída, lo cierto es que la saga Driver vivió una era de esplendor a finales de los 90 y principios de los 2000. Los títulos de acción y conducción desarrollados por…",
+      "url": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T13:30:53-03:00",
+      "puntaje": 52,
+      "destacada": false,
+      "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
     {
       "id": "96389245ff",
@@ -299,7 +336,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
     },
@@ -312,22 +349,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T12:30:48-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Tras dos meses usando ambos, el autor elegiría el Galaxy Z Fold 8 por su menor peso (201 g vs 254 g) y apps mejor adaptadas. Las cámaras están parejas y el iPhone gana en video."
-    },
-    {
-      "id": "4cf7795533",
-      "titulo": "Richard Gere: “En España hay un respeto por las personas que no veo en Estados Unidos”",
-      "bajada": "Richard Gere y su esposa Alejandra Silva decidieron instalarse en Madrid. Lo hicieron en noviembre del 2024. El actor había estado viajando por muchos países del mundo, pero esta fue su primera…",
-      "url": "https://www.genbeta.com/celebrities/richard-gere-espana-hay-respeto-personas-que-no-veo-estados-unidos",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T12:30:48-03:00",
-      "puntaje": 52,
-      "destacada": false,
-      "resumen": "El actor vive en Madrid desde noviembre de 2024 con su esposa Alejandra Silva. Valora el sentido de comunidad en España, que le impresionó tras las inundaciones de Valencia."
     },
     {
       "id": "b55b78f523",
@@ -338,7 +362,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T12:50:00-03:00",
-      "puntaje": 52,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Latinoamérica movió unos USD 593.800 millones on-chain en un año, según Chainalysis. Las stablecoins impulsan remesas y pagos; en 2027 la adopción crecería vía servicios cotidianos."
     },
@@ -351,7 +375,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
     },
@@ -364,7 +388,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T12:00:55-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "Netflix estrena The Reborn Cut, versión extendida de Frankenstein de Del Toro con unos ocho minutos extra. Según la crítica, los cambios son menos profundos de lo que parecen."
     },
@@ -377,7 +401,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
@@ -390,7 +414,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 47,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
@@ -403,61 +427,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T08:10:32-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Las bolsas mundiales cerraron 2026 con alza cercana a 6%. Bulgaria subió 95% e Indonesia cayó 40%. Oro, plata y criptomonedas retrocedieron; bitcoin perdió 42%."
-    },
-    {
-      "id": "7d53fab30f",
-      "titulo": "2027 arranca con los bancos en soportes",
-      "bajada": "Los movimientos en los mercados son sectoriales, para lo bueno y para lo malo, suben y bajan a la vez. Leer",
-      "url": "https://www.expansion.com/mercados/2027/01/01/2027-arranca-bancos-soportes.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T08:03:01-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "62ab1c64e4",
-      "titulo": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
-      "bajada": "Binance Wallet y Relay no están de acuerdo sobre la revocación de aprobaciones tras un supuesto hack de $10.9M en Relay. Esto es lo que muestra el rastro. El post Binance Wallet y Relay discrepan…",
-      "url": "https://es.beincrypto.com/hackeo-relevo-monedero-binance-revocar-aprobaciones/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T09:23:16-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "7411a18eed",
-      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
-      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
-      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T10:00:53-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
-    },
-    {
-      "id": "93b32928df",
-      "titulo": "De Silicon Valley a Sanhattan: los líderes empresariales que tendrán un año decisivo en 2027",
-      "bajada": "Los principales ejecutivos de las tecnológicas globales y de los grandes grupos empresariales chilenos enfrentarán en 2027 un año marcado por decisiones estratégicas, inversiones y reorganizaciones…",
-      "url": "http://www.df.cl/senal-df/senales-financieras/de-silicon-valley-a-sanhattan-los-lideres-empresariales-que-tendran-un-ano",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T11:49:59-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": "El 2027 será decisivo para líderes como Altman, Amodei, Huang y Musk, y ejecutivos chilenos de BCI, CMPC, Codelco y ENAP, que enfrentan exigencias de resultados y reorganizaciones."
     },
     {
       "id": "69bd3284c7",
@@ -486,6 +458,45 @@
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
     {
+      "id": "7d53fab30f",
+      "titulo": "2027 arranca con los bancos en soportes",
+      "bajada": "Los movimientos en los mercados son sectoriales, para lo bueno y para lo malo, suben y bajan a la vez. Leer",
+      "url": "https://www.expansion.com/mercados/2027/01/01/2027-arranca-bancos-soportes.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T08:03:01-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "62ab1c64e4",
+      "titulo": "Binance Wallet y Relay discrepan sobre qué deben hacer los usuarios después del hack de 10.9 millones de dólares",
+      "bajada": "Binance Wallet y Relay no están de acuerdo sobre la revocación de aprobaciones tras un supuesto hack de $10.9M en Relay. Esto es lo que muestra el rastro. El post Binance Wallet y Relay discrepan…",
+      "url": "https://es.beincrypto.com/hackeo-relevo-monedero-binance-revocar-aprobaciones/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T09:23:16-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "7411a18eed",
+      "titulo": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
+      "bajada": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43…",
+      "url": "https://www.espinof.com/listas/peliculas-esperadas-2027",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-01T10:00:53-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Lista de 43 estrenos esperados de 2027, de enero a fin de año. Incluye Vengadores: Secret Wars, El señor de los anillos: La caza de Gollum y Frozen 3."
+    },
+    {
       "id": "35e3daac9f",
       "titulo": "¿Cuándo se recuperará Bitcoin? Dos informes señalan el mismo mes",
       "bajada": "Bitcoin (BTC) entra en 2027 con dos firmas de investigación señalando el mismo signo esperanzador. Los datos on-chain lo colocan de nuevo en la zona donde los pasados mercados bajistas tocaron…",
@@ -494,7 +505,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T08:50:24-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -507,7 +518,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T09:01:00-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El abogado argentino Leandro Furundarena lanzó un vino con marca bitcoin para acercar la criptomoneda a inversionistas tradicionales y planea tokenizar activos físicos en la red Solana."
     },
@@ -520,7 +531,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
@@ -538,19 +549,6 @@
       "resumen": "Lista de los videojuegos más esperados de 2027: en enero y febrero llegan Stranger Than Heaven, Until Dawn 2, Metroid Ravenous, Metro 2039 y Fable. Se actualizará cada mes."
     },
     {
-      "id": "ac4ee915ca",
-      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
-      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
-      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
-      "fuente": "Fotogramas",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-01T08:39:00-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "d892c50d13",
       "titulo": "Cinco tecnológicas invertirían en 2027 más que el resto del S&P 500 junto: 1,2 billones de dólares, según las previsiones de los analistas",
       "bajada": "Los analistas prevén que Amazon, Alphabet, Meta, Microsoft y Oracle inviertan 1,2 billones de dólares en 2027, más que el resto del S&P 500. La noticia Cinco tecnológicas invertirían en 2027 más que…",
@@ -564,17 +562,17 @@
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
     },
     {
-      "id": "f727626ff6",
-      "titulo": "Jonathan Decker, terapeuta, zanja el debate de 'Obsession': \"Los chicos buenos no son buenos hombres, y hay una gran diferencia\"",
-      "bajada": "La película fenómeno del año ha dado lugar a un amplio debate acerca de las relaciones. Spoiler: no hay tanto debate. Acaba de llegar a 'streaming'",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239029/",
-      "fuente": "SensaCine",
+      "id": "ac4ee915ca",
+      "titulo": "Antonio Banderas, sobre su estancia en el hospital: \"Una enfermera entró en mi habitación y me hizo la pregunta más extraña del mundo\"",
+      "bajada": "El actor malagueño, comentó los problemas de salud que había tenido derivados de su ataque al corazón durante un encuentro con Meryl Streep en Oviedo.",
+      "url": "https://www.fotogramas.es/famosos-celebrities/a66102983/antonio-banderas-actor-ataque-corazon-problemas-hospital-enfermera-dolor-y-gloria-pelicula-reflexion-pregunta-rara/",
+      "fuente": "Fotogramas",
       "otras_fuentes": [],
       "categoria": "cine",
-      "publicado": "2027-01-01T08:00:00-03:00",
+      "publicado": "2027-01-01T08:39:00-03:00",
       "puntaje": 40,
       "destacada": false,
-      "resumen": "El terapeuta Jonathan Decker afirma que Bear, protagonista de Obsession, no es un buen chico: trata el afecto como deuda y finge respetar la autonomía de Nikki. Está en SkyShowtime."
+      "resumen": ""
     },
     {
       "id": "5bf1bbd1c8",
@@ -588,45 +586,6 @@
       "puntaje": 39,
       "destacada": false,
       "resumen": "En su primer mensaje de Año Nuevo, Kast destacó que 2026 cerró con menos de mil homicidios y anunció más de US$500 millones para incentivar la contratación de jóvenes y mujeres."
-    },
-    {
-      "id": "fbc266d6a2",
-      "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
-      "bajada": "El ministro de Trabajo que acordó la reforma, Valeriano Gómez, subraya que ahora se cumple “el último hito” del pacto alcanzado en 2011. La edad efectiva de retiro ya es en promedio de 65,4 años",
-      "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "400a368439",
-      "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-      "bajada": "CC OO llama a parar a unos 27.000 trabajadores de las plataformas y denuncia que la precariedad persiste pese a la regularización del sector",
-      "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "eeecde272b",
-      "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
-      "bajada": "Todos los Santos y el Día de la Constitución caerán en lunes, mientras que el Primero de Mayo y Navidad se celebrarán en sábado",
-      "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 37,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "21ccc58e85",
@@ -650,6 +609,45 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:30:00-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "fbc266d6a2",
+      "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+      "bajada": "El ministro de Trabajo que acordó la reforma, Valeriano Gómez, subraya que ahora se cumple “el último hito” del pacto alcanzado en 2011. La edad efectiva de retiro ya es en promedio de 65,4 años",
+      "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T01:45:01-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "400a368439",
+      "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
+      "bajada": "CC OO llama a parar a unos 27.000 trabajadores de las plataformas y denuncia que la precariedad persiste pese a la regularización del sector",
+      "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T01:45:01-03:00",
+      "puntaje": 36,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "eeecde272b",
+      "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+      "bajada": "Todos los Santos y el Día de la Constitución caerán en lunes, mientras que el Primero de Mayo y Navidad se celebrarán en sábado",
+      "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T01:45:01-03:00",
       "puntaje": 36,
       "destacada": false,
       "resumen": ""
