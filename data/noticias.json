@@ -1,42 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-02T09:21:32-03:00",
+  "actualizado": "2027-01-02T10:21:39-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "6056f508ff",
-      "titulo": "Varios ataques de Israel matan al menos a 20 gazatíes, entre ellos siete miembros de una misma familia",
-      "bajada": "Es el balance diario de víctimas más alto desde que Gadi Eisenkot fue nombrado primer ministro el 10 de diciembre, según fuentes palestinas",
-      "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "DW Español",
-        "France 24",
-        "Diario Financiero"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 89,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "23be9bbafe",
-      "titulo": "EEUU usó su mayor bomba convencional en nuevos ataques a Irán: medios",
-      "bajada": "\"La madre de todas la bombas\", equivalente a 11 toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní.",
-      "url": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "France 24",
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T23:21:00-03:00",
-      "puntaje": 81,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "18feb7de6f",
       "titulo": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
@@ -44,11 +11,103 @@
       "url": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [
-        "El País América"
+        "El País América",
+        "Diario Financiero"
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T19:35:00-03:00",
-      "puntaje": 67,
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "76e93dadb8",
+      "titulo": "¿Es realmente lo mejor para las tribus indígenas aisladas que no tengamos contacto con ellas?",
+      "bajada": "Algunos indígenas que viven en aislamiento han pedido contactar con las autoridades debido a que no tienen provisiones para sobrevivir.",
+      "url": "https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-02T10:18:37-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "ed6f7b2e09",
+      "titulo": "Temporal golpea Europa: un muerto, heridos y miles de hogares sin luz",
+      "bajada": "La borrasca \"Eric\" deja un muerto en Austria, varios heridos y graves daños en Francia y el sur alemán. Miles de hogares se quedaron sin electricidad y el transporte sufrió importantes alteraciones.",
+      "url": "https://www.dw.com/es/temporal-golpea-europa-un-muerto-heridos-y-miles-de-hogares-sin-luz/a-80335348?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-02T10:00:00-03:00",
+      "puntaje": 65,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1cd28b5bd8",
+      "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
+      "bajada": "El Comando Central de EE.UU. confirmó que lanzó un arma conocida como la \"madre de todas las bombas\", que es considerada la munición no nuclear más potente del arsenal estadounidense.",
+      "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-02T09:02:45-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "dff4e3d592",
+      "titulo": "¿Cómo les fue a las principales cripto durante el 2026? Del bitcoin al ether",
+      "bajada": "No fue un gran año para el ecosistema y su principal exponente fue uno de los que más sufrió.",
+      "url": "https://www.bloomberglinea.com/cripto/como-les-fue-a-las-principales-cripto-durante-el-2026-del-bitcoin-al-ether/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-02T10:00:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e518fcd941",
+      "titulo": "River AI afirma haber entrenado con cuatro personas uno de los mayores modelos abiertos de IA y cifra el cómputo en 7,5 millones de dólares",
+      "bajada": "River AI publica River-1-Base, un modelo abierto de 2,66 billones de parámetros, y dice haberlo entrenado con un equipo de cuatro personas. La noticia River AI afirma haber entrenado con cuatro…",
+      "url": "https://wwwhatsnew.com/2027/01/02/river-ai-river-1-base-modelo-abierto-cuatro-personas-coste-entrenamiento/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2027-01-02T10:00:00-03:00",
+      "puntaje": 62,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "359f2801d8",
+      "titulo": "Irán amenaza terminales petroleras del Golfo y paralización de embarques en Qatar eleva la tensión sobre el mercado energético",
+      "bajada": "Teherán advirtió que atacará instalaciones que permitan cargar buques petroleros después del plazo fijado por la Guardia Revolucionaria. La suspensión de operaciones de QatarEnergy y las…",
+      "url": "http://www.df.cl/internacional/iran-amenaza-terminales-petroleras-del-golfo-y-paralizacion-de-embarques-en",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-02T09:35:09-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "cd46a71228",
+      "titulo": "En 2026, la mayor revolución educativa de Harvard ha consistido en quitarles el ordenador a los estudiantes en una clase",
+      "bajada": "En tiempos en los que la inteligencia artificial se ha convertido prácticamente en nuestra mejor amiga y la rendición cognitiva es un riesgo cada vez más presente, más de un pensador ha pedido…",
+      "url": "https://www.xataka.com/magnet/2026-mayor-revolucion-educativa-harvard-ha-consistido-quitarles-ordenador-a-estudiantes-clase",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T10:00:55-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
@@ -61,8 +120,8 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2027-01-02T08:28:37-03:00",
-      "puntaje": 63,
-      "destacada": true,
+      "puntaje": 60,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -74,7 +133,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:25:31-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": "Arenas defiende la respuesta del gobierno a la emergencia de Los Bronces y niega que haya sido tardía. También plantea la necesidad de un proyecto político común para las derechas."
     },
@@ -87,7 +146,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:28:58-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": "Piñera lideró desde el inicio la crisis de la mina San José en 2010; Kast, en cambio, mantuvo el derrame de Los Bronces en un plano técnico y regional hasta el quinto derrame."
     },
@@ -100,33 +159,20 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:33:12-03:00",
-      "puntaje": 61,
-      "destacada": true,
+      "puntaje": 58,
+      "destacada": false,
       "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
     },
     {
-      "id": "d91235ace2",
-      "titulo": "Gabriel Bernal, dueño de siete camiones eléctricos: \"Instalar 1.000 placas fotovoltaicas me cuesta un millón de euros pero son mi propio pozo de petróleo\"",
-      "bajada": "\"Si le echas un ojo te va a gustar mucho porque verás nuestro hub de carga está pensado con mucho cariño, ¿eh? Hemos hecho un mural artístico en honor al mundo del transporte, a la historia del…",
-      "url": "https://www.xataka.com/movilidad/gabriel-bernal-dueno-siete-camiones-electricos-instalar-1-000-placas-fotovoltaicas-me-cuesta-millon-euros-mi-propio-pozo-petroleo",
-      "fuente": "Xataka",
+      "id": "f0d878e8ad",
+      "titulo": "Malas noticias para Marvel. 'Vengadores: Doomsday' se filtra online en 4K apenas dos semanas después de su estreno",
+      "bajada": "Hace apenas dos semanas que 'Vengadores: Doomsday' llegó a los cines, consiguiendo además un arrollador éxito en taquilla. Sin embargo, la noticia ahora es que la carísima película liderada por…",
+      "url": "https://www.espinof.com/estrenos/malas-noticias-para-marvel-vengadores-doomsday-se-filtra-online-4k-apenas-dos-semanas-despues-su-estreno",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T09:00:47-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "9bb419ebb7",
-      "titulo": "¿Por qué Estados Unidos vuelve a actuar junto a Israel contra Irán?",
-      "bajada": "\"Estados Unidos está perdiendo posicionamiento geopolítico en Medio Oriente\" y, a juicio del doctor en Derecho Internacional Jaime Abedrapo, este es uno de los factores que han llevado a Donald…",
-      "url": "https://www.france24.com/es/video/20270102-por-qu%C3%A9-estados-unidos-vuelve-a-actuar-junto-a-israel-contra-ir%C3%A1n",
-      "fuente": "France 24",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-02T07:34:44-03:00",
-      "puntaje": 60,
+      "categoria": "cine",
+      "publicado": "2027-01-02T10:00:55-03:00",
+      "puntaje": 58,
       "destacada": false,
       "resumen": ""
     },
@@ -139,22 +185,22 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T08:17:11-03:00",
-      "puntaje": 60,
-      "destacada": true,
+      "puntaje": 57,
+      "destacada": false,
       "resumen": ""
     },
     {
-      "id": "3bc6b7fff8",
-      "titulo": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042",
-      "bajada": "Es oficial: Estados Unidos ha aprobador por ley el veto a los vehículos vinculados a China a través de su Connected Vehicle Security Act . Donald Trump lo firmó el 30 de diciembre, pero las…",
-      "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+      "id": "d91235ace2",
+      "titulo": "Gabriel Bernal, dueño de siete camiones eléctricos: \"Instalar 1.000 placas fotovoltaicas me cuesta un millón de euros pero son mi propio pozo de petróleo\"",
+      "bajada": "\"Si le echas un ojo te va a gustar mucho porque verás nuestro hub de carga está pensado con mucho cariño, ¿eh? Hemos hecho un mural artístico en honor al mundo del transporte, a la historia del…",
+      "url": "https://www.xataka.com/movilidad/gabriel-bernal-dueno-siete-camiones-electricos-instalar-1-000-placas-fotovoltaicas-me-cuesta-millon-euros-mi-propio-pozo-petroleo",
       "fuente": "Xataka",
       "otras_fuentes": [],
       "categoria": "tecnologia",
-      "publicado": "2027-01-02T08:30:52-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "publicado": "2027-01-02T09:00:47-03:00",
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Un transportista de Transbernal montó un hub de recarga con 1.000 placas solares propias (1 M€). Produce a 3-4 céntimos/kWh y vende recargas a 0,29 €/kWh, bajo la competencia."
     },
     {
       "id": "92477db51d",
@@ -165,9 +211,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T08:41:00-03:00",
-      "puntaje": 59,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Dos alumnos de 16 años de una escuela de Barcelona diseñaron en 3D una pieza para los grifos del colegio que baja el gasto por pulsación de 1,5 a 0,225 litros."
     },
     {
       "id": "3a3cf0cc07",
@@ -178,9 +224,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T08:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
       "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
+    },
+    {
+      "id": "3bc6b7fff8",
+      "titulo": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042",
+      "bajada": "Es oficial: Estados Unidos ha aprobador por ley el veto a los vehículos vinculados a China a través de su Connected Vehicle Security Act . Donald Trump lo firmó el 30 de diciembre, pero las…",
+      "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T08:30:52-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "EEUU prohíbe fabricar, vender o importar vehículos de firmas ligadas a China, Rusia, Irán o Corea del Norte desde el 1 de enero de 2027. China responde con contramedidas."
     },
     {
       "id": "13292e35de",
@@ -191,7 +250,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T06:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "En 2027 Kast debe mostrar resultados económicos y la oposición intenta articularse. Además se cumplen cinco años del plebiscito del Rechazo, que marcó el rumbo político del país."
     },
@@ -204,7 +263,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Habrá menos viajes internos este verano que el anterior (-4,5% según Turismo), aunque más que antes de la pandemia. Las agencias esperan más reservas de último minuto."
     },
@@ -217,7 +276,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Pronto Copec cerrará 2026 con 502 tiendas tras abrir 17 nuevas. Su gerente general proyecta un crecimiento histórico para 2027, pese a un escenario económico complejo."
     },
@@ -230,7 +289,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Una empresa de Jorge Guzmán proyecta en Bahía Inútil, Tierra del Fuego, un puerto de transbordo de US$ 4.100 millones que operaría en 2031-32 y busca inversionistas."
     },
@@ -243,7 +302,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El gerente bajó las tarifas cerca de 8% y la ocupación subió de 65% a 75%. Los turistas chilenos han reemplazado a los argentinos como principal público del hotel."
     },
@@ -256,22 +315,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T08:00:53-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "El Reino Unido desmontó por completo el HMS Swiftsure, el primer submarino nuclear reciclado íntegramente; su acero se reutilizará. Aún quedan 22 submarinos por desguazar."
-    },
-    {
-      "id": "8ce16752ca",
-      "titulo": "Microsoft explica cómo Windows XP casi todos los programas antiguos ejecutaba y contra las aplicaciones ‘mentía’",
-      "bajada": "Una de las razones por las cuales muchos usuarios recuerdan positivamente el uso de Windows XP fue su capacidad para mantener la compatibilidad con programas y juegos de versiones anteriores del…",
-      "url": "https://www.genbeta.com/sistemas-operativos/microsoft-explica-como-windows-xp-casi-todos-programas-antiguos-ejecutaba-aplicaciones-mentia",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T08:00:54-03:00",
-      "puntaje": 57,
-      "destacada": false,
-      "resumen": "Un ingeniero de Microsoft explica que Windows XP aplicaba parches (shims) que alteraban las respuestas a programas antiguos, incluso simulando ser Windows 98, para mantener la compatibilidad."
     },
     {
       "id": "53b18067d3",
@@ -282,9 +328,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T08:27:00-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El cómico y actor, conocido por 'La hora chanante' e 'Ilustres ignorantes', murió de forma repentina en su casa de Guadalajara. Su último trabajo fue la serie 'Atasco'."
     },
     {
       "id": "bd9756d2d0",
@@ -295,7 +341,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T08:00:53-03:00",
-      "puntaje": 55,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "'Operación Kandahar', con Gerard Butler y Travis Fimmel, lidera el top de Netflix en España pese a su mal paso por cines, donde recaudó unos 9 millones de dólares."
     },
@@ -308,35 +354,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T07:15:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El artista de Disney Ken Christiansen contó que el juego de Capcom sobre Pesadilla antes de Navidad (2004) planeaba mostrar a Jack y Sally con dos hijos, pero Disney lo rechazó."
-    },
-    {
-      "id": "2e47c36469",
-      "titulo": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
-      "bajada": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de…",
-      "url": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2027-01-02T05:26:00-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Durante más de dos años Anthropic envió a Sift, su proveedor antifraude, los títulos de los chats de Claude y, en algunos casos, la ubicación del móvil de los usuarios."
-    },
-    {
-      "id": "3422025f29",
-      "titulo": "Dolce Fioré: el crecimiento de una marca de heladería artesanal con visión de expansión empresarial",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/dolce-fiore-el-crecimiento-de-una-marca-de-heladeria-artesanal-con-vision-de-expansion-empresarial-3976989",
-      "fuente": "Investing.com",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-02T05:28:26-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Dolce Fioré, heladería artesanal de Chinchón con 37 sabores de inspiración italiana, planea abrir locales en el centro de Madrid y en otros destinos turísticos de España."
     },
     {
       "id": "43805ec93e",
@@ -349,22 +369,35 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 49,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
     },
     {
-      "id": "e963ba27f5",
-      "titulo": "Javier Calvo, director de 'La bola negra': \"Recorrimos España con todo el equipo en un autobús tratando de encontrar las mejores localizaciones\"",
-      "bajada": "Javier Calvo ha desvelado algunos de los secretos del proceso creativo de ' La bola negra ', la película que ha dirigido junto a Javier Ambrossi y que se ha convertido en uno de los proyectos más…",
-      "url": "https://www.espinof.com/directores-y-guionistas/javier-calvo-director-bola-negra-recorrimos-espana-todo-equipo-autobus-tratando-encontrar-mejores-localizaciones",
-      "fuente": "Espinof",
+      "id": "2e47c36469",
+      "titulo": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+      "bajada": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de…",
+      "url": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T06:00:48-03:00",
-      "puntaje": 49,
+      "categoria": "ia",
+      "publicado": "2027-01-02T05:26:00-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Durante más de dos años Anthropic envió a Sift, su proveedor antifraude, los títulos de los chats de Claude y, en algunos casos, la ubicación del móvil de los usuarios."
+    },
+    {
+      "id": "3422025f29",
+      "titulo": "Dolce Fioré: el crecimiento de una marca de heladería artesanal con visión de expansión empresarial",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/dolce-fiore-el-crecimiento-de-una-marca-de-heladeria-artesanal-con-vision-de-expansion-empresarial-3976989",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-02T05:28:26-03:00",
+      "puntaje": 48,
+      "destacada": false,
+      "resumen": "Dolce Fioré, heladería artesanal de Chinchón con 37 sabores de inspiración italiana, planea abrir locales en el centro de Madrid y en otros destinos turísticos de España."
     },
     {
       "id": "e13b806ada",
@@ -375,9 +408,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T06:02:50-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "En un estudio en el metro de Milán, una persona disfrazada de Batman subió de 38% a 67% la proporción de pasajeros que cedía asiento a una mujer que simulaba estar embarazada."
+    },
+    {
+      "id": "e963ba27f5",
+      "titulo": "Javier Calvo, director de 'La bola negra': \"Recorrimos España con todo el equipo en un autobús tratando de encontrar las mejores localizaciones\"",
+      "bajada": "Javier Calvo ha desvelado algunos de los secretos del proceso creativo de ' La bola negra ', la película que ha dirigido junto a Javier Ambrossi y que se ha convertido en uno de los proyectos más…",
+      "url": "https://www.espinof.com/directores-y-guionistas/javier-calvo-director-bola-negra-recorrimos-espana-todo-equipo-autobus-tratando-encontrar-mejores-localizaciones",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-02T06:00:48-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "El codirector de 'La bola negra' cuenta que el bajo presupuesto fue una ventaja creativa: usaron locaciones reales y pocos efectos, y viajaron meses por España buscando escenarios."
     },
     {
       "id": "d572fb6b44",
@@ -388,7 +434,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T06:10:00-03:00",
-      "puntaje": 49,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -401,7 +447,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -414,7 +460,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
@@ -427,35 +473,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "d55dbf7f88",
-      "titulo": "Una de las películas de ciencia ficción más originales de todos los tiempos: la puesta en escena es maravillosa y está contada de manera única",
-      "bajada": "Con un coste de 100 millones de dólares, un reparto lleno de estrellas y basada en una novela que se consideraba imposible de filmar, las autoras de 'Matrix' consiguieron crear una de las películas…",
-      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239096/",
-      "fuente": "SensaCine",
+      "id": "ab3ae18e40",
+      "titulo": "El año en que el ahorro perdió poder adquisitivo: el alza de los tipos no ha compensado la inflación",
+      "bajada": "Ni el repunte de las letras del Tesoro ni la mejora de los depósitos han bastado para compensar el encarecimiento de la vida, aunque las perspectivas son mejores para 2027",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-02/el-ano-en-que-el-ahorro-perdio-poder-adquisitivo-el-alza-de-los-tipos-no-ha-compensado-la-inflacion.html",
+      "fuente": "Cinco Días",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T04:00:00-03:00",
-      "puntaje": 44,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "afc99b96b7",
-      "titulo": "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
-      "bajada": "Bitcoin cayó más de 4% en el primer día de 2027 después de que Estados Unidos e Israel lanzaron nuevos ataques militares contra Irán, eliminando una recuperación anterior en todo el mercado cripto…",
-      "url": "https://es.beincrypto.com/caida-precio-bitcoin-eeuu-israel-iran-ataques-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T20:36:23-03:00",
-      "puntaje": 43,
+      "categoria": "acciones",
+      "publicado": "2027-01-02T01:25:00-03:00",
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -468,7 +499,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T01:30:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -481,63 +512,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T03:30:51-03:00",
-      "puntaje": 43,
-      "destacada": false,
-      "resumen": "Los creadores de Denshattack! dicen que con el marco actual es inviable hacer un juego así sin salir de España, por falta de inversión, incentivos fiscales y editoras locales."
-    },
-    {
-      "id": "ab3ae18e40",
-      "titulo": "El año en que el ahorro perdió poder adquisitivo: el alza de los tipos no ha compensado la inflación",
-      "bajada": "Ni el repunte de las letras del Tesoro ni la mejora de los depósitos han bastado para compensar el encarecimiento de la vida, aunque las perspectivas son mejores para 2027",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-02/el-ano-en-que-el-ahorro-perdio-poder-adquisitivo-el-alza-de-los-tipos-no-ha-compensado-la-inflacion.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-02T01:25:00-03:00",
-      "puntaje": 42,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "43aa6e383f",
-      "titulo": "Cuando la Memory Card de PlayStation se llenaba tocaba decidir qué partida sacrificar. Y de paso visitar un pequeño museo que se ha perdido en el tiempo",
-      "bajada": "Llegabas a casa con el juego que acababas de alquilar o te había prestado un amigo, te ponías a jugar y, cuando tocaba crear partida, descubrías que ya no te quedaba espacio para guardar. Sacar el…",
-      "url": "https://www.3djuegos.com/playstation/noticias/cuando-memory-card-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar-paso-visitar-pequeno-museo-que-se-ha-perdido-tiempo",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-02T02:06:46-03:00",
       "puntaje": 41,
       "destacada": false,
-      "resumen": "La base PS2 Icons Open Database reúne 4.818 de los 5.137 iconos animados conocidos de las Memory Card de PlayStation, como museo virtual de juegos clásicos."
-    },
-    {
-      "id": "7ef0830d9c",
-      "titulo": "Muere Julio Segura, expresidente de la CNMV, a los 83 años",
-      "bajada": "El economista dirigió el supervisor de los mercados entre 2007 y 2012 y fue consejero del Banco de España durante 16 años",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-01/muere-julio-segura-expresidente-de-la-cnmv-a-los-83-anos.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Expansión"
-      ],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "ebd15ab27a",
-      "titulo": "¿La Fed hará estallar la burbuja de la IA? Tom Lee apuesta por un final diferente",
-      "bajada": "Tom Lee espera que la Fed no frene el boom de la IA. Mira lo que hicieron las 6 subidas de la era puntocom y si Bitcoin podría beneficiarse. El post ¿La Fed hará estallar la burbuja de la IA? Tom…",
-      "url": "https://es.beincrypto.com/tom-lee-reserva-federal-auge-ia-bitcoin/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T01:32:42-03:00",
-      "puntaje": 40,
-      "destacada": false,
-      "resumen": ""
+      "resumen": "Los creadores de Denshattack! dicen que con el marco actual es inviable hacer un juego así sin salir de España, por falta de inversión, incentivos fiscales y editoras locales."
     },
     {
       "id": "501a92b585",
@@ -553,15 +530,41 @@
       "resumen": "Jara culpa al alza de combustibles del gobierno de Kast por el aumento del desempleo y ofreció apoyo al nuevo ministro del Trabajo, Diego Schalper. Plantea un nuevo contrato social."
     },
     {
-      "id": "81f73bbae2",
-      "titulo": "Milei asegura que será reelegido en octubre sin \"plan platita\"",
-      "bajada": "El mandatario argentino descartó medidas para estimular el consumo antes de los comicios y apostó a la baja de la inflación para recuperar los salarios, pese a que la economía del país entró en…",
-      "url": "https://www.dw.com/es/milei-asegura-que-será-reelegido-en-octubre-sin-plan-platita/a-80333179?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
+      "id": "ebd15ab27a",
+      "titulo": "¿La Fed hará estallar la burbuja de la IA? Tom Lee apuesta por un final diferente",
+      "bajada": "Tom Lee espera que la Fed no frene el boom de la IA. Mira lo que hicieron las 6 subidas de la era puntocom y si Bitcoin podría beneficiarse. El post ¿La Fed hará estallar la burbuja de la IA? Tom…",
+      "url": "https://es.beincrypto.com/tom-lee-reserva-federal-auge-ia-bitcoin/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T18:57:00-03:00",
-      "puntaje": 36,
+      "categoria": "cripto",
+      "publicado": "2027-01-02T01:32:42-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "43aa6e383f",
+      "titulo": "Cuando la Memory Card de PlayStation se llenaba tocaba decidir qué partida sacrificar. Y de paso visitar un pequeño museo que se ha perdido en el tiempo",
+      "bajada": "Llegabas a casa con el juego que acababas de alquilar o te había prestado un amigo, te ponías a jugar y, cuando tocaba crear partida, descubrías que ya no te quedaba espacio para guardar. Sacar el…",
+      "url": "https://www.3djuegos.com/playstation/noticias/cuando-memory-card-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar-paso-visitar-pequeno-museo-que-se-ha-perdido-tiempo",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-02T02:06:46-03:00",
+      "puntaje": 39,
+      "destacada": false,
+      "resumen": "La base PS2 Icons Open Database reúne 4.818 de los 5.137 iconos animados conocidos de las Memory Card de PlayStation, como museo virtual de juegos clásicos."
+    },
+    {
+      "id": "afc99b96b7",
+      "titulo": "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
+      "bajada": "Bitcoin cayó más de 4% en el primer día de 2027 después de que Estados Unidos e Israel lanzaron nuevos ataques militares contra Irán, eliminando una recuperación anterior en todo el mercado cripto…",
+      "url": "https://es.beincrypto.com/caida-precio-bitcoin-eeuu-israel-iran-ataques-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T20:36:23-03:00",
+      "puntaje": 33,
       "destacada": false,
       "resumen": ""
     },
@@ -574,19 +577,6 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T19:19:02-03:00",
-      "puntaje": 33,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "f56cf42683",
-      "titulo": "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
-      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,42%) y Bitcoin cede un 0,44% hasta 46.5…",
-      "url": "https://news.bit2me.com/resumen-mercado-2027-01-01/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T17:00:14-03:00",
       "puntaje": 32,
       "destacada": false,
       "resumen": ""
@@ -605,6 +595,19 @@
       "resumen": ""
     },
     {
+      "id": "b3a3bb4a3a",
+      "titulo": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
+      "bajada": "La advertencia de iPhone de Binance cubre d0wnp0ur, un ataque en Safari que apunta a las sesiones de inicio de sesión. Ve quién está expuesto y la solución. El post Binance emite advertencia de…",
+      "url": "https://es.beincrypto.com/advertencia-binance-iphone-safari/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T16:19:22-03:00",
+      "puntaje": 31,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
       "id": "0f7e5fdffb",
       "titulo": "Los 11 animes más esperados de 2027",
       "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
@@ -616,19 +619,6 @@
       "puntaje": 30,
       "destacada": false,
       "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
-    },
-    {
-      "id": "0c68063070",
-      "titulo": "Un robot humanoide aprende solo a encestar una bola en un vaso en menos de 24 horas, según la startup Vesoma",
-      "bajada": "La startup Vesoma afirma que un humanoide aprendió solo, en menos de 24 horas, a encestar una bola en un vaso: 100 aciertos de 100 intentos. La noticia Un robot humanoide aprende solo a encestar una…",
-      "url": "https://wwwhatsnew.com/2027/01/01/vesoma-robot-humanoide-aprende-solo-encestar-bola-vaso-24-horas/",
-      "fuente": "WWWhat's new",
-      "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 21,
-      "destacada": false,
-      "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
     {
       "id": "96389245ff",
