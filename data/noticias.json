@@ -1,40 +1,9 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T20:21:24-03:00",
+  "actualizado": "2027-01-01T21:21:17-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
-    {
-      "id": "4a9c09f14d",
-      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
-      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que denominó un grupo armado de origen…",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América",
-        "BBC Mundo"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T15:40:27-03:00",
-      "puntaje": 82,
-      "destacada": true,
-      "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
-    },
-    {
-      "id": "9928712bf7",
-      "titulo": "EE UU e Israel lanzan una nueva ola de ataques contra Irán",
-      "bajada": "Medios locales afirman que ha habido bombardeos en Teherán, Mashad y otras ciudades del país",
-      "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
-      "fuente": "El País América",
-      "otras_fuentes": [
-        "France 24"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T20:05:11-03:00",
-      "puntaje": 74,
-      "destacada": true,
-      "resumen": ""
-    },
     {
       "id": "bfb6cecf21",
       "titulo": "Donald Trump cree que el régimen cubano \"se acabará yendo\"",
@@ -42,28 +11,60 @@
       "url": "https://www.dw.com/es/donald-trump-cree-que-el-régimen-cubano-se-acabará-yendo/a-80330261?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [
-        "Diario Financiero"
+        "Diario Financiero",
+        "BBC Mundo"
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T06:29:00-03:00",
-      "puntaje": 71,
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "8d16d5fcce",
-      "titulo": "Ucrania acusa a Rusia de violar el alto al fuego más de 5.700 veces",
-      "bajada": "Pese a ello, y a que Moscú también atribuyó a su rival ataques durante la tregua, en general se ha constatado una notoria disminución en la actividad bélica durante las jornadas de cese de las…",
-      "url": "https://www.dw.com/es/ucrania-acusa-a-rusia-de-violar-el-alto-al-fuego-más-de-5-700-veces/a-80330777?maca=spa-rss-sp-all-1122-xml-mrss",
+      "id": "a58465a3f0",
+      "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+      "bajada": "Se deja atrás un 2026 marcado por los conflictos armados, los desastres naturales y el repunte de la Inteligencia Artificial.",
+      "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-xml-mrss",
       "fuente": "DW Español",
       "otras_fuentes": [
         "France 24"
       ],
       "categoria": "politica_mundo",
-      "publicado": "2027-01-01T08:09:00-03:00",
-      "puntaje": 68,
+      "publicado": "2026-12-31T23:49:00-03:00",
+      "puntaje": 73,
       "destacada": true,
       "resumen": ""
+    },
+    {
+      "id": "9491e77d23",
+      "titulo": "Medios reportan múltiples explosiones en tres ciudades de Irán",
+      "bajada": "Según el medio digital estadounidense Axios, las fuerzas armadas de Estados Unidos e Israel lanzaron ataques a gran escala contra varios objetivos iraníes.",
+      "url": "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "BeInCrypto"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T19:35:00-03:00",
+      "puntaje": 72,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "4a9c09f14d",
+      "titulo": "Colombia: bombardeo contra grupo paramilitar deja unos 29 muertos, según De la Espriella",
+      "bajada": "En medio de las celebraciones de Año Nuevo, el Gobierno colombiano anunció un refuerzo de la seguridad en la región Caribe tras un bombardeo militar contra lo que denominó un grupo armado de origen…",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20270101-colombia-bombardeo-contra-grupo-paramilitar-deja-unos-29-muertos-seg%C3%BAn-de-la-espriella",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "BBC Mundo",
+        "El País América"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T15:40:27-03:00",
+      "puntaje": 69,
+      "destacada": true,
+      "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
     },
     {
       "id": "6056f508ff",
@@ -77,32 +78,21 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 68,
+      "puntaje": 65,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "f3191a1f48",
-      "titulo": "Diez valores duplican la subida del 12,8% del Ibex en 2026",
-      "bajada": "Repsol lidera las ganancias del último año, con una revalorización histórica cercana al 85% por precio y superior al 91% con dividendos. Inditex cierra el año líder en capitalización bursátil, con…",
-      "url": "https://www.expansion.com/mercados/2027/01/02/diez-valores-duplican-subida-12-8-ibex-2026.html",
-      "fuente": "Expansión",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T20:01:16-03:00",
-      "puntaje": 62,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1300122112",
-      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
-      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "economia_chile",
-      "publicado": "2027-01-01T10:17:34-03:00",
+      "id": "5ecffd887e",
+      "titulo": "EEUU sube los aranceles a los automóviles canadienses y China amenaza con represalias por la prohibición de sus vehículos",
+      "bajada": "La decisión de Washington eleva al 35% los aranceles a los vehículos y componentes canadienses, reavivando las tensiones comerciales con Ottawa. En paralelo, China amenaza con represalias ante la…",
+      "url": "http://www.df.cl/internacional/economia/eeuu-sube-los-aranceles-a-los-automoviles-canadienses-y-china-amenaza-con",
+      "fuente": "Diario Financiero",
+      "otras_fuentes": [
+        "El País América"
+      ],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T09:48:19-03:00",
       "puntaje": 61,
       "destacada": true,
       "resumen": ""
@@ -118,9 +108,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T11:49:15-03:00",
-      "puntaje": 61,
+      "puntaje": 59,
       "destacada": true,
       "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
+    },
+    {
+      "id": "f3191a1f48",
+      "titulo": "Diez valores duplican la subida del 12,8% del Ibex en 2026",
+      "bajada": "Repsol lidera las ganancias del último año, con una revalorización histórica cercana al 85% por precio y superior al 91% con dividendos. Inditex cierra el año líder en capitalización bursátil, con…",
+      "url": "https://www.expansion.com/mercados/2027/01/02/diez-valores-duplican-subida-12-8-ibex-2026.html",
+      "fuente": "Expansión",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T20:01:16-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "501a92b585",
@@ -131,9 +134,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T18:25:32-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
       "resumen": "Jara culpa al alza de combustibles del gobierno de Kast por el aumento del desempleo y ofreció apoyo al nuevo ministro del Trabajo, Diego Schalper. Plantea un nuevo contrato social."
+    },
+    {
+      "id": "1300122112",
+      "titulo": "La historia de China Eastern, el coloso asiático de la aviación que aterrizará en Chile en 2027",
+      "bajada": "Fundada en Shanghái en 1988, la firma es uno de los principales operadores aéreos de Asia. Con una flota de 826 aviones y presencia en… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/negocios/china-eastern-nueva-aerolinea-llega-2027/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "economia_chile",
+      "publicado": "2027-01-01T10:17:34-03:00",
+      "puntaje": 57,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "1f1d253bf3",
@@ -144,7 +160,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T17:59:12-03:00",
-      "puntaje": 60,
+      "puntaje": 57,
       "destacada": true,
       "resumen": "La diputada del PNL sigue en la UCI del Instituto Nacional del Tórax por una neumonía desde el 23 de diciembre; su equipo informa una evolución favorable, aunque el cuadro sigue siendo crítico."
     },
@@ -157,22 +173,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T18:54:08-03:00",
-      "puntaje": 60,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "81f73bbae2",
-      "titulo": "Milei asegura que será reelegido en octubre sin \"plan platita\"",
-      "bajada": "El mandatario argentino descartó medidas para estimular el consumo antes de los comicios y apostó a la baja de la inflación para recuperar los salarios, pese a que la economía del país entró en…",
-      "url": "https://www.dw.com/es/milei-asegura-que-será-reelegido-en-octubre-sin-plan-platita/a-80333179?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-01T18:57:00-03:00",
-      "puntaje": 59,
+      "puntaje": 57,
       "destacada": false,
-      "resumen": ""
+      "resumen": "EE.UU. cobra desde el 1 de enero 15% al cobre refinado, que subiría a 30%. Chile aporta cerca de 46% de lo que importa. Hay quienes proponen negociar una salida específica con Washington."
     },
     {
       "id": "2b7b3749c6",
@@ -183,9 +186,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
       "resumen": "En el Caldillo de Congrio del PC, su presidente Lautaro Carmona criticó el primer año de Kast, citó desempleo cercano al 10% y recesión, y pidió unidad a la oposición."
+    },
+    {
+      "id": "81f73bbae2",
+      "titulo": "Milei asegura que será reelegido en octubre sin \"plan platita\"",
+      "bajada": "El mandatario argentino descartó medidas para estimular el consumo antes de los comicios y apostó a la baja de la inflación para recuperar los salarios, pese a que la economía del país entró en…",
+      "url": "https://www.dw.com/es/milei-asegura-que-será-reelegido-en-octubre-sin-plan-platita/a-80333179?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T18:57:00-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
     },
     {
       "id": "39bd158702",
@@ -196,7 +212,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T19:19:02-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -211,22 +227,9 @@
       ],
       "categoria": "acciones",
       "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "6012db57d4",
-      "titulo": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
-      "bajada": "Corría el año 1994. Vincent Connare , que había estudiado Bellas Artes en Nueva York, traía al mundo Comic Sans, una tipografía con más de 30 años de historia y que a día de hoy llega preinstalada…",
-      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-01T17:00:47-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": "Vincent Connare creó Comic Sans en 1994 en Microsoft, inspirado en un cómic de Microsoft Bob. Hoy sigue diseñando tipografías y dice no arrepentirse de su obra más criticada."
+      "resumen": ""
     },
     {
       "id": "911ddaedaa",
@@ -237,7 +240,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T18:00:51-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "'Abyss' (1989) fue la única película de Cameron con pérdidas en cines. Según el texto, sentó bases de 'Avatar' y le enseñó a conectar con el público, lección que también habría servido a 'Titanic'."
     },
@@ -250,22 +253,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T14:08:08-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El ministro de Minería respaldó al superintendente del Medio Ambiente tras la petición de Kaiser de removerlo por un supuesto lobby a favor de Collahuasi. El Gobierno mantiene su confianza en él."
     },
     {
-      "id": "f56cf42683",
-      "titulo": "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
-      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,42%) y Bitcoin cede un 0,44% hasta 46.5…",
-      "url": "https://news.bit2me.com/resumen-mercado-2027-01-01/",
-      "fuente": "Bit2Me News",
+      "id": "6012db57d4",
+      "titulo": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+      "bajada": "Corría el año 1994. Vincent Connare , que había estudiado Bellas Artes en Nueva York, traía al mundo Comic Sans, una tipografía con más de 30 años de historia y que a día de hoy llega preinstalada…",
+      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T17:00:14-03:00",
-      "puntaje": 50,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-01T17:00:47-03:00",
+      "puntaje": 48,
       "destacada": false,
-      "resumen": "Ocho de las diez mayores criptomonedas subieron el 1 de enero. Near Protocol lideró con +7,4 %, Ethereum avanzó 1,4 % y Bitcoin cedió 0,4 %, hasta unos 46.571 €."
+      "resumen": "Vincent Connare creó Comic Sans en 1994 en Microsoft, inspirado en un cómic de Microsoft Bob. Hoy sigue diseñando tipografías y dice no arrepentirse de su obra más criticada."
     },
     {
       "id": "aa7f6cad63",
@@ -276,7 +279,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T13:42:47-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
     },
@@ -289,24 +292,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 49,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
     },
     {
-      "id": "e813417aaf",
-      "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
-      "bajada": "La nueva tasa entrará en efecto una semana después de que la orden se publique en el diario oficial, mientras que Canadá afirmó que adoptará represalias.",
-      "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-eco-1009-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "Diario Financiero"
-      ],
-      "categoria": "economia_mundo",
-      "publicado": "2026-12-31T20:45:00-03:00",
-      "puntaje": 48,
+      "id": "f56cf42683",
+      "titulo": "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
+      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,42%) y Bitcoin cede un 0,44% hasta 46.5…",
+      "url": "https://news.bit2me.com/resumen-mercado-2027-01-01/",
+      "fuente": "Bit2Me News",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T17:00:14-03:00",
+      "puntaje": 47,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Ocho de las diez mayores criptomonedas subieron el 1 de enero. Near Protocol lideró con +7,4 %, Ethereum avanzó 1,4 % y Bitcoin cedió 0,4 %, hasta unos 46.571 €."
     },
     {
       "id": "7d0c15491a",
@@ -317,22 +318,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "La reguladora alemana estima que el país necesitará hasta 25,3 GW de nuevas centrales antes de 2035 para reemplazar el carbón; la primera subasta adjudicó 5,1 GW de gas."
-    },
-    {
-      "id": "5c7fddbb4f",
-      "titulo": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
-      "bajada": "Las acciones de Tesla cayeron un 13% en 2026 mientras las ventas de autos crecieron. Mira por qué, qué muestra la historia y el número que marca un récord. El post Las acciones de Tesla tuvieron su…",
-      "url": "https://es.beincrypto.com/por-que-las-acciones-de-tesla-cayeron-a-pesar-de-grandes-ventas/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T16:08:51-03:00",
-      "puntaje": 48,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b3a3bb4a3a",
@@ -343,7 +331,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T16:19:22-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": ""
     },
@@ -356,7 +344,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T16:30:51-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
     },
@@ -369,7 +357,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T14:54:10-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
     },
@@ -382,7 +370,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:30:49-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "Arqueólogos hallaron en Israel una moneda de bronce con un elefante y el nombre de Antíoco IV, acuñada poco antes de la revuelta de los macabeos contra el dominio seléucida."
     },
@@ -395,7 +383,20 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T15:47:23-03:00",
-      "puntaje": 47,
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "5c7fddbb4f",
+      "titulo": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
+      "bajada": "Las acciones de Tesla cayeron un 13% en 2026 mientras las ventas de autos crecieron. Mira por qué, qué muestra la historia y el número que marca un récord. El post Las acciones de Tesla tuvieron su…",
+      "url": "https://es.beincrypto.com/por-que-las-acciones-de-tesla-cayeron-a-pesar-de-grandes-ventas/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T16:08:51-03:00",
+      "puntaje": 45,
       "destacada": false,
       "resumen": ""
     },
@@ -408,7 +409,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
     },
@@ -421,7 +422,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:00:49-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
     },
@@ -434,7 +435,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "Espinof repasa los estrenos de anime del invierno 2027: destacan Sekiro: No Defeat (6 de enero, Crunchyroll) y el remake de One Piece (4 de febrero, Netflix)."
     },
@@ -447,7 +448,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
     },
@@ -460,7 +461,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T15:00:00-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Entre las más esperadas de 2027 están Narnia de Greta Gerwig, The Legend of Zelda, Star Wars: Starfighter, Shrek 5, Man of Tomorrow, Frozen 3 y Avengers: Secret Wars."
     },
@@ -473,9 +474,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
+    },
+    {
+      "id": "a355122844",
+      "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
+      "bajada": "Aunque actualmente está de capa caída, lo cierto es que la saga Driver vivió una era de esplendor a finales de los 90 y principios de los 2000. Los títulos de acción y conducción desarrollados por…",
+      "url": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T13:30:53-03:00",
+      "puntaje": 40,
+      "destacada": false,
+      "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
     {
       "id": "a95b922a1a",
@@ -486,7 +500,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Chris Avellone, diseñador de KOTOR II, recuerda que Obsidian lo hizo con plazos muy ajustados de LucasArts, que lo quería para Navidad, y le pareció deprimente que se celebrara como buen trabajo."
     },
@@ -499,22 +513,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
-    },
-    {
-      "id": "a355122844",
-      "titulo": "\"Esto es una basura\": cuando Rockstar se mofó sin filtros de DRIV3R por intentar competir contra GTA: San Andreas",
-      "bajada": "Aunque actualmente está de capa caída, lo cierto es que la saga Driver vivió una era de esplendor a finales de los 90 y principios de los 2000. Los títulos de acción y conducción desarrollados por…",
-      "url": "https://www.vidaextra.com/accion/esto-basura-cuando-rockstar-se-mofo-filtros-driv3r-intentar-competir-gta-san-andreas",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T13:30:53-03:00",
-      "puntaje": 41,
-      "destacada": false,
-      "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
     {
       "id": "3c59f5a6df",
@@ -525,7 +526,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
     },
@@ -538,7 +539,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "'Obsession', terror con aire de comedia romántica, ya está en SkyShowtime. Con menos de un millón de dólares de presupuesto recaudó unos 500 millones en cines."
     },
@@ -551,7 +552,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -564,7 +565,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -577,7 +578,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
@@ -590,7 +591,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 36,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
     },
@@ -642,7 +643,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 29,
+      "puntaje": 28,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
@@ -655,7 +656,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 25,
+      "puntaje": 24,
       "destacada": false,
       "resumen": "Amazon, Alphabet, Meta, Microsoft y Oracle gastarían US$1,2 billones en 2027, más que el resto del S&P 500. Suman casi 45% de la inversión del índice y crecen con deuda."
     }
