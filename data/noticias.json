@@ -1,9 +1,26 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-02T12:21:21-03:00",
+  "actualizado": "2027-01-02T13:21:36-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
+    {
+      "id": "afc99b96b7",
+      "titulo": "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
+      "bajada": "Bitcoin cayó más de 4% en el primer día de 2027 después de que Estados Unidos e Israel lanzaron nuevos ataques militares contra Irán, eliminando una recuperación anterior en todo el mercado cripto…",
+      "url": "https://es.beincrypto.com/caida-precio-bitcoin-eeuu-israel-iran-ataques-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [
+        "France 24",
+        "Diario Financiero",
+        "La Tercera"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T20:36:23-03:00",
+      "puntaje": 85,
+      "destacada": true,
+      "resumen": ""
+    },
     {
       "id": "18feb7de6f",
       "titulo": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
@@ -12,11 +29,56 @@
       "fuente": "DW Español",
       "otras_fuentes": [
         "El País América",
-        "La Tercera"
+        "El País"
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T19:35:00-03:00",
-      "puntaje": 81,
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8a809603f6",
+      "titulo": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?",
+      "bajada": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete…",
+      "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "El País América",
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T21:44:41-03:00",
+      "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "23be9bbafe",
+      "titulo": "EEUU usó su mayor bomba convencional en nuevos ataques a Irán: medios",
+      "bajada": "\"La madre de todas la bombas\", equivalente a 11 toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní.",
+      "url": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "France 24",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T23:21:00-03:00",
+      "puntaje": 77,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "de41cec405",
+      "titulo": "Pablo Ortúzar y crisis de Los Bronces: “La izquierda institucional está usando el caos como escalera”",
+      "bajada": "El académico Pablo Ortúzar, doctor en teoría política por la U. de Oxford, aborda la forma en que la izquierda ha enfrentado la crisis de… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/politica/ortuzar-los-bronces-izquierda-usando-caos/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2027-01-02T12:59:53-03:00",
+      "puntaje": 67,
       "destacada": true,
       "resumen": ""
     },
@@ -31,35 +93,74 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T19:34:06-03:00",
-      "puntaje": 74,
+      "puntaje": 66,
+      "destacada": false,
+      "resumen": "Según el WSJ, EE.UU. despliega equipo militar ofensivo ante posibles ataques a Cuba, y Trump evalúa golpear a Irán por Ormuz. Aún no decide y mantiene la vía diplomática."
+    },
+    {
+      "id": "9d7e23ece5",
+      "titulo": "Muse en WhatsApp o en su aplicación: es la misma IA, pero no da lo mismo dónde la uses",
+      "bajada": "Con la llegada del peluche a las aplicaciones de WhatsApp , Meta planea llevar su agente de IA Muse a miles de millones de personas. Dicho agente no vive en WhatsApp, sino en un ordenador virtual en…",
+      "url": "https://www.xataka.com/robotica-e-ia/muse-whatsapp-su-aplicacion-ia-no-da-donde-uses",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2027-01-02T13:00:46-03:00",
+      "puntaje": 62,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1cd28b5bd8",
-      "titulo": "EE.UU. e Israel lanzan ataques conjuntos contra Irán, que acusa a Trump de \"mentir\" para justificar la nueva agresión",
-      "bajada": "El Comando Central de EE.UU. confirmó que lanzó un arma conocida como la \"madre de todas las bombas\", que es considerada la munición no nuclear más potente del arsenal estadounidense.",
-      "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "cd07b11dab",
+      "titulo": "Cada vez más adultos están volviendo a los juguetes. La ciencia empieza a preguntarse si ayudan contra el estrés",
+      "bajada": "Hoy en día, llevamos ritmos de vida tan estresantes que, a menudo, en vez de intentar acabar con la raíz del estrés, no nos queda otra que buscar formas de paliar sus efectos . Es por eso que en los…",
+      "url": "https://www.xataka.com/medicina-y-salud/cada-vez-adultos-estan-volviendo-a-juguetes-ciencia-empieza-a-preguntarse-ayudan-estres",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-02T11:44:07-03:00",
-      "puntaje": 64,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T12:30:50-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "359f2801d8",
-      "titulo": "Trump promete mantener la ofensiva contra Irán hasta lograr una “victoria total” y descarta retirar a EEUU",
-      "bajada": "El mandatario definió la victoria como impedir que Teherán obtenga un arma nuclear y anticipó que las sanciones económicas se mantendrán por un largo período. Marco Rubio defendió el fracaso de la…",
-      "url": "http://www.df.cl/internacional/iran-amenaza-terminales-petroleras-del-golfo-y-paralizacion-de-embarques-en",
-      "fuente": "Diario Financiero",
+      "id": "1e17bab1ee",
+      "titulo": "Unai Sordo, secretario general de CC. OO., pone el foco en el coste de llegar a fin de mes: “La vivienda se está comiendo los salarios de la gente”",
+      "bajada": "A Ana Ramos le duró un par de años la experiencia de vivir fuera de casa de sus padres. A los 25 seguía teniendo trabajo y cobraba todos los meses cuando tuvo que volver a casa . Unai Sordo…",
+      "url": "https://www.genbeta.com/protagonista/unai-sordo-secretario-general-cc-oo-pone-foco-coste-llegar-a-fin-mes-vivienda-se-esta-comiendo-salarios-gente",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-02T12:16:51-03:00",
-      "puntaje": 64,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T12:30:50-03:00",
+      "puntaje": 59,
       "destacada": true,
-      "resumen": "La Guardia Revolucionaria iraní amenazó con atacar terminales petroleras del Golfo y Qatar suspendió operaciones portuarias en Ras Laffan y Mesaieed. El Brent subió 7,1%."
+      "resumen": ""
+    },
+    {
+      "id": "b26e6d134b",
+      "titulo": "Por qué Arthur Hayes acaba de vender todas sus criptomonedas, 25 días después de haber recomprado",
+      "bajada": "Hace tres semanas, Arthur Hayes duplicó sus apuestas en cripto. El sábado, vendió todas y puso el dinero en deuda pública de Estados Unidos. La razón fue una guerra que él decía que los mercados ya…",
+      "url": "https://es.beincrypto.com/por-que-arthur-hayes-vendio-todos-sus-criptos/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T12:49:28-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "aaca73b080",
+      "titulo": "10 años después se estrena la secuela de una las películas españolas más taquilleras. Una divertida comedia repleta de excesos que se mofa de una familia disfuncional",
+      "bajada": "He de confesar que inicialmente pensaba que 'Perfectos conocidos' era otro movimiento similar al que hizo Mediaset con 'Ocho apellidos marroquís' forzando la conexión con la famosa saga cómico…",
+      "url": "https://www.espinof.com/criticas/10-anos-despues-se-estrena-secuela-peliculas-espanolas-taquilleras-divertida-comedia-repleta-excesos-que-se-mofa-familia-disfuncional",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-02T13:00:46-03:00",
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "b62c7c0431",
@@ -70,48 +171,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T12:00:48-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "76e93dadb8",
-      "titulo": "¿Es realmente lo mejor para las tribus indígenas aisladas que no tengamos contacto con ellas?",
-      "bajada": "Algunos indígenas que viven en aislamiento han pedido contactar con las autoridades debido a que no tienen provisiones para sobrevivir.",
-      "url": "https://www.bbc.com/mundo/articles/cm5yywv26yleo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-02T10:18:37-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "03c6eafe83",
-      "titulo": "Las lluvias torrenciales abren un almendral en Granada que deja al descubierto una necrópolis de la época romana",
-      "bajada": "Cuando llueve mucho y muy fuerte, el agua arrastra lo que no está escrito: suciedad, cultivos y hasta la tierra. Eso es precisamente lo que pasó con las lluvias que cayeron sobre un campo de…",
-      "url": "https://www.xataka.com/magnet/lluvias-torrenciales-abren-almendral-granada-que-deja-al-descubierto-necropolis-epoca-romana",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T11:30:49-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "b8eeabc944",
-      "titulo": "SDE ep. 62: Cómo sabrás que Bitcoin ya es dinero",
-      "bajada": "Conversamos con Joel Serrano, doctor en Economía, sobre cuándo bitcoin se convierte en dinero y por qué la estabilidad no debería ser la meta. La nota SDE ep. 62: Cómo sabrás que Bitcoin ya es…",
-      "url": "https://www.criptonoticias.com/podcasts/sde-ep-62-bitcoin-dinero-joel-serrano/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T11:40:38-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "Lector cómodo y portátil, con buen blanco y negro para manga y lápiz incluido. Pero el color no destaca, la batería es justa y a 579 € queda en tierra de nadie."
     },
     {
       "id": "40b694b9ec",
@@ -122,9 +184,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-02T11:52:09-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": "El viceministro Fausto Fernández dijo que Panamá apura una ley para rastrear criptoactivos de origen a destino, antes de la evaluación del GAFILAT de agosto de 2027."
     },
     {
       "id": "b49d2c88be",
@@ -135,35 +197,35 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T12:05:10-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "ed6f7b2e09",
-      "titulo": "Temporal golpea Europa: un muerto, heridos y miles de hogares sin luz",
-      "bajada": "La borrasca \"Eric\" deja un muerto en Austria, varios heridos y graves daños en Francia y el sur alemán. Miles de hogares se quedaron sin electricidad y el transporte sufrió importantes alteraciones.",
-      "url": "https://www.dw.com/es/temporal-golpea-europa-un-muerto-heridos-y-miles-de-hogares-sin-luz/a-80335348?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Firefox depende de los pagos de Google para que su buscador sea el predeterminado. Mozilla advirtió en 2025 que prohibirlos pondría en riesgo al navegador."
     },
     {
-      "id": "c45ab4f6e2",
-      "titulo": "Trader de Polymarket gana 40.930 dólares apostando a que el alto el fuego entre Israel e Irán se rompería",
-      "bajada": "En Año Nuevo, un trader de Polymarket, silencioso durante nueve meses, hizo una apuesta. Apostó a que el alto el fuego entre Israel e Irán estaba a punto de romperse. Menos de nueve horas después…",
-      "url": "https://es.beincrypto.com/polymarket-trader-apostando-guerra-israel-iran/",
-      "fuente": "BeInCrypto",
+      "id": "03c6eafe83",
+      "titulo": "Las lluvias torrenciales abren un almendral en Granada que deja al descubierto una necrópolis de la época romana",
+      "bajada": "Cuando llueve mucho y muy fuerte, el agua arrastra lo que no está escrito: suciedad, cultivos y hasta la tierra. Eso es precisamente lo que pasó con las lluvias que cayeron sobre un campo de…",
+      "url": "https://www.xataka.com/magnet/lluvias-torrenciales-abren-almendral-granada-que-deja-al-descubierto-necropolis-epoca-romana",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T11:30:49-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Tras lluvias torrenciales aparecieron ocho tumbas tardorromanas o visigodas en La Puebla de Don Fadrique (Granada). Tras estudiarlas, el yacimiento volverá a cubrirse."
+    },
+    {
+      "id": "b8eeabc944",
+      "titulo": "SDE ep. 62: Cómo sabrás que Bitcoin ya es dinero",
+      "bajada": "Conversamos con Joel Serrano, doctor en Economía, sobre cuándo bitcoin se convierte en dinero y por qué la estabilidad no debería ser la meta. La nota SDE ep. 62: Cómo sabrás que Bitcoin ya es…",
+      "url": "https://www.criptonoticias.com/podcasts/sde-ep-62-bitcoin-dinero-joel-serrano/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
       "categoria": "cripto",
-      "publicado": "2027-01-02T11:30:00-03:00",
-      "puntaje": 58,
+      "publicado": "2027-01-02T11:40:38-03:00",
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "El economista Joel Serrano plantea que bitcoin será dinero cuando dejen de preguntar si lo aceptan, y que la estabilidad de su precio no debería ser la meta."
     },
     {
       "id": "63fe0450a0",
@@ -174,20 +236,20 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T11:00:51-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Dos estudiantes de la TU Wien tomaron el control de una antena Starlink combinando un fallo de software y uno del kernel de Linux. SpaceX lo corrigió y les pagó 100.000 dólares."
     },
     {
-      "id": "ec9b790fea",
-      "titulo": "Clint Eastwood sobre las diferencias entre Estados Unidos y Francia: \"Los franceses hablan de películas durante días y los estadounidenses simplemente dicen: Estuvo bien\"",
-      "bajada": "Clint Eastwood falleció el 22 de diciembre de 2026 a los 96 años de edad, dejándonos así sin una de las mayores leyendas de la historia del cine. Es cierto que la práctica totalidad de de su carrera…",
-      "url": "https://www.espinof.com/directores-y-guionistas/clint-eastwood-diferencias-estados-unidos-francia-franceses-hablan-peliculas-durante-dias-estadounidenses-simplemente-dicen-estuvo-bien",
-      "fuente": "Espinof",
+      "id": "c45ab4f6e2",
+      "titulo": "Trader de Polymarket gana 40.930 dólares apostando a que el alto el fuego entre Israel e Irán se rompería",
+      "bajada": "En Año Nuevo, un trader de Polymarket, silencioso durante nueve meses, hizo una apuesta. Apostó a que el alto el fuego entre Israel e Irán estaba a punto de romperse. Menos de nueve horas después…",
+      "url": "https://es.beincrypto.com/polymarket-trader-apostando-guerra-israel-iran/",
+      "fuente": "BeInCrypto",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T11:30:49-03:00",
-      "puntaje": 57,
+      "categoria": "cripto",
+      "publicado": "2027-01-02T11:30:00-03:00",
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -200,9 +262,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-02T10:55:53-03:00",
-      "puntaje": 56,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "La dificultad de minería de Bitcoin bajó 14,6% en 2026, de 148,26 a 126,67 billones, su primera caída anual. Se debió a menor poder de cómputo y a tres ajustes a la baja en dos meses."
+    },
+    {
+      "id": "ec9b790fea",
+      "titulo": "Clint Eastwood sobre las diferencias entre Estados Unidos y Francia: \"Los franceses hablan de películas durante días y los estadounidenses simplemente dicen: Estuvo bien\"",
+      "bajada": "Clint Eastwood falleció el 22 de diciembre de 2026 a los 96 años de edad, dejándonos así sin una de las mayores leyendas de la historia del cine. Es cierto que la práctica totalidad de de su carrera…",
+      "url": "https://www.espinof.com/directores-y-guionistas/clint-eastwood-diferencias-estados-unidos-francia-franceses-hablan-peliculas-durante-dias-estadounidenses-simplemente-dicen-estuvo-bien",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-02T11:30:49-03:00",
+      "puntaje": 53,
+      "destacada": false,
+      "resumen": "Eastwood decía que los franceses analizan y debaten las películas durante días, mientras los estadounidenses suelen opinar algo breve, como que estuvo bien."
     },
     {
       "id": "dff4e3d592",
@@ -213,7 +288,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Durante 2026 las principales cripto cayeron frente al cierre de 2025: bitcoin -44,8%, ether -47,5%, BNB -47,3%, SOL -52,7% y XRP -59,7%."
     },
@@ -226,48 +301,9 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Según la propia River AI, cuatro personas entrenaron en unos 60 días su modelo abierto River-1-Base, con un costo de cómputo de 7,5 millones de dólares."
-    },
-    {
-      "id": "fe2140ee76",
-      "titulo": "Una calculadora gratuita utiliza datos de la Comisión Europea para descubrir si las placas solares compensan en tu tejado",
-      "bajada": "Nuestro país tiene sol e instalar paneles solares en casa es una de las alternativas para reducir la factura de la electricidad que más se está extendiendo en los últimos tiempos. Para comprobar su…",
-      "url": "https://www.xataka.com/energia/calculadora-gratuita-utiliza-datos-comision-europea-para-descubrir-placas-solares-compensan-tu-tejado",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T10:30:51-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Heliá, calculadora gratuita de un estudiante de 18 años, usa datos de la Comisión Europea para estimar si las placas solares se pagan. Ejemplo: 4 kWp se amortizan en 7,7 años en Tenerife."
-    },
-    {
-      "id": "1ffbd4a731",
-      "titulo": "Una obra para instalar tuberías en Inglaterra iba a llevar agua a sus vecinos. Ha sacado a la luz cinco pozos antiguos",
-      "bajada": "La empresa británica Southern Water está llevando a cabo un proyecto para transportar agua desde Otterbourne hasta Southampton mediante una tubería de 19 km de longitud. El responsable del proyecto…",
-      "url": "https://www.genbeta.com/internacional/obra-para-instalar-tuberias-inglaterra-iba-a-llevar-agua-a-sus-vecinos-ha-sacado-a-luz-cinco-pozos-antiguos",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T10:30:51-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "Southern Water instala una tubería de 19 km en Hampshire y arqueólogos hallaron cinco pozos de madera, cuatro de la Edad del Hierro y uno romano, que abastecían a antiguos habitantes."
-    },
-    {
-      "id": "4ef3828d29",
-      "titulo": "La venta de ETF spot de Bitcoin cae un 75%. ¿Se avecina un respiro?",
-      "bajada": "El apetito de Wall Street por vender Bitcoin parece estar disminuyendo. Después de retirar un récord de 6.200 millones de dólares de los ETF spot de Bitcoin de Estados Unidos en noviembre, los…",
-      "url": "https://es.beincrypto.com/salidas-de-etf-de-bitcoin-caen-resistencia-en-85000/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T10:23:19-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "d81fafc51a",
@@ -278,7 +314,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:25:31-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Arenas defiende la respuesta del gobierno a la emergencia de Los Bronces y niega que haya sido tardía. También plantea la necesidad de un proyecto político común para las derechas."
     },
@@ -291,7 +327,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:28:58-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": "Piñera lideró desde el inicio la crisis de la mina San José en 2010; Kast, en cambio, mantuvo el derrame de Los Bronces en un plano técnico y regional hasta el quinto derrame."
     },
@@ -304,35 +340,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:33:12-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
-    },
-    {
-      "id": "3cd93672d4",
-      "titulo": "EEUU e Israel intensifican ofensiva contra Irán y Teherán responde con ataques a bases estadounidenses y países del Golfo",
-      "bajada": "\"Esta noche, Estados Unidos ha atacado la República Islámica de Irán con misiles, aviones y drones, en una operación como pocas se han visto en la era militar moderna\", anunció el presidente de…",
-      "url": "http://www.df.cl/internacional/politica/eeuu-e-israel-lanzan-nuevos-ataques-aereos-contra-iran-tras-meses-de-tregua",
-      "fuente": "Diario Financiero",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-02T09:06:14-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "1337c056ef",
-      "titulo": "Los ataques sobre Irán amenazan con una nueva escalada del precio del petróleo",
-      "bajada": "Teherán prohibirá a los barcos petroleros las operaciones de carga en el golfo Pérsico y en el de Omán, mientras Washington recomienda no transitar por el estrecho de Ormuz",
-      "url": "https://elpais.com/economia/2027-01-02/los-ataques-sobre-iran-amenazan-con-una-nueva-escalada-del-precio-del-petroleo.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-02T08:17:11-03:00",
       "puntaje": 51,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
     },
     {
       "id": "f0d878e8ad",
@@ -343,7 +353,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T10:00:55-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "'Vengadores: Doomsday' se filtró completa en 4K dos semanas después de su estreno. Se cree que salió del DCP de los cines; Disney aún no se pronuncia."
     },
@@ -356,7 +366,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T06:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "En 2027 Kast debe mostrar resultados económicos y la oposición intenta articularse. Además se cumplen cinco años del plebiscito del Rechazo, que marcó el rumbo político del país."
     },
@@ -369,7 +379,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Habrá menos viajes internos este verano que el anterior (-4,5% según Turismo), aunque más que antes de la pandemia. Las agencias esperan más reservas de último minuto."
     },
@@ -382,7 +392,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Pronto Copec cerrará 2026 con 502 tiendas tras abrir 17 nuevas. Su gerente general proyecta un crecimiento histórico para 2027, pese a un escenario económico complejo."
     },
@@ -395,7 +405,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "Una empresa de Jorge Guzmán proyecta en Bahía Inútil, Tierra del Fuego, un puerto de transbordo de US$ 4.100 millones que operaría en 2031-32 y busca inversionistas."
     },
@@ -408,7 +418,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 50,
+      "puntaje": 48,
       "destacada": false,
       "resumen": "El gerente bajó las tarifas cerca de 8% y la ocupación subió de 65% a 75%. Los turistas chilenos han reemplazado a los argentinos como principal público del hotel."
     },
@@ -421,22 +431,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T08:00:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
-    },
-    {
-      "id": "53b18067d3",
-      "titulo": "Muere Raúl Cimas a los 50 años, actor de 'Poquita fe' y uno de los mejores cómicos españoles de nuestro tiempo",
-      "bajada": "El cómico, presentador y actor Raúl Cimas ha fallecido de forma totalmente inesperada a los 50 años de edad mientras se encontraba en su casa de Albalate de Zorita , situada en la provincia de…",
-      "url": "https://www.espinof.com/actores-y-actrices/muere-raul-cimas-a-50-anos-actor-poquita-fe-uno-mejores-comicos-espanoles-nuestro-tiempo",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T08:27:00-03:00",
       "puntaje": 47,
       "destacada": false,
-      "resumen": "El cómico y actor, conocido por 'La hora chanante' e 'Ilustres ignorantes', murió de forma repentina en su casa de Guadalajara. Su último trabajo fue la serie 'Atasco'."
+      "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
     },
     {
       "id": "43805ec93e",
@@ -449,9 +446,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
+    },
+    {
+      "id": "53b18067d3",
+      "titulo": "Muere Raúl Cimas a los 50 años, actor de 'Poquita fe' y uno de los mejores cómicos españoles de nuestro tiempo",
+      "bajada": "El cómico, presentador y actor Raúl Cimas ha fallecido de forma totalmente inesperada a los 50 años de edad mientras se encontraba en su casa de Albalate de Zorita , situada en la provincia de…",
+      "url": "https://www.espinof.com/actores-y-actrices/muere-raul-cimas-a-50-anos-actor-poquita-fe-uno-mejores-comicos-espanoles-nuestro-tiempo",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-02T08:27:00-03:00",
+      "puntaje": 45,
+      "destacada": false,
+      "resumen": "El cómico y actor, conocido por 'La hora chanante' e 'Ilustres ignorantes', murió de forma repentina en su casa de Guadalajara. Su último trabajo fue la serie 'Atasco'."
     },
     {
       "id": "bd9756d2d0",
@@ -462,22 +472,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T08:00:53-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "'Operación Kandahar', con Gerard Butler y Travis Fimmel, lidera el top de Netflix en España pese a su mal paso por cines, donde recaudó unos 9 millones de dólares."
-    },
-    {
-      "id": "33d66f5978",
-      "titulo": "Antes del videojuego de Capcom, un artista de Disney imaginó una secuela de Pesadilla antes de Navidad en la que Jack y Sally tenían hijos",
-      "bajada": "Pesadilla antes de Navidad se estrenó en 1993 para revolucionar el mundo de la animación y a una generación que vivía en plena época dorada de Disney. De la mano de Henry Selick y Tim Burton , se…",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-videojuego-capcom-artista-disney-imagino-secuela-pesadilla-antes-navidad-que-jack-sally-tenian-hijos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-02T07:15:00-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "El artista de Disney Ken Christiansen contó que el juego de Capcom sobre Pesadilla antes de Navidad (2004) planeaba mostrar a Jack y Sally con dos hijos, pero Disney lo rechazó."
     },
     {
       "id": "2e47c36469",
@@ -488,7 +485,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-02T05:26:00-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Durante más de dos años Anthropic envió a Sift, su proveedor antifraude, los títulos de los chats de Claude y, en algunos casos, la ubicación del móvil de los usuarios."
     },
@@ -501,22 +498,22 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T05:28:26-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Dolce Fioré, heladería artesanal de Chinchón con 37 sabores de inspiración italiana, planea abrir locales en el centro de Madrid y en otros destinos turísticos de España."
     },
     {
-      "id": "e963ba27f5",
-      "titulo": "Javier Calvo, director de 'La bola negra': \"Recorrimos España con todo el equipo en un autobús tratando de encontrar las mejores localizaciones\"",
-      "bajada": "Javier Calvo ha desvelado algunos de los secretos del proceso creativo de ' La bola negra ', la película que ha dirigido junto a Javier Ambrossi y que se ha convertido en uno de los proyectos más…",
-      "url": "https://www.espinof.com/directores-y-guionistas/javier-calvo-director-bola-negra-recorrimos-espana-todo-equipo-autobus-tratando-encontrar-mejores-localizaciones",
-      "fuente": "Espinof",
+      "id": "33d66f5978",
+      "titulo": "Antes del videojuego de Capcom, un artista de Disney imaginó una secuela de Pesadilla antes de Navidad en la que Jack y Sally tenían hijos",
+      "bajada": "Pesadilla antes de Navidad se estrenó en 1993 para revolucionar el mundo de la animación y a una generación que vivía en plena época dorada de Disney. De la mano de Henry Selick y Tim Burton , se…",
+      "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-videojuego-capcom-artista-disney-imagino-secuela-pesadilla-antes-navidad-que-jack-sally-tenian-hijos",
+      "fuente": "3DJuegos",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T06:00:48-03:00",
-      "puntaje": 42,
+      "categoria": "gaming",
+      "publicado": "2027-01-02T07:15:00-03:00",
+      "puntaje": 43,
       "destacada": false,
-      "resumen": "El codirector de 'La bola negra' cuenta que el bajo presupuesto fue una ventaja creativa: usaron locaciones reales y pocos efectos, y viajaron meses por España buscando escenarios."
+      "resumen": "El artista de Disney Ken Christiansen contó que el juego de Capcom sobre Pesadilla antes de Navidad (2004) planeaba mostrar a Jack y Sally con dos hijos, pero Disney lo rechazó."
     },
     {
       "id": "e13b806ada",
@@ -527,7 +524,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T06:02:50-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "En un estudio en el metro de Milán, una persona disfrazada de Batman subió de 38% a 67% la proporción de pasajeros que cedía asiento a una mujer que simulaba estar embarazada."
     },
@@ -540,7 +537,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:00-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -553,22 +550,20 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 40,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
     {
-      "id": "7ef0830d9c",
-      "titulo": "Muere Julio Segura, expresidente de la CNMV, a los 83 años",
-      "bajada": "El economista dirigió el supervisor de los mercados entre 2007 y 2012 y fue consejero del Banco de España durante 16 años",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2027-01-01/muere-julio-segura-expresidente-de-la-cnmv-a-los-83-anos.html",
-      "fuente": "Cinco Días",
-      "otras_fuentes": [
-        "Expansión"
-      ],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 39,
+      "id": "1e58c65b08",
+      "titulo": "¿Qué nos pasaría sin el euro?",
+      "bajada": "El coste de oportunidad de renunciar a la moneda única sería incalculable, brutal",
+      "url": "https://elpais.com/economia/2027-01-02/que-nos-pasaria-sin-el-euro.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-02T01:45:01-03:00",
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -581,7 +576,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T01:25:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "88abca4b6e",
+      "titulo": "El año del desencanto: bitcoin se enfrenta a su mayor crisis de confianza",
+      "bajada": "El entorno macroeconómico y la amenaza de la computación cuántica ponen a prueba la criptomoneda. Su futuro dependerá de su capacidad para conservar la fe de los inversores",
+      "url": "https://cincodias.elpais.com/criptoactivos/2027-01-02/el-ano-del-desencanto-bitcoin-se-enfrenta-a-su-mayor-crisis-de-confianza.html",
+      "fuente": "Cinco Días",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-02T01:30:00-03:00",
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -594,7 +602,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T03:30:51-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": "Los creadores de Denshattack! dicen que con el marco actual es inviable hacer un juego así sin salir de España, por falta de inversión, incentivos fiscales y editoras locales."
     },
@@ -607,20 +615,33 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T02:06:46-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "La base PS2 Icons Open Database reúne 4.818 de los 5.137 iconos animados conocidos de las Memory Card de PlayStation, como museo virtual de juegos clásicos."
     },
     {
-      "id": "2b7b3749c6",
-      "titulo": "“Un año perdido”: Carmona (PC) carga contra gobierno de Kast y llama a la unidad opositora",
-      "bajada": "En el marco de un balance político del 2026, el presidente del PC indicó que \"la ciudadanía ha abandonado a este gobierno y su proyecto para el país\". Por ello, llamó a la unidad de las fuerzas…",
-      "url": "https://www.latercera.com/politica/noticia/un-ano-perdido-carmona-pc-carga-contra-gobierno-de-kast-y-llama-a-la-unidad-opositora/",
-      "fuente": "La Tercera",
+      "id": "81f73bbae2",
+      "titulo": "Milei asegura que será reelegido en octubre sin \"plan platita\"",
+      "bajada": "El mandatario argentino descartó medidas para estimular el consumo antes de los comicios y apostó a la baja de la inflación para recuperar los salarios, pese a que la economía del país entró en…",
+      "url": "https://www.dw.com/es/milei-asegura-que-será-reelegido-en-octubre-sin-plan-platita/a-80333179?maca=spa-rss-sp-eco-1009-xml-mrss",
+      "fuente": "DW Español",
       "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 27,
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-01T18:57:00-03:00",
+      "puntaje": 33,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "e506ebad02",
+      "titulo": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
+      "bajada": "La necesidad de espacio de particulares y empresas impulsa un sector todavía poco desarrollado en España",
+      "url": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
+      "fuente": "El País",
+      "otras_fuentes": [],
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-02T01:30:00-03:00",
+      "puntaje": 28,
       "destacada": false,
       "resumen": ""
     }
