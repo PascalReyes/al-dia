@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-01T21:35:56-03:00",
+  "actualizado": "2027-01-01T22:21:15-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,11 +12,13 @@
       "fuente": "DW Español",
       "otras_fuentes": [
         "Diario Financiero",
-        "BBC Mundo"
+        "El País América",
+        "BBC Mundo",
+        "France 24"
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T06:29:00-03:00",
-      "puntaje": 80,
+      "puntaje": 98,
       "destacada": true,
       "resumen": ""
     },
@@ -31,22 +33,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2026-12-31T23:49:00-03:00",
-      "puntaje": 72,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "9491e77d23",
-      "titulo": "Medios reportan múltiples explosiones en tres ciudades de Irán",
-      "bajada": "Según el medio digital estadounidense Axios, las fuerzas armadas de Estados Unidos e Israel lanzaron ataques a gran escala contra varios objetivos iraníes.",
-      "url": "https://www.dw.com/es/medios-reportan-múltiples-explosiones-en-tres-ciudades-de-irán/a-80333194?maca=spa-rss-sp-all-1122-xml-mrss",
-      "fuente": "DW Español",
-      "otras_fuentes": [
-        "BeInCrypto"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T19:35:00-03:00",
-      "puntaje": 71,
+      "puntaje": 69,
       "destacada": true,
       "resumen": ""
     },
@@ -62,9 +49,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T15:40:27-03:00",
-      "puntaje": 68,
+      "puntaje": 66,
       "destacada": true,
       "resumen": "Tras el bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada, el Gobierno reforzará la seguridad en Magdalena y La Guajira. Un coche bomba del ELN mató a dos civiles en Pamplona."
+    },
+    {
+      "id": "47b943b54a",
+      "titulo": "Los demócratas planean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+      "bajada": "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando se inicie el nuevo congreso",
+      "url": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html",
+      "fuente": "El País América",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T22:11:58-03:00",
+      "puntaje": 66,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "6056f508ff",
@@ -78,7 +78,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T09:26:48-03:00",
-      "puntaje": 65,
+      "puntaje": 63,
       "destacada": false,
       "resumen": ""
     },
@@ -93,9 +93,9 @@
       ],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T09:48:19-03:00",
-      "puntaje": 60,
+      "puntaje": 58,
       "destacada": true,
-      "resumen": ""
+      "resumen": "EE. UU. subió de 25% a 35% los aranceles a autos y piezas de Canadá. China promete contramedidas por la ley de Trump que veta sus autos en EE. UU. hasta 2042, sin detallarlas."
     },
     {
       "id": "6f26a5d1eb",
@@ -108,9 +108,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T11:49:15-03:00",
-      "puntaje": 58,
+      "puntaje": 56,
       "destacada": true,
       "resumen": "La CNE proyecta que las cuentas de luz residenciales bajarán 4,6% en promedio desde enero; Los Ríos (+8%) y Los Lagos (+6,8%) tendrán alzas y Antofagasta la mayor baja (14,2%)."
+    },
+    {
+      "id": "501a92b585",
+      "titulo": "Jeannette Jara apunta al “bencinazo” de Kast por alza del desempleo: “Generó una agudización tremenda”",
+      "bajada": "La exministra del Trabajo del gobierno de Gabriel Boric abordó \"el desafío\" que deberá enfrentar el actual líder de la cartera, Diego Schalper. \"Como parlamentario, era una persona muy buena para…",
+      "url": "https://www.latercera.com/politica/noticia/jeannette-jara-apunta-al-bencinazo-de-kast-por-alza-del-desempleo-genero-una-agudizacion-tremenda/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2027-01-01T18:25:32-03:00",
+      "puntaje": 55,
+      "destacada": true,
+      "resumen": "Jara culpa al alza de combustibles del gobierno de Kast por el aumento del desempleo y ofreció apoyo al nuevo ministro del Trabajo, Diego Schalper. Plantea un nuevo contrato social."
     },
     {
       "id": "f3191a1f48",
@@ -121,7 +134,20 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T20:01:16-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "afc99b96b7",
+      "titulo": "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
+      "bajada": "Bitcoin cayó más de 4% en el primer día de 2027 después de que Estados Unidos e Israel lanzaron nuevos ataques militares contra Irán, eliminando una recuperación anterior en todo el mercado cripto…",
+      "url": "https://es.beincrypto.com/caida-precio-bitcoin-eeuu-israel-iran-ataques-2027/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-01T20:36:23-03:00",
+      "puntaje": 55,
       "destacada": true,
       "resumen": ""
     },
@@ -134,22 +160,9 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T10:17:34-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": true,
       "resumen": ""
-    },
-    {
-      "id": "501a92b585",
-      "titulo": "Jeannette Jara apunta al “bencinazo” de Kast por alza del desempleo: “Generó una agudización tremenda”",
-      "bajada": "La exministra del Trabajo del gobierno de Gabriel Boric abordó \"el desafío\" que deberá enfrentar el actual líder de la cartera, Diego Schalper. \"Como parlamentario, era una persona muy buena para…",
-      "url": "https://www.latercera.com/politica/noticia/jeannette-jara-apunta-al-bencinazo-de-kast-por-alza-del-desempleo-genero-una-agudizacion-tremenda/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-01T18:25:32-03:00",
-      "puntaje": 57,
-      "destacada": true,
-      "resumen": "Jara culpa al alza de combustibles del gobierno de Kast por el aumento del desempleo y ofreció apoyo al nuevo ministro del Trabajo, Diego Schalper. Plantea un nuevo contrato social."
     },
     {
       "id": "1f1d253bf3",
@@ -160,8 +173,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T17:59:12-03:00",
-      "puntaje": 56,
-      "destacada": true,
+      "puntaje": 54,
+      "destacada": false,
       "resumen": "La diputada del PNL sigue en la UCI del Instituto Nacional del Tórax por una neumonía desde el 23 de diciembre; su equipo informa una evolución favorable, aunque el cuadro sigue siendo crítico."
     },
     {
@@ -173,7 +186,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T18:54:08-03:00",
-      "puntaje": 56,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "EE.UU. cobra desde el 1 de enero 15% al cobre refinado, que subiría a 30%. Chile aporta cerca de 46% de lo que importa. Hay quienes proponen negociar una salida específica con Washington."
     },
@@ -186,7 +199,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T12:48:46-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": "En el Caldillo de Congrio del PC, su presidente Lautaro Carmona criticó el primer año de Kast, citó desempleo cercano al 10% y recesión, y pidió unidad a la oposición."
     },
@@ -199,7 +212,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T18:57:00-03:00",
-      "puntaje": 55,
+      "puntaje": 53,
       "destacada": false,
       "resumen": ""
     },
@@ -212,7 +225,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T19:19:02-03:00",
-      "puntaje": 53,
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
     },
@@ -227,7 +240,7 @@
       ],
       "categoria": "acciones",
       "publicado": "2027-01-01T12:55:30-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": ""
     },
@@ -240,9 +253,22 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T14:08:08-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El ministro de Minería respaldó al superintendente del Medio Ambiente tras la petición de Kaiser de removerlo por un supuesto lobby a favor de Collahuasi. El Gobierno mantiene su confianza en él."
+    },
+    {
+      "id": "aa7f6cad63",
+      "titulo": "Presidente del PC acusa a Kast de ser “obsecuente” con EE.UU. tras ataque a Cuba y exige renuncia de embajador Ergas",
+      "bajada": "“Es gravísima la actitud del embajador de Chile, que de forma indigna adula la política de Trump (...) Una señal mínima, si la determinación de política exterior la da él como jefe de Estado, es que…",
+      "url": "https://www.latercera.com/politica/noticia/carmona-pc-acusa-a-kast-de-ser-obsecuente-con-eeuu-tras-ataque-a-cuba-y-exige-renuncia-de-embajador-en-washington/",
+      "fuente": "La Tercera",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2027-01-01T13:42:47-03:00",
+      "puntaje": 46,
+      "destacada": false,
+      "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
     },
     {
       "id": "6012db57d4",
@@ -253,7 +279,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T17:00:47-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Vincent Connare creó Comic Sans en 1994 en Microsoft, inspirado en un cómic de Microsoft Bob. Hoy sigue diseñando tipografías y dice no arrepentirse de su obra más criticada."
     },
@@ -266,35 +292,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T18:00:51-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "'Abyss' (1989) fue la única película de Cameron con pérdidas en cines. Según el texto, sentó bases de 'Avatar' y le enseñó a conectar con el público, lección que también habría servido a 'Titanic'."
-    },
-    {
-      "id": "aa7f6cad63",
-      "titulo": "Presidente del PC acusa a Kast de ser “obsecuente” con EE.UU. tras ataque a Cuba y exige renuncia de embajador Ergas",
-      "bajada": "“Es gravísima la actitud del embajador de Chile, que de forma indigna adula la política de Trump (...) Una señal mínima, si la determinación de política exterior la da él como jefe de Estado, es que…",
-      "url": "https://www.latercera.com/politica/noticia/carmona-pc-acusa-a-kast-de-ser-obsecuente-con-eeuu-tras-ataque-a-cuba-y-exige-renuncia-de-embajador-en-washington/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-01T13:42:47-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "El presidente del PC acusó al Gobierno de Kast de sumisión ante EE.UU. tras el ataque en La Habana y pidió la renuncia del embajador en Washington por sus elogios a Trump."
-    },
-    {
-      "id": "f56cf42683",
-      "titulo": "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
-      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,42%) y Bitcoin cede un 0,44% hasta 46.5…",
-      "url": "https://news.bit2me.com/resumen-mercado-2027-01-01/",
-      "fuente": "Bit2Me News",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T17:00:14-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "Ocho de las diez mayores criptomonedas subieron el 1 de enero. Near Protocol lideró con +7,4 %, Ethereum avanzó 1,4 % y Bitcoin cedió 0,4 %, hasta unos 46.571 €."
     },
     {
       "id": "43805ec93e",
@@ -305,22 +305,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 46,
+      "puntaje": 45,
       "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
     },
     {
-      "id": "524b6e4164",
-      "titulo": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
-      "bajada": "",
-      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
-      "fuente": "Investing.com",
+      "id": "f56cf42683",
+      "titulo": "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
+      "bajada": "🆕 Jornada en verde: 8 de las 10 mayores criptomonedas suben en las últimas 24 horas. Near Protocol lidera las subidas (+7,42%) y Bitcoin cede un 0,44% hasta 46.5…",
+      "url": "https://news.bit2me.com/resumen-mercado-2027-01-01/",
+      "fuente": "Bit2Me News",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-01T14:54:10-03:00",
+      "categoria": "cripto",
+      "publicado": "2027-01-01T17:00:14-03:00",
       "puntaje": 45,
       "destacada": false,
-      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
+      "resumen": "Ocho de las diez mayores criptomonedas subieron el 1 de enero. Near Protocol lideró con +7,4 %, Ethereum avanzó 1,4 % y Bitcoin cedió 0,4 %, hasta unos 46.571 €."
     },
     {
       "id": "7d0c15491a",
@@ -331,22 +331,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "La reguladora alemana estima que el país necesitará hasta 25,3 GW de nuevas centrales antes de 2035 para reemplazar el carbón; la primera subasta adjudicó 5,1 GW de gas."
-    },
-    {
-      "id": "5c7fddbb4f",
-      "titulo": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
-      "bajada": "Las acciones de Tesla cayeron un 13% en 2026 mientras las ventas de autos crecieron. Mira por qué, qué muestra la historia y el número que marca un récord. El post Las acciones de Tesla tuvieron su…",
-      "url": "https://es.beincrypto.com/por-que-las-acciones-de-tesla-cayeron-a-pesar-de-grandes-ventas/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T16:08:51-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "b3a3bb4a3a",
@@ -357,22 +344,9 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T16:19:22-03:00",
-      "puntaje": 45,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "0f7e5fdffb",
-      "titulo": "Los 11 animes más esperados de 2027",
-      "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
-      "url": "https://www.vidaextra.com/series/11-animes-esperados-2027",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-01T16:30:51-03:00",
-      "puntaje": 45,
-      "destacada": false,
-      "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
     },
     {
       "id": "3a2f66b2aa",
@@ -383,9 +357,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T05:07:53-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Las medidas exigidas a Anglo American por los derrames de Los Bronces subieron de 22 a 30; 18 ya están ejecutadas. El Gobierno ve insuficiente el bombeo actual del tranque."
+    },
+    {
+      "id": "524b6e4164",
+      "titulo": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
+      "bajada": "",
+      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
+      "fuente": "Investing.com",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-01T14:54:10-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "El Dow Jones subió 3% en 2026, su menor alza anual desde 1994, frenado por el desplome del comercio de IA. Cisco ganó 74,4% y Nike cayó 49,1% por menor demanda, sobre todo en China."
     },
     {
       "id": "6b6f478f99",
@@ -396,7 +383,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:30:49-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": "Arqueólogos hallaron en Israel una moneda de bronce con un elefante y el nombre de Antíoco IV, acuñada poco antes de la revuelta de los macabeos contra el dominio seléucida."
     },
@@ -409,9 +396,22 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-01T15:47:23-03:00",
-      "puntaje": 44,
+      "puntaje": 43,
       "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "0f7e5fdffb",
+      "titulo": "Los 11 animes más esperados de 2027",
+      "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
+      "url": "https://www.vidaextra.com/series/11-animes-esperados-2027",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-01T16:30:51-03:00",
+      "puntaje": 43,
+      "destacada": false,
+      "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
     },
     {
       "id": "e0b0274142",
@@ -422,7 +422,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T15:00:49-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Según el psiquiatra Javier Quintero, un \"no\" razonable y acorde a la edad da seguridad; ceder para evitar rabietas debilita los límites y la autodisciplina del niño."
     },
@@ -435,7 +435,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T16:00:48-03:00",
-      "puntaje": 43,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "Espinof repasa los estrenos de anime del invierno 2027: destacan Sekiro: No Defeat (6 de enero, Crunchyroll) y el remake de One Piece (4 de febrero, Netflix)."
     },
@@ -448,7 +448,7 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 42,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "El Broomway, de casi 10 km sobre el lodo de Essex, se usó desde 1419 hasta 1922 y dejó cerca de cien ahogados por la marea. Hoy se recorre en excursiones guiadas según mareas y maniobras militares."
     },
@@ -461,7 +461,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T15:00:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Entre las más esperadas de 2027 están Narnia de Greta Gerwig, The Legend of Zelda, Star Wars: Starfighter, Shrek 5, Man of Tomorrow, Frozen 3 y Avengers: Secret Wars."
     },
@@ -474,7 +474,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T12:00:00-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Un escritor australiano con varios premios en 2026 vio retirados o cuestionados sus textos por sospechas de uso de IA. Lo niega y culpa a correctores como Grammarly; no hay prueba concluyente."
     },
@@ -487,7 +487,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 40,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "Chris Avellone, diseñador de KOTOR II, recuerda que Obsidian lo hizo con plazos muy ajustados de LucasArts, que lo quería para Navidad, y le pareció deprimente que se celebrara como buen trabajo."
     },
@@ -500,7 +500,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T11:00:00-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Analistas destacan a WEG, Fermaca, Ascenty y Vista Energy entre las firmas latinoamericanas con oportunidades en IA, energía y consumo, pese a las limitaciones de la región."
     },
@@ -513,7 +513,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T13:30:53-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "En una misión de GTA: San Andreas un guardia se burla del estudio de DRIV3R, que vendió millones pero tuvo críticas mixtas por fallos técnicos. Fue la forma de Rockstar de competir con ese juego."
     },
@@ -526,7 +526,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T14:00:47-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Para China, Iron Man 3 sumó unos cuatro minutos de escenas nuevas con una marca de leche, aprobadas por Shane Black. Esa versión ayudó a recaudar 121,2 millones de dólares en el país."
     },
@@ -539,7 +539,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-01T06:00:00-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "'Obsession', terror con aire de comedia romántica, ya está en SkyShowtime. Con menos de un millón de dólares de presupuesto recaudó unos 500 millones en cines."
     },
@@ -552,7 +552,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-01T08:00:16-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Investing.com presenta su lista de acciones de enero elegidas con IA, disponible solo para suscriptores de InvestingPro con 55% de descuento (menos de US$8,50 al mes)."
     },
@@ -565,7 +565,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T08:00:48-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "China presentó el borrador de su primera ley general de IA: 81 artículos que buscan impulsar la innovación y controlarla según el nivel de riesgo. Aún no tiene fecha de aprobación."
     },
@@ -578,22 +578,22 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T11:00:55-03:00",
-      "puntaje": 36,
+      "puntaje": 35,
       "destacada": false,
       "resumen": "Warren Spector reconoce que gran parte de la culpa del freno de System Shock 3 es suya: insistió en una trilogía y en una mecánica demasiado compleja, y el dinero se agotó."
     },
     {
-      "id": "1ba3d8a718",
-      "titulo": "Los padres de Baldur's Gate 3 prefieren quedarse atrás antes que depender de Epic Games. La resistencia a Unreal Engine 5 tiene mucho que decir",
-      "bajada": "Si bien Unreal Engine lleva con nosotros casi 30 años, la dependencia de la industria de la quinta versión del motor gráfico de Epic Games es tremendamente preocupante. Esta, anunciada en 2020, ha…",
-      "url": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
-      "fuente": "3DJuegos",
+      "id": "bf91c66680",
+      "titulo": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
+      "bajada": "Se acaba de producir el reseteo anual. 2027 arranca y trae consigo una ingente cantidad de lanzamientos que prometen tenernos enganchados durante muchísimas horas. Puede que no volvamos a vivir la…",
+      "url": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
       "categoria": "gaming",
-      "publicado": "2027-01-01T09:30:48-03:00",
-      "puntaje": 34,
+      "publicado": "2027-01-01T08:32:49-03:00",
+      "puntaje": 33,
       "destacada": false,
-      "resumen": "Larian (Baldur's Gate 3), Remedy e IO Interactive prefieren mantener motor propio antes que usar Unreal Engine 5, aun quedando algo atrás en tecnología, para conservar el control."
+      "resumen": ""
     },
     {
       "id": "b5989745c8",
@@ -604,7 +604,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:30:00-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": ""
     },
@@ -617,7 +617,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": ""
     },
@@ -630,7 +630,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T01:45:01-03:00",
-      "puntaje": 33,
+      "puntaje": 32,
       "destacada": false,
       "resumen": ""
     },
@@ -643,7 +643,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-01T10:00:00-03:00",
-      "puntaje": 28,
+      "puntaje": 27,
       "destacada": false,
       "resumen": "Vesoma dice que un robot humanoide Unitree G1 aprendió solo, por prueba y error, a encestar una bola en un vaso en menos de 24 horas. Son cifras de la empresa, aún sin verificar."
     },
