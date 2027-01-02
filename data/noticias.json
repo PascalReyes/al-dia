@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-02T13:21:36-03:00",
+  "actualizado": "2027-01-02T14:21:25-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -17,7 +17,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T20:36:23-03:00",
-      "puntaje": 85,
+      "puntaje": 90,
       "destacada": true,
       "resumen": ""
     },
@@ -33,23 +33,7 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T19:35:00-03:00",
-      "puntaje": 82,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "8a809603f6",
-      "titulo": "EE. UU. e Israel lanzan ofensiva contra Irán: ¿Trump da por agotada la vía diplomática?",
-      "bajada": "La nueva ofensiva de Estados Unidos e Israel contra Irán se produce en un momento político decisivo para Donald Trump, a pocos días de la llegada de un Congreso de mayoría demócrata que promete…",
-      "url": "https://www.france24.com/es/video/20270102-ee-uu-e-israel-lanzan-ofensiva-contra-ir%C3%A1n-trump-da-por-agotada-la-v%C3%ADa-diplom%C3%A1tica",
-      "fuente": "France 24",
-      "otras_fuentes": [
-        "El País América",
-        "Diario Financiero"
-      ],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-01T21:44:41-03:00",
-      "puntaje": 82,
+      "puntaje": 81,
       "destacada": true,
       "resumen": ""
     },
@@ -65,20 +49,22 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T23:21:00-03:00",
-      "puntaje": 77,
+      "puntaje": 79,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "de41cec405",
-      "titulo": "Pablo Ortúzar y crisis de Los Bronces: “La izquierda institucional está usando el caos como escalera”",
-      "bajada": "El académico Pablo Ortúzar, doctor en teoría política por la U. de Oxford, aborda la forma en que la izquierda ha enfrentado la crisis de… Lee la nota completa en Ex-Ante | Las noticias que importan",
-      "url": "https://www.ex-ante.cl/politica/ortuzar-los-bronces-izquierda-usando-caos/",
-      "fuente": "Ex-Ante",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-02T12:59:53-03:00",
-      "puntaje": 67,
+      "id": "02beebd867",
+      "titulo": "Eisenkot habla tras los ataques contra Irán y habla de crear una \"nueva realidad\" en Medio Oriente",
+      "bajada": "El primer ministro israelí, Gadi Eisenkot, se pronunció por primera vez tras la ofensiva militar conjunta de Israel y Estados Unidos contra Irán. En su mensaje, aseguró que el objetivo es debilitar…",
+      "url": "https://www.france24.com/es/video/20270102-eisenkot-habla-tras-los-ataques-contra-ir%C3%A1n-y-habla-de-crear-una-nueva-realidad-en-medio-oriente",
+      "fuente": "France 24",
+      "otras_fuentes": [
+        "Diario Financiero"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T22:44:55-03:00",
+      "puntaje": 70,
       "destacada": true,
       "resumen": ""
     },
@@ -93,9 +79,61 @@
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T19:34:06-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": false,
       "resumen": "Según el WSJ, EE.UU. despliega equipo militar ofensivo ante posibles ataques a Cuba, y Trump evalúa golpear a Irán por Ormuz. Aún no decide y mantiene la vía diplomática."
+    },
+    {
+      "id": "de41cec405",
+      "titulo": "Pablo Ortúzar y crisis de Los Bronces: “La izquierda institucional está usando el caos como escalera”",
+      "bajada": "El académico Pablo Ortúzar, doctor en teoría política por la U. de Oxford, aborda la forma en que la izquierda ha enfrentado la crisis de… Lee la nota completa en Ex-Ante | Las noticias que importan",
+      "url": "https://www.ex-ante.cl/politica/ortuzar-los-bronces-izquierda-usando-caos/",
+      "fuente": "Ex-Ante",
+      "otras_fuentes": [],
+      "categoria": "politica_chile",
+      "publicado": "2027-01-02T12:59:53-03:00",
+      "puntaje": 63,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "7a465e6ed6",
+      "titulo": "Un monasterio medieval ha estado décadas abandonado en la costa de Galicia. El turismo de lujo quiere rescatarlo como hotel",
+      "bajada": "Los últimos siglos no lo han tratado bien, pero el Monasterio de Santa María de Oia , en el sur de Galicia, sigue siendo la clase de monumento ante el que es difícil no sentirse sobrecogido. Y es…",
+      "url": "https://www.xataka.com/magnet/monasterio-medieval-ha-estado-decadas-abandonado-costa-galicia-turismo-lujo-quiere-rescatarlo-como-hotel",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T14:00:45-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "8b6f172d8e",
+      "titulo": "Ante alerta de misiles, agentes de IA interrumpen su trabajo para salvar a su dueño",
+      "bajada": "El caso expone tanto el potencial de los agentes autónomos como los interrogantes sobre sus límites, decisiones y acceso a herramientas humanas. La nota Ante alerta de misiles, agentes de IA…",
+      "url": "https://www.criptonoticias.com/tecnologia/ante-alerta-misiles-agentes-ia-interrumpen-su-trabajo/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T14:19:05-03:00",
+      "puntaje": 61,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "1d85bc78b3",
+      "titulo": "Zcash presenta Hinoki, solución postcuántica para su pozo blindado",
+      "bajada": "Un reemplazo para los zk-SNARK utilizados por la privacycoin, que no requiere migrar a un nuevo pool blindado La nota Zcash presenta Hinoki, solución postcuántica para su pozo blindado se publicó…",
+      "url": "https://www.criptonoticias.com/tecnologia/zcash-presenta-hinoki-solucion-postcuantica-su-pozo-blindado/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T13:46:25-03:00",
+      "puntaje": 59,
+      "destacada": true,
+      "resumen": ""
     },
     {
       "id": "9d7e23ece5",
@@ -106,34 +144,34 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-02T13:00:46-03:00",
-      "puntaje": 62,
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": "Muse, la IA de Meta, es la misma en WhatsApp y en su app propia. La app ofrece más funciones, como varios chats, edición de la memoria y voz en tiempo real; para uso casual basta WhatsApp."
+    },
+    {
+      "id": "6b6433c906",
+      "titulo": "Strategy acumuló más bitcoin en 2026, pero redujo su BTC por acción",
+      "bajada": "La empresa recurrió al mercado de capitales para financiar su apuesta, pero el crecimiento de sus acciones superó al de sus reservas. La nota Strategy acumuló más bitcoin en 2026, pero redujo su BTC…",
+      "url": "https://www.criptonoticias.com/mercados/strategy-acumulo-mas-bitcoin-2026-pero-redujo-su/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T13:27:02-03:00",
+      "puntaje": 58,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "cd07b11dab",
-      "titulo": "Cada vez más adultos están volviendo a los juguetes. La ciencia empieza a preguntarse si ayudan contra el estrés",
-      "bajada": "Hoy en día, llevamos ritmos de vida tan estresantes que, a menudo, en vez de intentar acabar con la raíz del estrés, no nos queda otra que buscar formas de paliar sus efectos . Es por eso que en los…",
-      "url": "https://www.xataka.com/medicina-y-salud/cada-vez-adultos-estan-volviendo-a-juguetes-ciencia-empieza-a-preguntarse-ayudan-estres",
-      "fuente": "Xataka",
+      "id": "1ddfbd1e34",
+      "titulo": "Netflix tiene una película de ciencia ficción que te dejará \"las palmas sudorosas y el corazón acelerado\": un 75% de valoración",
+      "bajada": "Dirigida por Joe Penna -el mismo de 'Ártico'-, la cinta cuenta con una buena acogida por parte de la crítica y grandes momentos de tensión",
+      "url": "https://www.sensacine.com/noticias/cine/noticia-1000239085/",
+      "fuente": "SensaCine",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T12:30:50-03:00",
-      "puntaje": 59,
-      "destacada": true,
-      "resumen": ""
-    },
-    {
-      "id": "1e17bab1ee",
-      "titulo": "Unai Sordo, secretario general de CC. OO., pone el foco en el coste de llegar a fin de mes: “La vivienda se está comiendo los salarios de la gente”",
-      "bajada": "A Ana Ramos le duró un par de años la experiencia de vivir fuera de casa de sus padres. A los 25 seguía teniendo trabajo y cobraba todos los meses cuando tuvo que volver a casa . Unai Sordo…",
-      "url": "https://www.genbeta.com/protagonista/unai-sordo-secretario-general-cc-oo-pone-foco-coste-llegar-a-fin-mes-vivienda-se-esta-comiendo-salarios-gente",
-      "fuente": "Genbeta",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T12:30:50-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "categoria": "cine",
+      "publicado": "2027-01-02T14:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -145,9 +183,48 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-02T12:49:28-03:00",
-      "puntaje": 59,
-      "destacada": true,
+      "puntaje": 56,
+      "destacada": false,
       "resumen": ""
+    },
+    {
+      "id": "34c5f92746",
+      "titulo": "Guerra en Irán probablemente no termine pronto. ¿Cuánto costará a los mercados globales?",
+      "bajada": "El presidente Trump dice que Estados Unidos seguirá luchando en Irán. Dos veces el año pasado, cuando Washington y Teherán se acercaron a terminar la guerra, las acciones subieron y el precio del…",
+      "url": "https://es.beincrypto.com/impacto-guerra-iran-mercado-2027-acciones-cripto-inflacion/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T12:51:37-03:00",
+      "puntaje": 56,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "cd07b11dab",
+      "titulo": "Cada vez más adultos están volviendo a los juguetes. La ciencia empieza a preguntarse si ayudan contra el estrés",
+      "bajada": "Hoy en día, llevamos ritmos de vida tan estresantes que, a menudo, en vez de intentar acabar con la raíz del estrés, no nos queda otra que buscar formas de paliar sus efectos . Es por eso que en los…",
+      "url": "https://www.xataka.com/medicina-y-salud/cada-vez-adultos-estan-volviendo-a-juguetes-ciencia-empieza-a-preguntarse-ayudan-estres",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T12:30:50-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Más adultos vuelven a juguetes como los sets de construcción, tendencia llamada «kidulting». Se asocia a nostalgia y menos estrés, pero los investigadores piden más estudios para confirmar el efecto."
+    },
+    {
+      "id": "1e17bab1ee",
+      "titulo": "Unai Sordo, secretario general de CC. OO., pone el foco en el coste de llegar a fin de mes: “La vivienda se está comiendo los salarios de la gente”",
+      "bajada": "A Ana Ramos le duró un par de años la experiencia de vivir fuera de casa de sus padres. A los 25 seguía teniendo trabajo y cobraba todos los meses cuando tuvo que volver a casa . Unai Sordo…",
+      "url": "https://www.genbeta.com/protagonista/unai-sordo-secretario-general-cc-oo-pone-foco-coste-llegar-a-fin-mes-vivienda-se-esta-comiendo-salarios-gente",
+      "fuente": "Genbeta",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T12:30:50-03:00",
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "El líder de CC. OO. afirma que nadie debería destinar más del 30 % de sus ingresos a vivienda. Un estudio juvenil calcula que el alquiler medio equivale a casi todo el sueldo de un joven solo."
     },
     {
       "id": "aaca73b080",
@@ -158,9 +235,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T13:00:46-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 55,
+      "destacada": false,
+      "resumen": "Perfectos conocidos, de Javier Fesser, es secuela de Perfectos desconocidos: una familia disfuncional en Canarias sufre una erupción volcánica. La crítica la ve entretenida y más divertida."
     },
     {
       "id": "b62c7c0431",
@@ -171,35 +248,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T12:00:48-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Lector cómodo y portátil, con buen blanco y negro para manga y lápiz incluido. Pero el color no destaca, la batería es justa y a 579 € queda en tierra de nadie."
-    },
-    {
-      "id": "40b694b9ec",
-      "titulo": "Panamá acelera ley para rastrear transacciones con bitcoin y otras criptomonedas",
-      "bajada": "El país busca frenar el uso ilícito de activos digitales, pero los nuevos controles podrían afectar la privacidad de los usuarios. La nota Panamá acelera ley para rastrear transacciones con bitcoin…",
-      "url": "https://www.criptonoticias.com/regulacion/panama-acelera-ley-rastrear-transacciones-bitcoin-otras-criptomonedas/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T11:52:09-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "El viceministro Fausto Fernández dijo que Panamá apura una ley para rastrear criptoactivos de origen a destino, antes de la evaluación del GAFILAT de agosto de 2027."
-    },
-    {
-      "id": "b49d2c88be",
-      "titulo": "Firefox sobrevive gracias a Google. Un millonario acuerdo impide la caída de la alternativa a Chrome",
-      "bajada": "Es un hecho que millones de usuarios en todo el planeta tienen a Google Chrome como el navegador predilecto en sus PC, pero siempre han existido las alternativas. Quizás la más conocida de todas sea…",
-      "url": "https://www.vidaextra.com/pc/firefox-sobrevive-gracias-a-google-millonario-acuerdo-impide-caida-alternativa-a-chrome",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-02T12:05:10-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Firefox depende de los pagos de Google para que su buscador sea el predeterminado. Mozilla advirtió en 2025 que prohibirlos pondría en riesgo al navegador."
     },
     {
       "id": "03c6eafe83",
@@ -210,74 +261,35 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T11:30:49-03:00",
-      "puntaje": 55,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Tras lluvias torrenciales aparecieron ocho tumbas tardorromanas o visigodas en La Puebla de Don Fadrique (Granada). Tras estudiarlas, el yacimiento volverá a cubrirse."
     },
     {
-      "id": "b8eeabc944",
-      "titulo": "SDE ep. 62: Cómo sabrás que Bitcoin ya es dinero",
-      "bajada": "Conversamos con Joel Serrano, doctor en Economía, sobre cuándo bitcoin se convierte en dinero y por qué la estabilidad no debería ser la meta. La nota SDE ep. 62: Cómo sabrás que Bitcoin ya es…",
-      "url": "https://www.criptonoticias.com/podcasts/sde-ep-62-bitcoin-dinero-joel-serrano/",
-      "fuente": "CriptoNoticias",
+      "id": "b49d2c88be",
+      "titulo": "Firefox sobrevive gracias a Google. Un millonario acuerdo impide la caída de la alternativa a Chrome",
+      "bajada": "Es un hecho que millones de usuarios en todo el planeta tienen a Google Chrome como el navegador predilecto en sus PC, pero siempre han existido las alternativas. Quizás la más conocida de todas sea…",
+      "url": "https://www.vidaextra.com/pc/firefox-sobrevive-gracias-a-google-millonario-acuerdo-impide-caida-alternativa-a-chrome",
+      "fuente": "Vida Extra",
       "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T11:40:38-03:00",
-      "puntaje": 55,
+      "categoria": "gaming",
+      "publicado": "2027-01-02T12:05:10-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "El economista Joel Serrano plantea que bitcoin será dinero cuando dejen de preguntar si lo aceptan, y que la estabilidad de su precio no debería ser la meta."
+      "resumen": "Firefox depende de los pagos de Google para que su buscador sea el predeterminado. Mozilla advirtió en 2025 que prohibirlos pondría en riesgo al navegador."
     },
     {
-      "id": "63fe0450a0",
-      "titulo": "Dos estudiantes han conseguido hackear una antena de Starlink y SpaceX los ha recompensado con 100.000 dólares por contarlo",
-      "bajada": "Dos estudiantes de la Universidad Técnica de Viena (TU Wien), Georg Felber y Johannes Berndorfer, lograron hackear una antena de Starlink con un cable de red, sin tocarla físicamente, sacando a…",
-      "url": "https://www.xataka.com/espacio/dos-estudiantes-han-conseguido-hackear-antena-starlink-spacex-ha-recompensado-100-000-dolares-contarlo",
-      "fuente": "Xataka",
+      "id": "0462d2a3a3",
+      "titulo": "Inversores, abróchense los cinturones: esta es la montaña rusa que le espera al mercado en 2027",
+      "bajada": "Los expertos recomiendan diversificación y una gestión más activa en un año donde lograr rentabilidades altas significará también asumir riesgos mayores",
+      "url": "https://elpais.com/economia/negocios/2027-01-02/inversores-abrochense-los-cinturones-esta-es-la-montana-rusa-que-le-espera-al-mercado-en-2027.html",
+      "fuente": "El País",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T11:00:51-03:00",
-      "puntaje": 54,
-      "destacada": false,
-      "resumen": "Dos estudiantes de la TU Wien tomaron el control de una antena Starlink combinando un fallo de software y uno del kernel de Linux. SpaceX lo corrigió y les pagó 100.000 dólares."
-    },
-    {
-      "id": "c45ab4f6e2",
-      "titulo": "Trader de Polymarket gana 40.930 dólares apostando a que el alto el fuego entre Israel e Irán se rompería",
-      "bajada": "En Año Nuevo, un trader de Polymarket, silencioso durante nueve meses, hizo una apuesta. Apostó a que el alto el fuego entre Israel e Irán estaba a punto de romperse. Menos de nueve horas después…",
-      "url": "https://es.beincrypto.com/polymarket-trader-apostando-guerra-israel-iran/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T11:30:00-03:00",
-      "puntaje": 54,
+      "categoria": "economia_mundo",
+      "publicado": "2027-01-02T13:30:00-03:00",
+      "puntaje": 51,
       "destacada": false,
       "resumen": ""
-    },
-    {
-      "id": "3be5c65a1d",
-      "titulo": "La dificultad de minería de Bitcoin registra su primera caída anual de la historia",
-      "bajada": "Hasta finales de octubre, la dificultad aún superaba el nivel con el que comenzó 2026. Tres recortes en los últimos dos meses cambiaron el balance. La nota La dificultad de minería de Bitcoin…",
-      "url": "https://www.criptonoticias.com/mineria/dificultad-mineria-bitcoin-registra-su-primera-caida-anual/",
-      "fuente": "CriptoNoticias",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-02T10:55:53-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "La dificultad de minería de Bitcoin bajó 14,6% en 2026, de 148,26 a 126,67 billones, su primera caída anual. Se debió a menor poder de cómputo y a tres ajustes a la baja en dos meses."
-    },
-    {
-      "id": "ec9b790fea",
-      "titulo": "Clint Eastwood sobre las diferencias entre Estados Unidos y Francia: \"Los franceses hablan de películas durante días y los estadounidenses simplemente dicen: Estuvo bien\"",
-      "bajada": "Clint Eastwood falleció el 22 de diciembre de 2026 a los 96 años de edad, dejándonos así sin una de las mayores leyendas de la historia del cine. Es cierto que la práctica totalidad de de su carrera…",
-      "url": "https://www.espinof.com/directores-y-guionistas/clint-eastwood-diferencias-estados-unidos-francia-franceses-hablan-peliculas-durante-dias-estadounidenses-simplemente-dicen-estuvo-bien",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T11:30:49-03:00",
-      "puntaje": 53,
-      "destacada": false,
-      "resumen": "Eastwood decía que los franceses analizan y debaten las películas durante días, mientras los estadounidenses suelen opinar algo breve, como que estuvo bien."
     },
     {
       "id": "dff4e3d592",
@@ -288,7 +300,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Durante 2026 las principales cripto cayeron frente al cierre de 2025: bitcoin -44,8%, ether -47,5%, BNB -47,3%, SOL -52,7% y XRP -59,7%."
     },
@@ -301,9 +313,22 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 52,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "Según la propia River AI, cuatro personas entrenaron en unos 60 días su modelo abierto River-1-Base, con un costo de cómputo de 7,5 millones de dólares."
+    },
+    {
+      "id": "ec9b790fea",
+      "titulo": "Clint Eastwood sobre las diferencias entre Estados Unidos y Francia: \"Los franceses hablan de películas durante días y los estadounidenses simplemente dicen: Estuvo bien\"",
+      "bajada": "Clint Eastwood falleció el 22 de diciembre de 2026 a los 96 años de edad, dejándonos así sin una de las mayores leyendas de la historia del cine. Es cierto que la práctica totalidad de de su carrera…",
+      "url": "https://www.espinof.com/directores-y-guionistas/clint-eastwood-diferencias-estados-unidos-francia-franceses-hablan-peliculas-durante-dias-estadounidenses-simplemente-dicen-estuvo-bien",
+      "fuente": "Espinof",
+      "otras_fuentes": [],
+      "categoria": "cine",
+      "publicado": "2027-01-02T11:30:49-03:00",
+      "puntaje": 50,
+      "destacada": false,
+      "resumen": "Eastwood decía que los franceses analizan y debaten las películas durante días, mientras los estadounidenses suelen opinar algo breve, como que estuvo bien."
     },
     {
       "id": "d81fafc51a",
@@ -314,7 +339,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:25:31-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Arenas defiende la respuesta del gobierno a la emergencia de Los Bronces y niega que haya sido tardía. También plantea la necesidad de un proyecto político común para las derechas."
     },
@@ -327,7 +352,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:28:58-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "Piñera lideró desde el inicio la crisis de la mina San José en 2010; Kast, en cambio, mantuvo el derrame de Los Bronces en un plano técnico y regional hasta el quinto derrame."
     },
@@ -340,22 +365,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:33:12-03:00",
-      "puntaje": 51,
-      "destacada": false,
-      "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
-    },
-    {
-      "id": "f0d878e8ad",
-      "titulo": "Malas noticias para Marvel. 'Vengadores: Doomsday' se filtra online en 4K apenas dos semanas después de su estreno",
-      "bajada": "Hace apenas dos semanas que 'Vengadores: Doomsday' llegó a los cines, consiguiendo además un arrollador éxito en taquilla. Sin embargo, la noticia ahora es que la carísima película liderada por…",
-      "url": "https://www.espinof.com/estrenos/malas-noticias-para-marvel-vengadores-doomsday-se-filtra-online-4k-apenas-dos-semanas-despues-su-estreno",
-      "fuente": "Espinof",
-      "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T10:00:55-03:00",
       "puntaje": 49,
       "destacada": false,
-      "resumen": "'Vengadores: Doomsday' se filtró completa en 4K dos semanas después de su estreno. Se cree que salió del DCP de los cines; Disney aún no se pronuncia."
+      "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
     },
     {
       "id": "13292e35de",
@@ -366,7 +378,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T06:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "En 2027 Kast debe mostrar resultados económicos y la oposición intenta articularse. Además se cumplen cinco años del plebiscito del Rechazo, que marcó el rumbo político del país."
     },
@@ -379,7 +391,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Habrá menos viajes internos este verano que el anterior (-4,5% según Turismo), aunque más que antes de la pandemia. Las agencias esperan más reservas de último minuto."
     },
@@ -392,7 +404,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Pronto Copec cerrará 2026 con 502 tiendas tras abrir 17 nuevas. Su gerente general proyecta un crecimiento histórico para 2027, pese a un escenario económico complejo."
     },
@@ -405,7 +417,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Una empresa de Jorge Guzmán proyecta en Bahía Inútil, Tierra del Fuego, un puerto de transbordo de US$ 4.100 millones que operaría en 2031-32 y busca inversionistas."
     },
@@ -418,22 +430,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "El gerente bajó las tarifas cerca de 8% y la ocupación subió de 65% a 75%. Los turistas chilenos han reemplazado a los argentinos como principal público del hotel."
     },
     {
-      "id": "3a3cf0cc07",
-      "titulo": "Cuáles son las acciones argentinas más atractivas para comprar de cara al 2027",
-      "bajada": "Bloomberg Línea dialogó con expertos del mercado para conocer sus preferencias dentro del MSCI Merval.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/cuales-son-las-acciones-argentinas-mas-atractivas-para-comprar-de-cara-al-2027/",
-      "fuente": "Bloomberg Línea",
+      "id": "f0d878e8ad",
+      "titulo": "Malas noticias para Marvel. 'Vengadores: Doomsday' se filtra online en 4K apenas dos semanas después de su estreno",
+      "bajada": "Hace apenas dos semanas que 'Vengadores: Doomsday' llegó a los cines, consiguiendo además un arrollador éxito en taquilla. Sin embargo, la noticia ahora es que la carísima película liderada por…",
+      "url": "https://www.espinof.com/estrenos/malas-noticias-para-marvel-vengadores-doomsday-se-filtra-online-4k-apenas-dos-semanas-despues-su-estreno",
+      "fuente": "Espinof",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-02T08:00:00-03:00",
-      "puntaje": 47,
+      "categoria": "cine",
+      "publicado": "2027-01-02T10:00:55-03:00",
+      "puntaje": 46,
       "destacada": false,
-      "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
+      "resumen": "'Vengadores: Doomsday' se filtró completa en 4K dos semanas después de su estreno. Se cree que salió del DCP de los cines; Disney aún no se pronuncia."
     },
     {
       "id": "43805ec93e",
@@ -451,17 +463,17 @@
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
     },
     {
-      "id": "53b18067d3",
-      "titulo": "Muere Raúl Cimas a los 50 años, actor de 'Poquita fe' y uno de los mejores cómicos españoles de nuestro tiempo",
-      "bajada": "El cómico, presentador y actor Raúl Cimas ha fallecido de forma totalmente inesperada a los 50 años de edad mientras se encontraba en su casa de Albalate de Zorita , situada en la provincia de…",
-      "url": "https://www.espinof.com/actores-y-actrices/muere-raul-cimas-a-50-anos-actor-poquita-fe-uno-mejores-comicos-espanoles-nuestro-tiempo",
-      "fuente": "Espinof",
+      "id": "3a3cf0cc07",
+      "titulo": "Cuáles son las acciones argentinas más atractivas para comprar de cara al 2027",
+      "bajada": "Bloomberg Línea dialogó con expertos del mercado para conocer sus preferencias dentro del MSCI Merval.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/cuales-son-las-acciones-argentinas-mas-atractivas-para-comprar-de-cara-al-2027/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "cine",
-      "publicado": "2027-01-02T08:27:00-03:00",
+      "categoria": "acciones",
+      "publicado": "2027-01-02T08:00:00-03:00",
       "puntaje": 45,
       "destacada": false,
-      "resumen": "El cómico y actor, conocido por 'La hora chanante' e 'Ilustres ignorantes', murió de forma repentina en su casa de Guadalajara. Su último trabajo fue la serie 'Atasco'."
+      "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
     },
     {
       "id": "bd9756d2d0",
@@ -472,7 +484,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T08:00:53-03:00",
-      "puntaje": 44,
+      "puntaje": 42,
       "destacada": false,
       "resumen": "'Operación Kandahar', con Gerard Butler y Travis Fimmel, lidera el top de Netflix en España pese a su mal paso por cines, donde recaudó unos 9 millones de dólares."
     },
@@ -485,7 +497,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-02T05:26:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Durante más de dos años Anthropic envió a Sift, su proveedor antifraude, los títulos de los chats de Claude y, en algunos casos, la ubicación del móvil de los usuarios."
     },
@@ -498,7 +510,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T05:28:26-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "Dolce Fioré, heladería artesanal de Chinchón con 37 sabores de inspiración italiana, planea abrir locales en el centro de Madrid y en otros destinos turísticos de España."
     },
@@ -511,7 +523,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T07:15:00-03:00",
-      "puntaje": 43,
+      "puntaje": 41,
       "destacada": false,
       "resumen": "El artista de Disney Ken Christiansen contó que el juego de Capcom sobre Pesadilla antes de Navidad (2004) planeaba mostrar a Jack y Sally con dos hijos, pero Disney lo rechazó."
     },
@@ -524,7 +536,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T06:02:50-03:00",
-      "puntaje": 41,
+      "puntaje": 39,
       "destacada": false,
       "resumen": "En un estudio en el metro de Milán, una persona disfrazada de Batman subió de 38% a 67% la proporción de pasajeros que cedía asiento a una mujer que simulaba estar embarazada."
     },
@@ -537,7 +549,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:00-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -550,7 +562,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -563,7 +575,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 38,
+      "puntaje": 37,
       "destacada": false,
       "resumen": ""
     },
@@ -576,7 +588,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T01:25:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -589,7 +601,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T01:30:00-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": ""
     },
@@ -602,7 +614,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T03:30:51-03:00",
-      "puntaje": 37,
+      "puntaje": 36,
       "destacada": false,
       "resumen": "Los creadores de Denshattack! dicen que con el marco actual es inviable hacer un juego así sin salir de España, por falta de inversión, incentivos fiscales y editoras locales."
     },
@@ -615,7 +627,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T02:06:46-03:00",
-      "puntaje": 35,
+      "puntaje": 34,
       "destacada": false,
       "resumen": "La base PS2 Icons Open Database reúne 4.818 de los 5.137 iconos animados conocidos de las Memory Card de PlayStation, como museo virtual de juegos clásicos."
     },
@@ -629,19 +641,6 @@
       "categoria": "economia_mundo",
       "publicado": "2027-01-01T18:57:00-03:00",
       "puntaje": 33,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "e506ebad02",
-      "titulo": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
-      "bajada": "La necesidad de espacio de particulares y empresas impulsa un sector todavía poco desarrollado en España",
-      "url": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
-      "fuente": "El País",
-      "otras_fuentes": [],
-      "categoria": "economia_mundo",
-      "publicado": "2027-01-02T01:30:00-03:00",
-      "puntaje": 28,
       "destacada": false,
       "resumen": ""
     }
