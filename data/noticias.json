@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "actualizado": "2027-01-02T10:21:39-03:00",
+  "actualizado": "2027-01-02T11:21:13-03:00",
   "minutos_lectura": 5,
   "fuentes_fallidas": [],
   "noticias": [
@@ -12,11 +12,42 @@
       "fuente": "DW Español",
       "otras_fuentes": [
         "El País América",
+        "France 24",
         "Diario Financiero"
       ],
       "categoria": "politica_mundo",
       "publicado": "2027-01-01T19:35:00-03:00",
+      "puntaje": 89,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "23be9bbafe",
+      "titulo": "EEUU usó su mayor bomba convencional en nuevos ataques a Irán: medios",
+      "bajada": "\"La madre de todas la bombas\", equivalente a 11 toneladas de TNT, habría sido lanzada desde un avión Super Hércules contra un complejo subterráneo de la Guardia Revolucionaria Iraní.",
+      "url": "https://www.dw.com/es/eeuu-usó-su-mayor-bomba-convencional-en-nuevos-ataques-a-irán-medios/a-80334294?maca=spa-rss-sp-all-1122-xml-mrss",
+      "fuente": "DW Español",
+      "otras_fuentes": [
+        "El País América",
+        "France 24",
+        "BBC Mundo"
+      ],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-01T23:21:00-03:00",
       "puntaje": 82,
+      "destacada": true,
+      "resumen": ""
+    },
+    {
+      "id": "e9590bfa4a",
+      "titulo": "Susana Mangana: 'Irán tiene una sólida capacidad de sustitución de su liderazgo'",
+      "bajada": "Irán cuenta con mecanismos para sustituir a sus dirigentes, por lo que su estructura de poder no se tambalearía de inmediato ante la pérdida de una figura de su liderazgo. Para provocar un cambio…",
+      "url": "https://www.france24.com/es/video/20270102-susana-mangana-ir%C3%A1n-tiene-una-s%C3%B3lida-capacidad-de-sustituci%C3%B3n-de-su-liderazgo",
+      "fuente": "France 24",
+      "otras_fuentes": [],
+      "categoria": "politica_mundo",
+      "publicado": "2027-01-02T10:59:55-03:00",
+      "puntaje": 65,
       "destacada": true,
       "resumen": ""
     },
@@ -29,7 +60,7 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2027-01-02T10:18:37-03:00",
-      "puntaje": 66,
+      "puntaje": 63,
       "destacada": true,
       "resumen": ""
     },
@@ -42,46 +73,59 @@
       "otras_fuentes": [],
       "categoria": "politica_mundo",
       "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 65,
+      "puntaje": 61,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "63fe0450a0",
+      "titulo": "Dos estudiantes han conseguido hackear una antena de Starlink y SpaceX los ha recompensado con 100.000 dólares por contarlo",
+      "bajada": "Dos estudiantes de la Universidad Técnica de Viena (TU Wien), Georg Felber y Johannes Berndorfer, lograron hackear una antena de Starlink con un cable de red, sin tocarla físicamente, sacando a…",
+      "url": "https://www.xataka.com/espacio/dos-estudiantes-han-conseguido-hackear-antena-starlink-spacex-ha-recompensado-100-000-dolares-contarlo",
+      "fuente": "Xataka",
+      "otras_fuentes": [],
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T11:00:51-03:00",
+      "puntaje": 61,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "1cd28b5bd8",
-      "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
-      "bajada": "El Comando Central de EE.UU. confirmó que lanzó un arma conocida como la \"madre de todas las bombas\", que es considerada la munición no nuclear más potente del arsenal estadounidense.",
-      "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "3be5c65a1d",
+      "titulo": "La dificultad de minería de Bitcoin registra su primera caída anual de la historia",
+      "bajada": "Hasta finales de octubre, la dificultad aún superaba el nivel con el que comenzó 2026. Tres recortes en los últimos dos meses cambiaron el balance. La nota La dificultad de minería de Bitcoin…",
+      "url": "https://www.criptonoticias.com/mineria/dificultad-mineria-bitcoin-registra-su-primera-caida-anual/",
+      "fuente": "CriptoNoticias",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-02T09:02:45-03:00",
-      "puntaje": 62,
+      "categoria": "cripto",
+      "publicado": "2027-01-02T10:55:53-03:00",
+      "puntaje": 60,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "dff4e3d592",
-      "titulo": "¿Cómo les fue a las principales cripto durante el 2026? Del bitcoin al ether",
-      "bajada": "No fue un gran año para el ecosistema y su principal exponente fue uno de los que más sufrió.",
-      "url": "https://www.bloomberglinea.com/cripto/como-les-fue-a-las-principales-cripto-durante-el-2026-del-bitcoin-al-ether/",
-      "fuente": "Bloomberg Línea",
+      "id": "fe2140ee76",
+      "titulo": "Una calculadora gratuita utiliza datos de la Comisión Europea para descubrir si las placas solares compensan en tu tejado",
+      "bajada": "Nuestro país tiene sol e instalar paneles solares en casa es una de las alternativas para reducir la factura de la electricidad que más se está extendiendo en los últimos tiempos. Para comprobar su…",
+      "url": "https://www.xataka.com/energia/calculadora-gratuita-utiliza-datos-comision-europea-para-descubrir-placas-solares-compensan-tu-tejado",
+      "fuente": "Xataka",
       "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 62,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T10:30:51-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
     {
-      "id": "e518fcd941",
-      "titulo": "River AI afirma haber entrenado con cuatro personas uno de los mayores modelos abiertos de IA y cifra el cómputo en 7,5 millones de dólares",
-      "bajada": "River AI publica River-1-Base, un modelo abierto de 2,66 billones de parámetros, y dice haberlo entrenado con un equipo de cuatro personas. La noticia River AI afirma haber entrenado con cuatro…",
-      "url": "https://wwwhatsnew.com/2027/01/02/river-ai-river-1-base-modelo-abierto-cuatro-personas-coste-entrenamiento/",
-      "fuente": "WWWhat's new",
+      "id": "1ffbd4a731",
+      "titulo": "Una obra para instalar tuberías en Inglaterra iba a llevar agua a sus vecinos. Ha sacado a la luz cinco pozos antiguos",
+      "bajada": "La empresa británica Southern Water está llevando a cabo un proyecto para transportar agua desde Otterbourne hasta Southampton mediante una tubería de 19 km de longitud. El responsable del proyecto…",
+      "url": "https://www.genbeta.com/internacional/obra-para-instalar-tuberias-inglaterra-iba-a-llevar-agua-a-sus-vecinos-ha-sacado-a-luz-cinco-pozos-antiguos",
+      "fuente": "Genbeta",
       "otras_fuentes": [],
-      "categoria": "ia",
-      "publicado": "2027-01-02T10:00:00-03:00",
-      "puntaje": 62,
+      "categoria": "tecnologia",
+      "publicado": "2027-01-02T10:30:51-03:00",
+      "puntaje": 59,
       "destacada": true,
       "resumen": ""
     },
@@ -94,8 +138,60 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T09:35:09-03:00",
-      "puntaje": 61,
+      "puntaje": 58,
       "destacada": true,
+      "resumen": "La Guardia Revolucionaria iraní amenazó con atacar terminales petroleras del Golfo y Qatar suspendió operaciones portuarias en Ras Laffan y Mesaieed. El Brent subió 7,1%."
+    },
+    {
+      "id": "dff4e3d592",
+      "titulo": "¿Cómo les fue a las principales cripto durante el 2026? Del bitcoin al ether",
+      "bajada": "No fue un gran año para el ecosistema y su principal exponente fue uno de los que más sufrió.",
+      "url": "https://www.bloomberglinea.com/cripto/como-les-fue-a-las-principales-cripto-durante-el-2026-del-bitcoin-al-ether/",
+      "fuente": "Bloomberg Línea",
+      "otras_fuentes": [],
+      "categoria": "acciones",
+      "publicado": "2027-01-02T10:00:00-03:00",
+      "puntaje": 58,
+      "destacada": true,
+      "resumen": "Durante 2026 las principales cripto cayeron frente al cierre de 2025: bitcoin -44,8%, ether -47,5%, BNB -47,3%, SOL -52,7% y XRP -59,7%."
+    },
+    {
+      "id": "e518fcd941",
+      "titulo": "River AI afirma haber entrenado con cuatro personas uno de los mayores modelos abiertos de IA y cifra el cómputo en 7,5 millones de dólares",
+      "bajada": "River AI publica River-1-Base, un modelo abierto de 2,66 billones de parámetros, y dice haberlo entrenado con un equipo de cuatro personas. La noticia River AI afirma haber entrenado con cuatro…",
+      "url": "https://wwwhatsnew.com/2027/01/02/river-ai-river-1-base-modelo-abierto-cuatro-personas-coste-entrenamiento/",
+      "fuente": "WWWhat's new",
+      "otras_fuentes": [],
+      "categoria": "ia",
+      "publicado": "2027-01-02T10:00:00-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": "Según la propia River AI, cuatro personas entrenaron en unos 60 días su modelo abierto River-1-Base, con un costo de cómputo de 7,5 millones de dólares."
+    },
+    {
+      "id": "4ef3828d29",
+      "titulo": "La venta de ETF spot de Bitcoin cae un 75%. ¿Se avecina un respiro?",
+      "bajada": "El apetito de Wall Street por vender Bitcoin parece estar disminuyendo. Después de retirar un récord de 6.200 millones de dólares de los ETF spot de Bitcoin de Estados Unidos en noviembre, los…",
+      "url": "https://es.beincrypto.com/salidas-de-etf-de-bitcoin-caen-resistencia-en-85000/",
+      "fuente": "BeInCrypto",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T10:23:19-03:00",
+      "puntaje": 58,
+      "destacada": false,
+      "resumen": ""
+    },
+    {
+      "id": "44d6c257e2",
+      "titulo": "Corea del Sur pone fecha a la transición postcuántica de sus exchanges",
+      "bajada": "La transición también alcanzará a los bancos y otros servicios financieros, en un intento por evitar que la amenaza comprometa todo el sistema. La nota Corea del Sur pone fecha a la transición…",
+      "url": "https://www.criptonoticias.com/tecnologia/corea-sur-pone-fecha-a-transicion-postcuantica-sus/",
+      "fuente": "CriptoNoticias",
+      "otras_fuentes": [],
+      "categoria": "cripto",
+      "publicado": "2027-01-02T10:24:54-03:00",
+      "puntaje": 58,
+      "destacada": false,
       "resumen": ""
     },
     {
@@ -107,22 +203,22 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T10:00:55-03:00",
-      "puntaje": 61,
-      "destacada": true,
-      "resumen": ""
+      "puntaje": 57,
+      "destacada": false,
+      "resumen": "El curso Humanities 10 de Harvard prohíbe computadores y teléfonos y exige un libro semanal. Sus postulaciones subieron 40%: 180 aspirantes por 90 cupos."
     },
     {
-      "id": "8afc7a0667",
-      "titulo": "Los mejores destinos turísticos para visitar en 2027 según la BBC (y los 2 que están en América Latina)",
-      "bajada": "Estos 20 destinos, elegidos por los editores de la BBC, ofrecen experiencias extraordinarias, nuevas razones para visitarlos y formas distintas de ver el mundo en 2027.",
-      "url": "https://www.bbc.com/mundo/articles/cmx22pn12nn0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
+      "id": "4a077226a4",
+      "titulo": "Jara pone término a la tregua y apuesta por reactivarse en 2027",
+      "bajada": "Tras su dura derrota en las presidenciales, que la mantuvo durante el 2026 en un segundo plano, la excandidata apostará por retomar de a poco sus actividades políticas, activará su participación en…",
+      "url": "https://www.latercera.com/politica/noticia/jara-pone-termino-a-la-tregua-y-apuesta-por-reactivarse-en-2027/",
+      "fuente": "La Tercera",
       "otras_fuentes": [],
-      "categoria": "politica_mundo",
-      "publicado": "2027-01-02T08:28:37-03:00",
-      "puntaje": 60,
+      "categoria": "politica_chile",
+      "publicado": "2027-01-02T07:33:12-03:00",
+      "puntaje": 56,
       "destacada": false,
-      "resumen": ""
+      "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
     },
     {
       "id": "d81fafc51a",
@@ -133,8 +229,8 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:25:31-03:00",
-      "puntaje": 58,
-      "destacada": true,
+      "puntaje": 55,
+      "destacada": false,
       "resumen": "Arenas defiende la respuesta del gobierno a la emergencia de Los Bronces y niega que haya sido tardía. También plantea la necesidad de un proyecto político común para las derechas."
     },
     {
@@ -146,22 +242,9 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T07:28:58-03:00",
-      "puntaje": 58,
-      "destacada": true,
-      "resumen": "Piñera lideró desde el inicio la crisis de la mina San José en 2010; Kast, en cambio, mantuvo el derrame de Los Bronces en un plano técnico y regional hasta el quinto derrame."
-    },
-    {
-      "id": "4a077226a4",
-      "titulo": "Jara pone término a la tregua y apuesta por reactivarse en 2027",
-      "bajada": "Tras su dura derrota en las presidenciales, que la mantuvo durante el 2026 en un segundo plano, la excandidata apostará por retomar de a poco sus actividades políticas, activará su participación en…",
-      "url": "https://www.latercera.com/politica/noticia/jara-pone-termino-a-la-tregua-y-apuesta-por-reactivarse-en-2027/",
-      "fuente": "La Tercera",
-      "otras_fuentes": [],
-      "categoria": "politica_chile",
-      "publicado": "2027-01-02T07:33:12-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": "Jeannette Jara termina su repliegue tras perder ante Kast y retomará de a poco su actividad política en 2027, con más presencia en el PC y definiendo su próximo desafío electoral."
+      "resumen": "Piñera lideró desde el inicio la crisis de la mina San José en 2010; Kast, en cambio, mantuvo el derrame de Los Bronces en un plano técnico y regional hasta el quinto derrame."
     },
     {
       "id": "f0d878e8ad",
@@ -172,9 +255,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T10:00:55-03:00",
-      "puntaje": 58,
+      "puntaje": 55,
       "destacada": false,
-      "resumen": ""
+      "resumen": "'Vengadores: Doomsday' se filtró completa en 4K dos semanas después de su estreno. Se cree que salió del DCP de los cines; Disney aún no se pronuncia."
     },
     {
       "id": "1337c056ef",
@@ -185,7 +268,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T08:17:11-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": ""
     },
@@ -198,48 +281,9 @@
       "otras_fuentes": [],
       "categoria": "tecnologia",
       "publicado": "2027-01-02T09:00:47-03:00",
-      "puntaje": 57,
+      "puntaje": 54,
       "destacada": false,
       "resumen": "Un transportista de Transbernal montó un hub de recarga con 1.000 placas solares propias (1 M€). Produce a 3-4 céntimos/kWh y vende recargas a 0,29 €/kWh, bajo la competencia."
-    },
-    {
-      "id": "92477db51d",
-      "titulo": "Dos estudiantes de Barcelona de 16 años diseñaron una pieza para 100 grifos para ahorrar 590.000 litros por curso",
-      "bajada": "El agua es un bien preciado y más si tenemos en cuenta el temible mapa de desertificación de Europa . En Catalunya por ejemplo la primavera de 2023 estuvo tan marcada por la sequía que los embalses…",
-      "url": "https://www.xataka.com/makers/dos-estudiantes-barcelona-16-anos-disenaron-pieza-para-100-grifos-para-ahorrar-590-000-litros-curso",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T08:41:00-03:00",
-      "puntaje": 56,
-      "destacada": false,
-      "resumen": "Dos alumnos de 16 años de una escuela de Barcelona diseñaron en 3D una pieza para los grifos del colegio que baja el gasto por pulsación de 1,5 a 0,225 litros."
-    },
-    {
-      "id": "3a3cf0cc07",
-      "titulo": "Cuáles son las acciones argentinas más atractivas para comprar de cara al 2027",
-      "bajada": "Bloomberg Línea dialogó con expertos del mercado para conocer sus preferencias dentro del MSCI Merval.",
-      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/cuales-son-las-acciones-argentinas-mas-atractivas-para-comprar-de-cara-al-2027/",
-      "fuente": "Bloomberg Línea",
-      "otras_fuentes": [],
-      "categoria": "acciones",
-      "publicado": "2027-01-02T08:00:00-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
-    },
-    {
-      "id": "3bc6b7fff8",
-      "titulo": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042",
-      "bajada": "Es oficial: Estados Unidos ha aprobador por ley el veto a los vehículos vinculados a China a través de su Connected Vehicle Security Act . Donald Trump lo firmó el 30 de diciembre, pero las…",
-      "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
-      "fuente": "Xataka",
-      "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T08:30:52-03:00",
-      "puntaje": 55,
-      "destacada": false,
-      "resumen": "EEUU prohíbe fabricar, vender o importar vehículos de firmas ligadas a China, Rusia, Irán o Corea del Norte desde el 1 de enero de 2027. China responde con contramedidas."
     },
     {
       "id": "13292e35de",
@@ -250,7 +294,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-02T06:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "En 2027 Kast debe mostrar resultados económicos y la oposición intenta articularse. Además se cumplen cinco años del plebiscito del Rechazo, que marcó el rumbo político del país."
     },
@@ -263,7 +307,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Habrá menos viajes internos este verano que el anterior (-4,5% según Turismo), aunque más que antes de la pandemia. Las agencias esperan más reservas de último minuto."
     },
@@ -276,7 +320,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Pronto Copec cerrará 2026 con 502 tiendas tras abrir 17 nuevas. Su gerente general proyecta un crecimiento histórico para 2027, pese a un escenario económico complejo."
     },
@@ -289,7 +333,7 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "Una empresa de Jorge Guzmán proyecta en Bahía Inútil, Tierra del Fuego, un puerto de transbordo de US$ 4.100 millones que operaría en 2031-32 y busca inversionistas."
     },
@@ -302,22 +346,22 @@
       "otras_fuentes": [],
       "categoria": "economia_chile",
       "publicado": "2027-01-02T07:00:00-03:00",
-      "puntaje": 54,
+      "puntaje": 52,
       "destacada": false,
       "resumen": "El gerente bajó las tarifas cerca de 8% y la ocupación subió de 65% a 75%. Los turistas chilenos han reemplazado a los argentinos como principal público del hotel."
     },
     {
-      "id": "17c3b29380",
-      "titulo": "Reino Unido tiene 22 submarinos nucleares esperando desguace: es el primer país del mundo en desmontarlos pieza a pieza",
-      "bajada": "El HMS Swiftsure (S126) fue un submarino nuclear de la Royal NAvy líder en su categoría que durante la década de los 70 y 80 se dedicó al espionaje dentro del contexto de la Guerra Fría. Entre las…",
-      "url": "https://www.xataka.com/magnet/reino-unido-tiene-22-submarinos-nucleares-esperando-desguace-asi-ha-empezado-a-desmontar-primero-pieza-a-pieza",
-      "fuente": "Xataka",
+      "id": "3a3cf0cc07",
+      "titulo": "Cuáles son las acciones argentinas más atractivas para comprar de cara al 2027",
+      "bajada": "Bloomberg Línea dialogó con expertos del mercado para conocer sus preferencias dentro del MSCI Merval.",
+      "url": "https://www.bloomberglinea.com/latinoamerica/argentina/cuales-son-las-acciones-argentinas-mas-atractivas-para-comprar-de-cara-al-2027/",
+      "fuente": "Bloomberg Línea",
       "otras_fuentes": [],
-      "categoria": "tecnologia",
-      "publicado": "2027-01-02T08:00:53-03:00",
-      "puntaje": 54,
+      "categoria": "acciones",
+      "publicado": "2027-01-02T08:00:00-03:00",
+      "puntaje": 52,
       "destacada": false,
-      "resumen": "El Reino Unido desmontó por completo el HMS Swiftsure, el primer submarino nuclear reciclado íntegramente; su acero se reutilizará. Aún quedan 22 submarinos por desguazar."
+      "resumen": "El MSCI Merval cayó 24% en dólares en 2026 y enfrenta un año electoral. Analistas de Balanz, IEB y Adcap priorizan energía y materiales, con cautela hacia los bancos."
     },
     {
       "id": "53b18067d3",
@@ -328,7 +372,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T08:27:00-03:00",
-      "puntaje": 53,
+      "puntaje": 50,
       "destacada": false,
       "resumen": "El cómico y actor, conocido por 'La hora chanante' e 'Ilustres ignorantes', murió de forma repentina en su casa de Guadalajara. Su último trabajo fue la serie 'Atasco'."
     },
@@ -341,22 +385,9 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T08:00:53-03:00",
-      "puntaje": 51,
+      "puntaje": 49,
       "destacada": false,
       "resumen": "'Operación Kandahar', con Gerard Butler y Travis Fimmel, lidera el top de Netflix en España pese a su mal paso por cines, donde recaudó unos 9 millones de dólares."
-    },
-    {
-      "id": "33d66f5978",
-      "titulo": "Antes del videojuego de Capcom, un artista de Disney imaginó una secuela de Pesadilla antes de Navidad en la que Jack y Sally tenían hijos",
-      "bajada": "Pesadilla antes de Navidad se estrenó en 1993 para revolucionar el mundo de la animación y a una generación que vivía en plena época dorada de Disney. De la mano de Henry Selick y Tim Burton , se…",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-videojuego-capcom-artista-disney-imagino-secuela-pesadilla-antes-navidad-que-jack-sally-tenian-hijos",
-      "fuente": "3DJuegos",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-02T07:15:00-03:00",
-      "puntaje": 50,
-      "destacada": false,
-      "resumen": "El artista de Disney Ken Christiansen contó que el juego de Capcom sobre Pesadilla antes de Navidad (2004) planeaba mostrar a Jack y Sally con dos hijos, pero Disney lo rechazó."
     },
     {
       "id": "43805ec93e",
@@ -369,9 +400,22 @@
       ],
       "categoria": "economia_chile",
       "publicado": "2027-01-01T14:33:48-03:00",
-      "puntaje": 48,
+      "puntaje": 47,
       "destacada": false,
       "resumen": "El arancel de 15% de EE.UU. al cobre refinado subirá a 30% en 2028. El ministro Mas anticipa negociar con Washington; Chile exportó cátodos por US$7.800 millones allá en 2025."
+    },
+    {
+      "id": "33d66f5978",
+      "titulo": "Antes del videojuego de Capcom, un artista de Disney imaginó una secuela de Pesadilla antes de Navidad en la que Jack y Sally tenían hijos",
+      "bajada": "Pesadilla antes de Navidad se estrenó en 1993 para revolucionar el mundo de la animación y a una generación que vivía en plena época dorada de Disney. De la mano de Henry Selick y Tim Burton , se…",
+      "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-videojuego-capcom-artista-disney-imagino-secuela-pesadilla-antes-navidad-que-jack-sally-tenian-hijos",
+      "fuente": "3DJuegos",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-02T07:15:00-03:00",
+      "puntaje": 47,
+      "destacada": false,
+      "resumen": "El artista de Disney Ken Christiansen contó que el juego de Capcom sobre Pesadilla antes de Navidad (2004) planeaba mostrar a Jack y Sally con dos hijos, pero Disney lo rechazó."
     },
     {
       "id": "2e47c36469",
@@ -382,7 +426,7 @@
       "otras_fuentes": [],
       "categoria": "ia",
       "publicado": "2027-01-02T05:26:00-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Durante más de dos años Anthropic envió a Sift, su proveedor antifraude, los títulos de los chats de Claude y, en algunos casos, la ubicación del móvil de los usuarios."
     },
@@ -395,22 +439,9 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T05:28:26-03:00",
-      "puntaje": 48,
+      "puntaje": 46,
       "destacada": false,
       "resumen": "Dolce Fioré, heladería artesanal de Chinchón con 37 sabores de inspiración italiana, planea abrir locales en el centro de Madrid y en otros destinos turísticos de España."
-    },
-    {
-      "id": "e13b806ada",
-      "titulo": "Batman no existe, pero bastó su \"efecto\" en el metro para alterar el instinto de los pasajeros ante una embarazada",
-      "bajada": "Por suerte o por desgracia, lo cierto es que Batman tan solo existe en formatos de ficción, pero la sombra del Caballero Oscuro se hace notar en nuestra realidad. Nadie se viste por las noches con…",
-      "url": "https://www.vidaextra.com/accion/batman-no-existe-basto-su-efecto-metro-para-alterar-instinto-pasajeros-embarazada",
-      "fuente": "Vida Extra",
-      "otras_fuentes": [],
-      "categoria": "gaming",
-      "publicado": "2027-01-02T06:02:50-03:00",
-      "puntaje": 47,
-      "destacada": false,
-      "resumen": "En un estudio en el metro de Milán, una persona disfrazada de Batman subió de 38% a 67% la proporción de pasajeros que cedía asiento a una mujer que simulaba estar embarazada."
     },
     {
       "id": "e963ba27f5",
@@ -421,9 +452,22 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T06:00:48-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": "El codirector de 'La bola negra' cuenta que el bajo presupuesto fue una ventaja creativa: usaron locaciones reales y pocos efectos, y viajaron meses por España buscando escenarios."
+    },
+    {
+      "id": "e13b806ada",
+      "titulo": "Batman no existe, pero bastó su \"efecto\" en el metro para alterar el instinto de los pasajeros ante una embarazada",
+      "bajada": "Por suerte o por desgracia, lo cierto es que Batman tan solo existe en formatos de ficción, pero la sombra del Caballero Oscuro se hace notar en nuestra realidad. Nadie se viste por las noches con…",
+      "url": "https://www.vidaextra.com/accion/batman-no-existe-basto-su-efecto-metro-para-alterar-instinto-pasajeros-embarazada",
+      "fuente": "Vida Extra",
+      "otras_fuentes": [],
+      "categoria": "gaming",
+      "publicado": "2027-01-02T06:02:50-03:00",
+      "puntaje": 44,
+      "destacada": false,
+      "resumen": "En un estudio en el metro de Milán, una persona disfrazada de Batman subió de 38% a 67% la proporción de pasajeros que cedía asiento a una mujer que simulaba estar embarazada."
     },
     {
       "id": "d572fb6b44",
@@ -434,7 +478,7 @@
       "otras_fuentes": [],
       "categoria": "cine",
       "publicado": "2027-01-02T06:10:00-03:00",
-      "puntaje": 46,
+      "puntaje": 44,
       "destacada": false,
       "resumen": ""
     },
@@ -447,7 +491,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:00-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -460,7 +504,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -473,7 +517,7 @@
       "otras_fuentes": [],
       "categoria": "economia_mundo",
       "publicado": "2027-01-02T01:45:01-03:00",
-      "puntaje": 42,
+      "puntaje": 41,
       "destacada": false,
       "resumen": ""
     },
@@ -486,7 +530,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T01:25:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -499,7 +543,7 @@
       "otras_fuentes": [],
       "categoria": "acciones",
       "publicado": "2027-01-02T01:30:00-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": ""
     },
@@ -512,7 +556,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T03:30:51-03:00",
-      "puntaje": 41,
+      "puntaje": 40,
       "destacada": false,
       "resumen": "Los creadores de Denshattack! dicen que con el marco actual es inviable hacer un juego así sin salir de España, por falta de inversión, incentivos fiscales y editoras locales."
     },
@@ -525,7 +569,7 @@
       "otras_fuentes": [],
       "categoria": "politica_chile",
       "publicado": "2027-01-01T18:25:32-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "Jara culpa al alza de combustibles del gobierno de Kast por el aumento del desempleo y ofreció apoyo al nuevo ministro del Trabajo, Diego Schalper. Plantea un nuevo contrato social."
     },
@@ -538,7 +582,7 @@
       "otras_fuentes": [],
       "categoria": "cripto",
       "publicado": "2027-01-02T01:32:42-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": ""
     },
@@ -551,22 +595,9 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-02T02:06:46-03:00",
-      "puntaje": 39,
+      "puntaje": 38,
       "destacada": false,
       "resumen": "La base PS2 Icons Open Database reúne 4.818 de los 5.137 iconos animados conocidos de las Memory Card de PlayStation, como museo virtual de juegos clásicos."
-    },
-    {
-      "id": "afc99b96b7",
-      "titulo": "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
-      "bajada": "Bitcoin cayó más de 4% en el primer día de 2027 después de que Estados Unidos e Israel lanzaron nuevos ataques militares contra Irán, eliminando una recuperación anterior en todo el mercado cripto…",
-      "url": "https://es.beincrypto.com/caida-precio-bitcoin-eeuu-israel-iran-ataques-2027/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T20:36:23-03:00",
-      "puntaje": 33,
-      "destacada": false,
-      "resumen": ""
     },
     {
       "id": "39bd158702",
@@ -582,32 +613,6 @@
       "resumen": ""
     },
     {
-      "id": "5c7fddbb4f",
-      "titulo": "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
-      "bajada": "Las acciones de Tesla cayeron un 13% en 2026 mientras las ventas de autos crecieron. Mira por qué, qué muestra la historia y el número que marca un récord. El post Las acciones de Tesla tuvieron su…",
-      "url": "https://es.beincrypto.com/por-que-las-acciones-de-tesla-cayeron-a-pesar-de-grandes-ventas/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T16:08:51-03:00",
-      "puntaje": 31,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
-      "id": "b3a3bb4a3a",
-      "titulo": "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
-      "bajada": "La advertencia de iPhone de Binance cubre d0wnp0ur, un ataque en Safari que apunta a las sesiones de inicio de sesión. Ve quién está expuesto y la solución. El post Binance emite advertencia de…",
-      "url": "https://es.beincrypto.com/advertencia-binance-iphone-safari/",
-      "fuente": "BeInCrypto",
-      "otras_fuentes": [],
-      "categoria": "cripto",
-      "publicado": "2027-01-01T16:19:22-03:00",
-      "puntaje": 31,
-      "destacada": false,
-      "resumen": ""
-    },
-    {
       "id": "0f7e5fdffb",
       "titulo": "Los 11 animes más esperados de 2027",
       "bajada": "El 2026 nos ha dejado con temporadas y episodios completamente memorables para la industria del anime, pero el tiempo sigue, y el 2027 está a la vuelta de la esquina . ¿Qué significa esto? Pues que…",
@@ -616,7 +621,7 @@
       "otras_fuentes": [],
       "categoria": "gaming",
       "publicado": "2027-01-01T16:30:51-03:00",
-      "puntaje": 30,
+      "puntaje": 29,
       "destacada": false,
       "resumen": "Lista de animes esperados de 2027: nuevas temporadas como la final de Jujutsu Kaisen, películas de One Piece y Kimetsu no Yaiba, y adaptaciones como Sekiro y Steel Ball Run."
     },
